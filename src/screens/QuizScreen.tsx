@@ -28,10 +28,13 @@ export function QuizScreen({
   decks,
   lists,
   script,
+  presetDeckIds,
 }: {
   decks: ReturnType<typeof useDecks>;
   lists: ReturnType<typeof useLists>;
   script: Script;
+  /** From a ?go=quiz/… link: start with these decks chosen. */
+  presetDeckIds?: string[];
 }) {
   const [outcome, setOutcome] = useState<{ previous: QuizRecord | null; isBest: boolean; isFirst: boolean } | null>(null);
   // Set from useQuiz's finish callback rather than an effect watching the
@@ -42,7 +45,7 @@ export function QuizScreen({
       setOutcome(recordRun(sourceIdRef.current, summary));
     }, []),
   });
-  const [sourceIds, setSourceIds] = useState<string[]>(loadSourceIds);
+  const [sourceIds, setSourceIds] = useState<string[]>(() => presetDeckIds ?? loadSourceIds());
   // Set when a deck turns out to have too few words that work as questions.
   const [tooFew, setTooFew] = useState(false);
 

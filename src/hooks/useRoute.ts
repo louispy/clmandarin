@@ -9,15 +9,17 @@ export type Route =
   // "Browse all words" tile, and the header treats it as a child of Home.
   | { tab: 'browse' }
   | { tab: 'cards'; deckId?: string }
-  | { tab: 'quiz' }
+  // deckIds: decks a ?go=quiz/… link picked, in place of the remembered ones.
+  | { tab: 'quiz'; deckIds?: string[] }
   // Texts has no tab either — it is reached from Home's tile. The feature is
   // unchanged, and outstanding ?text= share links keep working.
   | { tab: 'texts' }
-  | { tab: 'lessons' };
+  // level/lesson/slot: where a ?go=lessons/… link points.
+  | { tab: 'lessons'; level?: number; lesson?: number; slot?: number };
 
 export type Tab = Route['tab'];
 
-export function useRoute(initial: Route = { tab: 'home' }) {
+export function useRoute(initial: Route | (() => Route) = { tab: 'home' }) {
   const [route, setRoute] = useState<Route>(initial);
 
   // Every tab reuses the same scroll container, so the previous view's scroll

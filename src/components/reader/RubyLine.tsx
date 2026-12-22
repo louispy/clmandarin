@@ -41,9 +41,9 @@ export function RubyLine({
         pinyinOnly
           ? 'font-pinyin text-lg leading-relaxed'
           : showPinyin
-            ? 'text-2xl leading-[2.4]'
-            : 'text-2xl leading-relaxed'
-      } text-cn-ink dark:text-cn-cream ${className}`}
+            ? 'text-xl leading-[2.7] sm:text-2xl'
+            : 'text-xl leading-relaxed sm:text-2xl'
+      } text-cn-ink max-sm:text-justify dark:text-cn-cream ${className}`}
     >
       {items.map((tok, j) => {
         const i = offsets[j];
@@ -61,7 +61,7 @@ export function RubyLine({
           return (
             <ruby key={j} data-i={i} className={`${tap} mx-px`}>
               {tok.char}
-              <rt className="font-pinyin text-[0.4em] text-cn-red dark:text-cn-red-light">{tok.pinyin}</rt>
+              <rt className="font-pinyin text-[0.6em] text-cn-red dark:text-cn-red-light">{tok.pinyin}</rt>
             </ruby>
           );
         }

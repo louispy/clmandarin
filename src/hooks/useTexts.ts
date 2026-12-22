@@ -61,29 +61,6 @@ export function useTexts() {
     [refresh]
   );
 
-  // Copy a lesson text from the course into Texts (English included). Adding the
-  // same course text twice just selects the existing copy.
-  const addCourseText = useCallback(
-    async (input: { title: string; body: string; translations: Record<number, string>; sourceId: string }) => {
-      const existing = await findTextBySourceId(input.sourceId);
-      if (existing) return existing;
-      const now = Date.now();
-      const text: MandarinText = {
-        id: uuid(),
-        title: await getAvailableTitle(input.title),
-        body: input.body,
-        translations: input.translations,
-        sourceId: input.sourceId,
-        createdAt: now,
-        updatedAt: now,
-      };
-      await db.texts.add(text);
-      await refresh();
-      return text;
-    },
-    [refresh]
-  );
-
   const updateText = useCallback(
     async (id: string, updates: Partial<Pick<MandarinText, 'title' | 'body'>>) => {
       await textRepo.update(id, updates);
@@ -158,7 +135,6 @@ export function useTexts() {
     activeTextId,
     setActiveTextId: setSelectedTextId,
     createText,
-    addCourseText,
     updateText,
     setTranslation,
     importSharedText,

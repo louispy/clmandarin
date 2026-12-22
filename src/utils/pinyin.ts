@@ -44,11 +44,21 @@ export function numberedToMarked(input: string): string {
     .join(' ');
 }
 
+// Everyday readings that differ from pinyin-pro's dictionary defaults.
+const SPOKEN_READINGS: Record<string, string> = {
+  谁: 'shéi',
+};
+
 let pinyinProPromise: Promise<typeof import('pinyin-pro')> | null = null;
 
 export function loadPinyinPro(): Promise<typeof import('pinyin-pro')> {
   if (!pinyinProPromise) {
-    pinyinProPromise = import('pinyin-pro');
+    pinyinProPromise = import('pinyin-pro').then((mod) => {
+      // pinyin-pro gives dictionary readings; use the everyday ones learners
+      // are taught (and that the HSK vocab list uses).
+      mod.customPinyin(SPOKEN_READINGS);
+      return mod;
+    });
   }
   return pinyinProPromise;
 }

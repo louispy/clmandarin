@@ -1,10 +1,11 @@
 import Dexie, { type EntityTable } from 'dexie';
-import type { VocabWord, FlashcardList, MandarinText } from '../types';
+import type { VocabWord, FlashcardList, MandarinText, LessonNote } from '../types';
 
 const db = new Dexie('clmandarin') as Dexie & {
   vocab: EntityTable<VocabWord, 'id'>;
   lists: EntityTable<FlashcardList, 'id'>;
   texts: EntityTable<MandarinText, 'id'>;
+  notes: EntityTable<LessonNote, 'id'>;
 };
 
 db.version(1).stores({
@@ -18,6 +19,14 @@ db.version(2).stores({
   vocab: 'id, hskLevel, hanzi, pinyin',
   lists: 'id, name, updatedAt',
   texts: 'id, title, updatedAt',
+});
+
+// v3: the user's notes on course lessons. Additive, no migration.
+db.version(3).stores({
+  vocab: 'id, hskLevel, hanzi, pinyin',
+  lists: 'id, name, updatedAt',
+  texts: 'id, title, updatedAt',
+  notes: 'id, updatedAt',
 });
 
 export { db };

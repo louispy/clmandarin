@@ -1,9 +1,11 @@
 import { memo, useMemo } from 'react';
-import type { CourseText } from '../../types';
+import type { CourseText, CourseWord } from '../../types';
 import type { ReaderToggleState } from '../../hooks/useReaderToggles';
 import { usePinyinTokens } from '../../hooks/usePinyinTokens';
 import { slotLabel } from '../../utils/course';
 import { RubyLine } from '../reader/RubyLine';
+import { CopyLinkButton } from '../CopyLinkButton';
+import { NewWords } from './NewWords';
 import type { LookupTarget } from '../../hooks/useWordLookup';
 
 // One lesson text. Dialogues read line by line with the speaker on the left;
@@ -16,16 +18,16 @@ export const CourseTextBlock = memo(function CourseTextBlock({
   toggles,
   highlight,
   onLookup,
-  added,
-  onAdd,
+  linkPath,
+  words,
 }: {
   text: CourseText;
   textKey: string;
   toggles: ReaderToggleState;
   highlight: { key: string; range: [number, number] } | null;
   onLookup: (target: LookupTarget) => void;
-  added: boolean;
-  onAdd: () => void;
+  linkPath: string;
+  words: CourseWord[];
 }) {
   const lines = useMemo(() => text.lines.map((l) => l.zh), [text.lines]);
   const paragraph = useMemo(() => (text.kind === 'passage' ? [lines.join('')] : []), [lines, text.kind]);
@@ -38,7 +40,11 @@ export const CourseTextBlock = memo(function CourseTextBlock({
   const showLines = toggles.hanzi || toggles.pinyin;
 
   return (
-    <section className="rounded-2xl border border-cn-border bg-cn-surface px-4 py-3 dark:border-cn-border-dark dark:bg-cn-surface-dark">
+    <section
+      data-slot={text.slot}
+      // Phones drop the card frame (it cost a fifth of the line width) for a divider.
+      className="border-t border-cn-border pt-4 dark:border-cn-border-dark sm:rounded-2xl sm:border sm:bg-cn-surface sm:px-4 sm:py-3 sm:dark:bg-cn-surface-dark"
+    >
       <div className="mb-2 flex items-start gap-2">
         <div className="min-w-0 flex-1">
           <p className="text-[11px] font-black uppercase tracking-wider text-cn-gold-dark dark:text-cn-gold-light">
@@ -47,18 +53,14 @@ export const CourseTextBlock = memo(function CourseTextBlock({
           {text.title && <h3 className="text-lg font-bold text-cn-ink dark:text-cn-cream">{text.title}</h3>}
           {text.titleEn && <p className="text-xs text-cn-muted dark:text-cn-muted-dark">{text.titleEn}</p>}
         </div>
-        <button
-          onClick={onAdd}
-          className={`shrink-0 rounded-lg px-2.5 py-1.5 text-xs font-bold transition-colors ${
-            added
-              ? 'text-cn-muted dark:text-cn-muted-dark'
-              : 'bg-cn-red/10 text-cn-red hover:bg-cn-red/20 dark:bg-cn-red/20 dark:text-cn-red-light'
-          }`}
-          title={added ? 'Open in Texts' : 'Copy this text into your Texts tab'}
-        >
-          {added ? 'In Texts ✓' : '+ Texts'}
-        </button>
+        <CopyLinkButton path={linkPath} label="Copy a link to this text" />
       </div>
+
+      {words.length > 0 && (
+        <div className="mb-3">
+          <NewWords words={words} lookupKey={`${textKey}:w`} onLookup={onLookup} />
+        </div>
+      )}
 
       {text.kind === 'passage' && !toggles.translation ? (
         <RubyLine
@@ -78,10 +80,10 @@ export const CourseTextBlock = memo(function CourseTextBlock({
             // A turn of several sentences shows the speaker once.
             const sameTurn = i > 0 && !!line.speaker && text.lines[i - 1].speaker === line.speaker;
             return (
-              <div key={i} data-anchor className={`${line.speaker ? 'flex gap-2.5' : ''} ${sameTurn ? '-mt-1.5' : ''}`}>
+              <div key={i} data-anchor className={`${line.speaker ? 'sm:flex sm:gap-2.5' : ''} ${sameTurn ? '-mt-1.5' : ''}`}>
                 {line.speaker && (
                   <span
-                    className={`w-11 shrink-0 pt-1 text-sm font-bold ${
+                    className={`block text-xs font-bold sm:w-11 sm:shrink-0 sm:pt-1 sm:text-sm ${
                       side === 0 ? 'text-cn-red dark:text-cn-red-light' : 'text-cn-gold-dark dark:text-cn-gold-light'
                     }`}
                   >

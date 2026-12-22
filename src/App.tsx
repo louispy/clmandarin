@@ -1,7 +1,7 @@
 import { useState, useCallback, useRef, useEffect, useMemo } from 'react';
 import { useVocab } from './hooks/useVocab';
 import { useLists } from './hooks/useLists';
-import { useTexts, findTextBySourceId } from './hooks/useTexts';
+import { useTexts } from './hooks/useTexts';
 import { useReaderToggles } from './hooks/useReaderToggles';
 import { useDarkMode } from './hooks/useDarkMode';
 import { useVisibility } from './hooks/useVisibility';
@@ -20,6 +20,8 @@ import { TextsScreen } from './screens/TextsScreen';
 import { QuizScreen } from './screens/QuizScreen';
 import { LessonsView } from './components/lessons/LessonsView';
 import { LookupActionsContext, type LookupActions } from './components/reader/lookupContext';
+import { DEEP_LINK_PARAM, parseDeepLink } from './utils/deeplink';
+import type { Route } from './hooks/useRoute';
 import { db } from './db';
 import type { VocabWord } from './types';
 
@@ -31,6 +33,22 @@ function readShareParam(name: string): string | null {
   return new URLSearchParams(window.location.search).get(name);
 }
 
+/** Where a ?go= link points, read once at start-up. */
+function initialRoute(): Route {
+  const link = parseDeepLink(readShareParam(DEEP_LINK_PARAM));
+  if (!link) return { tab: 'home' };
+  switch (link.tab) {
+    case 'quiz':
+      return { tab: 'quiz', deckIds: link.deckIds };
+    case 'cards':
+      return { tab: 'cards', deckId: link.deckId };
+    case 'lessons':
+      return { tab: 'lessons', level: link.level, lesson: link.lesson, slot: link.slot };
+    default:
+      return link;
+  }
+}
+
 export function App() {
   const vocab = useVocab();
   const lists = useLists();
@@ -39,7 +57,7 @@ export function App() {
   const { visibility, toggle: toggleVisibility } = useVisibility();
   const { script, toggle: toggleScript } = useScript();
   const { reverse, toggle: toggleReverse } = useReverse();
-  const { route, navigate } = useRoute();
+  const { route, navigate } = useRoute(initialRoute);
   const decks = useDecks({ dbReady: vocab.dbReady });
 
   // Set when Home hands a search over, so the word list takes focus on arrival.
@@ -60,10 +78,10 @@ export function App() {
   // doesn't re-trigger the import prompt, but keep everything else (e.g. PWA
   // scope). `share` is a list, `text` is a reading text.
   useEffect(() => {
-    if (!shareCode && !textShareCode) return;
+    if (!shareCode && !textShareCode && !readShareParam(DEEP_LINK_PARAM)) return;
     const url = new URL(window.location.href);
     let changed = false;
-    for (const param of ['share', 'text'] as const) {
+    for (const param of ['share', 'text', DEEP_LINK_PARAM] as const) {
       if (url.searchParams.has(param)) {
         url.searchParams.delete(param);
         changed = true;
@@ -118,16 +136,6 @@ export function App() {
       onAddCustomWord: handleAddCustomWord,
     }),
     [lists, handleAddCustomWord]
-  );
-
-  const openCourseText = useCallback(
-    async (sourceId: string) => {
-      const text = await findTextBySourceId(sourceId);
-      if (!text) return;
-      texts.setActiveTextId(text.id);
-      navigate({ tab: 'texts' });
-    },
-    [texts, navigate]
   );
 
   // Update a word and immediately reflect the change in the active study set
@@ -275,7 +283,7 @@ export function App() {
           )}
 
           {route.tab === 'quiz' && (
-            <QuizScreen decks={decks} lists={lists} script={script} />
+            <QuizScreen decks={decks} lists={lists} script={script} presetDeckIds={route.deckIds} />
           )}
 
           {route.tab === 'texts' && (
@@ -289,13 +297,7 @@ export function App() {
           )}
 
           {route.tab === 'lessons' && (
-            <LessonsView
-              userTexts={texts.texts}
-              onAddText={async (input) => {
-                await texts.addCourseText(input);
-              }}
-              onOpenText={openCourseText}
-            />
+            <LessonsView target={route.level ? { level: route.level, lesson: route.lesson, slot: route.slot } : undefined} />
           )}
         </main>
       </div>

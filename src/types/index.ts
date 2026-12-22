@@ -116,3 +116,10 @@ export interface CourseLessonTexts {
   lesson: number;
   texts: CourseText[];
 }
+
+// The user's own notes on a course lesson, one per lesson.
+export interface LessonNote {
+  id: string;        // "hsk4:3" (level:lesson)
+  body: string;
+  updatedAt: number;
+}

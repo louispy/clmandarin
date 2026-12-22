@@ -52,22 +52,29 @@ export function LessonsToolbar({
           HSK {level} ☰
         </button>
       </div>
-      <div ref={stripRef} className="mt-1.5 flex gap-1 overflow-x-auto [scrollbar-width:none]">
-        {lessons.map((l) => (
-          <button
-            key={l.lesson}
-            data-chip={l.lesson}
-            onClick={() => onJump(l.lesson)}
-            title={l.title}
-            className={`h-7 min-w-7 shrink-0 rounded-full px-1.5 text-xs font-bold transition-colors ${
-              current === l.lesson
-                ? 'bg-cn-red text-white shadow-sm shadow-cn-red/20'
-                : 'bg-cn-surface text-cn-muted hover:text-cn-ink dark:bg-cn-surface-dark dark:text-cn-muted-dark dark:hover:text-cn-cream'
-            }`}
-          >
-            {l.lesson}
-          </button>
-        ))}
+      {/* The label stays put while the numbers scroll, so it's clear they're lessons. */}
+      <div className="mt-1.5 flex items-center gap-2">
+        <span className="shrink-0 text-[11px] font-black uppercase tracking-wider text-cn-gold-dark dark:text-cn-gold-light">
+          Lessons
+        </span>
+        <div ref={stripRef} className="flex min-w-0 flex-1 gap-1 overflow-x-auto [scrollbar-width:none]">
+          {lessons.map((l) => (
+            <button
+              key={l.lesson}
+              data-chip={l.lesson}
+              onClick={() => onJump(l.lesson)}
+              title={l.title ? `Lesson ${l.lesson}: ${l.title}` : `Lesson ${l.lesson}`}
+              aria-label={`Lesson ${l.lesson}`}
+              className={`h-7 min-w-7 shrink-0 rounded-full px-1.5 text-xs font-bold transition-colors ${
+                current === l.lesson
+                  ? 'bg-cn-red text-white shadow-sm shadow-cn-red/20'
+                  : 'bg-cn-surface text-cn-muted hover:text-cn-ink dark:bg-cn-surface-dark dark:text-cn-muted-dark dark:hover:text-cn-cream'
+              }`}
+            >
+              {l.lesson}
+            </button>
+          ))}
+        </div>
       </div>
     </div>
   );

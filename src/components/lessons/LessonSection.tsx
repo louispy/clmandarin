@@ -1,8 +1,11 @@
-import { memo } from 'react';
+import { memo, useMemo } from 'react';
 import type { ReaderToggleState } from '../../hooks/useReaderToggles';
 import type { LookupTarget } from '../../hooks/useWordLookup';
-import type { CourseLessonFull } from '../../utils/course';
+import { wordsByText, type CourseLessonFull } from '../../utils/course';
 import { CourseTextBlock } from './CourseTextBlock';
+import { LessonNotes } from './LessonNotes';
+import { NewWords } from './NewWords';
+import type { CourseWord } from '../../types';
 
 export interface LessonHighlight {
   key: string;
@@ -17,18 +20,15 @@ export const LessonSection = memo(function LessonSection({
   toggles,
   highlight,
   onLookup,
-  addedSlots,
-  onAddText,
 }: {
   level: number;
   lesson: CourseLessonFull;
   toggles: ReaderToggleState;
   highlight: LessonHighlight | null;
   onLookup: (target: LookupTarget) => void;
-  addedSlots: Set<number>;
-  onAddText: (lesson: CourseLessonFull, slot: number) => void;
 }) {
   const prefix = `${level}:${lesson.lesson}`;
+  const words = useMemo(() => wordsByText(lesson), [lesson]);
   const lineCount = lesson.texts.reduce((n, t) => n + t.lines.length, 0);
   // Rough rendered height, so skipped (off-screen) lessons hold their place.
   const perLine = (toggles.hanzi ? 44 : 0) + (toggles.pinyin ? 22 : 0) + (toggles.translation ? 22 : 0);
@@ -49,31 +49,20 @@ export const LessonSection = memo(function LessonSection({
         </div>
       </header>
 
-      <details className="group rounded-xl bg-cn-gold/5 px-3 py-2 dark:bg-cn-gold/10">
-        <summary className="cursor-pointer select-none text-xs font-bold text-cn-gold-dark dark:text-cn-gold-light">
-          {lesson.words.length} new words{lesson.grammar?.length ? ` · ${lesson.grammar.length} grammar points` : ''}
-        </summary>
-        <div className="mt-2 flex flex-wrap gap-1.5">
-          {lesson.words.map((w) => (
-            <button
-              key={w.hanzi}
-              data-i={0}
-              onClick={() => onLookup({ key: `${prefix}:w`, text: w.hanzi, index: 0, span: w.hanzi.length })}
-              className="rounded-lg border border-cn-border bg-cn-surface px-2 py-0.5 text-left dark:border-cn-border-dark dark:bg-cn-surface-dark"
-            >
-              <span className="text-base text-cn-ink dark:text-cn-cream">{w.hanzi}</span>
-              <span className="ml-1 font-pinyin text-xs text-cn-muted dark:text-cn-muted-dark">{w.pinyin}</span>
-            </button>
-          ))}
-        </div>
-        {lesson.grammar && lesson.grammar.length > 0 && (
+      {/* Grammar for the whole lesson; new words sit with the text that uses them. */}
+      {lesson.grammar && lesson.grammar.length > 0 && (
+        <details className="group rounded-xl bg-cn-gold/5 px-3 py-2 dark:bg-cn-gold/10">
+          <summary className="cursor-pointer select-none text-xs font-bold text-cn-gold-dark dark:text-cn-gold-light">
+            语法 · {lesson.grammar.length} grammar points
+          </summary>
           <ul className="mt-2 flex flex-col gap-0.5 text-sm text-cn-ink dark:text-cn-cream">
             {lesson.grammar.map((g) => (
               <li key={g}>· {g}</li>
             ))}
           </ul>
-        )}
-      </details>
+        </details>
+      )}
+      <NewWords words={words.get(0) ?? []} lookupKey={`${prefix}:w`} onLookup={onLookup} label="Other new words" />
 
       {lesson.texts.map((t) => {
         const textKey = `${prefix}:${t.slot}`;
@@ -85,11 +74,15 @@ export const LessonSection = memo(function LessonSection({
             toggles={toggles}
             highlight={highlight && highlight.key.startsWith(`${textKey}:`) ? highlight : null}
             onLookup={onLookup}
-            added={addedSlots.has(t.slot)}
-            onAdd={() => onAddText(lesson, t.slot)}
+            linkPath={`lessons/hsk${level}/${lesson.lesson}/${t.slot}`}
+            words={words.get(t.slot) ?? EMPTY_WORDS}
           />
         );
       })}
+
+      <LessonNotes level={level} lesson={lesson.lesson} />
     </article>
   );
 });
+
+const EMPTY_WORDS: CourseWord[] = [];

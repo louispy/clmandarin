@@ -1,5 +1,4 @@
-import type { CourseLesson, CourseLessonTexts, CourseLevel, CourseText } from '../types';
-import { splitSentences } from './text';
+import type { CourseLesson, CourseLessonTexts, CourseLevel, CourseWord } from '../types';
 
 // Course data is bundled from data/course/ at build time. Each file becomes its
 // own lazily loaded chunk (precached by the service worker like any other JS),
@@ -52,27 +51,18 @@ export function loadCourseLevel(level: number): Promise<CourseLessonFull[]> {
 const SLOT_NAMES = ['一', '二', '三', '四', '五', '六', '七', '八'];
 export const slotLabel = (slot: number) => `课文${SLOT_NAMES[slot - 1] ?? slot}`;
 
-// Stable id for a course text copied into the user's Texts tab, so the Lessons
-// tab can show it as already added.
-export const courseTextSourceId = (level: number, lesson: number, slot: number) =>
-  `course:hsk${level}:${lesson}:${slot}`;
 
-// A course text as a Texts-tab entry: one line per sentence (dialogue lines
-// keep their speaker), with the English attached by sentence index.
-export function courseTextAsUserText(level: number, lesson: number, text: CourseText) {
-  const body: string[] = [];
-  const translations: Record<number, string> = {};
-  let index = 0;
-  for (const line of text.lines) {
-    const zh = line.speaker ? `${line.speaker}：${line.zh}` : line.zh;
-    body.push(zh);
-    translations[index] = line.en;
-    index += Math.max(1, splitSentences(zh).length);
+// The lesson's new words split by text, as a textbook lists them: each word
+// goes under the first of our texts it appears in (title included). Words no
+// text uses come back under slot 0.
+export function wordsByText(lesson: CourseLessonFull): Map<number, CourseWord[]> {
+  const out = new Map<number, CourseWord[]>();
+  const bodies = lesson.texts.map((t) => ({ slot: t.slot, zh: (t.title ?? '') + t.lines.map((l) => l.zh).join('') }));
+  for (const w of lesson.words) {
+    // "勺（子）" matches 勺子 or 勺.
+    const forms = [w.hanzi.replace(/[（）()]/g, ''), w.hanzi.replace(/[（(][^）)]*[）)]/g, '')];
+    const slot = bodies.find((b) => forms.some((f) => f && b.zh.includes(f)))?.slot ?? 0;
+    out.set(slot, [...(out.get(slot) ?? []), w]);
   }
-  return {
-    title: `HSK ${level} · ${lesson}.${text.slot} ${text.title ?? slotLabel(text.slot)}`,
-    body: body.join('\n'),
-    translations,
-    sourceId: courseTextSourceId(level, lesson, text.slot),
-  };
+  return out;
 }

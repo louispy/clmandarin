@@ -1,6 +1,5 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
-import type { MandarinText } from '../../types';
-import { COURSE_LEVELS, courseTextAsUserText, courseTextSourceId, loadCourseLevel, type CourseLessonFull } from '../../utils/course';
+import { COURSE_LEVELS, loadCourseLevel, type CourseLessonFull } from '../../utils/course';
 import { useReaderToggles } from '../../hooks/useReaderToggles';
 import { useWordLookup } from '../../hooks/useWordLookup';
 import { useElementHeight } from '../../hooks/useElementHeight';
@@ -23,17 +22,12 @@ const readPlace = (): Record<number, number> => {
 };
 
 // The Lessons tab: one continuous scroll per HSK level, dictionary style, with
-// a sticky lesson index, reader toggles and tap-to-look-up.
-export function LessonsView({
-  userTexts,
-  onAddText,
-  onOpenText,
-}: {
-  userTexts: MandarinText[];
-  onAddText: (input: ReturnType<typeof courseTextAsUserText>) => Promise<void>;
-  onOpenText: (sourceId: string) => void;
-}) {
+// a sticky lesson index, reader toggles and tap-to-look-up. `target` (from a
+// ?go= link) opens a level and jumps to a lesson or one of its texts, in place
+// of the remembered reading position.
+export function LessonsView({ target }: { target?: { level: number; lesson?: number; slot?: number } }) {
   const [level, setLevel] = useState(() => {
+    if (target && COURSE_LEVELS.includes(target.level)) return target.level;
     const saved = Number(localStorage.getItem(LEVEL_KEY));
     return COURSE_LEVELS.includes(saved) ? saved : COURSE_LEVELS[0] ?? 1;
   });
@@ -49,6 +43,7 @@ export function LessonsView({
   const stickyBottom = headerH + barH;
   const { current, scrolled } = useLessonScrollSpy(containerRef, stickyBottom, lessons);
   const resumed = useRef(false);
+  const pendingTarget = useRef(target && COURSE_LEVELS.includes(target.level) ? target : undefined);
 
   useEffect(() => {
     let cancelled = false;
@@ -61,19 +56,31 @@ export function LessonsView({
   }, [level]);
 
   // Toggling pinyin or English changes every lesson's height. Keep the line at
-  // the top of the screen where it was.
-  // Falls back to the line's text block when the line itself is re-created
-  // (a passage switching between paragraph and line-by-line).
-  const anchorRef = useRef<{ el: HTMLElement; top: number }[] | null>(null);
+  // the top of the screen where it was. For a tall block (a passage paragraph)
+  // keep the same point inside it, not just its top edge. Falls back to the
+  // line's text block when the line itself is re-created (a passage switching
+  // between paragraph and line-by-line).
+  //
+  // Only look inside the lesson actually under the bar: off-screen lessons are
+  // skipped (content-visibility) and sized by an estimate, so their lines can
+  // report positions far outside their own box — on a phone, a long passage
+  // from the previous lesson would otherwise be picked as the anchor.
+  const anchorRef = useRef<{ el: HTMLElement; top: number; frac: number }[] | null>(null);
   const toggleKeepingPlace = useCallback(
     (which: Parameters<typeof toggle>[0]) => {
-      for (const el of containerRef.current?.querySelectorAll<HTMLElement>('[data-anchor]') ?? []) {
-        const r = el.getBoundingClientRect();
-        if (r.bottom > stickyBottom) {
-          const block = el.closest<HTMLElement>('section, article');
-          anchorRef.current = [el, ...(block ? [block] : [])].map((e) => ({ el: e, top: e.getBoundingClientRect().top }));
-          break;
-        }
+      // The lesson under the bar, then the next one in case its last line
+      // has already scrolled past (the gap between two lessons is at the bar).
+      const articles = [...(containerRef.current?.querySelectorAll<HTMLElement>('article[data-lesson]') ?? [])];
+      const i = articles.findIndex((a) => a.getBoundingClientRect().bottom > stickyBottom);
+      const near = i < 0 ? [] : articles.slice(i, i + 2);
+      for (const el of near.flatMap((a) => [...a.querySelectorAll<HTMLElement>('[data-anchor]')])) {
+        if (el.getBoundingClientRect().bottom <= stickyBottom) continue;
+        const block = el.closest<HTMLElement>('section, article');
+        anchorRef.current = [el, ...(block ? [block] : [])].map((e) => {
+          const r = e.getBoundingClientRect();
+          return { el: e, top: r.top, frac: r.height ? Math.max(0, (stickyBottom - r.top) / r.height) : 0 };
+        });
+        break;
       }
       toggle(which);
     },
@@ -82,12 +89,17 @@ export function LessonsView({
   useLayoutEffect(() => {
     const a = anchorRef.current?.find((c) => c.el.isConnected);
     anchorRef.current = null;
-    if (a) window.scrollBy({ top: a.el.getBoundingClientRect().top - a.top, behavior: 'instant' });
-  }, [toggles]);
+    if (!a) return;
+    const r = a.el.getBoundingClientRect();
+    // Where its top should be so the same fraction of it sits at the bar.
+    const want = a.frac > 0 ? stickyBottom - a.frac * r.height : a.top;
+    window.scrollBy({ top: r.top - want, behavior: 'instant' });
+  }, [toggles]); // eslint-disable-line react-hooks/exhaustive-deps -- runs once per toggle
 
   const jump = useCallback(
-    (lesson: number) => {
-      const el = containerRef.current?.querySelector<HTMLElement>(`article[data-lesson="${lesson}"]`);
+    (lesson: number, slot?: number) => {
+      const article = containerRef.current?.querySelector<HTMLElement>(`article[data-lesson="${lesson}"]`);
+      const el = (slot && article?.querySelector<HTMLElement>(`section[data-slot="${slot}"]`)) || article;
       if (!el) return;
       // Off-screen lessons use estimated heights; once the lessons around the
       // target render, it moves. Re-aim for a few frames until it settles.
@@ -102,10 +114,18 @@ export function LessonsView({
     [stickyBottom]
   );
 
-  // Come back to the lesson you were reading.
+  // Go where the link points, or come back to the lesson you were reading.
   useEffect(() => {
     if (resumed.current || !lessons || !barH) return;
     resumed.current = true;
+    const t = pendingTarget.current;
+    pendingTarget.current = undefined;
+    if (t?.lesson) {
+      const { lesson, slot } = t;
+      requestAnimationFrame(() => jump(lesson, slot));
+      return;
+    }
+    if (t) return; // a level link starts at its table of contents
     const place = readPlace()[level];
     if (place && place > 1) requestAnimationFrame(() => jump(place));
   }, [lessons, barH, level, jump]);
@@ -121,27 +141,6 @@ export function LessonsView({
     lookup.close();
     resumed.current = false;
   };
-
-  // Which course texts are already copied into Texts, per lesson.
-  const added = useMemo(() => {
-    const ids = new Set(userTexts.map((t) => t.sourceId).filter(Boolean));
-    const map = new Map<number, Set<number>>();
-    for (const l of lessons ?? []) {
-      map.set(l.lesson, new Set(l.texts.filter((t) => ids.has(courseTextSourceId(level, l.lesson, t.slot))).map((t) => t.slot)));
-    }
-    return map;
-  }, [userTexts, lessons, level]);
-
-  const handleAdd = useCallback(
-    (lesson: CourseLessonFull, slot: number) => {
-      const text = lesson.texts.find((t) => t.slot === slot);
-      if (!text) return;
-      const sourceId = courseTextSourceId(level, lesson.lesson, slot);
-      if (userTexts.some((t) => t.sourceId === sourceId)) onOpenText(sourceId);
-      else void onAddText(courseTextAsUserText(level, lesson.lesson, text));
-    },
-    [level, userTexts, onAddText, onOpenText]
-  );
 
   const { open: openLookup, target: lookupTarget, result: lookupResult } = lookup;
   const highlight: LessonHighlight | null = useMemo(() => {
@@ -178,8 +177,6 @@ export function LessonsView({
               toggles={toggles}
               highlight={highlight && highlight.key.startsWith(`${level}:${l.lesson}:`) ? highlight : null}
               onLookup={openLookup}
-              addedSlots={added.get(l.lesson) ?? EMPTY}
-              onAddText={handleAdd}
             />
           ))}
         </>
@@ -198,5 +195,3 @@ export function LessonsView({
     </div>
   );
 }
-
-const EMPTY = new Set<number>();

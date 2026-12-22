@@ -1,0 +1,37 @@
+import type { CourseWord } from '../../types';
+import type { LookupTarget } from '../../hooks/useWordLookup';
+
+// A fold-out list of new words, open by default; tap one to look it up.
+export function NewWords({
+  words,
+  lookupKey,
+  onLookup,
+  label = '生词',
+}: {
+  words: CourseWord[];
+  lookupKey: string;
+  onLookup: (target: LookupTarget) => void;
+  label?: string;
+}) {
+  if (!words.length) return null;
+  return (
+    <details open className="group rounded-xl bg-cn-gold/5 px-3 py-2 dark:bg-cn-gold/10">
+      <summary className="cursor-pointer select-none text-xs font-bold text-cn-gold-dark dark:text-cn-gold-light">
+        {label} · {words.length} new word{words.length === 1 ? '' : 's'}
+      </summary>
+      <div className="mt-2 flex flex-wrap gap-1.5">
+        {words.map((w) => (
+          <button
+            key={w.hanzi}
+            data-i={0}
+            onClick={() => onLookup({ key: lookupKey, text: w.hanzi, index: 0, span: w.hanzi.length })}
+            className="rounded-lg border border-cn-border bg-cn-surface px-2 py-0.5 text-left dark:border-cn-border-dark dark:bg-cn-surface-dark"
+          >
+            <span className="text-base text-cn-ink dark:text-cn-cream">{w.hanzi}</span>
+            <span className="ml-1 font-pinyin text-xs text-cn-muted dark:text-cn-muted-dark">{w.pinyin}</span>
+          </button>
+        ))}
+      </div>
+    </details>
+  );
+}
