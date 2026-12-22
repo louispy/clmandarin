@@ -27,6 +27,7 @@ export default defineConfig({
         'icon-maskable-512.png',
         'data/hsk-all.json',
         'data/chengyu.json',
+        'data/hsk-course-extra.json',
       ],
       manifest: {
         name: 'CLMandarin',

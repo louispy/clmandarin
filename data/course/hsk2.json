@@ -1,0 +1,987 @@
+{
+  "course": "hsk-standard",
+  "level": 2,
+  "source": {
+    "deck": "RoelTim/mandarin-hsk-standardcourse-anki",
+    "commit": "8dbe3f6110282bbf062750205d91b3501dc2b5f1"
+  },
+  "lessons": [
+    {
+      "lesson": 1,
+      "words": [
+        {
+          "hanzi": "旅游",
+          "pinyin": "lǚyóu",
+          "vocabId": "hsk2-115"
+        },
+        {
+          "hanzi": "觉得",
+          "pinyin": "juéde",
+          "vocabId": "hsk2-124"
+        },
+        {
+          "hanzi": "最",
+          "pinyin": "zuì",
+          "vocabId": "hsk2-017"
+        },
+        {
+          "hanzi": "为什么",
+          "pinyin": "wèishénme",
+          "vocabId": "hsk2-005"
+        },
+        {
+          "hanzi": "也",
+          "pinyin": "yě",
+          "vocabId": "hsk2-015"
+        },
+        {
+          "hanzi": "运动",
+          "pinyin": "yùndòng",
+          "vocabId": "hsk2-119"
+        },
+        {
+          "hanzi": "踢足球",
+          "pinyin": "tī zúqiú",
+          "vocabId": "hsk2-121"
+        },
+        {
+          "hanzi": "一起",
+          "pinyin": "yīqǐ",
+          "vocabId": "hsk2-021"
+        },
+        {
+          "hanzi": "要",
+          "pinyin": "yào",
+          "vocabId": "hsk2-128"
+        },
+        {
+          "hanzi": "新",
+          "pinyin": "xīn",
+          "vocabId": "hsk2-142"
+        },
+        {
+          "hanzi": "它",
+          "pinyin": "tā",
+          "vocabId": "hsk2-002"
+        },
+        {
+          "hanzi": "眼睛",
+          "pinyin": "yǎnjing",
+          "vocabId": "hsk2-070"
+        },
+        {
+          "hanzi": "花花",
+          "pinyin": "huā huā",
+          "vocabId": null
+        }
+      ]
+    },
+    {
+      "lesson": 2,
+      "words": [
+        {
+          "hanzi": "生病",
+          "pinyin": "shēngbìng",
+          "vocabId": "hsk2-117"
+        },
+        {
+          "hanzi": "每",
+          "pinyin": "měi",
+          "vocabId": "hsk2-004"
+        },
+        {
+          "hanzi": "早上",
+          "pinyin": "zǎoshang",
+          "vocabId": "hsk2-043"
+        },
+        {
+          "hanzi": "跑步",
+          "pinyin": "pǎobù",
+          "vocabId": "hsk2-095"
+        },
+        {
+          "hanzi": "起床",
+          "pinyin": "qǐchuáng",
+          "vocabId": "hsk2-112"
+        },
+        {
+          "hanzi": "药",
+          "pinyin": "yào",
+          "vocabId": "hsk2-067"
+        },
+        {
+          "hanzi": "身体",
+          "pinyin": "shēntǐ",
+          "vocabId": "hsk2-071"
+        },
+        {
+          "hanzi": "出院",
+          "pinyin": "chūyuàn",
+          "vocabId": null
+        },
+        {
+          "hanzi": "出",
+          "pinyin": "chū",
+          "vocabId": "hsk2-094"
+        },
+        {
+          "hanzi": "高",
+          "pinyin": "gāo",
+          "vocabId": "hsk2-130"
+        },
+        {
+          "hanzi": "米",
+          "pinyin": "mǐ",
+          "vocabId": "hsk3-163"
+        },
+        {
+          "hanzi": "知道",
+          "pinyin": "zhīdào",
+          "vocabId": "hsk2-125"
+        },
+        {
+          "hanzi": "休息",
+          "pinyin": "xiūxi",
+          "vocabId": "hsk2-118"
+        },
+        {
+          "hanzi": "忙",
+          "pinyin": "máng",
+          "vocabId": "hsk2-134"
+        },
+        {
+          "hanzi": "时间",
+          "pinyin": "shíjiān",
+          "vocabId": "hsk2-046"
+        }
+      ]
+    },
+    {
+      "lesson": 3,
+      "words": [
+        {
+          "hanzi": "手表",
+          "pinyin": "shǒubiǎo",
+          "vocabId": "hsk2-069"
+        },
+        {
+          "hanzi": "千",
+          "pinyin": "qiān",
+          "vocabId": "hsk2-009"
+        },
+        {
+          "hanzi": "报纸",
+          "pinyin": "bàozhǐ",
+          "vocabId": "hsk2-073"
+        },
+        {
+          "hanzi": "送",
+          "pinyin": "sòng",
+          "vocabId": "hsk2-109"
+        },
+        {
+          "hanzi": "一下",
+          "pinyin": "yīxià",
+          "vocabId": "hsk2-042"
+        },
+        {
+          "hanzi": "牛奶",
+          "pinyin": "niúnǎi",
+          "vocabId": "hsk2-062"
+        },
+        {
+          "hanzi": "房间",
+          "pinyin": "fángjiān",
+          "vocabId": "hsk2-036"
+        },
+        {
+          "hanzi": "丈夫",
+          "pinyin": "zhàngfu",
+          "vocabId": "hsk2-054"
+        },
+        {
+          "hanzi": "旁边",
+          "pinyin": "pángbiān",
+          "vocabId": "hsk2-041"
+        },
+        {
+          "hanzi": "真",
+          "pinyin": "zhēn",
+          "vocabId": "hsk2-018"
+        },
+        {
+          "hanzi": "粉色",
+          "pinyin": "fěnsè",
+          "vocabId": "hsk6-558"
+        },
+        {
+          "hanzi": "颜色",
+          "pinyin": "yánsè",
+          "vocabId": "hsk2-083"
+        },
+        {
+          "hanzi": "粉",
+          "pinyin": "fěn",
+          "vocabId": null
+        },
+        {
+          "hanzi": "左边",
+          "pinyin": "zuǒbian",
+          "vocabId": "hsk2-038"
+        },
+        {
+          "hanzi": "红色",
+          "pinyin": "hóngsè",
+          "vocabId": null
+        },
+        {
+          "hanzi": "红",
+          "pinyin": "hóng",
+          "vocabId": "hsk2-131"
+        }
+      ]
+    },
+    {
+      "lesson": 4,
+      "words": [
+        {
+          "hanzi": "生日",
+          "pinyin": "shēngrì",
+          "vocabId": "hsk2-049"
+        },
+        {
+          "hanzi": "快乐",
+          "pinyin": "kuàilè",
+          "vocabId": "hsk2-148"
+        },
+        {
+          "hanzi": "给",
+          "pinyin": "gěi",
+          "vocabId": "hsk2-099"
+        },
+        {
+          "hanzi": "接",
+          "pinyin": "jiē",
+          "vocabId": "hsk3-121"
+        },
+        {
+          "hanzi": "晚上",
+          "pinyin": "wǎnshang",
+          "vocabId": "hsk2-044"
+        },
+        {
+          "hanzi": "问",
+          "pinyin": "wèn",
+          "vocabId": "hsk2-091"
+        },
+        {
+          "hanzi": "非常",
+          "pinyin": "fēicháng",
+          "vocabId": "hsk2-014"
+        },
+        {
+          "hanzi": "开始",
+          "pinyin": "kāishǐ",
+          "vocabId": "hsk2-105"
+        },
+        {
+          "hanzi": "已经",
+          "pinyin": "yǐjīng",
+          "vocabId": "hsk2-020"
+        },
+        {
+          "hanzi": "长",
+          "pinyin": "cháng",
+          "vocabId": "hsk2-141"
+        },
+        {
+          "hanzi": "两",
+          "pinyin": "liǎng",
+          "vocabId": "hsk2-007"
+        },
+        {
+          "hanzi": "帮",
+          "pinyin": "bāng",
+          "vocabId": null
+        },
+        {
+          "hanzi": "介绍",
+          "pinyin": "jièshào",
+          "vocabId": "hsk2-106"
+        }
+      ]
+    },
+    {
+      "lesson": 5,
+      "words": [
+        {
+          "hanzi": "外面",
+          "pinyin": "wàimiàn",
+          "vocabId": null
+        },
+        {
+          "hanzi": "准备",
+          "pinyin": "zhǔnbèi",
+          "vocabId": "hsk2-104"
+        },
+        {
+          "hanzi": "就",
+          "pinyin": "jiù",
+          "vocabId": "hsk2-023"
+        },
+        {
+          "hanzi": "鱼",
+          "pinyin": "yú",
+          "vocabId": "hsk2-060"
+        },
+        {
+          "hanzi": "吧",
+          "pinyin": "ba",
+          "vocabId": "hsk2-033"
+        },
+        {
+          "hanzi": "件",
+          "pinyin": "jiàn",
+          "vocabId": "hsk2-012"
+        },
+        {
+          "hanzi": "还",
+          "pinyin": "hái",
+          "vocabId": "hsk2-016"
+        },
+        {
+          "hanzi": "可以",
+          "pinyin": "kěyǐ",
+          "vocabId": "hsk2-127"
+        },
+        {
+          "hanzi": "不错",
+          "pinyin": "bùcuò",
+          "vocabId": null
+        },
+        {
+          "hanzi": "考试",
+          "pinyin": "kǎoshì",
+          "vocabId": "hsk2-080"
+        },
+        {
+          "hanzi": "意思",
+          "pinyin": "yìsi",
+          "vocabId": "hsk2-082"
+        },
+        {
+          "hanzi": "咖啡",
+          "pinyin": "kāfēi",
+          "vocabId": "hsk2-065"
+        },
+        {
+          "hanzi": "对",
+          "pinyin": "duì",
+          "vocabId": "hsk2-149"
+        },
+        {
+          "hanzi": "以后",
+          "pinyin": "yǐhòu",
+          "vocabId": null
+        }
+      ]
+    },
+    {
+      "lesson": 6,
+      "words": [
+        {
+          "hanzi": "门",
+          "pinyin": "mén",
+          "vocabId": "hsk2-074"
+        },
+        {
+          "hanzi": "外",
+          "pinyin": "wài",
+          "vocabId": "hsk2-040"
+        },
+        {
+          "hanzi": "自行车",
+          "pinyin": "zìxíngchē",
+          "vocabId": "hsk3-295"
+        },
+        {
+          "hanzi": "羊肉",
+          "pinyin": "yángròu",
+          "vocabId": "hsk2-061"
+        },
+        {
+          "hanzi": "好吃",
+          "pinyin": "hǎochī",
+          "vocabId": "hsk2-139"
+        },
+        {
+          "hanzi": "面条",
+          "pinyin": "miàntiáo",
+          "vocabId": "hsk2-085"
+        },
+        {
+          "hanzi": "打篮球",
+          "pinyin": "dǎ lánqiú",
+          "vocabId": "hsk2-122"
+        },
+        {
+          "hanzi": "因为",
+          "pinyin": "yīnwèi",
+          "vocabId": null
+        },
+        {
+          "hanzi": "所以",
+          "pinyin": "suǒyǐ",
+          "vocabId": null
+        },
+        {
+          "hanzi": "游泳",
+          "pinyin": "yóuyǒng",
+          "vocabId": "hsk2-120"
+        },
+        {
+          "hanzi": "经常",
+          "pinyin": "jīngcháng",
+          "vocabId": "hsk3-129"
+        },
+        {
+          "hanzi": "公斤",
+          "pinyin": "gōngjīn",
+          "vocabId": "hsk3-080"
+        },
+        {
+          "hanzi": "姐姐",
+          "pinyin": "jiějie",
+          "vocabId": "hsk2-051"
+        }
+      ]
+    },
+    {
+      "lesson": 7,
+      "words": [
+        {
+          "hanzi": "教室",
+          "pinyin": "jiàoshì",
+          "vocabId": "hsk2-035"
+        },
+        {
+          "hanzi": "机场",
+          "pinyin": "jīchǎng",
+          "vocabId": "hsk2-034"
+        },
+        {
+          "hanzi": "路",
+          "pinyin": "lù",
+          "vocabId": "hsk2-037"
+        },
+        {
+          "hanzi": "离",
+          "pinyin": "lí",
+          "vocabId": "hsk2-029"
+        },
+        {
+          "hanzi": "公司",
+          "pinyin": "gōngsī",
+          "vocabId": "hsk2-087"
+        },
+        {
+          "hanzi": "远",
+          "pinyin": "yuǎn",
+          "vocabId": "hsk2-137"
+        },
+        {
+          "hanzi": "公共汽车",
+          "pinyin": "gōnggòngqìchē",
+          "vocabId": "hsk2-072"
+        },
+        {
+          "hanzi": "小时",
+          "pinyin": "xiǎoshí",
+          "vocabId": "hsk2-045"
+        },
+        {
+          "hanzi": "慢",
+          "pinyin": "màn",
+          "vocabId": "hsk2-136"
+        },
+        {
+          "hanzi": "快",
+          "pinyin": "kuài",
+          "vocabId": "hsk2-135"
+        },
+        {
+          "hanzi": "过",
+          "pinyin": "guò",
+          "vocabId": "hsk2-032"
+        },
+        {
+          "hanzi": "走",
+          "pinyin": "zǒu",
+          "vocabId": "hsk2-092"
+        },
+        {
+          "hanzi": "到",
+          "pinyin": "dào",
+          "vocabId": "hsk2-096"
+        }
+      ]
+    },
+    {
+      "lesson": 8,
+      "words": [
+        {
+          "hanzi": "再",
+          "pinyin": "zài",
+          "vocabId": "hsk2-022"
+        },
+        {
+          "hanzi": "让",
+          "pinyin": "ràng",
+          "vocabId": "hsk2-111"
+        },
+        {
+          "hanzi": "告诉",
+          "pinyin": "gàosu",
+          "vocabId": "hsk2-103"
+        },
+        {
+          "hanzi": "等",
+          "pinyin": "děng",
+          "vocabId": "hsk2-110"
+        },
+        {
+          "hanzi": "找",
+          "pinyin": "zhǎo",
+          "vocabId": "hsk2-100"
+        },
+        {
+          "hanzi": "事情",
+          "pinyin": "shìqing",
+          "vocabId": "hsk2-079"
+        },
+        {
+          "hanzi": "服务员",
+          "pinyin": "fúwùyuán",
+          "vocabId": "hsk2-059"
+        },
+        {
+          "hanzi": "白",
+          "pinyin": "bái",
+          "vocabId": "hsk2-132"
+        },
+        {
+          "hanzi": "黑",
+          "pinyin": "hēi",
+          "vocabId": "hsk2-133"
+        },
+        {
+          "hanzi": "贵",
+          "pinyin": "guì",
+          "vocabId": "hsk2-143"
+        }
+      ]
+    },
+    {
+      "lesson": 9,
+      "words": [
+        {
+          "hanzi": "错",
+          "pinyin": "cuò",
+          "vocabId": "hsk2-147"
+        },
+        {
+          "hanzi": "从",
+          "pinyin": "cóng",
+          "vocabId": "hsk2-026"
+        },
+        {
+          "hanzi": "跳舞",
+          "pinyin": "tiàowǔ",
+          "vocabId": "hsk2-114"
+        },
+        {
+          "hanzi": "第一",
+          "pinyin": "dìyī",
+          "vocabId": "hsk2-010"
+        },
+        {
+          "hanzi": "希望",
+          "pinyin": "xīwàng",
+          "vocabId": "hsk2-126"
+        },
+        {
+          "hanzi": "问题",
+          "pinyin": "wèntí",
+          "vocabId": "hsk2-078"
+        },
+        {
+          "hanzi": "欢迎",
+          "pinyin": "huānyíng",
+          "vocabId": "hsk3-100"
+        },
+        {
+          "hanzi": "上班",
+          "pinyin": "shàngbān",
+          "vocabId": "hsk2-116"
+        },
+        {
+          "hanzi": "懂",
+          "pinyin": "dǒng",
+          "vocabId": "hsk2-101"
+        },
+        {
+          "hanzi": "完",
+          "pinyin": "wán",
+          "vocabId": "hsk2-123"
+        },
+        {
+          "hanzi": "题",
+          "pinyin": "tí",
+          "vocabId": "hsk2-075"
+        }
+      ]
+    },
+    {
+      "lesson": 10,
+      "words": [
+        {
+          "hanzi": "课",
+          "pinyin": "kè",
+          "vocabId": "hsk2-076"
+        },
+        {
+          "hanzi": "帮助",
+          "pinyin": "bāngzhù",
+          "vocabId": "hsk2-107"
+        },
+        {
+          "hanzi": "别",
+          "pinyin": "bié",
+          "vocabId": "hsk2-013"
+        },
+        {
+          "hanzi": "哥哥",
+          "pinyin": "gēge",
+          "vocabId": "hsk2-050"
+        },
+        {
+          "hanzi": "鸡蛋",
+          "pinyin": "jīdàn",
+          "vocabId": "hsk2-063"
+        },
+        {
+          "hanzi": "西瓜",
+          "pinyin": "xīguā",
+          "vocabId": "hsk2-064"
+        },
+        {
+          "hanzi": "正在",
+          "pinyin": "zhèngzài",
+          "vocabId": "hsk2-019"
+        },
+        {
+          "hanzi": "手机",
+          "pinyin": "shǒujī",
+          "vocabId": "hsk2-068"
+        },
+        {
+          "hanzi": "洗",
+          "pinyin": "xǐ",
+          "vocabId": "hsk2-098"
+        }
+      ]
+    },
+    {
+      "lesson": 11,
+      "words": [
+        {
+          "hanzi": "唱歌",
+          "pinyin": "chànggē",
+          "vocabId": "hsk2-113"
+        },
+        {
+          "hanzi": "男",
+          "pinyin": "nán",
+          "vocabId": null
+        },
+        {
+          "hanzi": "女",
+          "pinyin": "nǚ",
+          "vocabId": null
+        },
+        {
+          "hanzi": "孩子",
+          "pinyin": "háizi",
+          "vocabId": "hsk2-056"
+        },
+        {
+          "hanzi": "右边",
+          "pinyin": "yòubian",
+          "vocabId": "hsk2-039"
+        },
+        {
+          "hanzi": "比",
+          "pinyin": "bǐ",
+          "vocabId": "hsk2-027"
+        },
+        {
+          "hanzi": "便宜",
+          "pinyin": "piányi",
+          "vocabId": "hsk2-144"
+        },
+        {
+          "hanzi": "说话",
+          "pinyin": "shuōhuà",
+          "vocabId": "hsk2-089"
+        },
+        {
+          "hanzi": "可能",
+          "pinyin": "kěnéng",
+          "vocabId": "hsk2-129"
+        },
+        {
+          "hanzi": "去年",
+          "pinyin": "qùnián",
+          "vocabId": "hsk2-047"
+        },
+        {
+          "hanzi": "姓",
+          "pinyin": "xìng",
+          "vocabId": "hsk2-077"
+        }
+      ]
+    },
+    {
+      "lesson": 12,
+      "words": [
+        {
+          "hanzi": "得",
+          "pinyin": "de",
+          "vocabId": "hsk2-030"
+        },
+        {
+          "hanzi": "妻子",
+          "pinyin": "qīzi",
+          "vocabId": "hsk2-055"
+        },
+        {
+          "hanzi": "雪",
+          "pinyin": "xuě",
+          "vocabId": "hsk2-066"
+        },
+        {
+          "hanzi": "零",
+          "pinyin": "líng",
+          "vocabId": "hsk2-006"
+        },
+        {
+          "hanzi": "度",
+          "pinyin": "dù",
+          "vocabId": null
+        },
+        {
+          "hanzi": "穿",
+          "pinyin": "chuān",
+          "vocabId": "hsk2-097"
+        },
+        {
+          "hanzi": "进",
+          "pinyin": "jìn",
+          "vocabId": "hsk2-093"
+        },
+        {
+          "hanzi": "弟弟",
+          "pinyin": "dìdi",
+          "vocabId": "hsk2-052"
+        },
+        {
+          "hanzi": "近",
+          "pinyin": "jìn",
+          "vocabId": "hsk2-138"
+        }
+      ]
+    },
+    {
+      "lesson": 13,
+      "words": [
+        {
+          "hanzi": "着",
+          "pinyin": "zhe",
+          "vocabId": "hsk2-031"
+        },
+        {
+          "hanzi": "手",
+          "pinyin": "shǒu",
+          "vocabId": null
+        },
+        {
+          "hanzi": "拿",
+          "pinyin": "ná",
+          "vocabId": "hsk3-166"
+        },
+        {
+          "hanzi": "铅笔",
+          "pinyin": "qiānbǐ",
+          "vocabId": "hsk2-084"
+        },
+        {
+          "hanzi": "杨笑笑",
+          "pinyin": "yáng xiào xiào",
+          "vocabId": null
+        },
+        {
+          "hanzi": "班",
+          "pinyin": "bān",
+          "vocabId": "hsk3-007"
+        },
+        {
+          "hanzi": "长",
+          "pinyin": "zhǎng",
+          "vocabId": "hsk2-141"
+        },
+        {
+          "hanzi": "笑",
+          "pinyin": "xiào",
+          "vocabId": "hsk2-102"
+        },
+        {
+          "hanzi": "宾馆",
+          "pinyin": "bīnguǎn",
+          "vocabId": "hsk2-088"
+        },
+        {
+          "hanzi": "一直",
+          "pinyin": "yìzhí",
+          "vocabId": "hsk3-261"
+        },
+        {
+          "hanzi": "往",
+          "pinyin": "wǎng",
+          "vocabId": "hsk2-028"
+        },
+        {
+          "hanzi": "路口",
+          "pinyin": "lùkǒu",
+          "vocabId": null
+        }
+      ]
+    },
+    {
+      "lesson": 14,
+      "words": [
+        {
+          "hanzi": "有意思",
+          "pinyin": "yǒuyìsi",
+          "vocabId": null
+        },
+        {
+          "hanzi": "但是",
+          "pinyin": "dànshì",
+          "vocabId": null
+        },
+        {
+          "hanzi": "虽然",
+          "pinyin": "suīrán",
+          "vocabId": null
+        },
+        {
+          "hanzi": "次",
+          "pinyin": "cì",
+          "vocabId": "hsk2-011"
+        },
+        {
+          "hanzi": "玩儿",
+          "pinyin": "wánr",
+          "vocabId": null
+        },
+        {
+          "hanzi": "晴",
+          "pinyin": "qíng",
+          "vocabId": "hsk2-145"
+        },
+        {
+          "hanzi": "百",
+          "pinyin": "bǎi",
+          "vocabId": "hsk2-008"
+        }
+      ]
+    },
+    {
+      "lesson": 15,
+      "words": [
+        {
+          "hanzi": "日",
+          "pinyin": "rì",
+          "vocabId": "hsk2-048"
+        },
+        {
+          "hanzi": "新年",
+          "pinyin": "xīnnián",
+          "vocabId": null
+        },
+        {
+          "hanzi": "票",
+          "pinyin": "piào",
+          "vocabId": "hsk2-081"
+        },
+        {
+          "hanzi": "火车站",
+          "pinyin": "huǒchēzhàn",
+          "vocabId": "hsk2-086"
+        },
+        {
+          "hanzi": "大家",
+          "pinyin": "dàjiā",
+          "vocabId": "hsk2-003"
+        },
+        {
+          "hanzi": "更",
+          "pinyin": "gèng",
+          "vocabId": "hsk3-079"
+        },
+        {
+          "hanzi": "妹妹",
+          "pinyin": "mèimei",
+          "vocabId": "hsk2-053"
+        },
+        {
+          "hanzi": "阴",
+          "pinyin": "yīn",
+          "vocabId": "hsk2-146"
+        }
+      ]
+    }
+  ],
+  "supplementary": [
+    {
+      "hanzi": "虽然……但是……",
+      "pinyin": "suīrán…… dànshì……",
+      "vocabId": "hsk2-025"
+    },
+    {
+      "hanzi": "因为……所以……",
+      "pinyin": "yīnwèi…… suǒyǐ……",
+      "vocabId": "hsk2-024"
+    },
+    {
+      "hanzi": "卖",
+      "pinyin": "mài",
+      "vocabId": "hsk2-090"
+    },
+    {
+      "hanzi": "累",
+      "pinyin": "lèi",
+      "vocabId": "hsk2-140"
+    },
+    {
+      "hanzi": "玩",
+      "pinyin": "wán",
+      "vocabId": "hsk2-108"
+    },
+    {
+      "hanzi": "您",
+      "pinyin": "nín",
+      "vocabId": "hsk2-001"
+    }
+  ]
+}

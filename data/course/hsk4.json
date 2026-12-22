@@ -1,0 +1,3601 @@
+{
+  "course": "hsk-standard",
+  "level": 4,
+  "source": {
+    "deck": "RoelTim/mandarin-hsk-standardcourse-anki",
+    "commit": "8dbe3f6110282bbf062750205d91b3501dc2b5f1"
+  },
+  "lessons": [
+    {
+      "lesson": 1,
+      "words": [
+        {
+          "hanzi": "法律",
+          "pinyin": "fǎlǜ",
+          "vocabId": "hsk4-107"
+        },
+        {
+          "hanzi": "俩",
+          "pinyin": "liǎ",
+          "vocabId": "hsk4-285"
+        },
+        {
+          "hanzi": "印象",
+          "pinyin": "yìnxiàng",
+          "vocabId": "hsk4-518"
+        },
+        {
+          "hanzi": "深",
+          "pinyin": "shēn",
+          "vocabId": "hsk4-372"
+        },
+        {
+          "hanzi": "熟悉",
+          "pinyin": "shúxī",
+          "vocabId": "hsk4-401"
+        },
+        {
+          "hanzi": "不仅",
+          "pinyin": "bùjǐn",
+          "vocabId": "hsk4-031"
+        },
+        {
+          "hanzi": "性格",
+          "pinyin": "xìnggé",
+          "vocabId": "hsk4-486"
+        },
+        {
+          "hanzi": "开玩笑",
+          "pinyin": "kāiwánxiào",
+          "vocabId": "hsk4-246"
+        },
+        {
+          "hanzi": "从来",
+          "pinyin": "cónglái",
+          "vocabId": "hsk4-060"
+        },
+        {
+          "hanzi": "最好",
+          "pinyin": "zuìhǎo",
+          "vocabId": "hsk4-593"
+        },
+        {
+          "hanzi": "共同",
+          "pinyin": "gòngtóng",
+          "vocabId": "hsk4-144"
+        },
+        {
+          "hanzi": "适合",
+          "pinyin": "shìhé",
+          "vocabId": "hsk4-389"
+        },
+        {
+          "hanzi": "幸福",
+          "pinyin": "xìngfú",
+          "vocabId": "hsk4-487"
+        },
+        {
+          "hanzi": "生活",
+          "pinyin": "shēnghuó",
+          "vocabId": "hsk4-375"
+        },
+        {
+          "hanzi": "刚",
+          "pinyin": "gāng",
+          "vocabId": "hsk4-137"
+        },
+        {
+          "hanzi": "浪漫",
+          "pinyin": "làngmàn",
+          "vocabId": "hsk4-274"
+        },
+        {
+          "hanzi": "够",
+          "pinyin": "gòu",
+          "vocabId": "hsk4-145"
+        },
+        {
+          "hanzi": "缺点",
+          "pinyin": "quēdiǎn",
+          "vocabId": "hsk4-352"
+        },
+        {
+          "hanzi": "接受",
+          "pinyin": "jiēshòu",
+          "vocabId": "hsk4-219"
+        },
+        {
+          "hanzi": "羡慕",
+          "pinyin": "xiànmù",
+          "vocabId": "hsk4-464"
+        },
+        {
+          "hanzi": "爱情",
+          "pinyin": "àiqíng",
+          "vocabId": "hsk4-001"
+        },
+        {
+          "hanzi": "星星",
+          "pinyin": "xīngxing",
+          "vocabId": null,
+          "gloss": "star"
+        },
+        {
+          "hanzi": "即使",
+          "pinyin": "jíshǐ",
+          "vocabId": "hsk4-191"
+        },
+        {
+          "hanzi": "加班",
+          "pinyin": "jiābān",
+          "vocabId": "hsk4-199"
+        },
+        {
+          "hanzi": "亮",
+          "pinyin": "liàng",
+          "vocabId": "hsk5-948"
+        },
+        {
+          "hanzi": "感动",
+          "pinyin": "gǎndòng",
+          "vocabId": "hsk4-132"
+        },
+        {
+          "hanzi": "自然",
+          "pinyin": "zìrán",
+          "vocabId": "hsk4-589"
+        },
+        {
+          "hanzi": "原因",
+          "pinyin": "yuányīn",
+          "vocabId": "hsk4-542"
+        },
+        {
+          "hanzi": "互相",
+          "pinyin": "hùxiāng",
+          "vocabId": "hsk4-179"
+        },
+        {
+          "hanzi": "吸引",
+          "pinyin": "xīyǐn",
+          "vocabId": "hsk4-461"
+        },
+        {
+          "hanzi": "幽默",
+          "pinyin": "yōumò",
+          "vocabId": "hsk4-525"
+        },
+        {
+          "hanzi": "脾气",
+          "pinyin": "píqi",
+          "vocabId": "hsk4-327"
+        }
+      ],
+      "title": "简单的爱情",
+      "titleEn": "Simple love",
+      "grammar": [
+        "不仅……也/还/而且……",
+        "从来",
+        "刚",
+        "即使……也……",
+        "（在）……上"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "passage",
+        "passage"
+      ]
+    },
+    {
+      "lesson": 2,
+      "words": [
+        {
+          "hanzi": "适应",
+          "pinyin": "shìyìng",
+          "vocabId": "hsk4-390"
+        },
+        {
+          "hanzi": "交",
+          "pinyin": "jiāo",
+          "vocabId": "hsk4-211"
+        },
+        {
+          "hanzi": "平时",
+          "pinyin": "píngshí",
+          "vocabId": "hsk4-331"
+        },
+        {
+          "hanzi": "逛",
+          "pinyin": "guàng",
+          "vocabId": "hsk4-158"
+        },
+        {
+          "hanzi": "短信",
+          "pinyin": "duǎnxìn",
+          "vocabId": "hsk4-099"
+        },
+        {
+          "hanzi": "正好",
+          "pinyin": "zhènghǎo",
+          "vocabId": "hsk4-559"
+        },
+        {
+          "hanzi": "聚会",
+          "pinyin": "jùhuì",
+          "vocabId": "hsk4-245"
+        },
+        {
+          "hanzi": "联系",
+          "pinyin": "liánxì",
+          "vocabId": "hsk4-287"
+        },
+        {
+          "hanzi": "差不多",
+          "pinyin": "chàbuduō",
+          "vocabId": "hsk4-038"
+        },
+        {
+          "hanzi": "专门",
+          "pinyin": "zhuānmén",
+          "vocabId": "hsk4-582"
+        },
+        {
+          "hanzi": "毕业",
+          "pinyin": "bìyè",
+          "vocabId": "hsk4-018"
+        },
+        {
+          "hanzi": "麻烦",
+          "pinyin": "máfan",
+          "vocabId": "hsk4-297"
+        },
+        {
+          "hanzi": "好像",
+          "pinyin": "hǎoxiàng",
+          "vocabId": "hsk4-170"
+        },
+        {
+          "hanzi": "重新",
+          "pinyin": "chóngxīn",
+          "vocabId": "hsk4-050"
+        },
+        {
+          "hanzi": "尽管",
+          "pinyin": "jǐnguǎn",
+          "vocabId": "hsk4-225"
+        },
+        {
+          "hanzi": "真正",
+          "pinyin": "zhēnzhèng",
+          "vocabId": "hsk4-556"
+        },
+        {
+          "hanzi": "友谊",
+          "pinyin": "yǒuyì",
+          "vocabId": "hsk4-532"
+        },
+        {
+          "hanzi": "丰富",
+          "pinyin": "fēngfù",
+          "vocabId": "hsk4-119"
+        },
+        {
+          "hanzi": "无聊",
+          "pinyin": "wúliáo",
+          "vocabId": "hsk4-457"
+        },
+        {
+          "hanzi": "讨厌",
+          "pinyin": "tǎoyàn",
+          "vocabId": "hsk4-428"
+        },
+        {
+          "hanzi": "却",
+          "pinyin": "què",
+          "vocabId": "hsk4-354"
+        },
+        {
+          "hanzi": "周围",
+          "pinyin": "zhōuwéi",
+          "vocabId": "hsk4-578"
+        },
+        {
+          "hanzi": "交流",
+          "pinyin": "jiāoliú",
+          "vocabId": "hsk4-212"
+        },
+        {
+          "hanzi": "理解",
+          "pinyin": "lǐjiě",
+          "vocabId": "hsk4-278"
+        },
+        {
+          "hanzi": "镜子",
+          "pinyin": "jìngzi",
+          "vocabId": "hsk4-238"
+        },
+        {
+          "hanzi": "而",
+          "pinyin": "ér",
+          "vocabId": "hsk4-103"
+        },
+        {
+          "hanzi": "当",
+          "pinyin": "dāng",
+          "vocabId": "hsk4-076"
+        },
+        {
+          "hanzi": "困难",
+          "pinyin": "kùnnan",
+          "vocabId": "hsk4-265"
+        },
+        {
+          "hanzi": "及时",
+          "pinyin": "jíshí",
+          "vocabId": "hsk4-190"
+        },
+        {
+          "hanzi": "陪",
+          "pinyin": "péi",
+          "vocabId": "hsk4-324"
+        }
+      ],
+      "title": "真正的朋友",
+      "titleEn": "True friends",
+      "grammar": [
+        "正好",
+        "差不多",
+        "尽管",
+        "却",
+        "而"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "passage",
+        "passage"
+      ]
+    },
+    {
+      "lesson": 3,
+      "words": [
+        {
+          "hanzi": "挺",
+          "pinyin": "tǐng",
+          "vocabId": "hsk4-437"
+        },
+        {
+          "hanzi": "紧张",
+          "pinyin": "jǐnzhāng",
+          "vocabId": "hsk4-226"
+        },
+        {
+          "hanzi": "信心",
+          "pinyin": "xìnxīn",
+          "vocabId": "hsk4-481"
+        },
+        {
+          "hanzi": "能力",
+          "pinyin": "nénglì",
+          "vocabId": "hsk4-316"
+        },
+        {
+          "hanzi": "招聘",
+          "pinyin": "zhāopìn",
+          "vocabId": "hsk4-554"
+        },
+        {
+          "hanzi": "提供",
+          "pinyin": "tígōng",
+          "vocabId": "hsk4-431"
+        },
+        {
+          "hanzi": "负责",
+          "pinyin": "fùzé",
+          "vocabId": "hsk4-127"
+        },
+        {
+          "hanzi": "本来",
+          "pinyin": "běnlái",
+          "vocabId": "hsk4-015"
+        },
+        {
+          "hanzi": "应聘",
+          "pinyin": "yìngpìn",
+          "vocabId": "hsk4-519"
+        },
+        {
+          "hanzi": "材料",
+          "pinyin": "cáiliào",
+          "vocabId": "hsk4-035"
+        },
+        {
+          "hanzi": "符合",
+          "pinyin": "fúhé",
+          "vocabId": "hsk4-121"
+        },
+        {
+          "hanzi": "通知",
+          "pinyin": "tōngzhī",
+          "vocabId": "hsk4-439"
+        },
+        {
+          "hanzi": "律师",
+          "pinyin": "lǜshī",
+          "vocabId": "hsk4-296"
+        },
+        {
+          "hanzi": "专业",
+          "pinyin": "zhuānyè",
+          "vocabId": "hsk4-583"
+        },
+        {
+          "hanzi": "另外",
+          "pinyin": "lìngwài",
+          "vocabId": "hsk4-290"
+        },
+        {
+          "hanzi": "收入",
+          "pinyin": "shōurù",
+          "vocabId": "hsk4-393"
+        },
+        {
+          "hanzi": "咱们",
+          "pinyin": "zánmen",
+          "vocabId": "hsk4-548"
+        },
+        {
+          "hanzi": "安排",
+          "pinyin": "ānpái",
+          "vocabId": "hsk4-002"
+        },
+        {
+          "hanzi": "首先",
+          "pinyin": "shǒuxiān",
+          "vocabId": "hsk4-396"
+        },
+        {
+          "hanzi": "正式",
+          "pinyin": "zhèngshì",
+          "vocabId": "hsk4-561"
+        },
+        {
+          "hanzi": "留",
+          "pinyin": "liú",
+          "vocabId": "hsk4-291"
+        },
+        {
+          "hanzi": "其次",
+          "pinyin": "qícì",
+          "vocabId": "hsk4-336"
+        },
+        {
+          "hanzi": "诚实",
+          "pinyin": "chéngshí",
+          "vocabId": "hsk4-047"
+        },
+        {
+          "hanzi": "改变",
+          "pinyin": "gǎibiàn",
+          "vocabId": "hsk4-128"
+        },
+        {
+          "hanzi": "感觉",
+          "pinyin": "gǎnjué",
+          "vocabId": "hsk4-133"
+        },
+        {
+          "hanzi": "判断",
+          "pinyin": "pànduàn",
+          "vocabId": "hsk4-323"
+        },
+        {
+          "hanzi": "顾客",
+          "pinyin": "gùkè",
+          "vocabId": "hsk4-149"
+        },
+        {
+          "hanzi": "准时",
+          "pinyin": "zhǔnshí",
+          "vocabId": "hsk4-587"
+        },
+        {
+          "hanzi": "不管",
+          "pinyin": "bùguǎn",
+          "vocabId": "hsk4-030"
+        },
+        {
+          "hanzi": "与",
+          "pinyin": "yǔ",
+          "vocabId": "hsk4-535"
+        },
+        {
+          "hanzi": "约会",
+          "pinyin": "yuēhuì",
+          "vocabId": "hsk4-543"
+        }
+      ],
+      "title": "经理对我印象不错",
+      "titleEn": "The manager thinks well of me",
+      "grammar": [
+        "挺",
+        "本来",
+        "另外",
+        "首先……其次……",
+        "不管"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "passage",
+        "passage"
+      ]
+    },
+    {
+      "lesson": 4,
+      "words": [
+        {
+          "hanzi": "提",
+          "pinyin": "tí",
+          "vocabId": "hsk4-430"
+        },
+        {
+          "hanzi": "以为",
+          "pinyin": "yǐwéi",
+          "vocabId": "hsk4-513"
+        },
+        {
+          "hanzi": "份",
+          "pinyin": "fèn",
+          "vocabId": "hsk4-118"
+        },
+        {
+          "hanzi": "完全",
+          "pinyin": "wánquán",
+          "vocabId": "hsk4-446"
+        },
+        {
+          "hanzi": "赚",
+          "pinyin": "zhuàn",
+          "vocabId": "hsk4-585"
+        },
+        {
+          "hanzi": "调查",
+          "pinyin": "diàochá",
+          "vocabId": "hsk4-094"
+        },
+        {
+          "hanzi": "原来",
+          "pinyin": "yuánlái",
+          "vocabId": "hsk4-540"
+        },
+        {
+          "hanzi": "计划",
+          "pinyin": "jìhuà",
+          "vocabId": "hsk4-194"
+        },
+        {
+          "hanzi": "提前",
+          "pinyin": "tíqián",
+          "vocabId": "hsk4-432"
+        },
+        {
+          "hanzi": "保证",
+          "pinyin": "bǎozhèng",
+          "vocabId": "hsk4-010"
+        },
+        {
+          "hanzi": "提醒",
+          "pinyin": "tíxǐng",
+          "vocabId": "hsk4-433"
+        },
+        {
+          "hanzi": "乱",
+          "pinyin": "luàn",
+          "vocabId": "hsk4-294"
+        },
+        {
+          "hanzi": "生意",
+          "pinyin": "shēngyì",
+          "vocabId": "hsk4-377"
+        },
+        {
+          "hanzi": "谈",
+          "pinyin": "tán",
+          "vocabId": "hsk4-421"
+        },
+        {
+          "hanzi": "并",
+          "pinyin": "bìng",
+          "vocabId": null,
+          "gloss": "(before a negative) not at all; and"
+        },
+        {
+          "hanzi": "积累",
+          "pinyin": "jīlěi",
+          "vocabId": "hsk4-189"
+        },
+        {
+          "hanzi": "经验",
+          "pinyin": "jīngyàn",
+          "vocabId": "hsk4-232"
+        },
+        {
+          "hanzi": "一切",
+          "pinyin": "yīqiè",
+          "vocabId": "hsk4-511"
+        },
+        {
+          "hanzi": "按照",
+          "pinyin": "ànzhào",
+          "vocabId": "hsk4-005"
+        },
+        {
+          "hanzi": "成功",
+          "pinyin": "chénggōng",
+          "vocabId": "hsk4-045"
+        },
+        {
+          "hanzi": "顺利",
+          "pinyin": "shùnlì",
+          "vocabId": "hsk4-406"
+        },
+        {
+          "hanzi": "感谢",
+          "pinyin": "gǎnxiè",
+          "vocabId": "hsk4-135"
+        },
+        {
+          "hanzi": "消息",
+          "pinyin": "xiāoxi",
+          "vocabId": "hsk4-471"
+        },
+        {
+          "hanzi": "按时",
+          "pinyin": "ànshí",
+          "vocabId": "hsk4-004"
+        },
+        {
+          "hanzi": "奖金",
+          "pinyin": "jiǎngjīn",
+          "vocabId": "hsk4-208"
+        },
+        {
+          "hanzi": "工资",
+          "pinyin": "gōngzī",
+          "vocabId": "hsk4-142"
+        },
+        {
+          "hanzi": "方法",
+          "pinyin": "fāngfǎ",
+          "vocabId": "hsk4-111"
+        },
+        {
+          "hanzi": "知识",
+          "pinyin": "zhīshi",
+          "vocabId": "hsk4-565"
+        },
+        {
+          "hanzi": "不得不",
+          "pinyin": "bùdébù",
+          "vocabId": "hsk4-029"
+        },
+        {
+          "hanzi": "甚至",
+          "pinyin": "shènzhì",
+          "vocabId": "hsk4-374"
+        },
+        {
+          "hanzi": "责任",
+          "pinyin": "zérèn",
+          "vocabId": "hsk4-551"
+        }
+      ],
+      "title": "不要太着急赚钱",
+      "titleEn": "Don't rush to make money",
+      "grammar": [
+        "以为",
+        "原来",
+        "并",
+        "按照",
+        "甚至"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "passage",
+        "passage"
+      ]
+    },
+    {
+      "lesson": 5,
+      "words": [
+        {
+          "hanzi": "家具",
+          "pinyin": "jiājù",
+          "vocabId": "hsk4-198"
+        },
+        {
+          "hanzi": "沙发",
+          "pinyin": "shāfā",
+          "vocabId": "hsk4-366"
+        },
+        {
+          "hanzi": "打折",
+          "pinyin": "dǎzhé",
+          "vocabId": "hsk4-069"
+        },
+        {
+          "hanzi": "价格",
+          "pinyin": "jiàgé",
+          "vocabId": "hsk4-202"
+        },
+        {
+          "hanzi": "质量",
+          "pinyin": "zhìliàng",
+          "vocabId": "hsk4-573"
+        },
+        {
+          "hanzi": "肯定",
+          "pinyin": "kěndìng",
+          "vocabId": "hsk4-258"
+        },
+        {
+          "hanzi": "流行",
+          "pinyin": "liúxíng",
+          "vocabId": "hsk4-293"
+        },
+        {
+          "hanzi": "顺便",
+          "pinyin": "shùnbiàn",
+          "vocabId": "hsk4-405"
+        },
+        {
+          "hanzi": "台",
+          "pinyin": "tái",
+          "vocabId": "hsk4-418"
+        },
+        {
+          "hanzi": "光",
+          "pinyin": "guāng",
+          "vocabId": "hsk4-155"
+        },
+        {
+          "hanzi": "实在",
+          "pinyin": "shízài",
+          "vocabId": "hsk4-385"
+        },
+        {
+          "hanzi": "制冷",
+          "pinyin": "zhìlěng",
+          "vocabId": null,
+          "gloss": "to cool; refrigeration"
+        },
+        {
+          "hanzi": "效果",
+          "pinyin": "xiàoguǒ",
+          "vocabId": "hsk4-476"
+        },
+        {
+          "hanzi": "现金",
+          "pinyin": "xiànjīn",
+          "vocabId": "hsk4-463"
+        },
+        {
+          "hanzi": "邀请",
+          "pinyin": "yāoqǐng",
+          "vocabId": "hsk4-505"
+        },
+        {
+          "hanzi": "葡萄",
+          "pinyin": "pútao",
+          "vocabId": "hsk4-333"
+        },
+        {
+          "hanzi": "艺术",
+          "pinyin": "yìshù",
+          "vocabId": "hsk4-515"
+        },
+        {
+          "hanzi": "广告",
+          "pinyin": "guǎnggào",
+          "vocabId": "hsk4-157"
+        },
+        {
+          "hanzi": "味道",
+          "pinyin": "wèidao",
+          "vocabId": "hsk4-451"
+        },
+        {
+          "hanzi": "优点",
+          "pinyin": "yōudiǎn",
+          "vocabId": "hsk4-523"
+        },
+        {
+          "hanzi": "实际",
+          "pinyin": "shíjì",
+          "vocabId": "hsk4-384"
+        },
+        {
+          "hanzi": "考虑",
+          "pinyin": "kǎolǜ",
+          "vocabId": "hsk4-249"
+        },
+        {
+          "hanzi": "标准",
+          "pinyin": "biāozhǔn",
+          "vocabId": "hsk4-020"
+        },
+        {
+          "hanzi": "样子",
+          "pinyin": "yàngzi",
+          "vocabId": "hsk4-504"
+        },
+        {
+          "hanzi": "年龄",
+          "pinyin": "niánlíng",
+          "vocabId": "hsk4-317"
+        },
+        {
+          "hanzi": "浪费",
+          "pinyin": "làngfèi",
+          "vocabId": "hsk4-273"
+        },
+        {
+          "hanzi": "购物",
+          "pinyin": "gòuwù",
+          "vocabId": "hsk4-146"
+        },
+        {
+          "hanzi": "尤其",
+          "pinyin": "yóuqí",
+          "vocabId": "hsk4-529"
+        },
+        {
+          "hanzi": "受",
+          "pinyin": "shòu",
+          "vocabId": null,
+          "gloss": "to receive; to suffer; to bear"
+        },
+        {
+          "hanzi": "任何",
+          "pinyin": "rènhé",
+          "vocabId": "hsk4-358"
+        },
+        {
+          "hanzi": "寄",
+          "pinyin": "jì",
+          "vocabId": "hsk4-192"
+        }
+      ],
+      "title": "只买对的，不买贵的",
+      "titleEn": "Buy what's right, not what's pricey",
+      "grammar": [
+        "肯定",
+        "再说",
+        "实际",
+        "对……来说",
+        "尤其"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "passage",
+        "passage"
+      ]
+    },
+    {
+      "lesson": 6,
+      "words": [
+        {
+          "hanzi": "果汁",
+          "pinyin": "guǒzhī",
+          "vocabId": "hsk4-162"
+        },
+        {
+          "hanzi": "售货员",
+          "pinyin": "shòuhuòyuán",
+          "vocabId": "hsk4-399"
+        },
+        {
+          "hanzi": "袜子",
+          "pinyin": "wàzi",
+          "vocabId": "hsk4-445"
+        },
+        {
+          "hanzi": "打扰",
+          "pinyin": "dǎrǎo",
+          "vocabId": "hsk4-067"
+        },
+        {
+          "hanzi": "竟然",
+          "pinyin": "jìngrán",
+          "vocabId": "hsk4-236"
+        },
+        {
+          "hanzi": "西红柿",
+          "pinyin": "xīhóngshì",
+          "vocabId": "hsk4-460"
+        },
+        {
+          "hanzi": "百分之",
+          "pinyin": "bǎifēnzhī",
+          "vocabId": "hsk4-006"
+        },
+        {
+          "hanzi": "倍",
+          "pinyin": "bèi",
+          "vocabId": "hsk4-014"
+        },
+        {
+          "hanzi": "皮肤",
+          "pinyin": "pífū",
+          "vocabId": "hsk4-326"
+        },
+        {
+          "hanzi": "好处",
+          "pinyin": "hǎochu",
+          "vocabId": "hsk4-169"
+        },
+        {
+          "hanzi": "尝",
+          "pinyin": "cháng",
+          "vocabId": "hsk4-039"
+        },
+        {
+          "hanzi": "轻",
+          "pinyin": "qīng",
+          "vocabId": "hsk4-345"
+        },
+        {
+          "hanzi": "方面",
+          "pinyin": "fāngmiàn",
+          "vocabId": "hsk4-112"
+        },
+        {
+          "hanzi": "值得",
+          "pinyin": "zhíde",
+          "vocabId": "hsk4-566"
+        },
+        {
+          "hanzi": "活动",
+          "pinyin": "huódòng",
+          "vocabId": "hsk4-182"
+        },
+        {
+          "hanzi": "内",
+          "pinyin": "nèi",
+          "vocabId": "hsk4-314"
+        },
+        {
+          "hanzi": "免费",
+          "pinyin": "miǎnfèi",
+          "vocabId": "hsk4-306"
+        },
+        {
+          "hanzi": "修理",
+          "pinyin": "xiūlǐ",
+          "vocabId": "hsk4-488"
+        },
+        {
+          "hanzi": "支持",
+          "pinyin": "zhīchí",
+          "vocabId": "hsk4-564"
+        },
+        {
+          "hanzi": "举行",
+          "pinyin": "jǔxíng",
+          "vocabId": "hsk4-242"
+        },
+        {
+          "hanzi": "满",
+          "pinyin": "mǎn",
+          "vocabId": "hsk4-299"
+        },
+        {
+          "hanzi": "其中",
+          "pinyin": "qízhōng",
+          "vocabId": "hsk4-337"
+        },
+        {
+          "hanzi": "小说",
+          "pinyin": "xiǎoshuō",
+          "vocabId": "hsk4-474"
+        },
+        {
+          "hanzi": "会员卡",
+          "pinyin": "huìyuánkǎ",
+          "vocabId": null,
+          "gloss": "membership card"
+        },
+        {
+          "hanzi": "所有",
+          "pinyin": "suǒyǒu",
+          "vocabId": "hsk4-417"
+        },
+        {
+          "hanzi": "获得",
+          "pinyin": "huòdé",
+          "vocabId": "hsk4-185"
+        },
+        {
+          "hanzi": "情况",
+          "pinyin": "qíngkuàng",
+          "vocabId": "hsk4-347"
+        },
+        {
+          "hanzi": "例如",
+          "pinyin": "lìrú",
+          "vocabId": "hsk4-284"
+        },
+        {
+          "hanzi": "举办",
+          "pinyin": "jǔbàn",
+          "vocabId": "hsk4-241"
+        },
+        {
+          "hanzi": "各",
+          "pinyin": "gè",
+          "vocabId": "hsk4-140"
+        },
+        {
+          "hanzi": "降低",
+          "pinyin": "jiàngdī",
+          "vocabId": "hsk4-209"
+        }
+      ],
+      "title": "一分钱一分货",
+      "titleEn": "You get what you pay for",
+      "grammar": [
+        "竟然",
+        "倍",
+        "值得",
+        "其中",
+        "（在）……下"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "passage",
+        "passage"
+      ]
+    },
+    {
+      "lesson": 7,
+      "words": [
+        {
+          "hanzi": "流血",
+          "pinyin": "liúxuè",
+          "vocabId": null,
+          "gloss": "to bleed"
+        },
+        {
+          "hanzi": "擦",
+          "pinyin": "cā",
+          "vocabId": "hsk4-033"
+        },
+        {
+          "hanzi": "气候",
+          "pinyin": "qìhòu",
+          "vocabId": "hsk4-338"
+        },
+        {
+          "hanzi": "估计",
+          "pinyin": "gūjì",
+          "vocabId": "hsk4-147"
+        },
+        {
+          "hanzi": "咳嗽",
+          "pinyin": "késou",
+          "vocabId": "hsk4-253"
+        },
+        {
+          "hanzi": "严重",
+          "pinyin": "yánzhòng",
+          "vocabId": "hsk4-497"
+        },
+        {
+          "hanzi": "窗户",
+          "pinyin": "chuānghu",
+          "vocabId": "hsk4-058"
+        },
+        {
+          "hanzi": "空气",
+          "pinyin": "kōngqì",
+          "vocabId": "hsk4-260"
+        },
+        {
+          "hanzi": "抽烟",
+          "pinyin": "chōuyān",
+          "vocabId": "hsk4-051"
+        },
+        {
+          "hanzi": "动作",
+          "pinyin": "dòngzuò",
+          "vocabId": "hsk4-096"
+        },
+        {
+          "hanzi": "帅",
+          "pinyin": "shuài",
+          "vocabId": "hsk4-404"
+        },
+        {
+          "hanzi": "出现",
+          "pinyin": "chūxiàn",
+          "vocabId": "hsk4-055"
+        },
+        {
+          "hanzi": "后悔",
+          "pinyin": "hòuhuǐ",
+          "vocabId": "hsk4-176"
+        },
+        {
+          "hanzi": "来不及",
+          "pinyin": "láibují",
+          "vocabId": "hsk4-270"
+        },
+        {
+          "hanzi": "反对",
+          "pinyin": "fǎnduì",
+          "vocabId": "hsk4-110"
+        },
+        {
+          "hanzi": "大夫",
+          "pinyin": "dàifu",
+          "vocabId": "hsk4-075"
+        },
+        {
+          "hanzi": "植物",
+          "pinyin": "zhíwù",
+          "vocabId": "hsk4-568"
+        },
+        {
+          "hanzi": "研究",
+          "pinyin": "yánjiū",
+          "vocabId": "hsk4-498"
+        },
+        {
+          "hanzi": "超过",
+          "pinyin": "chāoguò",
+          "vocabId": "hsk4-043"
+        },
+        {
+          "hanzi": "散步",
+          "pinyin": "sànbù",
+          "vocabId": "hsk4-364"
+        },
+        {
+          "hanzi": "指",
+          "pinyin": "zhǐ",
+          "vocabId": "hsk4-570"
+        },
+        {
+          "hanzi": "精神",
+          "pinyin": "jīngshén",
+          "vocabId": "hsk5-258"
+        },
+        {
+          "hanzi": "教授",
+          "pinyin": "jiàoshòu",
+          "vocabId": "hsk4-217"
+        },
+        {
+          "hanzi": "数字",
+          "pinyin": "shùzì",
+          "vocabId": "hsk4-403"
+        },
+        {
+          "hanzi": "说明",
+          "pinyin": "shuōmíng",
+          "vocabId": "hsk4-408"
+        },
+        {
+          "hanzi": "要是",
+          "pinyin": "yàoshi",
+          "vocabId": "hsk4-506"
+        },
+        {
+          "hanzi": "既",
+          "pinyin": "jì",
+          "vocabId": null,
+          "gloss": "both … and …; since"
+        },
+        {
+          "hanzi": "减肥",
+          "pinyin": "jiǎnféi",
+          "vocabId": "hsk4-204"
+        },
+        {
+          "hanzi": "辛苦",
+          "pinyin": "xīnkǔ",
+          "vocabId": "hsk4-477"
+        },
+        {
+          "hanzi": "肚子",
+          "pinyin": "dùzi",
+          "vocabId": "hsk4-098"
+        },
+        {
+          "hanzi": "感情",
+          "pinyin": "gǎnqíng",
+          "vocabId": "hsk4-134"
+        },
+        {
+          "hanzi": "烦恼",
+          "pinyin": "fánnǎo",
+          "vocabId": "hsk4-109"
+        },
+        {
+          "hanzi": "掉",
+          "pinyin": "diào",
+          "vocabId": "hsk4-093"
+        }
+      ],
+      "title": "最好的医生是自己",
+      "titleEn": "You are your own best doctor",
+      "grammar": [
+        "估计",
+        "来不及",
+        "离合词重叠",
+        "要是",
+        "既……又/也/还……"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "passage",
+        "passage"
+      ]
+    },
+    {
+      "lesson": 8,
+      "words": [
+        {
+          "hanzi": "巧克力",
+          "pinyin": "qiǎokèlì",
+          "vocabId": "hsk4-343"
+        },
+        {
+          "hanzi": "亲戚",
+          "pinyin": "qīnqi",
+          "vocabId": "hsk4-344"
+        },
+        {
+          "hanzi": "伤心",
+          "pinyin": "shāngxīn",
+          "vocabId": "hsk4-368"
+        },
+        {
+          "hanzi": "使",
+          "pinyin": "shǐ",
+          "vocabId": "hsk4-386"
+        },
+        {
+          "hanzi": "心情",
+          "pinyin": "xīnqíng",
+          "vocabId": "hsk4-478"
+        },
+        {
+          "hanzi": "愉快",
+          "pinyin": "yúkuài",
+          "vocabId": "hsk4-533"
+        },
+        {
+          "hanzi": "景色",
+          "pinyin": "jǐngsè",
+          "vocabId": "hsk4-235"
+        },
+        {
+          "hanzi": "放松",
+          "pinyin": "fàngsōng",
+          "vocabId": "hsk4-117"
+        },
+        {
+          "hanzi": "压力",
+          "pinyin": "yālì",
+          "vocabId": "hsk4-491"
+        },
+        {
+          "hanzi": "回忆",
+          "pinyin": "huíyì",
+          "vocabId": "hsk4-181"
+        },
+        {
+          "hanzi": "发生",
+          "pinyin": "fāshēng",
+          "vocabId": "hsk4-105"
+        },
+        {
+          "hanzi": "成为",
+          "pinyin": "chéngwéi",
+          "vocabId": "hsk4-046"
+        },
+        {
+          "hanzi": "只要",
+          "pinyin": "zhǐyào",
+          "vocabId": "hsk4-572"
+        },
+        {
+          "hanzi": "师傅",
+          "pinyin": "shīfu",
+          "vocabId": "hsk4-382"
+        },
+        {
+          "hanzi": "大使馆",
+          "pinyin": "dàshǐguǎn",
+          "vocabId": "hsk4-072"
+        },
+        {
+          "hanzi": "堵车",
+          "pinyin": "dǔchē",
+          "vocabId": "hsk4-097"
+        },
+        {
+          "hanzi": "距离",
+          "pinyin": "jùlí",
+          "vocabId": "hsk4-244"
+        },
+        {
+          "hanzi": "耐心",
+          "pinyin": "nàixīn",
+          "vocabId": "hsk4-311"
+        },
+        {
+          "hanzi": "生命",
+          "pinyin": "shēngmìng",
+          "vocabId": "hsk4-376"
+        },
+        {
+          "hanzi": "缺少",
+          "pinyin": "quēshǎo",
+          "vocabId": "hsk4-353"
+        },
+        {
+          "hanzi": "到处",
+          "pinyin": "dàochù",
+          "vocabId": "hsk4-081"
+        },
+        {
+          "hanzi": "态度",
+          "pinyin": "tàidu",
+          "vocabId": "hsk4-420"
+        },
+        {
+          "hanzi": "因此",
+          "pinyin": "yīncǐ",
+          "vocabId": "hsk4-516"
+        },
+        {
+          "hanzi": "科学",
+          "pinyin": "kēxué",
+          "vocabId": "hsk4-252"
+        },
+        {
+          "hanzi": "证明",
+          "pinyin": "zhèngmíng",
+          "vocabId": "hsk4-562"
+        },
+        {
+          "hanzi": "往往",
+          "pinyin": "wǎngwǎng",
+          "vocabId": "hsk4-447"
+        },
+        {
+          "hanzi": "阳光",
+          "pinyin": "yángguāng",
+          "vocabId": "hsk4-502"
+        },
+        {
+          "hanzi": "积极",
+          "pinyin": "jījí",
+          "vocabId": "hsk4-188"
+        },
+        {
+          "hanzi": "特点",
+          "pinyin": "tèdiǎn",
+          "vocabId": "hsk4-429"
+        }
+      ],
+      "title": "生活中不缺少美",
+      "titleEn": "Life is full of beauty",
+      "grammar": [
+        "使",
+        "只要",
+        "可不是",
+        "因此",
+        "往往"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "passage",
+        "passage"
+      ]
+    },
+    {
+      "lesson": 9,
+      "words": [
+        {
+          "hanzi": "饼干",
+          "pinyin": "bǐnggān",
+          "vocabId": "hsk4-025"
+        },
+        {
+          "hanzi": "难道",
+          "pinyin": "nándào",
+          "vocabId": "hsk4-312"
+        },
+        {
+          "hanzi": "得",
+          "pinyin": "děi",
+          "vocabId": "hsk2-030"
+        },
+        {
+          "hanzi": "坚持",
+          "pinyin": "jiānchí",
+          "vocabId": "hsk4-203"
+        },
+        {
+          "hanzi": "放弃",
+          "pinyin": "fàngqì",
+          "vocabId": "hsk4-115"
+        },
+        {
+          "hanzi": "主意",
+          "pinyin": "zhǔyi",
+          "vocabId": "hsk4-579"
+        },
+        {
+          "hanzi": "网球",
+          "pinyin": "wǎngqiú",
+          "vocabId": "hsk4-448"
+        },
+        {
+          "hanzi": "国际",
+          "pinyin": "guójì",
+          "vocabId": "hsk4-160"
+        },
+        {
+          "hanzi": "轻松",
+          "pinyin": "qīngsōng",
+          "vocabId": "hsk4-346"
+        },
+        {
+          "hanzi": "赢",
+          "pinyin": "yíng",
+          "vocabId": "hsk4-520"
+        },
+        {
+          "hanzi": "随便",
+          "pinyin": "suíbiàn",
+          "vocabId": "hsk4-414"
+        },
+        {
+          "hanzi": "汗",
+          "pinyin": "hàn",
+          "vocabId": "hsk4-167"
+        },
+        {
+          "hanzi": "通过",
+          "pinyin": "tōngguò",
+          "vocabId": "hsk4-438"
+        },
+        {
+          "hanzi": "篇",
+          "pinyin": "piān",
+          "vocabId": "hsk4-328"
+        },
+        {
+          "hanzi": "作家",
+          "pinyin": "zuòjiā",
+          "vocabId": "hsk4-597"
+        },
+        {
+          "hanzi": "当时",
+          "pinyin": "dāngshí",
+          "vocabId": "hsk4-077"
+        },
+        {
+          "hanzi": "可是",
+          "pinyin": "kěshì",
+          "vocabId": "hsk4-255"
+        },
+        {
+          "hanzi": "正确",
+          "pinyin": "zhèngquè",
+          "vocabId": "hsk4-560"
+        },
+        {
+          "hanzi": "理想",
+          "pinyin": "lǐxiǎng",
+          "vocabId": "hsk4-279"
+        },
+        {
+          "hanzi": "勇敢",
+          "pinyin": "yǒng jié",
+          "vocabId": "hsk4-521"
+        },
+        {
+          "hanzi": "结果",
+          "pinyin": "jiéguǒ",
+          "vocabId": "hsk4-221"
+        },
+        {
+          "hanzi": "失败",
+          "pinyin": "shībài",
+          "vocabId": "hsk4-380"
+        },
+        {
+          "hanzi": "过程",
+          "pinyin": "guòchéng",
+          "vocabId": "hsk4-163"
+        },
+        {
+          "hanzi": "至少",
+          "pinyin": "zhìshǎo",
+          "vocabId": "hsk4-574"
+        },
+        {
+          "hanzi": "总结",
+          "pinyin": "zǒngjié",
+          "vocabId": "hsk4-591"
+        },
+        {
+          "hanzi": "取",
+          "pinyin": "qǔ",
+          "vocabId": "hsk4-350"
+        },
+        {
+          "hanzi": "经历",
+          "pinyin": "jīnglì",
+          "vocabId": "hsk4-231"
+        },
+        {
+          "hanzi": "许多",
+          "pinyin": "xǔduō",
+          "vocabId": "hsk4-489"
+        },
+        {
+          "hanzi": "区别",
+          "pinyin": "qūbié",
+          "vocabId": "hsk4-349"
+        },
+        {
+          "hanzi": "暂时",
+          "pinyin": "zànshí",
+          "vocabId": "hsk4-549"
+        },
+        {
+          "hanzi": "面对",
+          "pinyin": "miànduì",
+          "vocabId": "hsk5-314"
+        }
+      ],
+      "title": "阳光总在风雨后",
+      "titleEn": "Sunshine comes after the storm",
+      "grammar": [
+        "难道",
+        "通过",
+        "可是",
+        "结果",
+        "上（趋向补语）"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "passage",
+        "passage"
+      ]
+    },
+    {
+      "lesson": 10,
+      "words": [
+        {
+          "hanzi": "礼拜天",
+          "pinyin": "Lǐbàitiān",
+          "vocabId": "hsk4-281"
+        },
+        {
+          "hanzi": "空儿",
+          "pinyin": "kòngr",
+          "vocabId": null,
+          "gloss": "free time"
+        },
+        {
+          "hanzi": "母亲",
+          "pinyin": "mǔqīn",
+          "vocabId": "hsk4-309"
+        },
+        {
+          "hanzi": "不过",
+          "pinyin": "bùguò",
+          "vocabId": "hsk4-028"
+        },
+        {
+          "hanzi": "永远",
+          "pinyin": "yǒngyuǎn",
+          "vocabId": "hsk4-522"
+        },
+        {
+          "hanzi": "方向",
+          "pinyin": "fāngxiàng",
+          "vocabId": "hsk4-113"
+        },
+        {
+          "hanzi": "优秀",
+          "pinyin": "yōuxiù",
+          "vocabId": "hsk4-524"
+        },
+        {
+          "hanzi": "硕士",
+          "pinyin": "shuòshì",
+          "vocabId": "hsk4-409"
+        },
+        {
+          "hanzi": "翻译",
+          "pinyin": "fānyì",
+          "vocabId": "hsk4-108"
+        },
+        {
+          "hanzi": "确实",
+          "pinyin": "quèshí",
+          "vocabId": "hsk4-355"
+        },
+        {
+          "hanzi": "兴奋",
+          "pinyin": "xīngfèn",
+          "vocabId": "hsk4-482"
+        },
+        {
+          "hanzi": "拉",
+          "pinyin": "lā",
+          "vocabId": "hsk4-266"
+        },
+        {
+          "hanzi": "建议",
+          "pinyin": "jiànyì",
+          "vocabId": "hsk4-206"
+        },
+        {
+          "hanzi": "职业",
+          "pinyin": "zhíyè",
+          "vocabId": "hsk4-569"
+        },
+        {
+          "hanzi": "关键",
+          "pinyin": "guānjiàn",
+          "vocabId": "hsk4-152"
+        },
+        {
+          "hanzi": "将来",
+          "pinyin": "jiānglái",
+          "vocabId": "hsk4-207"
+        },
+        {
+          "hanzi": "发展",
+          "pinyin": "fāzhǎn",
+          "vocabId": "hsk4-106"
+        },
+        {
+          "hanzi": "躺",
+          "pinyin": "tǎng",
+          "vocabId": "hsk4-425"
+        },
+        {
+          "hanzi": "困",
+          "pinyin": "kùn",
+          "vocabId": "hsk4-264"
+        },
+        {
+          "hanzi": "经济",
+          "pinyin": "jīngjì",
+          "vocabId": "hsk4-230"
+        },
+        {
+          "hanzi": "条件",
+          "pinyin": "tiáojiàn",
+          "vocabId": "hsk4-435"
+        },
+        {
+          "hanzi": "富",
+          "pinyin": "fù",
+          "vocabId": "hsk4-122"
+        },
+        {
+          "hanzi": "穷",
+          "pinyin": "qióng",
+          "vocabId": "hsk4-348"
+        },
+        {
+          "hanzi": "等",
+          "pinyin": "děng",
+          "vocabId": "hsk2-110"
+        },
+        {
+          "hanzi": "由于",
+          "pinyin": "yóuyú",
+          "vocabId": "hsk4-527"
+        },
+        {
+          "hanzi": "比如",
+          "pinyin": "bǐrú",
+          "vocabId": "hsk4-017"
+        },
+        {
+          "hanzi": "橡皮",
+          "pinyin": "xiàngpí",
+          "vocabId": "hsk4-470"
+        },
+        {
+          "hanzi": "糖",
+          "pinyin": "táng",
+          "vocabId": "hsk4-424"
+        },
+        {
+          "hanzi": "低",
+          "pinyin": "dī",
+          "vocabId": "hsk4-089"
+        },
+        {
+          "hanzi": "答案",
+          "pinyin": "dá'àn",
+          "vocabId": "hsk4-064"
+        }
+      ],
+      "title": "幸福的标准",
+      "titleEn": "What happiness means",
+      "grammar": [
+        "不过",
+        "确实",
+        "在……看来",
+        "由于",
+        "比如"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "passage",
+        "passage"
+      ]
+    },
+    {
+      "lesson": 11,
+      "words": [
+        {
+          "hanzi": "流利",
+          "pinyin": "liúlì",
+          "vocabId": "hsk4-292"
+        },
+        {
+          "hanzi": "厉害",
+          "pinyin": "lìhai",
+          "vocabId": "hsk4-282"
+        },
+        {
+          "hanzi": "语法",
+          "pinyin": "yǔfǎ",
+          "vocabId": "hsk4-536"
+        },
+        {
+          "hanzi": "准确",
+          "pinyin": "zhǔnquè",
+          "vocabId": "hsk4-586"
+        },
+        {
+          "hanzi": "词语",
+          "pinyin": "cíyǔ",
+          "vocabId": "hsk4-059"
+        },
+        {
+          "hanzi": "连",
+          "pinyin": "lián",
+          "vocabId": "hsk4-286"
+        },
+        {
+          "hanzi": "阅读",
+          "pinyin": "yuèdú",
+          "vocabId": "hsk4-544"
+        },
+        {
+          "hanzi": "来得及",
+          "pinyin": "láidejí",
+          "vocabId": "hsk4-271"
+        },
+        {
+          "hanzi": "复杂",
+          "pinyin": "fùzá",
+          "vocabId": "hsk4-126"
+        },
+        {
+          "hanzi": "只好",
+          "pinyin": "zhǐhǎo",
+          "vocabId": "hsk4-571"
+        },
+        {
+          "hanzi": "填空",
+          "pinyin": "tiánkòng",
+          "vocabId": "hsk4-434"
+        },
+        {
+          "hanzi": "猜",
+          "pinyin": "cāi",
+          "vocabId": "hsk4-034"
+        },
+        {
+          "hanzi": "否则",
+          "pinyin": "fǒuzé",
+          "vocabId": "hsk4-120"
+        },
+        {
+          "hanzi": "客厅",
+          "pinyin": "kètīng",
+          "vocabId": "hsk4-257"
+        },
+        {
+          "hanzi": "无论",
+          "pinyin": "wúlùn",
+          "vocabId": "hsk4-458"
+        },
+        {
+          "hanzi": "杂志",
+          "pinyin": "zázhì",
+          "vocabId": "hsk4-547"
+        },
+        {
+          "hanzi": "著名",
+          "pinyin": "zhùmíng",
+          "vocabId": "hsk4-581"
+        },
+        {
+          "hanzi": "页",
+          "pinyin": "yè",
+          "vocabId": "hsk4-509"
+        },
+        {
+          "hanzi": "增加",
+          "pinyin": "zēngjiā",
+          "vocabId": "hsk4-552"
+        },
+        {
+          "hanzi": "文章",
+          "pinyin": "wénzhāng",
+          "vocabId": "hsk4-454"
+        },
+        {
+          "hanzi": "之",
+          "pinyin": "zhī",
+          "vocabId": "hsk4-563"
+        },
+        {
+          "hanzi": "内容",
+          "pinyin": "nèiróng",
+          "vocabId": "hsk4-315"
+        },
+        {
+          "hanzi": "然而",
+          "pinyin": "rán'ér",
+          "vocabId": "hsk4-356"
+        },
+        {
+          "hanzi": "看法",
+          "pinyin": "kànfǎ",
+          "vocabId": "hsk4-248"
+        },
+        {
+          "hanzi": "相同",
+          "pinyin": "xiāngtóng",
+          "vocabId": "hsk4-467"
+        },
+        {
+          "hanzi": "顺序",
+          "pinyin": "shùnxù",
+          "vocabId": "hsk4-407"
+        },
+        {
+          "hanzi": "表示",
+          "pinyin": "biǎoshì",
+          "vocabId": "hsk4-022"
+        },
+        {
+          "hanzi": "养成",
+          "pinyin": "yǎngchéng",
+          "vocabId": "hsk4-503"
+        },
+        {
+          "hanzi": "同时",
+          "pinyin": "tóngshí",
+          "vocabId": "hsk4-440"
+        },
+        {
+          "hanzi": "精彩",
+          "pinyin": "jīngcǎi",
+          "vocabId": "hsk4-229"
+        }
+      ],
+      "title": "读书好，读好书，好读书",
+      "titleEn": "Reading is good: read good books, love to read",
+      "grammar": [
+        "连",
+        "否则",
+        "无论",
+        "然而",
+        "同时"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "passage",
+        "passage"
+      ]
+    },
+    {
+      "lesson": 12,
+      "words": [
+        {
+          "hanzi": "规定",
+          "pinyin": "guīdìng",
+          "vocabId": "hsk4-159"
+        },
+        {
+          "hanzi": "死",
+          "pinyin": "sǐ",
+          "vocabId": "hsk4-410"
+        },
+        {
+          "hanzi": "可惜",
+          "pinyin": "kěxī",
+          "vocabId": "hsk4-256"
+        },
+        {
+          "hanzi": "全部",
+          "pinyin": "quánbù",
+          "vocabId": "hsk4-351"
+        },
+        {
+          "hanzi": "也许",
+          "pinyin": "yěxǔ",
+          "vocabId": "hsk4-508"
+        },
+        {
+          "hanzi": "商量",
+          "pinyin": "shāngliang",
+          "vocabId": "hsk4-367"
+        },
+        {
+          "hanzi": "并且",
+          "pinyin": "bìngqiě",
+          "vocabId": "hsk4-026"
+        },
+        {
+          "hanzi": "盐",
+          "pinyin": "yán",
+          "vocabId": "hsk4-495"
+        },
+        {
+          "hanzi": "勺（子）",
+          "pinyin": "sháo（ zǐ）",
+          "vocabId": "hsk4-370"
+        },
+        {
+          "hanzi": "保护",
+          "pinyin": "bǎohù",
+          "vocabId": "hsk4-009"
+        },
+        {
+          "hanzi": "作用",
+          "pinyin": "zuòyòng",
+          "vocabId": "hsk4-599"
+        },
+        {
+          "hanzi": "无法",
+          "pinyin": "wúfǎ",
+          "vocabId": null,
+          "gloss": "unable to; no way to"
+        },
+        {
+          "hanzi": "节",
+          "pinyin": "jié",
+          "vocabId": "hsk4-222"
+        },
+        {
+          "hanzi": "详细",
+          "pinyin": "xiángxì",
+          "vocabId": "hsk4-468"
+        },
+        {
+          "hanzi": "解释",
+          "pinyin": "jiěshì",
+          "vocabId": "hsk4-224"
+        },
+        {
+          "hanzi": "对于",
+          "pinyin": "duìyú",
+          "vocabId": "hsk4-100"
+        },
+        {
+          "hanzi": "叶子",
+          "pinyin": "yèzi",
+          "vocabId": "hsk4-510"
+        },
+        {
+          "hanzi": "教育",
+          "pinyin": "jiàoyù",
+          "vocabId": "hsk4-218"
+        },
+        {
+          "hanzi": "使用",
+          "pinyin": "shǐyòng",
+          "vocabId": "hsk4-387"
+        },
+        {
+          "hanzi": "语言",
+          "pinyin": "yǔyán",
+          "vocabId": "hsk4-537"
+        },
+        {
+          "hanzi": "直接",
+          "pinyin": "zhíjiē",
+          "vocabId": "hsk4-567"
+        },
+        {
+          "hanzi": "引起",
+          "pinyin": "yǐnqǐ",
+          "vocabId": "hsk4-517"
+        },
+        {
+          "hanzi": "误会",
+          "pinyin": "wùhuì",
+          "vocabId": "hsk4-459"
+        },
+        {
+          "hanzi": "友好",
+          "pinyin": "yǒuhǎo",
+          "vocabId": "hsk4-531"
+        },
+        {
+          "hanzi": "事半功倍",
+          "pinyin": "shìbàngōngbèi",
+          "vocabId": null,
+          "gloss": "twice the result with half the effort"
+        },
+        {
+          "hanzi": "节约",
+          "pinyin": "jiéyuē",
+          "vocabId": "hsk4-223"
+        },
+        {
+          "hanzi": "力气",
+          "pinyin": "lìqi",
+          "vocabId": "hsk4-283"
+        },
+        {
+          "hanzi": "相反",
+          "pinyin": "xiāngfǎn",
+          "vocabId": "hsk4-466"
+        },
+        {
+          "hanzi": "任务",
+          "pinyin": "rènwu",
+          "vocabId": "hsk4-359"
+        },
+        {
+          "hanzi": "意见",
+          "pinyin": "yìjiàn",
+          "vocabId": "hsk4-514"
+        },
+        {
+          "hanzi": "仔细",
+          "pinyin": "zǐxì",
+          "vocabId": "hsk4-588"
+        },
+        {
+          "hanzi": "达到",
+          "pinyin": "dádào",
+          "vocabId": "hsk5-725"
+        },
+        {
+          "hanzi": "无",
+          "pinyin": "wú",
+          "vocabId": "hsk4-456"
+        }
+      ],
+      "title": "用心发现世界",
+      "titleEn": "Discover the world with your heart",
+      "grammar": [
+        "并且",
+        "再……也……",
+        "对于",
+        "名量词重叠",
+        "相反"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "passage",
+        "passage"
+      ]
+    },
+    {
+      "lesson": 13,
+      "words": [
+        {
+          "hanzi": "京剧",
+          "pinyin": "Jīngjù",
+          "vocabId": "hsk4-233"
+        },
+        {
+          "hanzi": "演员",
+          "pinyin": "yǎnyuán",
+          "vocabId": "hsk4-500"
+        },
+        {
+          "hanzi": "观众",
+          "pinyin": "guānzhòng",
+          "vocabId": "hsk4-153"
+        },
+        {
+          "hanzi": "厚",
+          "pinyin": "hòu",
+          "vocabId": "hsk4-175"
+        },
+        {
+          "hanzi": "演出",
+          "pinyin": "yǎnchū",
+          "vocabId": "hsk4-499"
+        },
+        {
+          "hanzi": "大概",
+          "pinyin": "dàgài",
+          "vocabId": "hsk4-071"
+        },
+        {
+          "hanzi": "来自",
+          "pinyin": "láizì",
+          "vocabId": "hsk4-269"
+        },
+        {
+          "hanzi": "遍",
+          "pinyin": "biàn",
+          "vocabId": "hsk4-019"
+        },
+        {
+          "hanzi": "偶尔",
+          "pinyin": "ǒu'ěr",
+          "vocabId": "hsk4-320"
+        },
+        {
+          "hanzi": "吃惊",
+          "pinyin": "chījīng",
+          "vocabId": "hsk4-049"
+        },
+        {
+          "hanzi": "基础",
+          "pinyin": "jīchǔ",
+          "vocabId": "hsk4-186"
+        },
+        {
+          "hanzi": "表演",
+          "pinyin": "biǎoyǎn",
+          "vocabId": "hsk4-023"
+        },
+        {
+          "hanzi": "正常",
+          "pinyin": "zhèngcháng",
+          "vocabId": "hsk4-558"
+        },
+        {
+          "hanzi": "申请",
+          "pinyin": "shēnqǐng",
+          "vocabId": "hsk4-373"
+        },
+        {
+          "hanzi": "有趣",
+          "pinyin": "yǒuqù",
+          "vocabId": "hsk4-530"
+        },
+        {
+          "hanzi": "开心",
+          "pinyin": "kāixīn",
+          "vocabId": "hsk4-247"
+        },
+        {
+          "hanzi": "继续",
+          "pinyin": "jìxù",
+          "vocabId": "hsk4-197"
+        },
+        {
+          "hanzi": "由",
+          "pinyin": "yóu",
+          "vocabId": "hsk4-526"
+        },
+        {
+          "hanzi": "讨论",
+          "pinyin": "tǎolùn",
+          "vocabId": "hsk4-427"
+        },
+        {
+          "hanzi": "大约",
+          "pinyin": "dàyuē",
+          "vocabId": "hsk4-073"
+        },
+        {
+          "hanzi": "餐厅",
+          "pinyin": "cāntīng",
+          "vocabId": "hsk4-037"
+        },
+        {
+          "hanzi": "纸袋",
+          "pinyin": "zhǐdài",
+          "vocabId": null,
+          "gloss": "paper bag"
+        },
+        {
+          "hanzi": "互联网",
+          "pinyin": "Hùliánwǎng",
+          "vocabId": "hsk4-178"
+        },
+        {
+          "hanzi": "进行",
+          "pinyin": "jìnxíng",
+          "vocabId": "hsk4-227"
+        },
+        {
+          "hanzi": "错误",
+          "pinyin": "cuòwù",
+          "vocabId": "hsk4-063"
+        },
+        {
+          "hanzi": "随着",
+          "pinyin": "suízhe",
+          "vocabId": "hsk4-415"
+        },
+        {
+          "hanzi": "十分",
+          "pinyin": "shífēn",
+          "vocabId": "hsk4-383"
+        },
+        {
+          "hanzi": "普遍",
+          "pinyin": "pǔbiàn",
+          "vocabId": "hsk4-334"
+        },
+        {
+          "hanzi": "部分",
+          "pinyin": "bùfen",
+          "vocabId": "hsk4-032"
+        },
+        {
+          "hanzi": "稍微",
+          "pinyin": "shāowēi",
+          "vocabId": "hsk4-369"
+        },
+        {
+          "hanzi": "苦",
+          "pinyin": "kǔ",
+          "vocabId": "hsk4-262"
+        },
+        {
+          "hanzi": "省",
+          "pinyin": "shěng",
+          "vocabId": "hsk4-378"
+        },
+        {
+          "hanzi": "袋（子）",
+          "pinyin": "dài(zi)",
+          "vocabId": null,
+          "gloss": "bag; sack"
+        }
+      ],
+      "title": "喝着茶看京剧",
+      "titleEn": "Tea and Beijing opera",
+      "grammar": [
+        "大概",
+        "偶尔",
+        "由",
+        "进行",
+        "随着"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "passage",
+        "passage"
+      ]
+    },
+    {
+      "lesson": 14,
+      "words": [
+        {
+          "hanzi": "出差",
+          "pinyin": "chūchāi",
+          "vocabId": "hsk4-052"
+        },
+        {
+          "hanzi": "毛巾",
+          "pinyin": "máojīn",
+          "vocabId": "hsk4-301"
+        },
+        {
+          "hanzi": "牙膏",
+          "pinyin": "yágāo",
+          "vocabId": "hsk4-492"
+        },
+        {
+          "hanzi": "重",
+          "pinyin": "zhòng",
+          "vocabId": "hsk4-575"
+        },
+        {
+          "hanzi": "行",
+          "pinyin": "xíng",
+          "vocabId": "hsk4-483"
+        },
+        {
+          "hanzi": "省",
+          "pinyin": "shěng",
+          "vocabId": "hsk4-378"
+        },
+        {
+          "hanzi": "污染",
+          "pinyin": "wūrǎn",
+          "vocabId": "hsk4-455"
+        },
+        {
+          "hanzi": "卫生间",
+          "pinyin": "wèishēngjiān",
+          "vocabId": "hsk4-452"
+        },
+        {
+          "hanzi": "脏",
+          "pinyin": "zāng",
+          "vocabId": "hsk4-550"
+        },
+        {
+          "hanzi": "抱歉",
+          "pinyin": "bàoqiàn",
+          "vocabId": "hsk4-012"
+        },
+        {
+          "hanzi": "空",
+          "pinyin": "kōng",
+          "vocabId": "hsk4-259"
+        },
+        {
+          "hanzi": "盒子",
+          "pinyin": "hézi",
+          "vocabId": "hsk4-174"
+        },
+        {
+          "hanzi": "扔",
+          "pinyin": "rēng",
+          "vocabId": "hsk4-360"
+        },
+        {
+          "hanzi": "以",
+          "pinyin": "yǐ",
+          "vocabId": "hsk4-512"
+        },
+        {
+          "hanzi": "速度",
+          "pinyin": "sùdù",
+          "vocabId": "hsk4-411"
+        },
+        {
+          "hanzi": "地球",
+          "pinyin": "dìqiú",
+          "vocabId": "hsk4-091"
+        },
+        {
+          "hanzi": "既然",
+          "pinyin": "jìrán",
+          "vocabId": "hsk4-195"
+        },
+        {
+          "hanzi": "停",
+          "pinyin": "tíng",
+          "vocabId": "hsk4-436"
+        },
+        {
+          "hanzi": "得意",
+          "pinyin": "déyì",
+          "vocabId": "hsk4-084"
+        },
+        {
+          "hanzi": "目的",
+          "pinyin": "mùdì",
+          "vocabId": "hsk4-310"
+        },
+        {
+          "hanzi": "暖",
+          "pinyin": "nuǎn",
+          "vocabId": null,
+          "gloss": "warm"
+        },
+        {
+          "hanzi": "塑料袋",
+          "pinyin": "sùliàodài",
+          "vocabId": "hsk4-412"
+        },
+        {
+          "hanzi": "于是",
+          "pinyin": "yúshì",
+          "vocabId": "hsk4-534"
+        },
+        {
+          "hanzi": "鼓励",
+          "pinyin": "gǔlì",
+          "vocabId": "hsk4-148"
+        },
+        {
+          "hanzi": "拒绝",
+          "pinyin": "jùjué",
+          "vocabId": "hsk4-243"
+        },
+        {
+          "hanzi": "减少",
+          "pinyin": "jiǎnshǎo",
+          "vocabId": "hsk4-205"
+        },
+        {
+          "hanzi": "数量",
+          "pinyin": "shùliàng",
+          "vocabId": "hsk4-402"
+        },
+        {
+          "hanzi": "温度",
+          "pinyin": "wēndù",
+          "vocabId": "hsk4-453"
+        },
+        {
+          "hanzi": "乘坐",
+          "pinyin": "chéngzuò",
+          "vocabId": "hsk4-048"
+        },
+        {
+          "hanzi": "丢",
+          "pinyin": "diū",
+          "vocabId": "hsk4-095"
+        },
+        {
+          "hanzi": "垃圾桶",
+          "pinyin": "lājītǒng",
+          "vocabId": "hsk4-267"
+        },
+        {
+          "hanzi": "美丽",
+          "pinyin": "měilì",
+          "vocabId": "hsk4-302"
+        }
+      ],
+      "title": "保护地球母亲",
+      "titleEn": "Protect Mother Earth",
+      "grammar": [
+        "够",
+        "以",
+        "既然",
+        "于是",
+        "什么的"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "passage",
+        "passage"
+      ]
+    },
+    {
+      "lesson": 15,
+      "words": [
+        {
+          "hanzi": "弹钢琴",
+          "pinyin": "tán gāngqín",
+          "vocabId": "hsk4-422"
+        },
+        {
+          "hanzi": "棒",
+          "pinyin": "bàng",
+          "vocabId": "hsk4-007"
+        },
+        {
+          "hanzi": "孙子",
+          "pinyin": "sūnzi",
+          "vocabId": "hsk4-416"
+        },
+        {
+          "hanzi": "寒假",
+          "pinyin": "hánjià",
+          "vocabId": "hsk4-166"
+        },
+        {
+          "hanzi": "父亲",
+          "pinyin": "fùqīn",
+          "vocabId": "hsk4-124"
+        },
+        {
+          "hanzi": "闹钟",
+          "pinyin": "nàozhōng",
+          "vocabId": null,
+          "gloss": "alarm clock"
+        },
+        {
+          "hanzi": "响",
+          "pinyin": "xiǎng",
+          "vocabId": "hsk4-469"
+        },
+        {
+          "hanzi": "醒",
+          "pinyin": "xǐng",
+          "vocabId": "hsk4-484"
+        },
+        {
+          "hanzi": "赶",
+          "pinyin": "gǎn",
+          "vocabId": "hsk4-130"
+        },
+        {
+          "hanzi": "厕所",
+          "pinyin": "cèsuǒ",
+          "vocabId": "hsk4-044"
+        },
+        {
+          "hanzi": "批评",
+          "pinyin": "pīpíng",
+          "vocabId": "hsk4-325"
+        },
+        {
+          "hanzi": "弄",
+          "pinyin": "nòng",
+          "vocabId": "hsk4-318"
+        },
+        {
+          "hanzi": "管理",
+          "pinyin": "guǎnlǐ",
+          "vocabId": "hsk4-154"
+        },
+        {
+          "hanzi": "打针",
+          "pinyin": "dǎzhēn",
+          "vocabId": "hsk4-070"
+        },
+        {
+          "hanzi": "护士",
+          "pinyin": "hùshi",
+          "vocabId": "hsk4-177"
+        },
+        {
+          "hanzi": "表扬",
+          "pinyin": "biǎoyáng",
+          "vocabId": "hsk4-024"
+        },
+        {
+          "hanzi": "千万",
+          "pinyin": "qiānwàn",
+          "vocabId": "hsk4-339"
+        },
+        {
+          "hanzi": "怀疑",
+          "pinyin": "huáiyí",
+          "vocabId": "hsk4-180"
+        },
+        {
+          "hanzi": "故意",
+          "pinyin": "gùyì",
+          "vocabId": "hsk4-150"
+        },
+        {
+          "hanzi": "敲",
+          "pinyin": "qiāo",
+          "vocabId": "hsk4-341"
+        },
+        {
+          "hanzi": "整理",
+          "pinyin": "zhěnglǐ",
+          "vocabId": "hsk4-557"
+        },
+        {
+          "hanzi": "合适",
+          "pinyin": "héshì",
+          "vocabId": "hsk4-173"
+        },
+        {
+          "hanzi": "骗",
+          "pinyin": "piàn",
+          "vocabId": "hsk4-329"
+        },
+        {
+          "hanzi": "儿童",
+          "pinyin": "értóng",
+          "vocabId": "hsk4-104"
+        },
+        {
+          "hanzi": "假",
+          "pinyin": "jiǎ",
+          "vocabId": "hsk4-201"
+        },
+        {
+          "hanzi": "左右",
+          "pinyin": "zuǒyòu",
+          "vocabId": "hsk4-595"
+        },
+        {
+          "hanzi": "懒",
+          "pinyin": "lǎn",
+          "vocabId": "hsk4-272"
+        },
+        {
+          "hanzi": "笨",
+          "pinyin": "bèn",
+          "vocabId": "hsk4-016"
+        },
+        {
+          "hanzi": "粗心",
+          "pinyin": "cūxīn",
+          "vocabId": "hsk4-061"
+        },
+        {
+          "hanzi": "骄傲",
+          "pinyin": "jiāo'ào",
+          "vocabId": "hsk4-215"
+        },
+        {
+          "hanzi": "害羞",
+          "pinyin": "hàixiū",
+          "vocabId": "hsk4-165"
+        }
+      ],
+      "title": "教育孩子的艺术",
+      "titleEn": "The art of raising children",
+      "grammar": [
+        "想起来",
+        "弄",
+        "千万",
+        "来（连接两个动作）",
+        "左右"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "passage",
+        "passage"
+      ]
+    },
+    {
+      "lesson": 16,
+      "words": [
+        {
+          "hanzi": "博士",
+          "pinyin": "bóshì",
+          "vocabId": "hsk4-027"
+        },
+        {
+          "hanzi": "签证",
+          "pinyin": "qiānzhèng",
+          "vocabId": "hsk4-340"
+        },
+        {
+          "hanzi": "报名",
+          "pinyin": "bàomíng",
+          "vocabId": "hsk4-013"
+        },
+        {
+          "hanzi": "表格",
+          "pinyin": "biǎogé",
+          "vocabId": "hsk4-021"
+        },
+        {
+          "hanzi": "传真",
+          "pinyin": "chuánzhēn",
+          "vocabId": "hsk4-057"
+        },
+        {
+          "hanzi": "号码",
+          "pinyin": "hàomǎ",
+          "vocabId": "hsk4-171"
+        },
+        {
+          "hanzi": "参观",
+          "pinyin": "cānguān",
+          "vocabId": "hsk4-036"
+        },
+        {
+          "hanzi": "激动",
+          "pinyin": "jīdòng",
+          "vocabId": "hsk4-187"
+        },
+        {
+          "hanzi": "小伙子",
+          "pinyin": "xiǎohuǒzi",
+          "vocabId": "hsk4-473"
+        },
+        {
+          "hanzi": "记者",
+          "pinyin": "jìzhě",
+          "vocabId": "hsk4-193"
+        },
+        {
+          "hanzi": "代表",
+          "pinyin": "dàibiǎo",
+          "vocabId": "hsk5-091"
+        },
+        {
+          "hanzi": "恐怕",
+          "pinyin": "kǒngpà",
+          "vocabId": "hsk4-261"
+        },
+        {
+          "hanzi": "失望",
+          "pinyin": "shīwàng",
+          "vocabId": "hsk4-381"
+        },
+        {
+          "hanzi": "郊区",
+          "pinyin": "jiāoqū",
+          "vocabId": "hsk4-214"
+        },
+        {
+          "hanzi": "到底",
+          "pinyin": "dàodǐ",
+          "vocabId": "hsk4-082"
+        },
+        {
+          "hanzi": "呀",
+          "pinyin": "ya",
+          "vocabId": "hsk4-494"
+        },
+        {
+          "hanzi": "导游",
+          "pinyin": "dǎoyóu",
+          "vocabId": "hsk4-079"
+        },
+        {
+          "hanzi": "礼貌",
+          "pinyin": "lǐmào",
+          "vocabId": "hsk4-280"
+        },
+        {
+          "hanzi": "原谅",
+          "pinyin": "yuánliàng",
+          "vocabId": "hsk4-541"
+        },
+        {
+          "hanzi": "挂",
+          "pinyin": "guà",
+          "vocabId": "hsk4-151"
+        },
+        {
+          "hanzi": "同情",
+          "pinyin": "tóngqíng",
+          "vocabId": "hsk4-441"
+        },
+        {
+          "hanzi": "推",
+          "pinyin": "tuī",
+          "vocabId": "hsk4-442"
+        },
+        {
+          "hanzi": "预习",
+          "pinyin": "yùxí",
+          "vocabId": "hsk4-539"
+        },
+        {
+          "hanzi": "重点",
+          "pinyin": "zhòngdiǎn",
+          "vocabId": "hsk4-576"
+        },
+        {
+          "hanzi": "马虎",
+          "pinyin": "mǎhu",
+          "vocabId": "hsk4-298"
+        },
+        {
+          "hanzi": "自信",
+          "pinyin": "zìxìn",
+          "vocabId": "hsk4-590"
+        },
+        {
+          "hanzi": "冷静",
+          "pinyin": "lěngjìng",
+          "vocabId": "hsk4-276"
+        },
+        {
+          "hanzi": "输",
+          "pinyin": "shū",
+          "vocabId": "hsk4-400"
+        },
+        {
+          "hanzi": "重视",
+          "pinyin": "zhòngshì",
+          "vocabId": "hsk4-577"
+        },
+        {
+          "hanzi": "敢",
+          "pinyin": "gǎn",
+          "vocabId": "hsk4-131"
+        },
+        {
+          "hanzi": "尊重",
+          "pinyin": "zūnzhòng",
+          "vocabId": "hsk4-594"
+        }
+      ],
+      "title": "生活可以更美好",
+      "titleEn": "Life can be better",
+      "grammar": [
+        "可（强调）",
+        "恐怕",
+        "到底",
+        "拿……来说",
+        "敢"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "passage",
+        "passage"
+      ]
+    },
+    {
+      "lesson": 17,
+      "words": [
+        {
+          "hanzi": "凉快",
+          "pinyin": "liángkuai",
+          "vocabId": "hsk4-288"
+        },
+        {
+          "hanzi": "热闹",
+          "pinyin": "rènao",
+          "vocabId": "hsk4-357"
+        },
+        {
+          "hanzi": "云",
+          "pinyin": "yún",
+          "vocabId": "hsk4-545"
+        },
+        {
+          "hanzi": "广播",
+          "pinyin": "guǎngbō",
+          "vocabId": "hsk4-156"
+        },
+        {
+          "hanzi": "照",
+          "pinyin": "zhào",
+          "vocabId": "hsk4-555"
+        },
+        {
+          "hanzi": "倒",
+          "pinyin": "dǎo",
+          "vocabId": "hsk4-080"
+        },
+        {
+          "hanzi": "香山",
+          "pinyin": "Xiāngshān",
+          "vocabId": null,
+          "gloss": "Fragrant Hills (park in Beijing)"
+        },
+        {
+          "hanzi": "长城",
+          "pinyin": "Chángchéng",
+          "vocabId": "hsk4-040"
+        },
+        {
+          "hanzi": "安娜",
+          "pinyin": "Ānnà",
+          "vocabId": null,
+          "gloss": "Anna (name)"
+        },
+        {
+          "hanzi": "毛",
+          "pinyin": "máo",
+          "vocabId": "hsk4-300"
+        },
+        {
+          "hanzi": "抱",
+          "pinyin": "bào",
+          "vocabId": "hsk4-011"
+        },
+        {
+          "hanzi": "干",
+          "pinyin": "gàn",
+          "vocabId": "hsk4-136"
+        },
+        {
+          "hanzi": "严格",
+          "pinyin": "yángé",
+          "vocabId": "hsk4-496"
+        },
+        {
+          "hanzi": "难受",
+          "pinyin": "nánshòu",
+          "vocabId": "hsk4-313"
+        },
+        {
+          "hanzi": "趟",
+          "pinyin": "tàng",
+          "vocabId": "hsk4-426"
+        },
+        {
+          "hanzi": "放暑假",
+          "pinyin": "fàng shǔjià",
+          "vocabId": "hsk4-116"
+        },
+        {
+          "hanzi": "老虎",
+          "pinyin": "lǎohǔ",
+          "vocabId": "hsk4-275"
+        },
+        {
+          "hanzi": "入口",
+          "pinyin": "rùkǒu",
+          "vocabId": "hsk4-363"
+        },
+        {
+          "hanzi": "排队",
+          "pinyin": "páiduì",
+          "vocabId": "hsk4-321"
+        },
+        {
+          "hanzi": "活泼",
+          "pinyin": "huópo",
+          "vocabId": "hsk4-183"
+        },
+        {
+          "hanzi": "社会",
+          "pinyin": "shèhuì",
+          "vocabId": "hsk4-371"
+        },
+        {
+          "hanzi": "竞争",
+          "pinyin": "jìngzhēng",
+          "vocabId": "hsk4-237"
+        },
+        {
+          "hanzi": "森林",
+          "pinyin": "sēnlín",
+          "vocabId": "hsk4-365"
+        },
+        {
+          "hanzi": "剩",
+          "pinyin": "shèng",
+          "vocabId": "hsk4-379"
+        },
+        {
+          "hanzi": "暖和",
+          "pinyin": "nuǎnhuo",
+          "vocabId": "hsk4-319"
+        },
+        {
+          "hanzi": "海洋",
+          "pinyin": "hǎiyáng",
+          "vocabId": "hsk4-164"
+        },
+        {
+          "hanzi": "底",
+          "pinyin": "dǐ",
+          "vocabId": "hsk4-090"
+        },
+        {
+          "hanzi": "美人鱼",
+          "pinyin": "měirényú",
+          "vocabId": null,
+          "gloss": "mermaid"
+        },
+        {
+          "hanzi": "公里",
+          "pinyin": "gōnglǐ",
+          "vocabId": "hsk4-141"
+        },
+        {
+          "hanzi": "仍然",
+          "pinyin": "réngrán",
+          "vocabId": "hsk4-361"
+        },
+        {
+          "hanzi": "排列",
+          "pinyin": "páiliè",
+          "vocabId": "hsk4-322"
+        },
+        {
+          "hanzi": "梦",
+          "pinyin": "mèng",
+          "vocabId": "hsk4-303"
+        },
+        {
+          "hanzi": "六一儿童节",
+          "pinyin": "Liù-Yī Értóngjié",
+          "vocabId": null,
+          "gloss": "Children's Day (June 1)"
+        },
+        {
+          "hanzi": "亚洲",
+          "pinyin": "Yàzhōu",
+          "vocabId": "hsk4-493"
+        }
+      ],
+      "title": "人与自然",
+      "titleEn": "People and nature",
+      "grammar": [
+        "倒",
+        "干",
+        "趟",
+        "为了……而……",
+        "仍然"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "passage",
+        "passage"
+      ]
+    },
+    {
+      "lesson": 18,
+      "words": [
+        {
+          "hanzi": "降落",
+          "pinyin": "jiàngluò",
+          "vocabId": "hsk4-210"
+        },
+        {
+          "hanzi": "火",
+          "pinyin": "huǒ",
+          "vocabId": "hsk4-184"
+        },
+        {
+          "hanzi": "作者",
+          "pinyin": "zuòzhě",
+          "vocabId": "hsk4-600"
+        },
+        {
+          "hanzi": "交通",
+          "pinyin": "jiāotōng",
+          "vocabId": "hsk4-213"
+        },
+        {
+          "hanzi": "技术",
+          "pinyin": "jìshù",
+          "vocabId": "hsk4-196"
+        },
+        {
+          "hanzi": "是否",
+          "pinyin": "shìfǒu",
+          "vocabId": "hsk4-388"
+        },
+        {
+          "hanzi": "秒",
+          "pinyin": "miǎo",
+          "vocabId": "hsk4-307"
+        },
+        {
+          "hanzi": "方式",
+          "pinyin": "fāngshì",
+          "vocabId": "hsk5-134"
+        },
+        {
+          "hanzi": "受不了",
+          "pinyin": "shòubùliǎo",
+          "vocabId": "hsk4-397"
+        },
+        {
+          "hanzi": "日记",
+          "pinyin": "rìjì",
+          "vocabId": "hsk4-362"
+        },
+        {
+          "hanzi": "安全",
+          "pinyin": "ānquán",
+          "vocabId": "hsk4-003"
+        },
+        {
+          "hanzi": "密码",
+          "pinyin": "mìmǎ",
+          "vocabId": "hsk4-305"
+        },
+        {
+          "hanzi": "允许",
+          "pinyin": "yǔnxǔ",
+          "vocabId": "hsk4-546"
+        },
+        {
+          "hanzi": "座",
+          "pinyin": "zuò",
+          "vocabId": "hsk4-596"
+        },
+        {
+          "hanzi": "桥",
+          "pinyin": "qiáo",
+          "vocabId": "hsk4-342"
+        },
+        {
+          "hanzi": "危险",
+          "pinyin": "wēixiǎn",
+          "vocabId": "hsk4-450"
+        },
+        {
+          "hanzi": "接着",
+          "pinyin": "jiēzhe",
+          "vocabId": "hsk4-220"
+        },
+        {
+          "hanzi": "警察",
+          "pinyin": "jǐngchá",
+          "vocabId": "hsk4-234"
+        },
+        {
+          "hanzi": "抓",
+          "pinyin": "zhuā",
+          "vocabId": "hsk5-616"
+        },
+        {
+          "hanzi": "咸",
+          "pinyin": "xián",
+          "vocabId": "hsk4-462"
+        },
+        {
+          "hanzi": "矿泉水",
+          "pinyin": "kuàngquánshuǐ",
+          "vocabId": "hsk4-263"
+        },
+        {
+          "hanzi": "付款",
+          "pinyin": "fùkuǎn",
+          "vocabId": "hsk4-123"
+        },
+        {
+          "hanzi": "举",
+          "pinyin": "jǔ",
+          "vocabId": "hsk4-240"
+        },
+        {
+          "hanzi": "迷路",
+          "pinyin": "mílù",
+          "vocabId": "hsk4-304"
+        },
+        {
+          "hanzi": "地址",
+          "pinyin": "dìzhǐ",
+          "vocabId": "hsk4-092"
+        },
+        {
+          "hanzi": "地点",
+          "pinyin": "dìdiǎn",
+          "vocabId": "hsk4-085"
+        },
+        {
+          "hanzi": "世纪",
+          "pinyin": "shìjì",
+          "vocabId": "hsk4-391"
+        },
+        {
+          "hanzi": "邮局",
+          "pinyin": "yóujú",
+          "vocabId": "hsk4-528"
+        },
+        {
+          "hanzi": "收",
+          "pinyin": "shōu",
+          "vocabId": "hsk4-392"
+        },
+        {
+          "hanzi": "信封",
+          "pinyin": "xìnfēng",
+          "vocabId": "hsk4-479"
+        },
+        {
+          "hanzi": "网站",
+          "pinyin": "wǎngzhàn",
+          "vocabId": "hsk4-449"
+        },
+        {
+          "hanzi": "信息",
+          "pinyin": "xìnxī",
+          "vocabId": "hsk4-480"
+        }
+      ],
+      "title": "科技与世界",
+      "titleEn": "Technology and the world",
+      "grammar": [
+        "是否",
+        "受不了",
+        "接着",
+        "除此以外",
+        "把……叫作……"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "passage",
+        "passage"
+      ]
+    },
+    {
+      "lesson": 19,
+      "words": [
+        {
+          "hanzi": "学期",
+          "pinyin": "xuéqī",
+          "vocabId": "hsk4-490"
+        },
+        {
+          "hanzi": "出生",
+          "pinyin": "chūshēng",
+          "vocabId": "hsk4-054"
+        },
+        {
+          "hanzi": "性别",
+          "pinyin": "xìngbié",
+          "vocabId": "hsk4-485"
+        },
+        {
+          "hanzi": "道歉",
+          "pinyin": "dàoqiàn",
+          "vocabId": "hsk4-083"
+        },
+        {
+          "hanzi": "打印",
+          "pinyin": "dǎyìn",
+          "vocabId": "hsk4-068"
+        },
+        {
+          "hanzi": "复印",
+          "pinyin": "fùyìn",
+          "vocabId": "hsk4-125"
+        },
+        {
+          "hanzi": "饺子",
+          "pinyin": "jiǎozi",
+          "vocabId": "hsk4-216"
+        },
+        {
+          "hanzi": "刀",
+          "pinyin": "dāo",
+          "vocabId": "hsk4-078"
+        },
+        {
+          "hanzi": "破",
+          "pinyin": "pò",
+          "vocabId": "hsk4-332"
+        },
+        {
+          "hanzi": "脱",
+          "pinyin": "tuō",
+          "vocabId": "hsk4-444"
+        },
+        {
+          "hanzi": "理发",
+          "pinyin": "lǐfà",
+          "vocabId": "hsk4-277"
+        },
+        {
+          "hanzi": "包子",
+          "pinyin": "bāozi",
+          "vocabId": "hsk4-008"
+        },
+        {
+          "hanzi": "零钱",
+          "pinyin": "língqián",
+          "vocabId": "hsk4-289"
+        },
+        {
+          "hanzi": "打招呼",
+          "pinyin": "dǎzhāohu",
+          "vocabId": "hsk4-065"
+        },
+        {
+          "hanzi": "戴",
+          "pinyin": "dài",
+          "vocabId": "hsk4-074"
+        },
+        {
+          "hanzi": "眼镜",
+          "pinyin": "yǎnjìng",
+          "vocabId": "hsk4-501"
+        },
+        {
+          "hanzi": "舞蹈",
+          "pinyin": "wǔdǎo",
+          "vocabId": "hsk6-1915"
+        },
+        {
+          "hanzi": "国籍",
+          "pinyin": "guójí",
+          "vocabId": "hsk4-161"
+        },
+        {
+          "hanzi": "抬",
+          "pinyin": "tái",
+          "vocabId": "hsk4-419"
+        },
+        {
+          "hanzi": "胳膊",
+          "pinyin": "gēbo",
+          "vocabId": "hsk4-139"
+        },
+        {
+          "hanzi": "转",
+          "pinyin": "zhuàn",
+          "vocabId": "hsk4-584"
+        },
+        {
+          "hanzi": "租",
+          "pinyin": "zū",
+          "vocabId": "hsk4-592"
+        },
+        {
+          "hanzi": "吵",
+          "pinyin": "chǎo",
+          "vocabId": "hsk5-048"
+        },
+        {
+          "hanzi": "厨房",
+          "pinyin": "chúfáng",
+          "vocabId": "hsk4-056"
+        },
+        {
+          "hanzi": "房东",
+          "pinyin": "fángdōng",
+          "vocabId": "hsk4-114"
+        },
+        {
+          "hanzi": "占线",
+          "pinyin": "zhànxiàn",
+          "vocabId": "hsk4-553"
+        },
+        {
+          "hanzi": "功夫",
+          "pinyin": "gōngfu",
+          "vocabId": "hsk4-143"
+        },
+        {
+          "hanzi": "乒乓球",
+          "pinyin": "pīngpāngqiú",
+          "vocabId": "hsk4-330"
+        },
+        {
+          "hanzi": "羽毛球",
+          "pinyin": "yǔmáoqiú",
+          "vocabId": "hsk4-538"
+        },
+        {
+          "hanzi": "场",
+          "pinyin": "chǎng",
+          "vocabId": "hsk4-042"
+        },
+        {
+          "hanzi": "禁止",
+          "pinyin": "jìnzhǐ",
+          "vocabId": "hsk4-228"
+        },
+        {
+          "hanzi": "座位",
+          "pinyin": "zuòwèi",
+          "vocabId": "hsk4-598"
+        }
+      ],
+      "title": "生活的味道",
+      "titleEn": "The flavours of life",
+      "grammar": [
+        "疑问代词任指",
+        "上（可能补语）",
+        "出来（趋向补语）",
+        "总的来说",
+        "在于"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "passage",
+        "passage"
+      ]
+    },
+    {
+      "lesson": 20,
+      "words": [
+        {
+          "hanzi": "加油站",
+          "pinyin": "jiāyóuzhàn",
+          "vocabId": "hsk4-200"
+        },
+        {
+          "hanzi": "航班",
+          "pinyin": "hángbān",
+          "vocabId": "hsk4-168"
+        },
+        {
+          "hanzi": "推迟",
+          "pinyin": "tuīchí",
+          "vocabId": "hsk4-443"
+        },
+        {
+          "hanzi": "高速公路",
+          "pinyin": "gāosùgōnglù",
+          "vocabId": "hsk4-138"
+        },
+        {
+          "hanzi": "登机牌",
+          "pinyin": "dēngjīpái",
+          "vocabId": "hsk4-087"
+        },
+        {
+          "hanzi": "首都",
+          "pinyin": "shǒudū",
+          "vocabId": "hsk4-395"
+        },
+        {
+          "hanzi": "长江",
+          "pinyin": "Chángjiāng",
+          "vocabId": "hsk4-041"
+        },
+        {
+          "hanzi": "旅行",
+          "pinyin": "lǚxíng",
+          "vocabId": "hsk4-295"
+        },
+        {
+          "hanzi": "怪",
+          "pinyin": "guài",
+          "vocabId": null,
+          "gloss": "strange; to blame"
+        },
+        {
+          "hanzi": "可怜",
+          "pinyin": "kělián",
+          "vocabId": "hsk4-254"
+        },
+        {
+          "hanzi": "对面",
+          "pinyin": "duìmiàn",
+          "vocabId": "hsk4-102"
+        },
+        {
+          "hanzi": "烤鸭",
+          "pinyin": "kǎoyā",
+          "vocabId": "hsk4-250"
+        },
+        {
+          "hanzi": "祝贺",
+          "pinyin": "zhùhè",
+          "vocabId": "hsk4-580"
+        },
+        {
+          "hanzi": "合格",
+          "pinyin": "hégé",
+          "vocabId": "hsk4-172"
+        },
+        {
+          "hanzi": "干杯",
+          "pinyin": "gānbēi",
+          "vocabId": "hsk4-129"
+        },
+        {
+          "hanzi": "民族",
+          "pinyin": "mínzú",
+          "vocabId": "hsk4-308"
+        },
+        {
+          "hanzi": "打扮",
+          "pinyin": "dǎban",
+          "vocabId": "hsk4-066"
+        },
+        {
+          "hanzi": "笑话",
+          "pinyin": "xiàohuà",
+          "vocabId": "hsk4-475"
+        },
+        {
+          "hanzi": "存",
+          "pinyin": "cún",
+          "vocabId": "hsk4-062"
+        },
+        {
+          "hanzi": "钥匙",
+          "pinyin": "yàoshi",
+          "vocabId": "hsk4-507"
+        },
+        {
+          "hanzi": "究竟",
+          "pinyin": "jiūjìng",
+          "vocabId": "hsk4-239"
+        },
+        {
+          "hanzi": "棵",
+          "pinyin": "kē",
+          "vocabId": "hsk4-251"
+        },
+        {
+          "hanzi": "汤",
+          "pinyin": "tāng",
+          "vocabId": "hsk4-423"
+        },
+        {
+          "hanzi": "对话",
+          "pinyin": "duìhuà",
+          "vocabId": "hsk4-101"
+        },
+        {
+          "hanzi": "普通话",
+          "pinyin": "pǔtōnghuà",
+          "vocabId": "hsk4-335"
+        },
+        {
+          "hanzi": "小吃",
+          "pinyin": "xiǎochī",
+          "vocabId": "hsk4-472"
+        },
+        {
+          "hanzi": "收拾",
+          "pinyin": "shōushi",
+          "vocabId": "hsk4-394"
+        },
+        {
+          "hanzi": "出发",
+          "pinyin": "chūfā",
+          "vocabId": "hsk4-053"
+        },
+        {
+          "hanzi": "辣",
+          "pinyin": "là",
+          "vocabId": "hsk4-268"
+        },
+        {
+          "hanzi": "香",
+          "pinyin": "xiāng",
+          "vocabId": "hsk4-465"
+        },
+        {
+          "hanzi": "酸",
+          "pinyin": "suān",
+          "vocabId": "hsk4-413"
+        }
+      ],
+      "title": "路上的风景",
+      "titleEn": "Scenery along the way",
+      "grammar": [
+        "V着V着",
+        "一……就……",
+        "究竟",
+        "起来（趋向补语）",
+        "V起"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "passage",
+        "passage"
+      ]
+    }
+  ],
+  "supplementary": [
+    {
+      "hanzi": "勺子",
+      "pinyin": "sháozi",
+      "vocabId": "hsk4-370"
+    },
+    {
+      "hanzi": "受到",
+      "pinyin": "shòudào",
+      "vocabId": "hsk4-398"
+    }
+  ]
+}

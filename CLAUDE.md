@@ -20,6 +20,8 @@ npm run dev          # Start dev server
 npm run build        # Production build
 npm run preview      # Preview production build
 npm run scrape       # Run vocab scraper → public/data/hsk-*.json
+npm run course:build # HSK Standard Course lesson skeleton → data/course/hsk{1-6}.json
+npm run course:check # Check course texts for untaught vocab (warn-only; -- --strict to fail)
 npm run lint         # ESLint
 npm run typecheck    # tsc --noEmit
 ```
@@ -91,6 +93,12 @@ interface MandarinText {        // user-authored reading texts ("Texts" tab)
 - Reader toggles (Pinyin / Translation) both default **off**.
 - Stored in IndexedDB `texts` table (Dexie v2); CRUD via `useTexts()`.
 - **Sharing** reuses the same Cloudflare Worker KV as lists (`utils/text-share.ts`), but with a `?text=CODE` URL param and a `{ kind: 'text' }` payload so it never collides with list shares (`?share=`). Codes are derived from `sha256("t:" + id + token)`. Clash handling mirrors lists: same-source re-imports are recognized via `MandarinText.sourceId` (Replace / Add-as-copy), ids are always fresh on import, and `getAvailableTitle` auto-suffixes "(copy)" so unrelated same-title imports don't collide. Pinyin is never shared (regenerated locally); translations are.
+
+## Course Module (in progress)
+
+- Plan: `docs/plans/textbook-module.md`. Lesson texts, grammar and exercises are **our own writing**; only the lesson structure (words, grammar points, text layout) follows the HSK Standard Course. Never copy or closely paraphrase the book.
+- Texts must only use taught vocab (earlier levels + lessons ≤ N of the current level, plus names). `npm run course:check` enforces it.
+- **Before writing or editing any lesson text, read `docs/course-writing-guide.md`.** It covers tone (natural, characterful dialogues; concrete passages; idiomatic English), the recurring cast, format and the checker's exceptions. `data/course/texts/hsk4-lesson01.json` is the tone reference.
 
 ## Scraper Notes
 

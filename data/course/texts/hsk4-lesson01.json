@@ -1,0 +1,354 @@
+{
+  "level": 4,
+  "lesson": 1,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "第一印象",
+      "titleEn": "First impressions",
+      "names": [
+        "周明",
+        "唐芳"
+      ],
+      "lines": [
+        {
+          "speaker": "唐芳",
+          "zh": "哎，你一直看着手机笑什么呢？",
+          "en": "Hey, what are you grinning at your phone about?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "没什么。",
+          "en": "Nothing."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "你从来不这样，是不是有女朋友了？",
+          "en": "You're never like this. You've got a girlfriend, haven't you?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "哈哈，被你发现了。",
+          "en": "Ha, you caught me."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "真的啊？",
+          "en": "Really?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "快说说，你们是怎么认识的？",
+          "en": "Come on, tell me. How did you meet?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "上个月一个朋友过生日，她也去了。",
+          "en": "A friend had a birthday party last month, and she was there too."
+        },
+        {
+          "speaker": "周明",
+          "zh": "那天她一直在开玩笑，大家都笑了一个晚上。",
+          "en": "She was cracking jokes all night. Everyone was laughing the whole evening."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "所以你对她的第一印象就是幽默？",
+          "en": "So your first impression was: she's funny?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "对啊，我这个人不太爱说话，就是被她的幽默吸引的。",
+          "en": "Yeah. I'm not much of a talker myself, so her sense of humour is what drew me in."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "你们认识多久了？",
+          "en": "How long have you known each other?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "刚三个月，但是我们已经很熟悉了，就像认识了很多年一样。",
+          "en": "Only three months, but we already know each other really well. It's like we've known each other for years."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "她性格怎么样？",
+          "en": "What's she like?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "性格特别好，很少生气。",
+          "en": "Really easy-going. She hardly ever gets angry."
+        },
+        {
+          "speaker": "周明",
+          "zh": "跟她在一起，我每天都很快乐。",
+          "en": "Every day with her is a happy day."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "哎呀，看你笑的！",
+          "en": "Oh, look at you smiling!"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "妈妈的电话",
+      "titleEn": "A call from Mum",
+      "names": [
+        "宋佳",
+        "佳佳"
+      ],
+      "lines": [
+        {
+          "speaker": "妈妈",
+          "zh": "佳佳，听说你有男朋友了？",
+          "en": "Jiajia, I hear you've got a boyfriend?"
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "怎么不告诉妈妈呢？",
+          "en": "Why didn't you tell your mum?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "妈，你听谁说的啊？",
+          "en": "Mum, who told you that?"
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "你先回答我。",
+          "en": "Answer my question first."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "他是做什么的？",
+          "en": "What does he do?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "学法律的，现在在一家公司上班。",
+          "en": "He studied law. Now he works at a company."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "忙吗？",
+          "en": "Is he busy?"
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "是不是每天都加班？",
+          "en": "Working overtime every day?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "是比较忙，有时候要加班到很晚。",
+          "en": "He's fairly busy, yes. Sometimes he works till late."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "但是即使工作很忙，他也每天给我打电话。",
+          "en": "But even when work is crazy, he calls me every day."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "人都有缺点，他呢？",
+          "en": "Everyone has faults. What about him?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "嗯，他脾气不太好。",
+          "en": "Well, he has a bit of a temper."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "但是我说他的时候，他都能接受。",
+          "en": "But when I call him out on it, he always takes it well."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "那你觉得他适合你吗？",
+          "en": "So do you think he's right for you?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "妈！",
+          "en": "Mum!"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "我们很适合，你就别担心了。",
+          "en": "We're good together. Stop worrying."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "好好好，那最好了。",
+          "en": "All right, all right. That's the best news."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "周末带他回来吃饭，让我看看。",
+          "en": "Bring him home for dinner this weekend. I want to have a look at him."
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "认识一百天",
+      "titleEn": "A hundred days",
+      "names": [
+        "周明",
+        "郑伟"
+      ],
+      "lines": [
+        {
+          "speaker": "郑伟",
+          "zh": "下个星期就是你们认识一百天了吧？",
+          "en": "Next week's your hundred days, right?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "准备送什么礼物？",
+          "en": "What are you getting her?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "我想带她去看星星。",
+          "en": "I want to take her stargazing."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "看星星？",
+          "en": "Stargazing?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "城市里哪儿有星星啊？",
+          "en": "Where are you going to find stars in the city?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "所以要开车去远一点儿的地方，那里的星星特别亮。",
+          "en": "That's why we're driving somewhere further out. The stars are really bright there."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "哇，没想到你这么浪漫！",
+          "en": "Wow, I never knew you were such a romantic!"
+        },
+        {
+          "speaker": "周明",
+          "zh": "还有呢，我做了一本小书，里面都是我们俩的照片。",
+          "en": "There's more. I made a little book, full of photos of the two of us."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "别说了，如果我女朋友知道了，又要说我不浪漫了。",
+          "en": "Stop right there. If my girlfriend hears about this, she'll tell me I'm not romantic again."
+        },
+        {
+          "speaker": "周明",
+          "zh": "哈哈，那你也学学啊。",
+          "en": "Ha! Then take notes."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "说真的，她看到一定会很感动。",
+          "en": "Seriously though, she'll be really touched."
+        },
+        {
+          "speaker": "周明",
+          "zh": "希望吧。",
+          "en": "I hope so."
+        },
+        {
+          "speaker": "周明",
+          "zh": "我不仅想让她高兴，还想让她知道我是认真的。",
+          "en": "I don't just want to make her happy. I want her to know I'm serious about this."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "你们俩的爱情，真让人羡慕。",
+          "en": "What you two have is really something to envy."
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "passage",
+      "title": "什么样的爱情最幸福",
+      "titleEn": "What kind of love is happiest?",
+      "lines": [
+        {
+          "zh": "什么样的爱情最幸福？",
+          "en": "What kind of love is the happiest?"
+        },
+        {
+          "zh": "每个人的回答都不一样。",
+          "en": "Everyone answers differently."
+        },
+        {
+          "zh": "有人说，两个人最好有共同的爱好，这样在生活上能互相帮助。",
+          "en": "Some say it's best if two people share interests, so they can support each other in everyday life."
+        },
+        {
+          "zh": "也有人说，只有爱是不够的，还要互相了解。",
+          "en": "Others say love alone isn't enough. You also have to understand each other."
+        },
+        {
+          "zh": "我觉得，爱情其实没有那么难。",
+          "en": "Personally, I don't think love is that complicated."
+        },
+        {
+          "zh": "两个人在一起的时间长了，爱自然会越来越深。",
+          "en": "The longer two people are together, the deeper their love naturally grows."
+        },
+        {
+          "zh": "这可能就是很多人愿意结婚的原因吧。",
+          "en": "Maybe that's why so many people choose to get married."
+        }
+      ]
+    },
+    {
+      "slot": 5,
+      "kind": "passage",
+      "title": "爷爷和奶奶",
+      "titleEn": "Grandpa and Grandma",
+      "lines": [
+        {
+          "zh": "我的爷爷奶奶已经结婚五十多年了。",
+          "en": "My grandparents have been married for over fifty years."
+        },
+        {
+          "zh": "爷爷年轻的时候不仅不浪漫，脾气也不太好。",
+          "en": "As a young man, Grandpa wasn't the least bit romantic, and he had quite a temper too."
+        },
+        {
+          "zh": "爷爷从来不记得节日，也没说过“我爱你”。",
+          "en": "Grandpa never remembers special days, and he's never said \"I love you\"."
+        },
+        {
+          "zh": "但是每天晚上，爷爷都会给奶奶热一杯牛奶。",
+          "en": "But every evening, Grandpa warms up a glass of milk for Grandma."
+        },
+        {
+          "zh": "即使工作到很晚，他也从来没有忘记过。",
+          "en": "Even on nights he worked late, he never once forgot."
+        },
+        {
+          "zh": "奶奶经常说，幸福其实很简单，就是两个人每天互相关心。",
+          "en": "Grandma always says happiness is actually simple: two people looking out for each other, every day."
+        },
+        {
+          "zh": "每次听奶奶这么说，我都很感动。",
+          "en": "Every time I hear her say it, it moves me."
+        }
+      ]
+    }
+  ]
+}

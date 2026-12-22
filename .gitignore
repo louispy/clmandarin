@@ -27,3 +27,6 @@ worker/.wrangler/
 *.njsproj
 *.sln
 *.sw?
+
+# Course build cache (downloaded deck)
+scraper/cache/

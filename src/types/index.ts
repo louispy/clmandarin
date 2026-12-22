@@ -10,6 +10,9 @@ export interface VocabWord {
   userNote?: string;           // user's personal note / disambiguation / examples
   source?: 'custom';
   createdAt?: number;
+  // Lesson of the HSK Standard Course that teaches this word. Set only on the
+  // course-only words from hsk-course-extra.json (not in the main HSK list).
+  courseLesson?: number;
 }
 
 export interface FlashcardList {

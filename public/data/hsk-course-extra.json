@@ -1,0 +1,182 @@
+[
+  {
+    "id": "hsk4-c01",
+    "hskLevel": 4,
+    "number": 601,
+    "hanzi": "星星",
+    "pinyin": "xīngxing",
+    "english": "star",
+    "courseLesson": 1
+  },
+  {
+    "id": "hsk4-c02",
+    "hskLevel": 4,
+    "number": 602,
+    "hanzi": "并",
+    "pinyin": "bìng",
+    "english": "(before a negative) not at all; and",
+    "traditional": "並",
+    "courseLesson": 4
+  },
+  {
+    "id": "hsk4-c03",
+    "hskLevel": 4,
+    "number": 603,
+    "hanzi": "制冷",
+    "pinyin": "zhìlěng",
+    "english": "to cool; refrigeration",
+    "traditional": "製冷",
+    "courseLesson": 5
+  },
+  {
+    "id": "hsk4-c04",
+    "hskLevel": 4,
+    "number": 604,
+    "hanzi": "受",
+    "pinyin": "shòu",
+    "english": "to receive; to suffer; to bear",
+    "courseLesson": 5
+  },
+  {
+    "id": "hsk4-c05",
+    "hskLevel": 4,
+    "number": 605,
+    "hanzi": "会员卡",
+    "pinyin": "huìyuánkǎ",
+    "english": "membership card",
+    "traditional": "會員卡",
+    "courseLesson": 6
+  },
+  {
+    "id": "hsk4-c06",
+    "hskLevel": 4,
+    "number": 606,
+    "hanzi": "流血",
+    "pinyin": "liúxuè",
+    "english": "to bleed",
+    "courseLesson": 7
+  },
+  {
+    "id": "hsk4-c07",
+    "hskLevel": 4,
+    "number": 607,
+    "hanzi": "既",
+    "pinyin": "jì",
+    "english": "both … and …; since",
+    "courseLesson": 7
+  },
+  {
+    "id": "hsk4-c08",
+    "hskLevel": 4,
+    "number": 608,
+    "hanzi": "空儿",
+    "pinyin": "kòngr",
+    "english": "free time",
+    "traditional": "空兒",
+    "courseLesson": 10
+  },
+  {
+    "id": "hsk4-c09",
+    "hskLevel": 4,
+    "number": 609,
+    "hanzi": "无法",
+    "pinyin": "wúfǎ",
+    "english": "unable to; no way to",
+    "traditional": "無法",
+    "courseLesson": 12
+  },
+  {
+    "id": "hsk4-c10",
+    "hskLevel": 4,
+    "number": 610,
+    "hanzi": "事半功倍",
+    "pinyin": "shìbàngōngbèi",
+    "english": "twice the result with half the effort",
+    "courseLesson": 12
+  },
+  {
+    "id": "hsk4-c11",
+    "hskLevel": 4,
+    "number": 611,
+    "hanzi": "纸袋",
+    "pinyin": "zhǐdài",
+    "english": "paper bag",
+    "traditional": "紙袋",
+    "courseLesson": 13
+  },
+  {
+    "id": "hsk4-c12",
+    "hskLevel": 4,
+    "number": 612,
+    "hanzi": "袋（子）",
+    "pinyin": "dài(zi)",
+    "english": "bag; sack",
+    "courseLesson": 13
+  },
+  {
+    "id": "hsk4-c13",
+    "hskLevel": 4,
+    "number": 613,
+    "hanzi": "暖",
+    "pinyin": "nuǎn",
+    "english": "warm",
+    "courseLesson": 14
+  },
+  {
+    "id": "hsk4-c14",
+    "hskLevel": 4,
+    "number": 614,
+    "hanzi": "闹钟",
+    "pinyin": "nàozhōng",
+    "english": "alarm clock",
+    "traditional": "鬧鐘",
+    "courseLesson": 15
+  },
+  {
+    "id": "hsk4-c15",
+    "hskLevel": 4,
+    "number": 615,
+    "hanzi": "香山",
+    "pinyin": "Xiāngshān",
+    "english": "Fragrant Hills (park in Beijing)",
+    "courseLesson": 17
+  },
+  {
+    "id": "hsk4-c16",
+    "hskLevel": 4,
+    "number": 616,
+    "hanzi": "安娜",
+    "pinyin": "Ānnà",
+    "english": "Anna (name)",
+    "courseLesson": 17
+  },
+  {
+    "id": "hsk4-c17",
+    "hskLevel": 4,
+    "number": 617,
+    "hanzi": "美人鱼",
+    "pinyin": "měirényú",
+    "english": "mermaid",
+    "traditional": "美人魚",
+    "courseLesson": 17
+  },
+  {
+    "id": "hsk4-c18",
+    "hskLevel": 4,
+    "number": 618,
+    "hanzi": "六一儿童节",
+    "pinyin": "Liù-Yī Értóngjié",
+    "english": "Children's Day (June 1)",
+    "traditional": "六一兒童節",
+    "courseLesson": 17
+  },
+  {
+    "id": "hsk4-c19",
+    "hskLevel": 4,
+    "number": 619,
+    "hanzi": "怪",
+    "pinyin": "guài",
+    "english": "strange; to blame",
+    "courseLesson": 20
+  }
+]

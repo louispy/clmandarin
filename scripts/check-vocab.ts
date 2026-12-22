@@ -1,0 +1,214 @@
+// Checks our original course texts against the "no untaught vocab" rule.
+//
+// For HSK level L, lesson N, a text may only use:
+//   - every word of HSK 1 … L-1 (course lessons, 补充, and the MandarinBean list)
+//   - words from HSK L lessons 1 … N
+//   - the names listed on the text, and its dialogue speakers
+// It also checks that every new word of lesson N appears somewhere in that
+// lesson's texts, and that the lesson has the book's number and kind of texts.
+//
+// Texts are split into words with Intl.Segmenter. It sometimes glues words
+// together (觉得很, 一起去), so a token that isn't itself a taught word still
+// passes if it can be split completely into taught words.
+//
+// Warn-only by design: always exits 0 unless --strict is given.
+//
+// Usage: npm run course:check [-- --strict] [-- --verbose] [-- path/to/texts.json …]
+
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import type { CourseLessonTexts, CourseLevel } from '../scraper/course/types';
+import { hanziForms, isPattern, loadMbWords } from '../scraper/course/vocab';
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
+const COURSE_DIR = join(ROOT, 'data', 'course');
+const TEXTS_DIR = join(COURSE_DIR, 'texts');
+
+const args = process.argv.slice(2);
+const strict = args.includes('--strict');
+const verbose = args.includes('--verbose');
+const files = args.filter((a) => !a.startsWith('--'));
+
+const HANZI = /\p{Script=Han}/u;
+const NUMBER = /^[零〇一二三四五六七八九十百千万亿两半几第]+$/u;
+const MAX_WORD = 8;
+const SENTENCE_END = /[。！？!?…]/u;
+
+const levels = new Map<number, CourseLevel>();
+for (let l = 1; l <= 6; l++) {
+  const p = join(COURSE_DIR, `hsk${l}.json`);
+  if (existsSync(p)) levels.set(l, JSON.parse(readFileSync(p, 'utf8')) as CourseLevel);
+}
+if (!levels.size) {
+  console.error('No course data. Run `npm run course:build` first.');
+  process.exit(1);
+}
+const mb = loadMbWords(ROOT);
+
+const formsOf = (hanzi: string) => hanziForms(hanzi);
+
+// The official lists only name compounds, so some basic free forms never appear
+// on their own (天 only inside 今天, 样 only inside 怎么样). Each form here
+// counts as taught once the word it comes from is taught. Keep this list short.
+const DERIVED_FORMS: Record<string, string> = {
+  天: '今天', // a day: 每天, 那天, 一百天
+  样: '怎么样',
+  这样: '怎么样',
+  那样: '怎么样',
+  这么: '怎么',
+  那么: '怎么',
+  晚: '晚上', // late: 工作到很晚
+  学: '学习', // 学法律
+  杯: '杯子', // measure word: 一杯牛奶
+  电话: '打电话',
+  妈: '妈妈',
+  们: '我们', // 他们, 她们
+  儿: '一点儿', // erhua: 远一点儿
+};
+
+// Interjections carry tone, not vocabulary load, but the lists put most of
+// them at HSK 5–6 (哎, 嗯, 哇). Without them dialogues sound robotic, so they
+// are allowed everywhere, like names. Content words stay strict.
+const INTERJECTIONS = ['哎', '哎呀', '哇', '嗯', '哦', '哈哈', '呀', '嘛'];
+
+function allowedFor(level: number, lesson: number): Set<string> {
+  const allowed = new Set<string>();
+  for (const w of mb) if (w.hskLevel < level) formsOf(w.hanzi).forEach((f) => allowed.add(f));
+  for (const [l, data] of levels) {
+    if (l > level) continue;
+    const words = [
+      ...data.lessons.filter((x) => l < level || x.lesson <= lesson).flatMap((x) => x.words),
+      ...(l < level ? data.supplementary : []),
+    ];
+    for (const w of words) formsOf(w.hanzi).forEach((f) => allowed.add(f));
+  }
+  for (const [form, from] of Object.entries(DERIVED_FORMS)) if (allowed.has(from)) allowed.add(form);
+  INTERJECTIONS.forEach((i) => allowed.add(i));
+  return allowed;
+}
+
+// Split a token into as few allowed words as possible; null if impossible.
+function decompose(token: string, allowed: Set<string>): string[] | null {
+  const best: (string[] | null)[] = Array(token.length + 1).fill(null);
+  best[0] = [];
+  for (let i = 0; i < token.length; i++) {
+    if (!best[i]) continue;
+    for (let j = i + 1; j <= Math.min(token.length, i + MAX_WORD); j++) {
+      const piece = token.slice(i, j);
+      if (!allowed.has(piece) && !NUMBER.test(piece)) continue;
+      const next = [...best[i]!, piece];
+      if (!best[j] || next.length < best[j]!.length) best[j] = next;
+    }
+  }
+  return best[token.length];
+}
+
+// Characters of a token that no allowed word covers, for a readable report.
+function uncovered(token: string, allowed: Set<string>): string {
+  const covered = Array(token.length).fill(false);
+  for (let i = 0; i < token.length; i++)
+    for (let j = i + 1; j <= Math.min(token.length, i + MAX_WORD); j++)
+      if (allowed.has(token.slice(i, j))) for (let k = i; k < j; k++) covered[k] = true;
+  return [...token].map((c, i) => (covered[i] ? '·' : c)).join('');
+}
+
+// Does the lesson text use this word? Paired patterns need every half; a
+// two- or three-character verb-object word may be split (开了个玩笑).
+function uses(text: string, hanzi: string): 'yes' | 'split' | 'no' {
+  if (isPattern(hanzi)) return formsOf(hanzi).every((f) => text.includes(f)) ? 'yes' : 'no';
+  const forms = formsOf(hanzi);
+  if (forms.some((f) => text.includes(f))) return 'yes';
+  for (const f of forms) {
+    if (f.length < 2 || f.length > 3) continue;
+    const re = new RegExp(`${f[0]}[^。！？，、；：]{1,4}${f.slice(1)}`, 'u');
+    if (re.test(text)) return 'split';
+  }
+  return 'no';
+}
+
+const segmenter = new Intl.Segmenter('zh', { granularity: 'word' });
+
+function checkLesson(path: string): number {
+  const data = JSON.parse(readFileSync(path, 'utf8')) as CourseLessonTexts;
+  const { level, lesson } = data;
+  const meta = levels.get(level)?.lessons.find((l) => l.lesson === lesson);
+  const tag = `HSK ${level} lesson ${lesson}`;
+  if (!meta) {
+    console.warn(`${tag}: no such lesson in data/course/hsk${level}.json (${path})`);
+    return 1;
+  }
+
+  const base = allowedFor(level, lesson);
+  const issues: string[] = [];
+  const notes: string[] = [];
+
+  // Structure: same number and kind of texts as the book.
+  const kinds = data.texts.map((t) => t.kind).join(',');
+  if (meta.textSlots && kinds !== meta.textSlots.join(','))
+    issues.push(`texts are [${kinds}], book has [${meta.textSlots.join(',')}]`);
+
+  for (const text of data.texts) {
+    const allowed = new Set(base);
+    const names = [...(text.names ?? []), ...text.lines.map((l) => l.speaker ?? '')].filter(Boolean);
+    names.forEach((n) => allowed.add(n));
+
+    const speakers = new Set(text.lines.map((l) => l.speaker).filter(Boolean));
+    if (text.kind === 'dialogue' && speakers.size !== 2) issues.push(`text ${text.slot}: dialogue has ${speakers.size} speakers`);
+    if (text.kind === 'passage' && speakers.size) issues.push(`text ${text.slot}: passage has speaker labels`);
+
+    if (text.title && !text.titleEn?.trim()) issues.push(`text ${text.slot}: title has no English`);
+
+    const byLength = [...names].sort((a, b) => b.length - a.length);
+    const checkWords = (zh: string, where: string) => {
+      // Blank out names first, so the segmenter can't split them (佳佳 → 佳 | 佳).
+      const stripped = byLength.reduce((t, n) => t.split(n).join(' '), zh);
+      for (const { segment, isWordLike } of segmenter.segment(stripped)) {
+        if (!isWordLike || !HANZI.test(segment)) continue;
+        const token = segment.replace(/[^\p{Script=Han}]/gu, '');
+        if (!token || allowed.has(token) || NUMBER.test(token)) continue;
+        const parts = decompose(token, allowed);
+        if (parts) {
+          if (verbose) notes.push(`${where}: ${token} → ${parts.join(' + ')}`);
+        } else {
+          issues.push(`${where}: untaught "${token}" (${uncovered(token, allowed)})`);
+        }
+      }
+    };
+
+    if (text.title) checkWords(text.title, `text ${text.slot} title`);
+    text.lines.forEach((line, i) => {
+      const where = `text ${text.slot} line ${i + 1}`;
+      if (!line.en?.trim()) issues.push(`${where}: missing English`);
+      const ends = line.zh.match(new RegExp(SENTENCE_END.source, 'gu')) ?? [];
+      if (ends.length > 1 || (ends.length === 1 && !SENTENCE_END.test(line.zh.trim().slice(-1))))
+        issues.push(`${where}: should be exactly one sentence (the reader splits on 。！？)`);
+      checkWords(line.zh, where);
+    });
+  }
+
+  // Coverage: every new word of this lesson is used.
+  const all = data.texts.flatMap((t) => t.lines.map((l) => l.zh)).join('\n');
+  for (const w of meta.words) {
+    const used = uses(all, w.hanzi);
+    if (used === 'no') issues.push(`new word not used: ${w.hanzi}`);
+    else if (used === 'split' && verbose) notes.push(`used split: ${w.hanzi}`);
+  }
+
+  const chars = (all.match(/\p{Script=Han}/gu) ?? []).length;
+  console.log(`${tag} (${meta.title ?? ''}): ${data.texts.length} texts, ${chars} hanzi, ${issues.length} issue(s)`);
+  for (const m of issues) console.log(`  ! ${m}`);
+  for (const m of notes) console.log(`  · ${m}`);
+  return issues.length;
+}
+
+const targets = files.length
+  ? files
+  : existsSync(TEXTS_DIR)
+    ? readdirSync(TEXTS_DIR).filter((f) => f.endsWith('.json')).sort().map((f) => join(TEXTS_DIR, f))
+    : [];
+if (!targets.length) console.log('No course texts to check yet (data/course/texts/*.json).');
+
+const total = targets.reduce((sum, p) => sum + checkLesson(p), 0);
+if (targets.length) console.log(total ? `\n${total} issue(s) found (warning only).` : '\nAll texts pass.');
+if (strict && total) process.exitCode = 1;
