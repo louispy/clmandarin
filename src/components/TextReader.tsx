@@ -1,40 +1,31 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { MandarinText } from '../types';
-import { splitSentences, sentenceToTokens, type PinyinToken } from '../utils/text';
+import { splitSentences, type PinyinToken } from '../utils/text';
+import { usePinyinTokens } from '../hooks/usePinyinTokens';
+import { useWordLookup } from '../hooks/useWordLookup';
+import { RubyLine } from './reader/RubyLine';
+import { WordLookup } from './reader/WordLookup';
 
 // Renders a text as a column of sentence blocks. Each block shows the hanzi
 // (with optional per-character pinyin ruby) and an optional editable translation
 // line. Aligning by sentence — not by line or character — sidesteps the
-// English/Chinese length mismatch.
+// English/Chinese length mismatch. Tapping a character looks up its word.
 export function TextReader({
   text,
+  showHanzi,
   showPinyin,
   showTranslation,
   onChangeTranslation,
 }: {
   text: MandarinText;
+  showHanzi: boolean;
   showPinyin: boolean;
   showTranslation: boolean;
   onChangeTranslation: (sentenceIndex: number, value: string) => void;
 }) {
   const sentences = useMemo(() => splitSentences(text.body), [text.body]);
-  const [tokens, setTokens] = useState<PinyinToken[][]>([]);
-
-  // Derive per-character pinyin for every sentence whenever the body changes.
-  // pinyin-pro is loaded lazily, so this runs async and fills in once ready.
-  useEffect(() => {
-    let cancelled = false;
-    Promise.all(sentences.map(sentenceToTokens))
-      .then((all) => {
-        if (!cancelled) setTokens(all);
-      })
-      .catch(() => {
-        if (!cancelled) setTokens([]);
-      });
-    return () => {
-      cancelled = true;
-    };
-  }, [sentences]);
+  const tokens = usePinyinTokens(sentences);
+  const lookup = useWordLookup();
 
   return (
     <div className="flex flex-col divide-y divide-cn-border/60 dark:divide-cn-border-dark/60">
@@ -44,12 +35,24 @@ export function TextReader({
           index={i}
           fallback={sentence}
           tokens={tokens[i]}
+          showHanzi={showHanzi}
           showPinyin={showPinyin}
           showTranslation={showTranslation}
           translation={text.translations[i] ?? ''}
           onChangeTranslation={onChangeTranslation}
+          highlight={lookup.highlightFor(String(i))}
+          onTap={(at) => lookup.open({ key: String(i), text: sentence, index: at })}
         />
       ))}
+      {lookup.target && (
+        <WordLookup
+          result={lookup.result}
+          loading={lookup.loading}
+          error={lookup.error}
+          onClose={lookup.close}
+          onDrill={(o) => lookup.result && lookup.open({ ...lookup.target!, index: lookup.result.start + o, span: 1 })}
+        />
+      )}
     </div>
   );
 }
@@ -58,18 +61,24 @@ function SentenceBlock({
   index,
   fallback,
   tokens,
+  showHanzi,
   showPinyin,
   showTranslation,
   translation,
   onChangeTranslation,
+  highlight,
+  onTap,
 }: {
   index: number;
   fallback: string;
   tokens: PinyinToken[] | undefined;
+  showHanzi: boolean;
   showPinyin: boolean;
   showTranslation: boolean;
   translation: string;
   onChangeTranslation: (sentenceIndex: number, value: string) => void;
+  highlight: [number, number] | null;
+  onTap: (index: number) => void;
 }) {
   // Local draft so typing stays smooth; persist on blur.
   const [draft, setDraft] = useState(translation);
@@ -142,29 +151,15 @@ function SentenceBlock({
           </svg>
         )}
       </button>
-      <p
-        className={`flex flex-wrap items-end pr-9 text-2xl text-cn-ink dark:text-cn-cream ${
-          showPinyin ? 'gap-x-0.5 gap-y-2 leading-snug' : 'leading-relaxed'
-        }`}
-      >
-        {tokens
-          ? tokens.map((tok, j) =>
-              tok.isHanzi && showPinyin ? (
-                <ruby key={j} className="leading-none">
-                  {tok.char}
-                  <rt
-                    className="font-pinyin text-cn-red dark:text-cn-red-light"
-                    style={{ fontSize: '0.4em' }}
-                  >
-                    {tok.pinyin}
-                  </rt>
-                </ruby>
-              ) : (
-                <span key={j}>{tok.char}</span>
-              )
-            )
-          : fallback}
-      </p>
+      <RubyLine
+        text={fallback}
+        tokens={tokens}
+        showHanzi={showHanzi}
+        showPinyin={showPinyin}
+        highlight={highlight}
+        onTap={onTap}
+        className="pr-9"
+      />
 
       {showTranslation && (
         <div className="relative mt-1.5">

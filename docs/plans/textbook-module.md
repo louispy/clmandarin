@@ -37,19 +37,26 @@ Goal: the HSK Standard Course (标准教程) as an app module. It covers lesson 
 ## Phase 1: HSK 4 texts (first deliverable)
 
 5. **Content (done 2026-12-22, branch `course/hsk4-texts`).** HSK 4 lessons 1–20 are written in `data/course/texts/hsk4-lesson{NN}.json`. Each has 5 texts (3 dialogues, then 2 passages), with every new word and all 5 grammar points used. They run 729–1,219 hanzi per lesson, and all pass `course:check` with 0 issues. Tone, cast and the story thread are in `docs/course-writing-guide.md`. No native-speaker review has been done yet.
-6. **Data model.** Add optional fields to `MandarinText`:
-   - `origin?: { course: 'hsk-standard'; level; lesson; slot }` so the app recognises re-downloads, reusing the existing `sourceId` path for Replace / Keep both.
-   - `speakers?: Record<sentenceIndex, string>` so dialogues can show 男/女 or a name.
-   - Dexie v3 migration that only adds fields.
-7. **Lessons tab (first version).** A new top-level tab: level → lesson → that lesson's texts, with "Add to Texts" per text and per lesson. Added texts behave like any other text. This phase builds only the texts section of the lesson page; later phases add the other sections.
-8. **Reader.** Add a **Hanzi** toggle next to the existing Pinyin and Translation toggles, and keep at least one layer visible. Render dialogue speaker labels.
-8b. **Tap to look up a word (agreed 2026-12-22).** Tap any character in the reader to get a popup with the word, its pinyin, its meaning and an "Add to flashcards" button.
-   - **Matching:** longest dictionary match starting at the tapped character. This is the Pleco/Zhongwen approach; no NLP tagging is needed.
-   - **Dictionaries:** first the app's own vocab (`hsk-all.json`, `hsk-course-extra.json`, plus user edits and notes). Then CC-CEDICT (CC BY-SA 4.0, about 120k entries, about 3 MB compressed), lazy-loaded on first tap and cached offline. The licence needs attribution in the app.
-   - **Course texts get the right meaning for each word:** store each sentence's words with the meaning used *in that sentence* (信 = "letter" here, not "believe"). Generate the split with the checker's segmenter at build time, then check the meanings.
-   - **Not offered:** translating an arbitrary selected phrase. That needs online machine translation, and the per-sentence English covers it.
+6. **Data model (done, simpler than planned).** No Dexie migration. A course text copied into Texts is a normal `MandarinText`: one line per sentence, with the speaker written in as "周明：…", the English as its translations, and `sourceId = course:hsk{L}:{lesson}:{slot}` so the Lessons tab knows it was added. Course types now live in `src/types/index.ts`.
+7. **Lessons tab (done 2026-12-22).** `src/components/lessons/`. This was a change from the plan: there's no separate level → lesson → text navigation. Each level is **one continuous scroll**, like a dictionary:
+   - HSK 1–6 picker, with levels that have no texts yet marked "soon"
+   - table of contents
+   - sticky bar with the Hanzi / Pinyin / Translation toggles and a strip of lesson numbers that jumps to a lesson and follows the scroll
+   - "back to top" button
+   - per-lesson heading with a collapsible list of new words (each tappable) and the grammar point labels
+   - "+ Texts" button on each text (it becomes "In Texts ✓", which opens the copy)
+   - remembers the level and the last lesson read
+   - lesson data is bundled per lesson with `import.meta.glob`, so the service worker precaches it and it works offline
+   - off-screen lessons skip rendering (`content-visibility`); jumps re-aim until settled, and toggling keeps the line you're reading in place
+8. **Reader (done).** Hanzi / Pinyin / Translation toggles are shared by Texts and Lessons, and at least one stays on. Dialogue lines show the speaker once per turn. Passages read as one paragraph when the English is off. Lines now use normal text flow, so no line starts with "，".
+8b. **Tap to look up a word (done; per-sentence meanings not yet).** Tap any character in either reader. A bottom sheet shows the word, pinyin, HSK entries (level or course lesson), the CC-CEDICT meanings, a Listen button, "Add to flashcards" (any list, or a new one; dictionary-only words become custom words), and the word's characters to drill into.
+   - **Matching:** the `Intl.Segmenter` word if a dictionary knows it, otherwise the longest dictionary match from the tapped character. A text's `names` are recognised as whole words.
+   - **Dictionaries:** app vocab from IndexedDB, then `public/data/cedict.txt`, built by `npm run dict:build` (125k entries, 8.6 MB, 3.7 MB gzipped). It's fetched on first tap and cached by the service worker (`CacheFirst`), not precached. Attribution appears in the popup.
+   - **Still to do:** meanings per sentence for course texts (信 = "letter" here). Generate them with the segmenter at build time and review them.
+   - **Not offered:** translating an arbitrary selected phrase.
+   - **Known data gap:** 15 HSK particles (的, 了, 吗…) have a blank English meaning in `hsk-all.json`. The popup skips the blank and the CC-CEDICT meanings cover them; the file stays as it is.
 9. **Pinyin accuracy.** pinyin-pro sometimes gets the tone wrong on characters with more than one reading (了, 行, 得…). Optionally store pinyin overrides per text for the cases the checker flags.
-10. **Offline.** Fetch the catalog JSON when the user opens it, not as part of precaching. Texts the user adds live in IndexedDB, so they work offline.
+10. **Offline (done).** See 7 and 8b.
 
 ## Phase 2: Grammar + exercises (HSK 4)
 

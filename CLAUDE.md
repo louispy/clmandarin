@@ -22,6 +22,7 @@ npm run preview      # Preview production build
 npm run scrape       # Run vocab scraper → public/data/hsk-*.json
 npm run course:build # HSK Standard Course lesson skeleton → data/course/hsk{1-6}.json
 npm run course:check # Check course texts for untaught vocab (warn-only; -- --strict to fail)
+npm run dict:build   # CC-CEDICT → public/data/cedict.txt (tap-to-look-up dictionary)
 npm run lint         # ESLint
 npm run typecheck    # tsc --noEmit
 ```
@@ -90,7 +91,8 @@ interface MandarinText {        // user-authored reading texts ("Texts" tab)
 - Pinyin is auto-generated with `pinyin-pro` (offline) via `utils/text.ts` (`sentenceToTokens`); per-character ruby for the reader.
 - Reader (`TextReader`) renders one block per sentence (`splitSentences`), with independent Pinyin and Translation toggles. Aligning by sentence (not line/char) avoids the EN/中 length mismatch.
 - Translations are manual only (no machine translation) — kept by sentence index in `translations`. Editing the body can shift those indices.
-- Reader toggles (Pinyin / Translation) both default **off**.
+- Reader toggles (Hanzi / Pinyin / Translation, shared `ReaderToggles`): Hanzi on, Pinyin and Translation **off** by default. At least one stays on.
+- Tapping a character opens the word look-up sheet (`components/reader/WordLookup`): app vocab first, then CC-CEDICT (`utils/dictionary.ts`, fetched on first use).
 - Stored in IndexedDB `texts` table (Dexie v2); CRUD via `useTexts()`.
 - **Sharing** reuses the same Cloudflare Worker KV as lists (`utils/text-share.ts`), but with a `?text=CODE` URL param and a `{ kind: 'text' }` payload so it never collides with list shares (`?share=`). Codes are derived from `sha256("t:" + id + token)`. Clash handling mirrors lists: same-source re-imports are recognized via `MandarinText.sourceId` (Replace / Add-as-copy), ids are always fresh on import, and `getAvailableTitle` auto-suffixes "(copy)" so unrelated same-title imports don't collide. Pinyin is never shared (regenerated locally); translations are.
 
@@ -99,6 +101,7 @@ interface MandarinText {        // user-authored reading texts ("Texts" tab)
 - Plan: `docs/plans/textbook-module.md`. Lesson texts, grammar and exercises are **our own writing**; only the lesson structure (words, grammar points, text layout) follows the HSK Standard Course. Never copy or closely paraphrase the book.
 - Texts must only use taught vocab (earlier levels + lessons ≤ N of the current level, plus names). `npm run course:check` enforces it.
 - **Before writing or editing any lesson text, read `docs/course-writing-guide.md`.** It covers tone (natural, characterful dialogues; concrete passages; idiomatic English), the recurring cast, format and the checker's exceptions. `data/course/texts/hsk4-lesson01.json` is the tone reference.
+- **Lessons tab** (`components/lessons/`): one continuous scroll per level with a sticky lesson strip, toggles, tap-to-look-up and "+ Texts". Course data is bundled from `data/course/` with `import.meta.glob` (`utils/course.ts`); a new `data/course/texts/hsk{L}-lesson{NN}.json` shows up automatically.
 - For any course work (new level, new lessons, fixes), use the local `hsk-course` skill (`.claude/skills/hsk-course/`). It has the end-to-end pipeline.
 
 ## Scraper Notes

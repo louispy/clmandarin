@@ -15,7 +15,8 @@
     "chengyu": "tsx scripts/validate-chengyu.ts",
     "check:quiz": "tsx scripts/check-quiz.ts",
     "course:build": "tsx scraper/course/build-course.ts",
-    "course:check": "tsx scripts/check-vocab.ts"
+    "course:check": "tsx scripts/check-vocab.ts",
+    "dict:build": "tsx scraper/build-cedict.ts"
   },
   "dependencies": {
     "@dnd-kit/core": "^6.3.1",

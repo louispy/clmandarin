@@ -44,6 +44,15 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,json,svg,png}'],
+        // CC-CEDICT (~9 MB) is fetched on the first word look-up, not precached,
+        // then served from this cache so look-ups keep working offline.
+        runtimeCaching: [
+          {
+            urlPattern: ({ url }) => url.pathname.endsWith('/data/cedict.txt'),
+            handler: 'CacheFirst',
+            options: { cacheName: 'cedict', expiration: { maxEntries: 1 } },
+          },
+        ],
       },
     }),
   ],

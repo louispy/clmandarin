@@ -1,7 +1,8 @@
-import { useState, useCallback, useRef, useEffect } from 'react';
+import { useState, useCallback, useRef, useEffect, useMemo } from 'react';
 import { useVocab } from './hooks/useVocab';
 import { useLists } from './hooks/useLists';
-import { useTexts } from './hooks/useTexts';
+import { useTexts, findTextBySourceId } from './hooks/useTexts';
+import { useReaderToggles } from './hooks/useReaderToggles';
 import { useDarkMode } from './hooks/useDarkMode';
 import { useVisibility } from './hooks/useVisibility';
 import { useScript } from './hooks/useScript';
@@ -17,6 +18,8 @@ import { BrowseScreen } from './screens/BrowseScreen';
 import { CardsScreen } from './screens/CardsScreen';
 import { TextsScreen } from './screens/TextsScreen';
 import { QuizScreen } from './screens/QuizScreen';
+import { LessonsView } from './components/lessons/LessonsView';
+import { LookupActionsContext, type LookupActions } from './components/reader/lookupContext';
 import { db } from './db';
 import type { VocabWord } from './types';
 
@@ -39,13 +42,12 @@ export function App() {
   const { route, navigate } = useRoute();
   const decks = useDecks({ dbReady: vocab.dbReady });
 
-  // Reader toggles live here rather than in TextsScreen: that screen unmounts
-  // on every tab switch, and resetting the reader each time would be a
-  // regression. Both default off.
   // Set when Home hands a search over, so the word list takes focus on arrival.
   const [focusSearch, setFocusSearch] = useState(false);
-  const [textShowPinyin, setTextShowPinyin] = useState(false);
-  const [textShowTranslation, setTextShowTranslation] = useState(false);
+  // Reader toggles live here rather than in TextsScreen: that screen unmounts
+  // on every tab switch, and resetting the reader each time would be a
+  // regression. Hanzi on, Pinyin and Translation off by default.
+  const { toggles: textToggles, toggle: toggleText } = useReaderToggles();
 
   const [studyWords, setStudyWords] = useState<VocabWord[] | null>(null);
   const [studyListName, setStudyListName] = useState('');
@@ -98,6 +100,34 @@ export function App() {
       await decks.refresh();
     },
     [vocab, lists, decks]
+  );
+
+  // Everything the tap-to-look-up popup needs to save a word to flashcards.
+  const lookupActions: LookupActions = useMemo(
+    () => ({
+      lists: lists.lists,
+      isFavorite: lists.isFavorite,
+      onToggleFavorite: lists.toggleFavorite,
+      onAddToList: (listId, wordId) => {
+        lists.addWordsToList(listId, [wordId]);
+      },
+      onCreateListAndAdd: async (name, wordId) => {
+        const list = await lists.createList(name);
+        await lists.addWordsToList(list.id, [wordId]);
+      },
+      onAddCustomWord: handleAddCustomWord,
+    }),
+    [lists, handleAddCustomWord]
+  );
+
+  const openCourseText = useCallback(
+    async (sourceId: string) => {
+      const text = await findTextBySourceId(sourceId);
+      if (!text) return;
+      texts.setActiveTextId(text.id);
+      navigate({ tab: 'texts' });
+    },
+    [texts, navigate]
   );
 
   // Update a word and immediately reflect the change in the active study set
@@ -172,6 +202,7 @@ export function App() {
   }
 
   return (
+    <LookupActionsContext.Provider value={lookupActions}>
     <div className={dark ? 'dark' : ''}>
       <div className="min-h-screen bg-cn-paper dark:bg-cn-paper-dark">
         <AppHeader
@@ -250,12 +281,20 @@ export function App() {
           {route.tab === 'texts' && (
             <TextsScreen
               texts={texts}
-              showPinyin={textShowPinyin}
-              onTogglePinyin={() => setTextShowPinyin((v) => !v)}
-              showTranslation={textShowTranslation}
-              onToggleTranslation={() => setTextShowTranslation((v) => !v)}
+              toggles={textToggles}
+              onToggle={toggleText}
               onImportFromCode={setTextShareCode}
               onHome={() => navigate({ tab: 'home' })}
+            />
+          )}
+
+          {route.tab === 'lessons' && (
+            <LessonsView
+              userTexts={texts.texts}
+              onAddText={async (input) => {
+                await texts.addCourseText(input);
+              }}
+              onOpenText={openCourseText}
             />
           )}
         </main>
@@ -289,5 +328,6 @@ export function App() {
         />
       )}
     </div>
+    </LookupActionsContext.Provider>
   );
 }

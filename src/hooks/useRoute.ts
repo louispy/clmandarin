@@ -12,7 +12,8 @@ export type Route =
   | { tab: 'quiz' }
   // Texts has no tab either — it is reached from Home's tile. The feature is
   // unchanged, and outstanding ?text= share links keep working.
-  | { tab: 'texts' };
+  | { tab: 'texts' }
+  | { tab: 'lessons' };
 
 export type Tab = Route['tab'];
 

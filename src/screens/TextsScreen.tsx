@@ -1,14 +1,14 @@
 import type { useTexts } from '../hooks/useTexts';
 import { TextManager } from '../components/TextManager';
 import { TextReader } from '../components/TextReader';
+import { ReaderToggles } from '../components/reader/ReaderToggles';
+import type { ReaderToggleKey, ReaderToggleState } from '../hooks/useReaderToggles';
 import { isSharingConfigured } from '../utils/share';
 
 export function TextsScreen({
   texts,
-  showPinyin,
-  onTogglePinyin,
-  showTranslation,
-  onToggleTranslation,
+  toggles,
+  onToggle,
   onImportFromCode,
   onHome,
 }: {
@@ -16,10 +16,8 @@ export function TextsScreen({
   // Reader toggles are owned by App, not this screen: the screen unmounts on
   // every tab switch, and resetting the reader each time the user glances at
   // Cards would be a regression.
-  showPinyin: boolean;
-  onTogglePinyin: () => void;
-  showTranslation: boolean;
-  onToggleTranslation: () => void;
+  toggles: ReaderToggleState;
+  onToggle: (which: ReaderToggleKey) => void;
   onImportFromCode: (code: string) => void;
   onHome: () => void;
 }) {
@@ -56,35 +54,16 @@ export function TextsScreen({
         </div>
       ) : (
         <>
-          {/* Reader toggles — mirror the flashcard show/hide controls */}
-          <div className="flex items-center gap-2 px-0.5">
-            <button
-              onClick={onTogglePinyin}
-              className={`rounded-lg px-3 py-1.5 text-xs font-bold transition-colors ${
-                showPinyin
-                  ? 'bg-cn-red/10 text-cn-red dark:bg-cn-red/20 dark:text-cn-red-light'
-                  : 'text-cn-muted hover:text-cn-ink dark:text-cn-muted-dark dark:hover:text-cn-cream'
-              }`}
-            >
-              {showPinyin ? 'Pinyin on' : 'Pinyin off'}
-            </button>
-            <button
-              onClick={onToggleTranslation}
-              className={`rounded-lg px-3 py-1.5 text-xs font-bold transition-colors ${
-                showTranslation
-                  ? 'bg-cn-red/10 text-cn-red dark:bg-cn-red/20 dark:text-cn-red-light'
-                  : 'text-cn-muted hover:text-cn-ink dark:text-cn-muted-dark dark:hover:text-cn-cream'
-              }`}
-            >
-              {showTranslation ? 'Translation on' : 'Translation off'}
-            </button>
+          <div className="px-0.5">
+            <ReaderToggles toggles={toggles} onToggle={onToggle} />
           </div>
 
           <TextReader
             key={activeText.id}
             text={activeText}
-            showPinyin={showPinyin}
-            showTranslation={showTranslation}
+            showHanzi={toggles.hanzi}
+            showPinyin={toggles.pinyin}
+            showTranslation={toggles.translation}
             onChangeTranslation={(idx, value) =>
               texts.setTranslation(activeText.id, idx, value)
             }

@@ -6,6 +6,7 @@ const TABS: { tab: Tab; label: string }[] = [
   { tab: 'home', label: 'Home' },
   { tab: 'cards', label: 'Cards' },
   { tab: 'quiz', label: 'Quiz' },
+  { tab: 'lessons', label: 'Lessons' },
 ];
 
 /**
@@ -69,19 +70,22 @@ export function AppHeader({
   }, []);
 
   return (
-    <header ref={ref} className="sticky top-0 z-40 border-b border-cn-border bg-cn-paper/95 backdrop-blur dark:border-cn-border-dark dark:bg-cn-paper-dark/95">
+    <header ref={ref} data-app-header className="sticky top-0 z-40 border-b border-cn-border bg-cn-paper/95 backdrop-blur dark:border-cn-border-dark dark:bg-cn-paper-dark/95">
       <div className="mx-auto flex max-w-3xl items-center justify-between gap-1 px-2 py-3 sm:gap-2 sm:px-4">
-        <h1 className="shrink-0 whitespace-nowrap text-2xl font-black tracking-tight text-cn-red dark:text-cn-red-light sm:text-3xl">
-          CL<span className="text-cn-gold">&#20013;</span>M
+        <h1 className="shrink-0 whitespace-nowrap text-xl font-black tracking-tight text-cn-red dark:text-cn-red-light sm:text-3xl">
+          {/* Very narrow phones show just 中 so the four tabs fit. */}
+          <span className="hidden min-[370px]:inline">CL</span>
+          <span className="text-cn-gold">&#20013;</span>
+          <span className="hidden min-[370px]:inline">M</span>
         </h1>
 
         <div className="flex items-center gap-0.5 sm:gap-2">
-          <div className="grid grid-cols-3 gap-0.5 rounded-xl border border-cn-border bg-cn-surface p-0.5 dark:border-cn-border-dark dark:bg-cn-surface-dark">
+          <div className="flex gap-0.5 rounded-xl border border-cn-border bg-cn-surface p-0.5 dark:border-cn-border-dark dark:bg-cn-surface-dark">
             {TABS.map(({ tab, label }) => (
               <button
                 key={tab}
                 onClick={() => onNavigate({ tab } as Route)}
-                className={`relative rounded-lg px-2 py-1.5 text-xs font-bold transition-all sm:px-3 sm:text-sm ${
+                className={`relative rounded-lg px-1.5 py-1.5 text-xs font-bold transition-all sm:px-3 sm:text-sm ${
                   isActive(route, tab)
                     ? 'bg-cn-red text-white shadow-sm shadow-cn-red/20'
                     : 'text-cn-muted hover:text-cn-ink dark:text-cn-muted-dark dark:hover:text-cn-cream'
@@ -96,7 +100,7 @@ export function AppHeader({
           {/* Script toggle */}
           <button
             onClick={onToggleScript}
-            className={`rounded-xl px-1.5 py-1 text-xs font-bold transition-colors sm:px-2 sm:text-sm ${
+            className={`rounded-xl px-1 py-1 text-xs font-bold transition-colors sm:px-2 sm:text-sm ${
               script === 'tw'
                 ? 'text-cn-red dark:text-cn-red-light'
                 : 'text-cn-muted hover:text-cn-ink dark:text-cn-muted-dark dark:hover:text-cn-cream'
@@ -110,7 +114,7 @@ export function AppHeader({
           {/* Reverse mode toggle (flashcards study direction) */}
           <button
             onClick={onToggleReverse}
-            className={`shrink-0 whitespace-nowrap rounded-xl px-1.5 py-1 text-[10px] font-bold transition-colors sm:px-2 sm:text-sm ${
+            className={`shrink-0 whitespace-nowrap rounded-xl px-1 py-1 text-[10px] font-bold transition-colors sm:px-2 sm:text-sm ${
               reverse
                 ? 'text-cn-red dark:text-cn-red-light'
                 : 'text-cn-muted hover:text-cn-ink dark:text-cn-muted-dark dark:hover:text-cn-cream'
@@ -124,7 +128,7 @@ export function AppHeader({
           {/* Dark mode toggle */}
           <button
             onClick={onToggleDark}
-            className="rounded-xl p-1.5 text-cn-muted transition-colors hover:text-cn-ink dark:text-cn-muted-dark dark:hover:text-cn-cream sm:p-2"
+            className="rounded-xl p-1 text-cn-muted transition-colors hover:text-cn-ink dark:text-cn-muted-dark dark:hover:text-cn-cream sm:p-2"
             title={dark ? 'Light mode' : 'Dark mode'}
           >
             {dark ? (
