@@ -47,34 +47,14 @@ const mb = loadMbWords(ROOT);
 
 const formsOf = (hanzi: string) => hanziForms(hanzi);
 
-// The official lists only name compounds, so some basic free forms never appear
-// on their own (天 only inside 今天, 样 only inside 怎么样). Each form here
-// counts as taught once the word it comes from is taught. Keep this list short.
-const DERIVED_FORMS: Record<string, string> = {
-  天: '今天', // a day: 每天, 那天, 一百天
-  样: '怎么样',
-  这样: '怎么样',
-  那样: '怎么样',
-  这么: '怎么',
-  那么: '怎么',
-  晚: '晚上', // late: 工作到很晚
-  学: '学习', // 学法律
-  杯: '杯子', // measure word: 一杯牛奶
-  电话: '打电话',
-  妈: '妈妈',
-  们: '我们', // 他们, 她们
-  儿: '一点儿', // erhua: 远一点儿
-  饭: '米饭', // 吃饭, 做饭
-  睡: '睡觉',
-  跑: '跑步',
-  选: '选择',
-  事: '事情', // 有事, 没事
-  考: '考试',
-  忘: '忘记', // 忘了
-  网: '上网',
-  纸: '报纸',
-  礼拜: '礼拜天',
-};
+// Known characters (agreed 2026-12-22): once a character has appeared in any
+// taught word, it counts as known on its own: 床 from 起床, 信 from 相信, 美
+// from 美国. Real HSK words taught later are still flagged by the
+// "taught later" check below, which is what keeps this rule from leaking.
+//
+// Basic words the HSK 2.0 lists leave out entirely, allowed everywhere.
+// Keep this list tiny and obvious.
+const BASIC_WORDS = ['英语'];
 
 // Interjections carry tone, not vocabulary load, but the lists put most of
 // them at HSK 5–6 (哎, 嗯, 哇). Without them dialogues sound robotic, so they
@@ -133,8 +113,9 @@ function allowedFor(level: number, lesson: number): Set<string> {
     for (const x of data.lessons)
       if (l < level || x.lesson <= lesson) (x.grammar ?? []).flatMap(grammarForms).forEach((f) => allowed.add(f));
   }
-  for (const [form, from] of Object.entries(DERIVED_FORMS)) if (allowed.has(from)) allowed.add(form);
+  for (const form of [...allowed]) for (const ch of form) if (/\p{Script=Han}/u.test(ch)) allowed.add(ch);
   INTERJECTIONS.forEach((i) => allowed.add(i));
+  BASIC_WORDS.forEach((w) => allowed.add(w));
   return allowed;
 }
 
@@ -235,6 +216,16 @@ function checkLesson(path: string): number {
         const han = segment.replace(/[^\p{Script=Han}]/gu, '');
         tokens.push(isWordLike && han ? han : null);
       }
+      // A later word split across two tokens (表 | 达) must still be caught, now
+      // that single known characters pass on their own.
+      tokens.forEach((token, i) => {
+        const next = tokens[i + 1];
+        if (!token || !next) return;
+        const pair = token + next;
+        const later = allowed.has(pair) ? undefined : firstTaught.get(pair);
+        if (later && !allowed.has(token) && !allowed.has(next)) return; // both unknown: reported below
+        if (later) issues.push(`${where}: "${pair}" is taught later (${later.label})`);
+      });
       tokens.forEach((token, i) => {
         if (!token || allowed.has(token) || NUMBER.test(token)) return;
         const later = token.length > 1 && !isSegmentArtifact(tokens, i) ? firstTaught.get(token) : undefined;

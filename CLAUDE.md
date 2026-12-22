@@ -99,6 +99,7 @@ interface MandarinText {        // user-authored reading texts ("Texts" tab)
 - Plan: `docs/plans/textbook-module.md`. Lesson texts, grammar and exercises are **our own writing**; only the lesson structure (words, grammar points, text layout) follows the HSK Standard Course. Never copy or closely paraphrase the book.
 - Texts must only use taught vocab (earlier levels + lessons ≤ N of the current level, plus names). `npm run course:check` enforces it.
 - **Before writing or editing any lesson text, read `docs/course-writing-guide.md`.** It covers tone (natural, characterful dialogues; concrete passages; idiomatic English), the recurring cast, format and the checker's exceptions. `data/course/texts/hsk4-lesson01.json` is the tone reference.
+- For any course work (new level, new lessons, fixes), use the local `hsk-course` skill (`.claude/skills/hsk-course/`). It has the end-to-end pipeline.
 
 ## Scraper Notes
 

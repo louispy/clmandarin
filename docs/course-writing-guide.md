@@ -105,15 +105,16 @@ The lessons stand alone, but the cast carries a light thread through the book. �
 Fix flagged words by **rewriting the sentence**. The checker allows only these exceptions, all in `scripts/check-vocab.ts`:
 - **Names:** from each text's `names` list and its speaker labels.
 - **Interjections:** `INTERJECTIONS` (哎, 哎呀, 哇, 嗯, 哦, 哈哈, 呀, 嘛).
-- **Compound-only basics:** `DERIVED_FORMS`, such as 天 from 今天, 妈 from 妈妈 or 们 from 我们. Each counts only once its parent word is taught.
+- **Known characters** (agreed 2026-12-22): once a character has appeared in *any* taught word, it counts as known on its own, and so do everyday combinations of known characters that aren't HSK words. For example, 床 is known from 起床, 信 from 相信, 美 from 美国, and 饭 from 米饭.
+- **Basic words:** `BASIC_WORDS` holds everyday words the HSK 2.0 lists leave out entirely and whose characters never appear early. Today that's only 英语. Keep it tiny.
 - **Grammar points:** the Chinese forms in a lesson's grammar point labels (叫作, 除此以外, 在于…) count as taught from that lesson on.
 - **Doubled separable verbs:** 散散步 or 聊聊天 pass once 散步 or 聊天 is taught.
 - **Segmenter splits:** `Intl.Segmenter` sometimes breaks a taught word apart (互联网 → 互 | 联 | 网). A flagged piece passes if it joins with up to two neighbouring pieces to make taught words.
-- **Later words are always caught:** a token that is itself an HSK or course word taught later (要是 before L7, 不行 at HSK 5) is flagged, even if its characters are taught. There are two known segmenter artifacts it ignores: 两 | 个人, and 的 | 人才 | 知道.
+- **Later words are always caught:** a token that is itself an HSK or course word taught later (要是 before L7, 不行 at HSK 5) is flagged, even if its characters are known. So is such a word split across two tokens. This check is what keeps the known-characters rule safe. There are two known segmenter artifacts it ignores: 两 | 个人, and 的 | 人才 | 知道.
 
-Words that are genuinely not taught by HSK 4 include 英语, 不同, 想法 and 床. Write around them.
+**Judgment on known characters.** The checker only knows that a character has been *seen*, not which meaning was learned. Use a known character in a new meaning only when it's everyday and obvious from context and the English, like 信 = letter after 相信 = believe. Don't lean on it to smuggle in vocabulary that belongs to a later level. If a word would really be new to a learner, write around it even when the checker passes it.
 
-Add to `DERIVED_FORMS` only when a basic free form never appears alone in the lists *and* its parent word is clearly taught. Note the parent next to it. Any other widening of the rules needs the user's OK.
+Any other widening of the rules needs the user's OK.
 
 ## Workflow
 

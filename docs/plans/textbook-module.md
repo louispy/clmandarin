@@ -43,6 +43,11 @@ Goal: the HSK Standard Course (标准教程) as an app module. It covers lesson 
    - Dexie v3 migration that only adds fields.
 7. **Lessons tab (first version).** A new top-level tab: level → lesson → that lesson's texts, with "Add to Texts" per text and per lesson. Added texts behave like any other text. This phase builds only the texts section of the lesson page; later phases add the other sections.
 8. **Reader.** Add a **Hanzi** toggle next to the existing Pinyin and Translation toggles, and keep at least one layer visible. Render dialogue speaker labels.
+8b. **Tap to look up a word (agreed 2026-12-22).** Tap any character in the reader to get a popup with the word, its pinyin, its meaning and an "Add to flashcards" button.
+   - **Matching:** longest dictionary match starting at the tapped character. This is the Pleco/Zhongwen approach; no NLP tagging is needed.
+   - **Dictionaries:** first the app's own vocab (`hsk-all.json`, `hsk-course-extra.json`, plus user edits and notes). Then CC-CEDICT (CC BY-SA 4.0, about 120k entries, about 3 MB compressed), lazy-loaded on first tap and cached offline. The licence needs attribution in the app.
+   - **Course texts get the right meaning for each word:** store each sentence's words with the meaning used *in that sentence* (信 = "letter" here, not "believe"). Generate the split with the checker's segmenter at build time, then check the meanings.
+   - **Not offered:** translating an arbitrary selected phrase. That needs online machine translation, and the per-sentence English covers it.
 9. **Pinyin accuracy.** pinyin-pro sometimes gets the tone wrong on characters with more than one reading (了, 行, 得…). Optionally store pinyin overrides per text for the cases the checker flags.
 10. **Offline.** Fetch the catalog JSON when the user opens it, not as part of precaching. Texts the user adds live in IndexedDB, so they work offline.
 
