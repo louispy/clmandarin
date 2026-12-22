@@ -1,0 +1,551 @@
+{
+  "level": 4,
+  "lesson": 20,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "又推迟了",
+      "titleEn": "Delayed again",
+      "names": [
+        "周明",
+        "宋佳",
+        "郑伟"
+      ],
+      "lines": [
+        {
+          "speaker": "宋佳",
+          "zh": "又推迟了！",
+          "en": "Delayed again!"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "你看，我们的航班推迟到九点了。",
+          "en": "Look, our flight's been pushed back to nine."
+        },
+        {
+          "speaker": "周明",
+          "zh": "嗯，看到了。",
+          "en": "Yeah, I saw."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "这已经是第二次了，究竟什么时候能走啊？",
+          "en": "That's the second time. When are we actually going to leave?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "我等着等着都快睡着了。",
+          "en": "I've been waiting so long I'm nodding off."
+        },
+        {
+          "speaker": "周明",
+          "zh": "别着急，登机牌都拿到了，飞机一定会来的。",
+          "en": "Relax. We've got our boarding passes. The plane will come."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "都怪你，走之前还要再去吃一次小吃。",
+          "en": "This is all your fault. You had to go back for street food one more time before we left."
+        },
+        {
+          "speaker": "周明",
+          "zh": "你不是也吃了吗？",
+          "en": "You ate some too."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "我吃了两个，你吃了五个！",
+          "en": "I had two. You had five!"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "不过说起那家小吃，又酸又辣，真好吃。",
+          "en": "Mind you, that place, sour and spicy... so good."
+        },
+        {
+          "speaker": "周明",
+          "zh": "你辣得一直喝水，还说不辣。",
+          "en": "You were gulping water the whole time and still said it wasn't spicy."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "那叫“香”，你不懂。",
+          "en": "That's called flavour. You wouldn't understand."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "哎，你一直看手机干什么？",
+          "en": "Hey, why do you keep looking at your phone?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "没什么，郑伟给我讲了个笑话。",
+          "en": "No reason. Zheng Wei sent me a joke."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "什么笑话？",
+          "en": "What joke?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "给我看看。",
+          "en": "Let me see."
+        },
+        {
+          "speaker": "周明",
+          "zh": "不好笑。",
+          "en": "It's not funny."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "不好笑你还笑得这么开心？",
+          "en": "Then why are you grinning like that?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "周明，你最近怪怪的。",
+          "en": "Zhou Ming, you've been acting weird lately."
+        },
+        {
+          "speaker": "周明",
+          "zh": "有吗？",
+          "en": "Have I?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "有。",
+          "en": "Yes."
+        },
+        {
+          "speaker": "周明",
+          "zh": "哦，广播说可以上飞机了，快走吧。",
+          "en": "Oh, they're calling us to board. Come on."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "你别想跑！",
+          "en": "Don't think you're getting away with this!"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "高速公路上",
+      "titleEn": "On the motorway",
+      "names": [
+        "郑伟",
+        "许文",
+        "周明",
+        "宋佳"
+      ],
+      "lines": [
+        {
+          "speaker": "许文",
+          "zh": "你慢点儿开，这是高速公路。",
+          "en": "Slow down. This is a motorway."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "我们出发太晚了，他们的飞机快到了。",
+          "en": "We left way too late. Their plane's nearly in."
+        },
+        {
+          "speaker": "许文",
+          "zh": "怪谁啊？",
+          "en": "And whose fault is that?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "你一个人在镜子前面打扮了一个小时。",
+          "en": "You spent an hour getting ready in front of the mirror."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "今天这么重要，当然要打扮一下。",
+          "en": "Today's a big deal. Of course I had to look good."
+        },
+        {
+          "speaker": "许文",
+          "zh": "你那个头发，打扮不打扮都一样。",
+          "en": "With that hair, it makes no difference either way."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "许文！",
+          "en": "Xu Wen!"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "过了前面的加油站，再开二十分钟就到机场了。",
+          "en": "Once we're past the petrol station up ahead, it's twenty minutes to the airport."
+        },
+        {
+          "speaker": "许文",
+          "zh": "东西都准备好了吧？",
+          "en": "Is everything ready?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "好了，烤鸭在桌子上，你做的汤在厨房里。",
+          "en": "All done. The roast duck's on the table and your soup's in the kitchen."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "花也放好了，是周明让我买的。",
+          "en": "The flowers are in place too. Zhou Ming asked me to get them."
+        },
+        {
+          "speaker": "许文",
+          "zh": "你说，周明究竟是从什么时候开始这么浪漫的？",
+          "en": "Seriously, when did Zhou Ming get so romantic?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "我也想知道。",
+          "en": "I'd like to know that too."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "认识他十年了，我一直以为他跟我一样。",
+          "en": "I've known him ten years. I always thought he was just like me."
+        },
+        {
+          "speaker": "许文",
+          "zh": "跟你一样？",
+          "en": "Like you?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "那宋佳就太可怜了。",
+          "en": "Then poor Song Jia."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "喂！",
+          "en": "Hey!"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "我不浪漫吗？",
+          "en": "I'm not romantic?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "嗯，刚刚合格。",
+          "en": "Hmm. You just about pass."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "合格就行！",
+          "en": "A pass is a pass!"
+        },
+        {
+          "speaker": "许文",
+          "zh": "那你也学学周明。",
+          "en": "Then take a leaf out of Zhou Ming's book."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "学什么？",
+          "en": "Learn what?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "先学学慢点儿开车。",
+          "en": "You can start by learning to drive slower."
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "钥匙",
+      "titleEn": "The key",
+      "names": [
+        "周明",
+        "宋佳",
+        "郑伟",
+        "唐芳",
+        "豆豆"
+      ],
+      "lines": [
+        {
+          "speaker": "宋佳",
+          "zh": "郑伟怎么把我们放在这儿就走了？",
+          "en": "Why did Zheng Wei just drop us here and drive off?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "他去停车了。",
+          "en": "He's gone to park."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "这又不是我家。",
+          "en": "This isn't even my place."
+        },
+        {
+          "speaker": "周明",
+          "zh": "嗯。",
+          "en": "No."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "等一下，对面那个公园我来过。",
+          "en": "Hang on. I've been to that park across the road."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "我想起来了！",
+          "en": "I remember now!"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "这不是我们上个月去看的那个地方吗？",
+          "en": "Isn't this the place we went to see last month?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "你还记得。",
+          "en": "You remember."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "当然记得，厨房那么大，窗户外面还有一棵大树。",
+          "en": "Of course I do. The huge kitchen, and the big tree outside the window."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "可是房东不是说想租的人太多了吗？",
+          "en": "But didn't the landlord say too many people wanted it?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "我又去找了他三次。",
+          "en": "I went back to see him three more times."
+        },
+        {
+          "speaker": "周明",
+          "zh": "给你。",
+          "en": "Here."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "这是什么？",
+          "en": "What's this?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "钥匙。",
+          "en": "The key."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "周明！",
+          "en": "Zhou Ming!"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "所以你最近怪怪的，就是因为这个？",
+          "en": "So this is why you've been acting so weird?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "嗯，这几个星期下班以后，我都在这儿收拾。",
+          "en": "Mm. I've been coming here after work these past few weeks to get it ready."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "那郑伟的笑话呢？",
+          "en": "And Zheng Wei's joke?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "没有笑话，他在问我烤鸭放在哪儿。",
+          "en": "There was no joke. He was asking me where to put the roast duck."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "烤鸭？",
+          "en": "Roast duck?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "你开门看看。",
+          "en": "Open the door and see."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "唐芳？",
+          "en": "Tang Fang?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "豆豆？",
+          "en": "Doudou?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "你们怎么都在这儿？",
+          "en": "What are you all doing here?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "他们说，要第一个祝贺我们。",
+          "en": "They wanted to be the first to congratulate us."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "哎呀，我还没换衣服呢，头发也乱了！",
+          "en": "Oh no, I haven't even changed, and my hair's a mess!"
+        },
+        {
+          "speaker": "周明",
+          "zh": "你这样就很好。",
+          "en": "You look perfect like this."
+        },
+        {
+          "speaker": "周明",
+          "zh": "来，大家先干杯。",
+          "en": "Come on, everyone. A toast first."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "周明，你什么时候这么浪漫了？",
+          "en": "Zhou Ming, when did you get so romantic?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "一直都是。",
+          "en": "I always was."
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "passage",
+      "title": "火车上的对话",
+      "titleEn": "A conversation on the train",
+      "names": [
+        "北京"
+      ],
+      "lines": [
+        {
+          "zh": "去年夏天，我存了半年的钱，一个人去旅行。",
+          "en": "Last summer I saved up for six months and went travelling on my own."
+        },
+        {
+          "zh": "我从首都北京出发，坐火车一直往南走。",
+          "en": "I set off from Beijing, the capital, and took the train south all the way."
+        },
+        {
+          "zh": "一路上，我最喜欢的不是有名的地方，而是车上的人。",
+          "en": "What I liked most along the way wasn't the famous sights. It was the people on the train."
+        },
+        {
+          "zh": "有一天，我对面坐着一位老人，穿着他们民族的衣服。",
+          "en": "One day an old man sat opposite me, wearing the traditional clothes of his people."
+        },
+        {
+          "zh": "他的普通话不太好，我们的对话，有一半是用手完成的。",
+          "en": "His Mandarin wasn't great, so half our conversation was done with our hands."
+        },
+        {
+          "zh": "他一定要给我吃他带的东西，又酸又辣。",
+          "en": "He insisted I try some food he'd brought. It was sour and fiery."
+        },
+        {
+          "zh": "我一吃就咳嗽起来，他看着我哈哈大笑。",
+          "en": "The moment I took a bite I started coughing, and he roared with laughter."
+        },
+        {
+          "zh": "火车经过长江的时候，他拉着我去窗户旁边看。",
+          "en": "When the train crossed the Yangtze, he pulled me over to the window to look."
+        },
+        {
+          "zh": "那是我第一次看见长江。",
+          "en": "It was the first time I'd ever seen the Yangtze."
+        },
+        {
+          "zh": "下车的时候，我还不知道他叫什么名字。",
+          "en": "When I got off, I still didn't know his name."
+        },
+        {
+          "zh": "可是那次旅行，我记得最清楚的就是他。",
+          "en": "But of that whole trip, he's what I remember most clearly."
+        }
+      ]
+    },
+    {
+      "slot": 5,
+      "kind": "passage",
+      "title": "路上的景色",
+      "titleEn": "The scenery along the way",
+      "lines": [
+        {
+          "zh": "很多人旅行，是为了到一个地方。",
+          "en": "A lot of people travel to get somewhere."
+        },
+        {
+          "zh": "一到，就照几张照片，接着去下一个地方。",
+          "en": "The moment they arrive, they snap a few photos and move on to the next place."
+        },
+        {
+          "zh": "我以前也是这样。",
+          "en": "I used to be the same."
+        },
+        {
+          "zh": "有一年，我和爸爸开车去南方，高速公路上出了事，车停了很久。",
+          "en": "One year, Dad and I were driving south when there was an accident on the motorway, and the traffic sat still for ages."
+        },
+        {
+          "zh": "爸爸说，那我们走小路吧。",
+          "en": "Dad said, \"Let's take the back roads, then.\""
+        },
+        {
+          "zh": "我们开着开着，就到了一个地图上都找不到的地方。",
+          "en": "We drove and drove, and ended up somewhere you couldn't even find on the map."
+        },
+        {
+          "zh": "那里的景色漂亮得让人说不出来。",
+          "en": "It was so beautiful there that I couldn't put it into words."
+        },
+        {
+          "zh": "爸爸停下车，我们在那儿看了一个下午的云。",
+          "en": "Dad pulled over, and we spent the whole afternoon watching the clouds."
+        },
+        {
+          "zh": "到现在，我已经想不起来那次最后去了哪儿，却一直记得那个下午。",
+          "en": "To this day I can't remember where we ended up on that trip, but I've never forgotten that afternoon."
+        },
+        {
+          "zh": "我觉得生活也是这样。",
+          "en": "I think life is like that too."
+        },
+        {
+          "zh": "我们总是着急往前走，想知道最后究竟会到哪儿。",
+          "en": "We're always rushing ahead, wanting to know where exactly we'll end up."
+        },
+        {
+          "zh": "其实，最好的景色往往在路上。",
+          "en": "But the best scenery is often the stuff along the way."
+        },
+        {
+          "zh": "今年春节，我又和爸爸去了一次那个地方。",
+          "en": "This Spring Festival, Dad and I went back to that place again."
+        },
+        {
+          "zh": "爸爸老了，车开得慢了很多。",
+          "en": "Dad's older now, and he drives a lot slower."
+        },
+        {
+          "zh": "我坐在旁边，一点儿也不着急。",
+          "en": "I sat beside him, in no hurry at all."
+        }
+      ]
+    }
+  ]
+}

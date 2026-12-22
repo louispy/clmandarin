@@ -1,0 +1,377 @@
+{
+  "level": 4,
+  "lesson": 5,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "买沙发",
+      "titleEn": "Sofa shopping",
+      "names": [
+        "周明",
+        "宋佳"
+      ],
+      "lines": [
+        {
+          "speaker": "宋佳",
+          "zh": "哇，你看这个沙发，现在特别流行！",
+          "en": "Ooh, look at this sofa. It's so in right now!"
+        },
+        {
+          "speaker": "周明",
+          "zh": "我看看价格。",
+          "en": "Let me check the price."
+        },
+        {
+          "speaker": "周明",
+          "zh": "一万二？",
+          "en": "Twelve thousand?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "样子这么漂亮，贵一点儿也没关系嘛。",
+          "en": "It's gorgeous, though. So what if it's a bit pricey?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "你坐上去试试。",
+          "en": "Sit on it and see."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "嗯，坐着不太舒服。",
+          "en": "Hmm. It's not that comfy."
+        },
+        {
+          "speaker": "周明",
+          "zh": "你再试试这个。",
+          "en": "Now try this one."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "这个样子也太老了吧。",
+          "en": "This one looks ancient."
+        },
+        {
+          "speaker": "周明",
+          "zh": "但是实在太舒服了，我坐上去就不想起来了。",
+          "en": "But it's so comfortable. Once I'm on it, I never want to get up."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "你又不是爷爷！",
+          "en": "You're not a grandpa!"
+        },
+        {
+          "speaker": "周明",
+          "zh": "沙发是让人坐的，又不是让人看的。",
+          "en": "A sofa's for sitting on, not for looking at."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "好吧，这也是它的优点。",
+          "en": "Fine, I suppose that counts in its favour."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "质量怎么样？",
+          "en": "What's the quality like?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "服务员说用十年肯定没问题。",
+          "en": "The sales assistant says it'll easily last ten years."
+        },
+        {
+          "speaker": "周明",
+          "zh": "再说，它现在打折，才四千。",
+          "en": "Besides, it's on sale. Only four thousand."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "四千？",
+          "en": "Four thousand?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "那还考虑什么，就买它了！",
+          "en": "Then what are we waiting for? We'll take it!"
+        },
+        {
+          "speaker": "周明",
+          "zh": "刚才是谁说它老的？",
+          "en": "Who was it just now saying it looked ancient?"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "打折",
+      "titleEn": "On sale",
+      "names": [
+        "周明",
+        "唐芳"
+      ],
+      "lines": [
+        {
+          "speaker": "唐芳",
+          "zh": "周明，快来帮我看看，这条裙子打折，才两百块！",
+          "en": "Zhou Ming, come and look. This dress is on sale, only two hundred!"
+        },
+        {
+          "speaker": "周明",
+          "zh": "你上个星期不是刚买了两条吗？",
+          "en": "Didn't you just buy two last week?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "那是上个星期的，这是这个星期的。",
+          "en": "Those were last week's. This is this week's."
+        },
+        {
+          "speaker": "周明",
+          "zh": "你这个月的工资还有多少？",
+          "en": "How much of this month's pay have you got left?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "嗯，差不多花光了。",
+          "en": "Um... it's pretty much gone."
+        },
+        {
+          "speaker": "周明",
+          "zh": "哈哈，我就知道。",
+          "en": "Ha, I knew it."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "打折的东西不买，那才是浪费钱！",
+          "en": "Not buying things on sale is what's really wasting money!"
+        },
+        {
+          "speaker": "周明",
+          "zh": "这是谁告诉你的？",
+          "en": "Who told you that?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "我自己说的。",
+          "en": "I did."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "哎，你不是要买空调吗？",
+          "en": "Oh, hey, aren't you after an air conditioner?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "超市旁边那家的空调也在打折。",
+          "en": "The place next to the supermarket has air conditioners on sale too."
+        },
+        {
+          "speaker": "周明",
+          "zh": "真的？",
+          "en": "Really?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "我昨天看了一台，制冷效果特别好，开十分钟，房间里就像冬天一样。",
+          "en": "I looked at one yesterday. It cools brilliantly. Ten minutes and your room feels like winter."
+        },
+        {
+          "speaker": "周明",
+          "zh": "多少钱？",
+          "en": "How much?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "两千五，用现金还能再便宜一点儿。",
+          "en": "Two and a half thousand. A bit less if you pay cash."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "星期六我陪你去，顺便再看看裙子。",
+          "en": "I'll come with you on Saturday, and have another look at dresses while I'm there."
+        },
+        {
+          "speaker": "周明",
+          "zh": "原来你是想找人陪你去购物啊！",
+          "en": "So you just want someone to go shopping with you!"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "哈哈，被你发现了。",
+          "en": "Ha, you caught me."
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "妈妈的葡萄",
+      "titleEn": "Mum's grapes",
+      "names": [
+        "宋佳",
+        "佳佳",
+        "周明",
+        "赵阿姨"
+      ],
+      "lines": [
+        {
+          "speaker": "妈妈",
+          "zh": "佳佳，我给你寄的葡萄到了吗？",
+          "en": "Jiajia, have the grapes I sent you arrived?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "到了，我已经吃了好多了。",
+          "en": "They have. I've already eaten loads."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "味道怎么样？",
+          "en": "How do they taste?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "特别甜，比超市里的好吃多了！",
+          "en": "So sweet! Way better than the supermarket ones."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "那当然，是你赵阿姨家自己种的。",
+          "en": "Of course they are. Auntie Zhao grew them herself."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "但是你怎么寄了这么多？",
+          "en": "But why did you send so many?"
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "给周明也拿一些去。",
+          "en": "Take some round to Zhou Ming."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "尤其是小的那些，最甜。",
+          "en": "Especially the little ones. They're the sweetest."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "妈，你对他也太好了吧？",
+          "en": "Mum, aren't you being a bit too nice to him?"
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "顺便告诉他，下个星期六我邀请他来家里吃饭。",
+          "en": "And while you're at it, tell him he's invited for dinner next Saturday."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "他上个月不是刚来过吗？",
+          "en": "Didn't he come just last month?"
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "上次是我做的饭，这次你爸爸要给他做饭。",
+          "en": "Last time I did the cooking. This time your dad wants to cook for him."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "哎呀，你们俩比我还着急！",
+          "en": "Honestly, you two are keener than I am!"
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "passage",
+      "title": "我们家的购物标准",
+      "titleEn": "How my family shops",
+      "lines": [
+        {
+          "zh": "年龄不一样，购物的标准也不一样。",
+          "en": "Different ages shop by different rules."
+        },
+        {
+          "zh": "对奶奶来说，买东西只有一个标准：便宜。",
+          "en": "For Grandma, there's only one rule: is it cheap?"
+        },
+        {
+          "zh": "看到打折的东西，不管用不用得上，她都想买一点儿。",
+          "en": "Whenever she sees something on sale, she wants some, whether she'll use it or not."
+        },
+        {
+          "zh": "妈妈买东西考虑得最多的是质量，尤其是家具和电视这样的大东西。",
+          "en": "Mum thinks about quality more than anything, especially with big things like furniture and TVs."
+        },
+        {
+          "zh": "她说，便宜的东西用两年就坏了，实际上更浪费钱。",
+          "en": "She says cheap things break after a couple of years, so they actually waste more money."
+        },
+        {
+          "zh": "而我呢，最喜欢流行的东西。",
+          "en": "As for me, I love whatever's in fashion."
+        },
+        {
+          "zh": "一件衣服样子好看，价格贵一点儿我也愿意买。",
+          "en": "If a piece of clothing looks good, I'll happily pay a bit more for it."
+        },
+        {
+          "zh": "但是，我去年买的那些流行衣服，今年都不想穿了。",
+          "en": "But all those trendy clothes I bought last year, I don't want to wear any of them this year."
+        },
+        {
+          "zh": "而奶奶的那把旧椅子，已经用了三十多年，现在还是她最喜欢坐的地方。",
+          "en": "Meanwhile Grandma's old chair has lasted over thirty years, and it's still her favourite place to sit."
+        }
+      ]
+    },
+    {
+      "slot": 5,
+      "kind": "passage",
+      "title": "广告里的世界",
+      "titleEn": "The world of adverts",
+      "lines": [
+        {
+          "zh": "有人说，广告是一门艺术。",
+          "en": "Some people say advertising is an art."
+        },
+        {
+          "zh": "好的广告只需要很短的时间，就能让人记得一个东西，甚至爱上它。",
+          "en": "A good advert needs only a moment to make you remember something, or even fall in love with it."
+        },
+        {
+          "zh": "所以，很多广告都很受欢迎。",
+          "en": "That's why so many adverts are hugely popular."
+        },
+        {
+          "zh": "但是我们也要明白，任何广告都只说优点，不说缺点。",
+          "en": "But we need to remember that every advert tells you the good points and never the bad."
+        },
+        {
+          "zh": "实际效果怎么样，只有用过的人才知道。",
+          "en": "How well something really works, only the people who've used it know."
+        },
+        {
+          "zh": "去年，我在电视上看到一个饮料的广告。",
+          "en": "Last year, I saw an advert on TV for a drink."
+        },
+        {
+          "zh": "广告里说，每天喝一杯，一个月就能瘦五公斤。",
+          "en": "It said that if you drank a glass a day, you'd lose five kilos in a month."
+        },
+        {
+          "zh": "我马上买了一个月的，每天按时喝。",
+          "en": "I bought a month's supply straight away and drank it every day, like clockwork."
+        },
+        {
+          "zh": "一个月以后，我一公斤都没瘦，钱却花光了。",
+          "en": "A month later, I hadn't lost a single kilo, but all my money was gone."
+        }
+      ]
+    }
+  ]
+}

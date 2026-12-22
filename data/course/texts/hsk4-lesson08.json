@@ -1,0 +1,461 @@
+{
+  "level": 4,
+  "lesson": 8,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "堵车的时候",
+      "titleEn": "Stuck in traffic",
+      "names": [
+        "宋佳"
+      ],
+      "lines": [
+        {
+          "speaker": "师傅",
+          "zh": "又堵车了。",
+          "en": "Traffic again."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "哎呀，师傅，还要多久啊？",
+          "en": "Oh no. How much longer, do you think?"
+        },
+        {
+          "speaker": "师傅",
+          "zh": "距离不远，但是这个时候往往堵车，要半个小时。",
+          "en": "It's not far, but at this time of day you're usually stuck for half an hour."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "半个小时？",
+          "en": "Half an hour?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "我九点要到大使馆，来不及了！",
+          "en": "I have to be at the embassy at nine. I'll never make it!"
+        },
+        {
+          "speaker": "师傅",
+          "zh": "别着急，着急也没用。",
+          "en": "Don't stress. Stressing won't help."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "您天天这样，不着急吗？",
+          "en": "You do this every day. Doesn't it drive you mad?"
+        },
+        {
+          "speaker": "师傅",
+          "zh": "开了二十年车，已经习惯了。",
+          "en": "I've been driving twenty years. You get used to it."
+        },
+        {
+          "speaker": "师傅",
+          "zh": "只要你不着急，堵车也没什么。",
+          "en": "As long as you don't let it get to you, traffic's no big deal."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "您真有耐心。",
+          "en": "You're so patient."
+        },
+        {
+          "speaker": "师傅",
+          "zh": "你看右边。",
+          "en": "Look over to your right."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "看什么？",
+          "en": "At what?"
+        },
+        {
+          "speaker": "师傅",
+          "zh": "那些树，在阳光下多漂亮。",
+          "en": "Those trees. Look how lovely they are in the sun."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "哇，真的！",
+          "en": "Oh wow, they really are!"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "我每天经过这儿，从来没注意过。",
+          "en": "I come past here every day, and I've never noticed."
+        },
+        {
+          "speaker": "师傅",
+          "zh": "大家都在看手机嘛。",
+          "en": "Everyone's looking at their phones, that's why."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "跟您聊天，我心情都好了。",
+          "en": "Chatting with you has really cheered me up."
+        },
+        {
+          "speaker": "师傅",
+          "zh": "心情好，一天都愉快。",
+          "en": "Good mood in the morning, good day all day."
+        },
+        {
+          "speaker": "师傅",
+          "zh": "你看，前面的车走了。",
+          "en": "Look, we're moving."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "师傅，您慢一点儿开吧。",
+          "en": "Take it slow, would you?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "我还想再看看那些树。",
+          "en": "I want to look at those trees a bit longer."
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "一块巧克力",
+      "titleEn": "A piece of chocolate",
+      "names": [
+        "周明",
+        "唐芳",
+        "豆豆",
+        "宋佳"
+      ],
+      "lines": [
+        {
+          "speaker": "周明",
+          "zh": "唐芳，你今天怎么不说话？",
+          "en": "Tang Fang, why so quiet today?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "没什么。",
+          "en": "Nothing."
+        },
+        {
+          "speaker": "周明",
+          "zh": "你从来不这样。",
+          "en": "You're never like this."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "哈哈，学我是吧？",
+          "en": "Ha! Using my lines on me, are you?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "说吧，怎么了？",
+          "en": "Come on, what's up?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "昨天晚上豆豆说，他最喜欢爸爸，不喜欢妈妈。",
+          "en": "Last night Doudou said he loves his dad best and doesn't like his mum."
+        },
+        {
+          "speaker": "周明",
+          "zh": "就因为这个？",
+          "en": "That's it?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "你不懂，我伤心了一个晚上。",
+          "en": "You don't get it. I was upset all night."
+        },
+        {
+          "speaker": "周明",
+          "zh": "给，吃块巧克力。",
+          "en": "Here, have some chocolate."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "巧克力？",
+          "en": "Chocolate?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "科学证明，巧克力能使人心情好起来。",
+          "en": "It's scientifically proven. Chocolate puts you in a better mood."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "你在哪儿看的？",
+          "en": "Where did you read that?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "宋佳说的。",
+          "en": "Song Jia told me."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "哈哈，又是宋佳！",
+          "en": "Ha! Song Jia again!"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "好吧，那我吃两块。",
+          "en": "Fine. I'll have two pieces, then."
+        },
+        {
+          "speaker": "周明",
+          "zh": "豆豆为什么说喜欢爸爸？",
+          "en": "So why did Doudou say he likes his dad more?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "因为爸爸让他看电视，我不让。",
+          "en": "Because his dad lets him watch TV and I don't."
+        },
+        {
+          "speaker": "周明",
+          "zh": "那简单。",
+          "en": "Easy, then."
+        },
+        {
+          "speaker": "周明",
+          "zh": "只要你给他一块巧克力，他明天就最喜欢妈妈了。",
+          "en": "Just give him a piece of chocolate, and tomorrow Mum will be his favourite."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "嗯，这个办法不错！",
+          "en": "Hmm. Not a bad idea!"
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "她家的亲戚",
+      "titleEn": "Her relatives",
+      "names": [
+        "周明",
+        "宋佳"
+      ],
+      "lines": [
+        {
+          "speaker": "周明",
+          "zh": "你家的亲戚怎么这么多啊？",
+          "en": "How many relatives have you got?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "今天来的才一半呢。",
+          "en": "That was only half of them."
+        },
+        {
+          "speaker": "周明",
+          "zh": "一半？",
+          "en": "Half?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "名字我一个都不记得。",
+          "en": "I can't remember a single name."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "放松，没人会考你的。",
+          "en": "Relax, nobody's going to test you."
+        },
+        {
+          "speaker": "周明",
+          "zh": "那位阿姨一直问我工资多少，压力好大。",
+          "en": "That auntie kept asking how much I earn. The pressure!"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "她对谁都是这个态度，你别想太多。",
+          "en": "She's like that with everyone. Don't overthink it."
+        },
+        {
+          "speaker": "周明",
+          "zh": "还有你叔叔，跟我讲了两个小时他年轻时候的事。",
+          "en": "And your uncle talked at me for two hours about when he was young."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "哈哈，你真有耐心。",
+          "en": "Ha! You're a patient man."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "那些回忆他讲了二十年了，我们都不想听了。",
+          "en": "He's been telling those stories for twenty years. None of us want to hear them any more."
+        },
+        {
+          "speaker": "周明",
+          "zh": "我觉得挺有意思的啊。",
+          "en": "I thought they were quite interesting."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "所以他那么喜欢你啊。",
+          "en": "That's why he likes you so much."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "还有，我奶奶也说你好。",
+          "en": "And my grandma approves too."
+        },
+        {
+          "speaker": "周明",
+          "zh": "真的？",
+          "en": "Really?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "她说什么了？",
+          "en": "What did she say?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "她说你吃了三碗，身体肯定好。",
+          "en": "She said you had three bowls, so you must be healthy."
+        },
+        {
+          "speaker": "周明",
+          "zh": "这就是她的标准啊？",
+          "en": "That's her standard?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "可不是嘛！",
+          "en": "You bet it is!"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "下个月奶奶过生日，你还来吗？",
+          "en": "It's Grandma's birthday next month. Will you come again?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "来！",
+          "en": "Yes!"
+        },
+        {
+          "speaker": "周明",
+          "zh": "这次我先把名字都写在手机里。",
+          "en": "This time I'll write all the names down on my phone first."
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "passage",
+      "title": "公共汽车上",
+      "titleEn": "On the bus",
+      "lines": [
+        {
+          "zh": "以前我觉得，我的生活很无聊。",
+          "en": "I used to think my life was dull."
+        },
+        {
+          "zh": "每天早上，我都要坐一个小时的公共汽车。",
+          "en": "Every morning I had an hour on the bus."
+        },
+        {
+          "zh": "在车上，我一直看手机，从来不看外面。",
+          "en": "On the bus, I'd stare at my phone the whole time and never look outside."
+        },
+        {
+          "zh": "有一天，我的手机坏了，只能看着窗户外面。",
+          "en": "Then one day my phone broke, and all I could do was look out of the window."
+        },
+        {
+          "zh": "没想到，路上到处都是漂亮的东西。",
+          "en": "To my surprise, there was beauty all along the way."
+        },
+        {
+          "zh": "公园里，一位老人正在教几个孩子唱歌。",
+          "en": "In the park, an old man was teaching a few kids to sing."
+        },
+        {
+          "zh": "一个小商店的门口，开满了花。",
+          "en": "Outside a small shop, flowers were in full bloom."
+        },
+        {
+          "zh": "这些景色每天都在，我却从来没看见过。",
+          "en": "These sights had been there every day, and I'd never once seen them."
+        },
+        {
+          "zh": "从那天开始，每天下车以前，我都用手机留下一张照片。",
+          "en": "From that day on, before I got off the bus, I'd take one photo on my phone."
+        },
+        {
+          "zh": "一年以后，这三百多张照片成为了我最好的回忆。",
+          "en": "A year later, those three hundred-odd photos had become my favourite memories."
+        },
+        {
+          "zh": "有人说，生活里不缺少漂亮的东西，缺少的是发现它们的眼睛。",
+          "en": "Someone once said that life isn't short of beautiful things, only of eyes that notice them."
+        },
+        {
+          "zh": "以前我不相信，现在我相信了。",
+          "en": "I didn't believe it before. Now I do."
+        }
+      ]
+    },
+    {
+      "slot": 5,
+      "kind": "passage",
+      "title": "积极的态度",
+      "titleEn": "A positive attitude",
+      "lines": [
+        {
+          "zh": "遇到一样的事，不一样的人往往有不一样的态度。",
+          "en": "Faced with the same thing, different people often take very different attitudes."
+        },
+        {
+          "zh": "例如下雨了，有的人说：“又下雨了，真讨厌”。",
+          "en": "When it rains, for example, some people say, \"Rain again. I hate this.\""
+        },
+        {
+          "zh": "有的人却说：“下雨了，空气真好”。",
+          "en": "Others say, \"Rain! The air's going to be lovely.\""
+        },
+        {
+          "zh": "我的一位老同事就是后一种人。",
+          "en": "An old colleague of mine is the second kind."
+        },
+        {
+          "zh": "他最大的特点就是积极。",
+          "en": "The thing about him is that he's always positive."
+        },
+        {
+          "zh": "他五十岁那年，身体出了严重的问题，在医院住了半年。",
+          "en": "The year he turned fifty, he got seriously ill and spent half a year in hospital."
+        },
+        {
+          "zh": "大家都很担心，他却每天跟大夫开玩笑。",
+          "en": "Everyone was worried, but he was joking with the doctors every day."
+        },
+        {
+          "zh": "他说：“生命这么短，不能浪费在伤心上”。",
+          "en": "He said, \"Life's too short to waste on feeling sorry for yourself.\""
+        },
+        {
+          "zh": "大夫说，这种积极的态度使他好得特别快。",
+          "en": "The doctors said that attitude was why he recovered so fast."
+        },
+        {
+          "zh": "我觉得，发生的事我们改变不了，但是可以选择自己的态度。",
+          "en": "I think we can't change what happens to us, but we can choose our attitude."
+        },
+        {
+          "zh": "因此，每次心情不好的时候，我就会想到他在医院里笑的样子。",
+          "en": "So whenever I'm feeling down, I think of him laughing in that hospital bed."
+        }
+      ]
+    }
+  ]
+}

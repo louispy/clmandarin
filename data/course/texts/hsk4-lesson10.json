@@ -1,0 +1,501 @@
+{
+  "level": 4,
+  "lesson": 10,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "唐芳的新计划",
+      "titleEn": "Tang Fang's new plan",
+      "names": [
+        "周明",
+        "唐芳",
+        "杜海",
+        "豆豆"
+      ],
+      "lines": [
+        {
+          "speaker": "周明",
+          "zh": "唐芳，你今天怎么这么困啊？",
+          "en": "Tang Fang, why are you so sleepy today?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "别提了，昨天晚上看书看到两点。",
+          "en": "Don't ask. I was up studying till two last night."
+        },
+        {
+          "speaker": "周明",
+          "zh": "看书？",
+          "en": "Studying?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "你？",
+          "en": "You?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "怎么了，我就不能看书吗？",
+          "en": "What, I'm not allowed to open a book?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "我在准备硕士考试。",
+          "en": "I'm getting ready for the master's exam."
+        },
+        {
+          "speaker": "周明",
+          "zh": "真的啊？",
+          "en": "Seriously?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "什么专业？",
+          "en": "In what?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "翻译。",
+          "en": "Translation."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "我上大学的时候就想当翻译。",
+          "en": "I've wanted to be a translator since university."
+        },
+        {
+          "speaker": "周明",
+          "zh": "可是你现在的工作也挺好的啊。",
+          "en": "But your job now is pretty good."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "好是好，不过没什么发展。",
+          "en": "It's fine, but it isn't going anywhere."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "我都三十多了，得想想将来的方向了。",
+          "en": "I'm over thirty. Time to think about where I'm heading."
+        },
+        {
+          "speaker": "周明",
+          "zh": "杜海怎么说？",
+          "en": "What does Du Hai say?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "他说不管我选择什么职业，他永远支持我。",
+          "en": "He says whatever career I pick, he'll always back me."
+        },
+        {
+          "speaker": "周明",
+          "zh": "那豆豆呢？",
+          "en": "And Doudou?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "豆豆说我考试那天，他可以把他的橡皮借给我。",
+          "en": "Doudou says on exam day I can borrow his eraser."
+        },
+        {
+          "speaker": "周明",
+          "zh": "哈哈，那你还担心什么？",
+          "en": "Ha! So what are you worried about?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "担心考试没通过啊。",
+          "en": "Failing!"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "现在读硕士的人那么多，而且一个比一个优秀。",
+          "en": "So many people are doing master's degrees now, each one smarter than the last."
+        },
+        {
+          "speaker": "周明",
+          "zh": "我给你一个建议吧。",
+          "en": "Can I make a suggestion?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "说。",
+          "en": "Go on."
+        },
+        {
+          "speaker": "周明",
+          "zh": "关键不是一天看多久，而是每天都坚持看一点儿。",
+          "en": "The key isn't how long you study in one day. It's studying a bit every single day."
+        },
+        {
+          "speaker": "周明",
+          "zh": "晚上两点还在看书，第二天上班哪儿有精神？",
+          "en": "If you're still at it at two in the morning, how are you meant to function at work the next day?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "哎呀，你说得跟我们大学老师一样。",
+          "en": "Oh, you sound just like my old professor."
+        },
+        {
+          "speaker": "周明",
+          "zh": "中午你有空儿吗？",
+          "en": "Are you free at lunch?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "我请你喝咖啡。",
+          "en": "Coffee's on me."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "我有空儿！",
+          "en": "I'm free!"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "要大杯的！",
+          "en": "Make it a large!"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "回家",
+      "titleEn": "Home for the weekend",
+      "names": [
+        "宋佳",
+        "佳佳",
+        "周明"
+      ],
+      "lines": [
+        {
+          "speaker": "妈妈",
+          "zh": "佳佳，起来吃饭了！",
+          "en": "Jiajia, get up, lunch is ready!"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "嗯，让我再躺五分钟。",
+          "en": "Mmm... five more minutes."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "都十二点了！",
+          "en": "It's twelve o'clock!"
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "一个月才回来一个礼拜天，回来就知道躺着。",
+          "en": "You come home one Sunday a month, and all you do is lie around."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "你还记得你有个母亲吗？",
+          "en": "Do you even remember you have a mother?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "妈，别拉我，我自己起来！",
+          "en": "Mum, stop pulling me, I'm getting up!"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "哇，西红柿鸡蛋！",
+          "en": "Ooh, tomato and egg!"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "妈，你又放了这么多糖。",
+          "en": "Mum, you've put loads of sugar in again."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "你小时候不是最爱吃甜的吗？",
+          "en": "Didn't you love sweet things when you were little?"
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "先别吃，妈妈问你个问题。",
+          "en": "Hold on before you eat. I want to ask you something."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "又是周明吧？",
+          "en": "It's about Zhou Ming again, isn't it?"
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "他家经济条件怎么样？",
+          "en": "How is his family doing for money?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "妈！",
+          "en": "Mum!"
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "我就问问。",
+          "en": "I'm only asking."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "不富也不穷，跟我们家差不多。",
+          "en": "Not rich, not poor. About the same as us."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "他工资也不低。",
+          "en": "And he's not badly paid either."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "嗯，不过钱多钱少不是最重要的。",
+          "en": "Mm. Mind you, money isn't the most important thing."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "在我看来，下雨的时候愿意给你送伞的，才是好男人。",
+          "en": "The way I see it, a good man is one who'll bring you an umbrella when it rains."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "那你放心吧。",
+          "en": "Then you can relax."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "上个星期下大雨，他下了班专门过来给我送伞。",
+          "en": "Last week it poured, and he came over straight after work just to bring me an umbrella."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "真的？",
+          "en": "Really?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "真的。",
+          "en": "Really."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "那这个周末带他回来，我多放点儿糖。",
+          "en": "Well then... bring him round this weekend. I'll put extra sugar in."
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "富人和穷人",
+      "titleEn": "Rich man, poor man",
+      "names": [
+        "郑伟",
+        "许文"
+      ],
+      "lines": [
+        {
+          "speaker": "许文",
+          "zh": "看你这么兴奋，又想到什么新生意了？",
+          "en": "Look how worked up you are. Another business idea?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "不是生意！",
+          "en": "It's not a business!"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "我问你一个问题，你要认真回答。",
+          "en": "I've got a question for you, and you have to answer properly."
+        },
+        {
+          "speaker": "许文",
+          "zh": "问吧。",
+          "en": "Go on, then."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "一个人很富，但是每天都不快乐。",
+          "en": "One guy's rich, but he's miserable every day."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "还有一个人很穷，但是每天都很快乐。",
+          "en": "The other guy's broke, but he's happy every day."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "你要哪个？",
+          "en": "Which one would you be?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "我要又富又快乐的。",
+          "en": "The rich, happy one."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "没有这个答案！",
+          "en": "That's not an option!"
+        },
+        {
+          "speaker": "许文",
+          "zh": "好吧，那你要哪个？",
+          "en": "Fine. Which one would you be?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "我当然要第二个。",
+          "en": "The second one, obviously."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "我就是第二个嘛，虽然生意失败了，但是我有你啊。",
+          "en": "I am the second one. My business went bust, but I've got you."
+        },
+        {
+          "speaker": "许文",
+          "zh": "哈哈，你现在确实挺穷的。",
+          "en": "Ha! You certainly are broke right now."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "所以，在我看来，我其实是个富人。",
+          "en": "So, as far as I'm concerned, I'm actually a rich man."
+        },
+        {
+          "speaker": "许文",
+          "zh": "那今天晚上你请我吃饭？",
+          "en": "So you're buying me dinner tonight?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "嗯，等我真的富了再请。",
+          "en": "Er... I'll treat you once I'm actually rich."
+        },
+        {
+          "speaker": "许文",
+          "zh": "你的幸福标准也太低了吧。",
+          "en": "Your bar for happiness is really low, isn't it?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "低吗？",
+          "en": "Is it?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "有你，有好吃的，就够了。",
+          "en": "You and something good to eat. That's all I need."
+        },
+        {
+          "speaker": "许文",
+          "zh": "好好好，今天我请。",
+          "en": "All right, all right. Dinner's on me."
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "passage",
+      "title": "幸福有标准吗",
+      "titleEn": "Is there a standard for happiness?",
+      "lines": [
+        {
+          "zh": "幸福有没有标准？",
+          "en": "Is there a standard for happiness?"
+        },
+        {
+          "zh": "很多人觉得有。",
+          "en": "Plenty of people think so."
+        },
+        {
+          "zh": "比如，有一份好的职业，收入高，有车，孩子优秀。",
+          "en": "Say, a good career, a high income, a car, and kids who do well."
+        },
+        {
+          "zh": "经济条件确实很重要，没有钱，生活会很辛苦。",
+          "en": "Money really does matter. Without it, life is hard."
+        },
+        {
+          "zh": "不过，钱多了就一定幸福吗？",
+          "en": "But does more money always mean more happiness?"
+        },
+        {
+          "zh": "我认识一个人，工资很高，可是他说自己永远都觉得不够。",
+          "en": "I know a man with a huge salary, and he says it never feels like enough."
+        },
+        {
+          "zh": "我还认识一个卖水果的师傅，收入不多，却每天笑着跟顾客聊天。",
+          "en": "I also know a man who sells fruit. He doesn't earn much, yet he spends every day laughing and chatting with his customers."
+        },
+        {
+          "zh": "在我看来，幸福没有共同的答案。",
+          "en": "As I see it, there's no single answer to happiness."
+        },
+        {
+          "zh": "关键是知道自己要什么，然后向这个方向努力。",
+          "en": "What matters is knowing what you want, and then working towards it."
+        },
+        {
+          "zh": "那个卖水果的师傅，就比很多富人幸福。",
+          "en": "That fruit seller is happier than a lot of rich people."
+        }
+      ]
+    },
+    {
+      "slot": 5,
+      "kind": "passage",
+      "title": "一块橡皮",
+      "titleEn": "An eraser",
+      "lines": [
+        {
+          "zh": "我小时候，家里很穷。",
+          "en": "When I was small, my family was poor."
+        },
+        {
+          "zh": "由于经济条件不好，母亲很少给我买东西。",
+          "en": "Because money was tight, my mother rarely bought me anything."
+        },
+        {
+          "zh": "有一次考试，我的成绩是班里最好的。",
+          "en": "One time, I came top of my class in an exam."
+        },
+        {
+          "zh": "那个周末，母亲拉着我的手，带我去了商店。",
+          "en": "That weekend, my mother took my hand and led me to the shop."
+        },
+        {
+          "zh": "她给我买了一块熊猫样子的橡皮，还有一块糖。",
+          "en": "She bought me an eraser shaped like a panda, and a sweet."
+        },
+        {
+          "zh": "那天晚上我太兴奋了，躺了很久，一点儿也不困。",
+          "en": "That night I was so excited I lay awake for ages, not the least bit sleepy."
+        },
+        {
+          "zh": "那块橡皮，我一次也没用过。",
+          "en": "I never used that eraser once."
+        },
+        {
+          "zh": "现在我工作了，想买什么都可以买。",
+          "en": "Now I'm working, and I can buy whatever I like."
+        },
+        {
+          "zh": "可是那块橡皮，我到现在还留着。",
+          "en": "But I've still got that eraser."
+        },
+        {
+          "zh": "每次看到它，我都会想到那一天母亲的笑。",
+          "en": "Every time I see it, I think of the way my mother smiled that day."
+        }
+      ]
+    }
+  ]
+}

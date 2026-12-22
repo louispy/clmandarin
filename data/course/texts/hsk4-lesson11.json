@@ -1,0 +1,440 @@
+{
+  "level": 4,
+  "lesson": 11,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "爸爸也不会",
+      "titleEn": "Dad doesn't know either",
+      "names": [
+        "豆豆",
+        "杜海"
+      ],
+      "lines": [
+        {
+          "speaker": "豆豆",
+          "zh": "爸爸，这个填空我不会。",
+          "en": "Dad, I can't do this fill-in-the-blank."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "拿来我看看。",
+          "en": "Give it here."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "嗯，我猜是“马上”。",
+          "en": "Hmm. I'm guessing \"right away\"."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "你连看都没看就猜啊？",
+          "en": "You're guessing without even looking?"
+        },
+        {
+          "speaker": "杜海",
+          "zh": "谁说我没看！",
+          "en": "Who says I didn't look!"
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "老师说了，填空要准确，否则就是错的。",
+          "en": "My teacher says you have to be exact, or it's wrong."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "好好好，我认真看。",
+          "en": "All right, all right, I'll look properly."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "“车已经开走了，我们只好等下一辆”。",
+          "en": "\"The bus had already left, so we had no choice but to wait for the next one.\""
+        },
+        {
+          "speaker": "杜海",
+          "zh": "对，就是“只好”！",
+          "en": "Yep, it's \"had no choice but to\"!"
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "你怎么知道的？",
+          "en": "How did you know?"
+        },
+        {
+          "speaker": "杜海",
+          "zh": "因为爸爸每天早上都是这样的。",
+          "en": "Because that's me every single morning."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "哈哈！",
+          "en": "Ha!"
+        },
+        {
+          "speaker": "杜海",
+          "zh": "别笑了，你妈在房间里看书呢。",
+          "en": "Shh, your mum's studying in the bedroom."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "我们去客厅做吧。",
+          "en": "Let's go and do it in the living room."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "还有十个呢，睡觉前来得及吗？",
+          "en": "There are ten more. Can we finish before bedtime?"
+        },
+        {
+          "speaker": "杜海",
+          "zh": "来得及，来得及。",
+          "en": "We'll make it, we'll make it."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "下一个要写出这几个词语的正确顺序。",
+          "en": "The next one is putting these words in the right order."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "这个简单，看爸爸的。",
+          "en": "Easy. Watch your dad."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "爸爸，你又错了。",
+          "en": "Dad, you got it wrong again."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "嗯，我看还是去问你妈吧。",
+          "en": "Hmm. Maybe we should ask your mum after all."
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "四百页",
+      "titleEn": "Four hundred pages",
+      "names": [
+        "周明",
+        "宋佳"
+      ],
+      "lines": [
+        {
+          "speaker": "宋佳",
+          "zh": "又在看杂志？",
+          "en": "Reading a magazine again?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "这本杂志很有意思，你看这篇文章。",
+          "en": "This magazine's really good. Look at this article."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "才一页半。",
+          "en": "It's a page and a half."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "你上次看完一本书是什么时候？",
+          "en": "When did you last finish a book?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "嗯，大学的时候吧。",
+          "en": "Um, university, I think."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "周明！",
+          "en": "Zhou Ming!"
+        },
+        {
+          "speaker": "周明",
+          "zh": "工作那么忙，哪儿有时间看书啊。",
+          "en": "Work's crazy. Where would I find time to read?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "无论多忙，每天看十页也不难吧？",
+          "en": "However busy you are, you can manage ten pages a day."
+        },
+        {
+          "speaker": "周明",
+          "zh": "十页？",
+          "en": "Ten pages?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "我送你一本小说，是一个著名作家写的，内容特别精彩。",
+          "en": "I'm getting you a novel. It's by a famous writer, and it's brilliant."
+        },
+        {
+          "speaker": "周明",
+          "zh": "多少页？",
+          "en": "How many pages?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "不多，四百页。",
+          "en": "Not many. Four hundred."
+        },
+        {
+          "speaker": "周明",
+          "zh": "四百页！",
+          "en": "Four hundred!"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "你看完了，我们说说自己的看法，看看相同不相同。",
+          "en": "When you've finished, we'll each say what we thought and see if we agree."
+        },
+        {
+          "speaker": "周明",
+          "zh": "要是看法不一样呢？",
+          "en": "And if we don't?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "那就更有意思了。",
+          "en": "Then it gets interesting."
+        },
+        {
+          "speaker": "周明",
+          "zh": "好吧，我每天看十页。",
+          "en": "Fine. Ten pages a day."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "二十页。",
+          "en": "Twenty."
+        },
+        {
+          "speaker": "周明",
+          "zh": "十五页，不能再多了！",
+          "en": "Fifteen, and that's my final offer!"
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "三个月",
+      "titleEn": "Three months",
+      "names": [
+        "郑伟",
+        "许文"
+      ],
+      "lines": [
+        {
+          "speaker": "郑伟",
+          "zh": "你都看了一个小时了，休息一下吧。",
+          "en": "You've been at it for an hour. Take a break."
+        },
+        {
+          "speaker": "许文",
+          "zh": "等一下，我得把这一页看完。",
+          "en": "In a minute. I need to finish this page."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "什么书啊，这么认真？",
+          "en": "What book is so important?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "语法书。",
+          "en": "A grammar book."
+        },
+        {
+          "speaker": "许文",
+          "zh": "下个月公司让我去美国工作三个月。",
+          "en": "Next month my company's sending me to America for three months."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "三个月？",
+          "en": "Three months?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "你怎么现在才告诉我？",
+          "en": "And you're only telling me now?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "我也是昨天才知道的。",
+          "en": "I only found out yesterday myself."
+        },
+        {
+          "speaker": "许文",
+          "zh": "所以得快点儿学，否则到了美国，我连杯咖啡都买不了。",
+          "en": "So I have to learn fast, or when I get there I won't even be able to buy a coffee."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "你平时不是说得挺流利的吗？",
+          "en": "Don't you usually speak it pretty fluently?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "说得流利，不表示语法就准确。",
+          "en": "Speaking fluently doesn't mean your grammar's right."
+        },
+        {
+          "speaker": "许文",
+          "zh": "你看这个句子，多复杂。",
+          "en": "Look how complicated this sentence is."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "嗯，我连一半都看不懂。",
+          "en": "Yeah, I can't follow even half of it."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "你真厉害。",
+          "en": "You're amazing."
+        },
+        {
+          "speaker": "许文",
+          "zh": "少来。",
+          "en": "Oh, stop it."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "那这三个月我呢？",
+          "en": "And what about me for those three months?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "每天给我打电话啊。",
+          "en": "Call me every day."
+        },
+        {
+          "speaker": "许文",
+          "zh": "不过别忘记，美国是晚上的时候，这里是早上。",
+          "en": "But don't forget, when it's night over there, it's morning here."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "这也太复杂了！",
+          "en": "That's way too complicated!"
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "passage",
+      "title": "地铁上的二十页",
+      "titleEn": "Twenty pages on the subway",
+      "lines": [
+        {
+          "zh": "很多人都知道阅读的好处。",
+          "en": "Most people know reading is good for them."
+        },
+        {
+          "zh": "然而，真正养成阅读习惯的人并不多。",
+          "en": "Yet not many actually make a habit of it."
+        },
+        {
+          "zh": "我们总是说：“太忙了，没时间”。",
+          "en": "We always say, \"I'm too busy, I don't have time.\""
+        },
+        {
+          "zh": "我有一个同事，每天坐地铁上班要四十分钟。",
+          "en": "I have a colleague whose commute is forty minutes on the subway."
+        },
+        {
+          "zh": "她每天在地铁上看二十页书，一年能看二十多本。",
+          "en": "She reads twenty pages a day on the train, and gets through more than twenty books a year."
+        },
+        {
+          "zh": "我问她是怎么坚持下来的。",
+          "en": "I asked her how she kept it up."
+        },
+        {
+          "zh": "她说，开始的时候很难，看着看着就想拿出手机。",
+          "en": "She said it was hard at first. She'd be reading and suddenly want to get her phone out."
+        },
+        {
+          "zh": "后来她上车前就把手机放在包里，手里只拿一本书。",
+          "en": "So she started putting her phone in her bag before she got on, with only a book in her hand."
+        },
+        {
+          "zh": "三个月以后，看书就像吃饭一样自然了。",
+          "en": "Three months later, reading came as naturally as eating."
+        },
+        {
+          "zh": "她说，阅读不仅增加了她的知识，同时也让她每天上班的心情好了很多。",
+          "en": "She says reading hasn't just added to what she knows. It's also put her in a much better mood on the way to work."
+        },
+        {
+          "zh": "现在，地铁上的四十分钟是她一天里最快乐的时间之一。",
+          "en": "These days, those forty minutes on the train are one of the best parts of her day."
+        },
+        {
+          "zh": "上个星期，我也在包里放了一本书。",
+          "en": "Last week, I put a book in my bag too."
+        }
+      ]
+    },
+    {
+      "slot": 5,
+      "kind": "passage",
+      "title": "爷爷的笑脸",
+      "titleEn": "Grandpa's smiley faces",
+      "lines": [
+        {
+          "zh": "爷爷读书的顺序很特别，他总是先看最后几页。",
+          "en": "Grandpa reads books in a funny order. He always starts with the last few pages."
+        },
+        {
+          "zh": "我觉得这样太没意思了，连结果都知道了，还看什么呢？",
+          "en": "I thought that ruined it. If you already know how it ends, what's the point?"
+        },
+        {
+          "zh": "爷爷说，知道了结果，他才能慢慢地看过程。",
+          "en": "Grandpa says that once he knows how it ends, he can take his time with how it gets there."
+        },
+        {
+          "zh": "他还喜欢在书上写字。",
+          "en": "He also likes to write in his books."
+        },
+        {
+          "zh": "一篇文章，他会在旁边写下自己的看法。",
+          "en": "Next to an essay, he'll jot down what he thinks of it."
+        },
+        {
+          "zh": "有时候他画一个笑脸，表示这里写得好。",
+          "en": "Sometimes he draws a smiley face to say that part is well written."
+        },
+        {
+          "zh": "有时候他画一个哭脸，表示他不同意。",
+          "en": "Sometimes he draws a crying face to say he disagrees."
+        },
+        {
+          "zh": "无论多著名的作家，在爷爷的书里都得过哭脸。",
+          "en": "No writer is too famous to have earned a crying face in one of Grandpa's books."
+        },
+        {
+          "zh": "去年，爷爷送了我一本他看过的小说。",
+          "en": "Last year, Grandpa gave me a novel he'd read."
+        },
+        {
+          "zh": "书里的内容很精彩，旁边的笑脸和哭脸更精彩。",
+          "en": "The story was great, but the smiley and crying faces in the margins were even better."
+        },
+        {
+          "zh": "现在我读书的时候，也会在旁边画一个小小的笑脸。",
+          "en": "Now, when I read, I draw little smiley faces in the margins too."
+        }
+      ]
+    }
+  ]
+}

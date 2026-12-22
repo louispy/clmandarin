@@ -1,0 +1,518 @@
+{
+  "level": 4,
+  "lesson": 16,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "一张表格",
+      "titleEn": "One little form",
+      "names": [
+        "周明",
+        "宋佳"
+      ],
+      "lines": [
+        {
+          "speaker": "宋佳",
+          "zh": "签证的表格，你到底写完了没有？",
+          "en": "The visa form. Have you actually finished it or not?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "快了快了。",
+          "en": "Nearly, nearly."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "你两个星期以前就说快了。",
+          "en": "You said \"nearly\" two weeks ago."
+        },
+        {
+          "speaker": "周明",
+          "zh": "这次是真的，就差最后一页。",
+          "en": "This time I mean it. Just the last page to go."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "让我看看。",
+          "en": "Let me see."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "哎呀，你的护照号码写错了！",
+          "en": "Oh no, you've got your passport number wrong!"
+        },
+        {
+          "speaker": "周明",
+          "zh": "不会吧？",
+          "en": "No way."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "你自己看，少写了一个数字。",
+          "en": "See for yourself. You've left out a digit."
+        },
+        {
+          "speaker": "周明",
+          "zh": "哦，还真是。",
+          "en": "Oh. So I have."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "你这个人，平时做事情那么认真，一写表格就这么马虎。",
+          "en": "Honestly. You're so careful about everything else, and the minute there's a form you go all sloppy."
+        },
+        {
+          "speaker": "周明",
+          "zh": "因为我讨厌写表格嘛。",
+          "en": "That's because I hate forms."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "还有，旅游公司说，表格写好以后要用传真发过去。",
+          "en": "And the travel company says once the form's done, it has to be sent by fax."
+        },
+        {
+          "speaker": "周明",
+          "zh": "传真？",
+          "en": "Fax?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "现在还有人用传真？",
+          "en": "People still use fax machines?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "他们就要传真，我有什么办法？",
+          "en": "That's what they want. What am I supposed to do about it?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "我们公司好像有一台。",
+          "en": "I think there's one at my office."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "那你明天早上就去发，千万别再忘记了。",
+          "en": "Then send it first thing tomorrow, and do NOT forget this time."
+        },
+        {
+          "speaker": "周明",
+          "zh": "明天上午我要开会，恐怕来不及。",
+          "en": "I've got a meeting tomorrow morning. I'm afraid I won't have time."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "周明！",
+          "en": "Zhou Ming!"
+        },
+        {
+          "speaker": "周明",
+          "zh": "开玩笑的，我现在就去公司。",
+          "en": "Kidding. I'll head to the office right now."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "这可是我们第一次一起出去旅游。",
+          "en": "This is our first trip abroad together!"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "那儿的导游我已经找好了，参观的地方也都安排好了。",
+          "en": "I've already booked the tour guide, and sorted out all the places we're visiting."
+        },
+        {
+          "speaker": "周明",
+          "zh": "那我负责什么？",
+          "en": "So what's my job?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "你？",
+          "en": "You?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "你就负责别再写错号码。",
+          "en": "Your job is to not get the number wrong again."
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "输了就输了",
+      "titleEn": "You lost. So what?",
+      "names": [
+        "郑伟",
+        "许文",
+        "周明"
+      ],
+      "lines": [
+        {
+          "speaker": "许文",
+          "zh": "你回来的时候把门推得那么响，我还以为出了什么事。",
+          "en": "You shoved the door so hard when you came in, I thought something had happened."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "别跟我说话。",
+          "en": "Don't talk to me."
+        },
+        {
+          "speaker": "许文",
+          "zh": "哦，又输了？",
+          "en": "Oh. Lost again?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "我没输！",
+          "en": "I did not lose!"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "是周明今天太厉害了。",
+          "en": "Zhou Ming was just on fire today."
+        },
+        {
+          "speaker": "许文",
+          "zh": "比了几次？",
+          "en": "How many matches did you play?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "三次。",
+          "en": "Three."
+        },
+        {
+          "speaker": "许文",
+          "zh": "输了几次？",
+          "en": "How many did you lose?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "三次。",
+          "en": "Three."
+        },
+        {
+          "speaker": "许文",
+          "zh": "那你就是输了呀。",
+          "en": "So you lost, then."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "最后那一下，他肯定是故意的！",
+          "en": "That last shot, he did it on purpose, I know it!"
+        },
+        {
+          "speaker": "许文",
+          "zh": "周明刚才给我打电话了。",
+          "en": "Zhou Ming just called me."
+        },
+        {
+          "speaker": "许文",
+          "zh": "他说他打电话给你，你挂了三次。",
+          "en": "He said he kept calling you and you hung up on him three times."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "我当时太激动了。",
+          "en": "I was all worked up."
+        },
+        {
+          "speaker": "许文",
+          "zh": "郑伟，你冷静一点儿。",
+          "en": "Zheng Wei, calm down a bit."
+        },
+        {
+          "speaker": "许文",
+          "zh": "输了比赛没关系，可是输了还没礼貌，就是你的问题了。",
+          "en": "Losing a match is fine. Losing and then being rude about it, that's on you."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "你到底是谁的女朋友？",
+          "en": "Whose girlfriend are you, exactly?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "就是因为我是你的女朋友，我才跟你说这些。",
+          "en": "It's because I'm your girlfriend that I'm telling you this."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "你一点儿都不同情我。",
+          "en": "You don't feel sorry for me at all."
+        },
+        {
+          "speaker": "许文",
+          "zh": "同情你？",
+          "en": "Feel sorry for you?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "我为什么要同情你？",
+          "en": "Why on earth would I?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "快给周明打电话吧，他会原谅你的。",
+          "en": "Go on, call Zhou Ming. He'll forgive you."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "好吧好吧。",
+          "en": "Fine, fine."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "喂，周明，刚才是我不对，你别生气啊。",
+          "en": "Hello, Zhou Ming? Sorry about earlier. Don't be mad, OK?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "什么？",
+          "en": "What?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "你一点儿都没生气？",
+          "en": "You weren't even mad?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "那下个星期我们再比一次！",
+          "en": "Then let's play again next week!"
+        },
+        {
+          "speaker": "许文",
+          "zh": "哈哈，看来你还没输够。",
+          "en": "Ha! Looks like you haven't lost enough yet."
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "七十岁的学生",
+      "titleEn": "A seventy-year-old student",
+      "lines": [
+        {
+          "speaker": "记者",
+          "zh": "爷爷，您好，我是电视台的记者。",
+          "en": "Hello, sir. I'm a reporter from the TV station."
+        },
+        {
+          "speaker": "记者",
+          "zh": "听说您今年七十岁，还报名上了大学？",
+          "en": "I hear you're seventy this year and you've signed up for university?"
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "哈哈，不是真正的大学，是给老人上课的地方。",
+          "en": "Ha! Not a real university. It's a place that runs classes for old folks."
+        },
+        {
+          "speaker": "记者",
+          "zh": "您学的是什么？",
+          "en": "What are you studying?"
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "电脑。",
+          "en": "Computers."
+        },
+        {
+          "speaker": "记者",
+          "zh": "七十岁才开始学电脑，您不担心吗？",
+          "en": "Starting computers at seventy, weren't you worried?"
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "刚开始的时候，我连电脑都不敢开，担心把它弄坏了。",
+          "en": "At first I didn't even dare turn the thing on. I was worried I'd break it."
+        },
+        {
+          "speaker": "记者",
+          "zh": "现在呢？",
+          "en": "And now?"
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "现在我都会自己上网看京剧了。",
+          "en": "Now I go online and watch Beijing opera all by myself."
+        },
+        {
+          "speaker": "记者",
+          "zh": "真厉害！",
+          "en": "Impressive!"
+        },
+        {
+          "speaker": "记者",
+          "zh": "老师说，您是班里最认真的学生。",
+          "en": "Your teacher says you're the most hard-working student in the class."
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "那当然，每次上课以前我都会预习，老师讲的重点我都写下来。",
+          "en": "Of course. I prepare before every class, and I write down every key point the teacher makes."
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "我家住在郊区，来上课要坐一个多小时的车，不认真就白来了。",
+          "en": "I live out in the suburbs. It's over an hour on the bus to get here, so if I don't work hard, it's a wasted trip."
+        },
+        {
+          "speaker": "记者",
+          "zh": "听说下个月有大学生要来参观，学校让您代表大家欢迎他们？",
+          "en": "I hear some university students are coming to visit next month, and the school has asked you to welcome them on everyone's behalf?"
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "对，这可是我第一次当代表，现在想起来我就激动。",
+          "en": "That's right. It's my first time representing anyone. Just thinking about it gets me excited."
+        },
+        {
+          "speaker": "记者",
+          "zh": "您真自信。",
+          "en": "You're very confident."
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "人老了，更要自信。",
+          "en": "The older you get, the more confident you need to be."
+        },
+        {
+          "speaker": "记者",
+          "zh": "最后一个问题：您以后还有什么打算？",
+          "en": "Last question: what are your plans for the future?"
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "等我学好了电脑，再去读个博士！",
+          "en": "Once I've got the hang of computers, I'm going for a PhD!"
+        },
+        {
+          "speaker": "记者",
+          "zh": "博士？",
+          "en": "A PhD?"
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "哈哈，开玩笑的，小伙子。",
+          "en": "Ha! I'm kidding, young man."
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "不过，谁知道呢？",
+          "en": "But then again, who knows?"
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "passage",
+      "title": "明天再说",
+      "titleEn": "I'll do it tomorrow",
+      "lines": [
+        {
+          "zh": "很多人都有这样的习惯：今天的事情，总是想明天再做。",
+          "en": "A lot of people have this habit: whatever needs doing today, they'd rather do tomorrow."
+        },
+        {
+          "zh": "拿我自己来说，上学的时候，老师让我们预习，我总是说明天再预习。",
+          "en": "Take me, for example. At school, when the teacher told us to prepare for the next lesson, I'd always say I'd do it tomorrow."
+        },
+        {
+          "zh": "结果到了上课的时候，老师讲的重点我经常听不懂。",
+          "en": "So when the lesson came round, I often couldn't follow the key points."
+        },
+        {
+          "zh": "工作以后也一样。",
+          "en": "It was the same once I started work."
+        },
+        {
+          "zh": "有一次，经理让我做一个调查，我一直等到最后一天才开始做。",
+          "en": "Once, my manager asked me to put together a survey, and I waited until the very last day to start."
+        },
+        {
+          "zh": "那天晚上我做到三点，做得特别马虎。",
+          "en": "I was up until three that night, and the work was really sloppy."
+        },
+        {
+          "zh": "第二天经理看了以后，什么也没说，可是我能看出来，他很失望。",
+          "en": "The next day my manager read it and said nothing, but I could tell he was disappointed."
+        },
+        {
+          "zh": "从那以后，我开始重视这个问题。",
+          "en": "From then on, I started taking the problem seriously."
+        },
+        {
+          "zh": "现在，我每天早上都会把要做的事情写在手机里，做完一件，就在后面写一个“好”字。",
+          "en": "Now every morning I write down what needs doing in my phone, and each time I finish something, I put a tick next to it."
+        },
+        {
+          "zh": "其实开始做最难，只要开始了，事情往往没有想的那么难。",
+          "en": "Really, starting is the hardest part. Once you get going, things usually aren't as hard as you thought."
+        },
+        {
+          "zh": "这篇文章，我就只用了一个晚上。",
+          "en": "This piece, for one, took me just a single evening."
+        }
+      ]
+    },
+    {
+      "slot": 5,
+      "kind": "passage",
+      "title": "那个导游",
+      "titleEn": "That tour guide",
+      "lines": [
+        {
+          "zh": "去年我去南方旅游，遇到了一个很特别的导游。",
+          "en": "Last year I went travelling in the south and met a rather remarkable tour guide."
+        },
+        {
+          "zh": "她只有二十多岁，个子不高，说话的声音却特别好听。",
+          "en": "She was only in her twenties and not very tall, but her voice was lovely."
+        },
+        {
+          "zh": "我们中间有一位先生，觉得她太年轻，一点儿也不重视她的意见，还经常说她讲错了。",
+          "en": "One man in our group thought she was too young, paid no attention to anything she said, and kept telling her she'd got things wrong."
+        },
+        {
+          "zh": "要是换了别人，恐怕已经生气了。",
+          "en": "Anyone else would probably have lost their temper long before."
+        },
+        {
+          "zh": "可是她一点儿也不激动，每次都很有礼貌地回答他的问题。",
+          "en": "But she never got flustered, and answered every one of his questions politely."
+        },
+        {
+          "zh": "最后一天，那位先生不好意思地跟她说了对不起，请她原谅。",
+          "en": "On the last day, the man sheepishly apologised and asked her to forgive him."
+        },
+        {
+          "zh": "她笑着说没关系，很多人第一次跟她见面都这样。",
+          "en": "She just smiled and said it was fine. Lots of people were like that the first time they met her."
+        },
+        {
+          "zh": "我觉得，她的自信不是来自声音大，而是来自对自己工作的了解。",
+          "en": "To me, her confidence didn't come from talking loudly. It came from knowing her job inside out."
+        },
+        {
+          "zh": "自信的人不需要别人同情，也不害怕别人比自己优秀。",
+          "en": "Confident people don't need anyone's sympathy, and they're not afraid of others being better than them."
+        },
+        {
+          "zh": "所以他们才敢尊重每一个人。",
+          "en": "That's exactly why they can afford to respect everyone."
+        },
+        {
+          "zh": "到现在，我还记得她站在车前面笑的样子。",
+          "en": "I can still picture her standing at the front of the coach, smiling."
+        }
+      ]
+    }
+  ]
+}

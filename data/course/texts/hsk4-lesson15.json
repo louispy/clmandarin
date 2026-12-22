@@ -1,0 +1,486 @@
+{
+  "level": 4,
+  "lesson": 15,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "星期六的早上",
+      "titleEn": "Saturday morning",
+      "names": [
+        "唐芳",
+        "豆豆"
+      ],
+      "lines": [
+        {
+          "speaker": "唐芳",
+          "zh": "豆豆！",
+          "en": "Doudou!"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "闹钟已经响了三遍了，快起床！",
+          "en": "Your alarm's gone off three times. Up you get!"
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "我还没醒呢。",
+          "en": "I'm not awake yet."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "没醒怎么还能说话？",
+          "en": "Then how come you can talk?"
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "妈妈，我肚子疼。",
+          "en": "Mummy, my tummy hurts."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "又疼了？",
+          "en": "Again?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "真疼还是假疼？",
+          "en": "Real hurting or pretend hurting?"
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "真的，特别疼。",
+          "en": "Real. It really, really hurts."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "奇怪，怎么每个星期六要去弹钢琴，你的肚子就疼？",
+          "en": "Funny how your tummy always hurts on Saturdays when it's time for piano."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "我又不是故意的。",
+          "en": "It's not like I'm doing it on purpose."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "哦，我想起来了，老师说她今天生病了。",
+          "en": "Oh, and I just remembered, my teacher said she's sick today."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "是吗？",
+          "en": "Is that right?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "她半个小时以前刚给我发了短信，说九点等你。",
+          "en": "She texted me half an hour ago saying she'll see you at nine."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "嗯…",
+          "en": "Um..."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "豆豆，我怀疑你在骗我。",
+          "en": "Doudou, I have a feeling you're fibbing."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "我没骗你！",
+          "en": "I'm not fibbing!"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "好吧，既然肚子疼，那今天就不去了。",
+          "en": "Fine. If your tummy hurts, we won't go today."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "真的？",
+          "en": "Really?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "真的，你就在家整理房间吧。",
+          "en": "Really. You can stay home and tidy your room instead."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "你看你把房间弄得多乱，衣服、书到处都是。",
+          "en": "Look at the mess you've made in here. Clothes and books everywhere."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "啊？",
+          "en": "What?"
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "妈妈，我好像不疼了。",
+          "en": "Mummy, I think it's stopped hurting."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "那就快点儿，八点半左右我们就得出门，否则就赶不上了。",
+          "en": "Then hurry up. We need to be out the door around half eight or we won't make it."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "妈妈，你骗我！",
+          "en": "Mummy, you tricked me!"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "是谁骗谁啊？",
+          "en": "Who's tricking who here?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "快起来吧，别这么懒！",
+          "en": "Now up you get, lazybones!"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "一点儿都不疼",
+      "titleEn": "Didn't hurt a bit",
+      "names": [
+        "豆豆"
+      ],
+      "lines": [
+        {
+          "speaker": "护士",
+          "zh": "小朋友，几岁了？",
+          "en": "How old are you, sweetheart?"
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "六岁。",
+          "en": "Six."
+        },
+        {
+          "speaker": "护士",
+          "zh": "六岁啊，那是大孩子了。",
+          "en": "Six! That's a big boy."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "阿姨，打针疼不疼？",
+          "en": "Does the shot hurt?"
+        },
+        {
+          "speaker": "护士",
+          "zh": "就疼一下。",
+          "en": "Just for a second."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "你骗人。",
+          "en": "You're fibbing."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "上次那个护士也是这么说的，结果我哭了。",
+          "en": "The last nurse said that too, and I ended up crying."
+        },
+        {
+          "speaker": "护士",
+          "zh": "哈哈，那阿姨不骗你。",
+          "en": "Ha! All right, no fibbing."
+        },
+        {
+          "speaker": "护士",
+          "zh": "有一点儿疼，但是一分钟左右就好了。",
+          "en": "It'll hurt a bit, but it'll be over in a minute or so."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "我爸爸在外面等我，他比我还害怕打针。",
+          "en": "My dad's waiting outside. He's even more scared of shots than me."
+        },
+        {
+          "speaker": "护士",
+          "zh": "是吗？",
+          "en": "Is he?"
+        },
+        {
+          "speaker": "护士",
+          "zh": "那你要比爸爸勇敢啊。",
+          "en": "Then you'll have to be braver than him."
+        },
+        {
+          "speaker": "护士",
+          "zh": "来，坐好，千万别害怕。",
+          "en": "Come on, sit nicely. And don't be scared, OK?"
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "等一下！",
+          "en": "Wait!"
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "我想起来了，我还没去厕所。",
+          "en": "I just remembered, I haven't been to the toilet."
+        },
+        {
+          "speaker": "护士",
+          "zh": "你爸爸刚才说，你来以前已经去过了。",
+          "en": "Your dad said you went before you came in."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "那好吧。",
+          "en": "Oh. Fine, then."
+        },
+        {
+          "speaker": "护士",
+          "zh": "好了！",
+          "en": "All done!"
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "啊？",
+          "en": "Huh?"
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "已经好了？",
+          "en": "That's it?"
+        },
+        {
+          "speaker": "护士",
+          "zh": "你真棒，一次都没哭。",
+          "en": "You were brilliant. Not a single tear."
+        },
+        {
+          "speaker": "护士",
+          "zh": "我们儿童医院每次都用小礼物来表扬勇敢的孩子，这个给你。",
+          "en": "Here at the children's hospital we always give brave kids a little present. This one's for you."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "谢谢阿姨。",
+          "en": "Thank you."
+        },
+        {
+          "speaker": "护士",
+          "zh": "哎，怎么还害羞了？",
+          "en": "Aw, why so shy all of a sudden?"
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "我要去告诉爸爸，我一点儿都不害怕！",
+          "en": "I'm going to tell Dad I wasn't scared at all!"
+        },
+        {
+          "speaker": "护士",
+          "zh": "刚才是谁要去厕所的？",
+          "en": "And who was it that suddenly needed the toilet?"
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "当爷爷就不一样了",
+      "titleEn": "Being a grandpa is different",
+      "lines": [
+        {
+          "speaker": "奶奶",
+          "zh": "都十点了，孙子还在睡觉。",
+          "en": "It's ten o'clock and our grandson is still asleep."
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "放寒假嘛，让他多睡一会儿。",
+          "en": "It's the winter holidays. Let him have a lie-in."
+        },
+        {
+          "speaker": "奶奶",
+          "zh": "他每天晚上十二点左右才睡觉，早上十点才起床，这合适吗？",
+          "en": "He goes to bed around midnight every night and doesn't get up till ten. Is that OK?"
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "孩子都是这样的。",
+          "en": "All kids are like that."
+        },
+        {
+          "speaker": "奶奶",
+          "zh": "你以前不是这么说的。",
+          "en": "That's not what you used to say."
+        },
+        {
+          "speaker": "奶奶",
+          "zh": "我想起来了，他父亲小的时候，晚上九点不睡觉，你就要批评他半天。",
+          "en": "I remember now. When his father was little, if he wasn't in bed by nine, you'd tell him off for ages."
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "那时候我是父亲，现在我是爷爷，不一样。",
+          "en": "Back then I was a father. Now I'm a grandpa. It's different."
+        },
+        {
+          "speaker": "奶奶",
+          "zh": "有什么不一样？",
+          "en": "How is it different?"
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "当父亲要教育孩子，当爷爷只要让孙子高兴就行了。",
+          "en": "A father has to bring the kids up properly. A grandpa just has to keep his grandson happy."
+        },
+        {
+          "speaker": "奶奶",
+          "zh": "你当了三十年经理，管理过几百个人，却拿一个孩子没办法。",
+          "en": "Thirty years as a manager, hundreds of people under you, and one child has you beaten."
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "那不一样，他们又不是我孙子。",
+          "en": "That's different. None of them were my grandson."
+        },
+        {
+          "speaker": "奶奶",
+          "zh": "昨天他的作业错了一半，你还说他聪明。",
+          "en": "Yesterday he got half his homework wrong, and you still told him he's clever."
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "他本来就不笨，就是有点儿粗心。",
+          "en": "He's not stupid. He's just a bit careless."
+        },
+        {
+          "speaker": "奶奶",
+          "zh": "你呀，总是这么说，他会骄傲的。",
+          "en": "You and your sweet talk. You'll make him big-headed."
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "好好好，等他醒了，我就让他自己整理房间。",
+          "en": "All right, all right. When he wakes up, I'll make him tidy his own room."
+        },
+        {
+          "speaker": "奶奶",
+          "zh": "这还差不多。",
+          "en": "That's more like it."
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "不过，先让他吃点儿东西再说。",
+          "en": "But first, let him have something to eat."
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "passage",
+      "title": "表扬还是批评",
+      "titleEn": "Praise or criticism?",
+      "lines": [
+        {
+          "zh": "孩子做错了事情，爸爸妈妈是应该批评，还是应该表扬？",
+          "en": "When a child gets something wrong, should parents criticise or praise?"
+        },
+        {
+          "zh": "有的爸爸妈妈觉得，孩子需要多表扬，这样才会有信心。",
+          "en": "Some parents think children need lots of praise, because that's how they gain confidence."
+        },
+        {
+          "zh": "也有的爸爸妈妈担心，表扬太多，孩子会骄傲，所以批评得多。",
+          "en": "Others worry that too much praise makes children big-headed, so they criticise more."
+        },
+        {
+          "zh": "我觉得，表扬和批评都没有错，关键是方法要合适。",
+          "en": "I think there's nothing wrong with either. What matters is getting the approach right."
+        },
+        {
+          "zh": "比如，孩子考试的时候太粗心，做错了几个题，千万不要说“你真笨”。",
+          "en": "Say a child is careless in a test and gets a few questions wrong. Whatever you do, don't say \"you're so stupid\"."
+        },
+        {
+          "zh": "这样说只会让他越来越没有信心。",
+          "en": "Words like that will only make him less and less sure of himself."
+        },
+        {
+          "zh": "可以先表扬他做对的地方，再告诉他哪里可以做得更好。",
+          "en": "You can praise what he got right first, then tell him where he could do better."
+        },
+        {
+          "zh": "表扬也不能太随便，只说“你真棒”是不够的。",
+          "en": "Praise shouldn't be careless either. Just saying \"great job\" isn't enough."
+        },
+        {
+          "zh": "要让孩子知道，他是哪里做得棒。",
+          "en": "Children need to know exactly what they did well."
+        },
+        {
+          "zh": "我的一个朋友就用这个方法来教育她的女儿。",
+          "en": "A friend of mine uses this approach with her daughter."
+        },
+        {
+          "zh": "现在，她女儿每次做完作业，都会自己认真检查一遍。",
+          "en": "These days, every time her daughter finishes her homework, she checks it through carefully on her own."
+        }
+      ]
+    },
+    {
+      "slot": 5,
+      "kind": "passage",
+      "title": "那天下午",
+      "titleEn": "That afternoon",
+      "lines": [
+        {
+          "zh": "我十岁左右的时候，有一次在楼下踢足球，不小心把邻居家的窗户弄坏了。",
+          "en": "When I was about ten, I was playing football downstairs one day and accidentally broke the neighbours' window."
+        },
+        {
+          "zh": "我很害怕，马上跑回了家。",
+          "en": "I was terrified and ran straight home."
+        },
+        {
+          "zh": "晚上邻居来问，我骗父亲说，不是我。",
+          "en": "That evening the neighbour came round asking, and I lied to my father that it wasn't me."
+        },
+        {
+          "zh": "父亲没有说话，只是看了我很久。",
+          "en": "My father didn't say anything. He just looked at me for a long time."
+        },
+        {
+          "zh": "第二天下午，他带我去敲了邻居家的门。",
+          "en": "The next afternoon, he took me to knock on the neighbours' door."
+        },
+        {
+          "zh": "他没有批评我，只是让我自己跟邻居说对不起。",
+          "en": "He didn't scold me. He just had me apologise to the neighbours myself."
+        },
+        {
+          "zh": "后来，父亲让我用自己的零花钱来买新窗户。",
+          "en": "Then my father had me pay for a new window out of my own pocket money."
+        },
+        {
+          "zh": "那几个月，我一块糖都没买过。",
+          "en": "For months after that, I didn't buy a single sweet."
+        },
+        {
+          "zh": "现在想起来，我真的很感谢父亲。",
+          "en": "Looking back now, I'm really grateful to my father."
+        },
+        {
+          "zh": "他没有说我是坏孩子，但是让我明白，做错了事情就要自己负责。",
+          "en": "He never called me a bad kid, but he made me understand that when you do something wrong, you have to own it."
+        },
+        {
+          "zh": "现在我也当父亲了，每次儿子做错事情，我都会想到那天下午。",
+          "en": "Now I'm a father too, and every time my son does something wrong, I think of that afternoon."
+        }
+      ]
+    }
+  ]
+}

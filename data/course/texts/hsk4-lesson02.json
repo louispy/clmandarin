@@ -1,0 +1,420 @@
+{
+  "level": 4,
+  "lesson": 2,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "新公司",
+      "titleEn": "The new job",
+      "names": [
+        "周明",
+        "郑伟",
+        "佳佳"
+      ],
+      "lines": [
+        {
+          "speaker": "周明",
+          "zh": "你今天怎么不说话？",
+          "en": "Why so quiet today?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "别问了。",
+          "en": "Don't ask."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "换工作快一个月了，我还是不适应。",
+          "en": "It's been nearly a month at the new job and I still haven't settled in."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "新同事平时很少聊天，只说工作。",
+          "en": "My new colleagues hardly ever chat. It's all work, work, work."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "我开个玩笑，大家都看着我，好像我说错了什么。",
+          "en": "I crack a joke and they all just stare at me, like I've said something wrong."
+        },
+        {
+          "speaker": "周明",
+          "zh": "哈哈！",
+          "en": "Ha!"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "你还笑！",
+          "en": "Oh, you think that's funny?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "我这么爱说话的人，到了那儿却一个朋友都没交到。",
+          "en": "Me, of all people, and I haven't made a single friend there."
+        },
+        {
+          "speaker": "周明",
+          "zh": "哎，这个星期六我们几个老同学有个聚会，你也来吧。",
+          "en": "Hey, a few of my old classmates are getting together this Saturday. Come along."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "不去，我最讨厌跟不认识的人吃饭。",
+          "en": "No thanks. I hate eating with people I don't know."
+        },
+        {
+          "speaker": "周明",
+          "zh": "你？",
+          "en": "You?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "我才不相信。",
+          "en": "Yeah, right."
+        },
+        {
+          "speaker": "周明",
+          "zh": "佳佳专门让我叫上你的。",
+          "en": "Jiajia told me to bring you, specifically."
+        },
+        {
+          "speaker": "周明",
+          "zh": "她说上次你没来，大家都觉得很无聊。",
+          "en": "She says last time you didn't come, everyone was bored stiff."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "那好吧，我是为了佳佳去的，不是为了你。",
+          "en": "Oh, fine. But I'm going for Jiajia, not for you."
+        },
+        {
+          "speaker": "周明",
+          "zh": "好好好，你说什么都对。",
+          "en": "Sure, sure. Whatever you say."
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "世界真小",
+      "titleEn": "Small world",
+      "names": [
+        "宋佳",
+        "许文",
+        "周明",
+        "郑伟"
+      ],
+      "lines": [
+        {
+          "speaker": "许文",
+          "zh": "宋佳？",
+          "en": "Song Jia?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "许文！",
+          "en": "Xu Wen!"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "真的是你啊！",
+          "en": "It really is you!"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "毕业以后，我们差不多三年没见面了吧？",
+          "en": "We haven't seen each other since graduation. That's about three years, isn't it?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "三年多了！",
+          "en": "More than three!"
+        },
+        {
+          "speaker": "许文",
+          "zh": "我给你发了好几次短信，你一次都没回。",
+          "en": "I texted you loads of times and you never replied once."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "哎呀，我换了手机号，跟大家都没联系了，真对不起！",
+          "en": "Oh no, I changed my number and lost touch with everyone. I'm so sorry!"
+        },
+        {
+          "speaker": "许文",
+          "zh": "那今天你得请我喝咖啡。",
+          "en": "Then you're buying me a coffee today."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "没问题，正好我也逛累了。",
+          "en": "Deal. I'm tired of shopping anyway."
+        },
+        {
+          "speaker": "许文",
+          "zh": "快说说，有男朋友了吗？",
+          "en": "So, tell me. Got a boyfriend?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "有了，他叫周明。",
+          "en": "I have. His name's Zhou Ming."
+        },
+        {
+          "speaker": "许文",
+          "zh": "等一下，他是不是学法律的？",
+          "en": "Wait. Did he study law?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "你怎么知道？",
+          "en": "How do you know that?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "我男朋友的好朋友也叫周明，也是学法律的！",
+          "en": "My boyfriend's best mate is called Zhou Ming, and he studied law too!"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "你男朋友不会是郑伟吧？",
+          "en": "Your boyfriend isn't Zheng Wei, is he?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "就是他！",
+          "en": "That's him!"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "哈哈，世界真小！",
+          "en": "Ha, small world!"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "星期六有个聚会，周明正好要带他来。",
+          "en": "There's a party on Saturday, and Zhou Ming happens to be bringing him."
+        },
+        {
+          "speaker": "许文",
+          "zh": "那我也去，你先别告诉他。",
+          "en": "Then I'm coming too. Don't tell him yet."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "好，但是你先把手机号给我，这次我们一定要经常联系！",
+          "en": "OK, but give me your number first. This time we're staying in touch!"
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "回家的路上",
+      "titleEn": "On the way home",
+      "names": [
+        "许文",
+        "郑伟",
+        "周明",
+        "宋佳"
+      ],
+      "lines": [
+        {
+          "speaker": "许文",
+          "zh": "你今天特别爱说话。",
+          "en": "You were chatty tonight."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "好久没这么高兴了。",
+          "en": "I haven't had that much fun in ages."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "你和宋佳是大学同学，怎么从来没说过？",
+          "en": "You and Song Jia were at uni together? How come you never mentioned it?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "我怎么知道你朋友的女朋友是她啊！",
+          "en": "How was I supposed to know your friend's girlfriend was her?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "哎，周明说你在新公司不太快乐？",
+          "en": "Hey, Zhou Ming says you're not too happy at the new company?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "他怎么什么都说啊！",
+          "en": "Does he have to tell everyone everything?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "你为什么不告诉我？",
+          "en": "Why didn't you tell me?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "不想麻烦你嘛，你平时也那么忙。",
+          "en": "I didn't want to bother you. You're always so busy."
+        },
+        {
+          "speaker": "许文",
+          "zh": "这有什么麻烦的？",
+          "en": "How is that bothering me?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "你遇到困难，我却什么都不知道，你觉得我会高兴吗？",
+          "en": "You're having a hard time and I'm the last to know. Do you think that makes me happy?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "对不起。",
+          "en": "Sorry."
+        },
+        {
+          "speaker": "许文",
+          "zh": "下次有什么事，要及时告诉我，知道吗？",
+          "en": "Next time something's up, tell me straight away. Got it?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "知道了。",
+          "en": "Got it."
+        },
+        {
+          "speaker": "许文",
+          "zh": "还有，别等同事来找你，你先去找他们聊天。",
+          "en": "And don't wait for your colleagues to come to you. Go and talk to them first."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "嗯，周明也是这么说的。",
+          "en": "Yeah, that's what Zhou Ming said too."
+        },
+        {
+          "speaker": "许文",
+          "zh": "你看，真正的朋友想的都差不多。",
+          "en": "See? Real friends all think alike."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "那你是我的朋友，还是我的女朋友？",
+          "en": "So are you my friend, or my girlfriend?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "你说呢？",
+          "en": "What do you think?"
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "passage",
+      "title": "朋友像镜子",
+      "titleEn": "Friends are a mirror",
+      "lines": [
+        {
+          "zh": "有人说，朋友就像镜子。",
+          "en": "People say a friend is like a mirror."
+        },
+        {
+          "zh": "如果你周围的人每天都说没意思，你也会慢慢觉得生活很无聊。",
+          "en": "If the people around you spend every day saying how dull everything is, life will slowly start to seem dull to you too."
+        },
+        {
+          "zh": "有的朋友只说你爱听的，而真正的朋友会告诉你哪里做得不对。",
+          "en": "Some friends only tell you what you want to hear, while a true friend tells you where you're going wrong."
+        },
+        {
+          "zh": "尽管听了不舒服，却是为了你好。",
+          "en": "It may not be nice to hear, but it's for your own good."
+        },
+        {
+          "zh": "我大学的一个同学就是这样的朋友。",
+          "en": "A classmate of mine at university was that kind of friend."
+        },
+        {
+          "zh": "大一的时候，我每天晚上玩游戏玩到两三点，第二天上课总是迟到。",
+          "en": "In first year, I played video games till two or three every night and was always late for class the next day."
+        },
+        {
+          "zh": "别人都不说什么，只有她对我说：“你再这样下去就不能毕业了”。",
+          "en": "Nobody else said anything. Only she told me, \"Keep this up and you won't graduate.\""
+        },
+        {
+          "zh": "那时候我很生气，好几天没跟她说话。",
+          "en": "I was furious at the time and didn't speak to her for days."
+        },
+        {
+          "zh": "现在想起来，我真想好好谢谢她。",
+          "en": "Looking back now, I really want to thank her properly."
+        },
+        {
+          "zh": "因为是她让我第一次看清楚了自己。",
+          "en": "Because she was the one who first showed me myself clearly."
+        }
+      ]
+    },
+    {
+      "slot": 5,
+      "kind": "passage",
+      "title": "爷爷的短信",
+      "titleEn": "Grandpa's texts",
+      "names": [
+        "刘爷爷"
+      ],
+      "lines": [
+        {
+          "zh": "爷爷有一个认识了六十多年的老朋友，我们都叫他刘爷爷。",
+          "en": "Grandpa has a friend he has known for over sixty years. We all call him Grandpa Liu."
+        },
+        {
+          "zh": "他们小时候是同学，毕业以后，刘爷爷去了很远的城市工作。",
+          "en": "They were at school together as boys. After they finished, Grandpa Liu went to work in a city far away."
+        },
+        {
+          "zh": "那时候打电话很贵，两个人差不多一年才联系一次，友谊却一直没有变化。",
+          "en": "Phone calls were expensive back then, so they were in touch maybe once a year. But their friendship never changed."
+        },
+        {
+          "zh": "去年爷爷学会了发短信，现在每天早上一起床，就问刘爷爷睡得好不好。",
+          "en": "Last year Grandpa learned to text. Now, the moment he's up each morning, he asks Grandpa Liu how he slept."
+        },
+        {
+          "zh": "如果刘爷爷没有及时回，爷爷就会一直看手机，饭都吃不下。",
+          "en": "If Grandpa Liu doesn't reply quickly, Grandpa keeps checking his phone and can't even eat."
+        },
+        {
+          "zh": "他们交流的东西其实很简单：天气怎么样，中午吃了什么，腿还疼不疼。",
+          "en": "What they talk about is really simple: the weather, what they had for lunch, whether their legs still ache."
+        },
+        {
+          "zh": "爷爷说，年轻的时候，朋友是陪你玩儿的人；老了，朋友是理解你的人。",
+          "en": "Grandpa says that when you're young, friends are people to have fun with; when you're old, they're the people who understand you."
+        },
+        {
+          "zh": "他们的生活不像年轻人那么丰富，而这几条短信，就是他们每天最大的快乐。",
+          "en": "Their lives aren't as full as young people's, and those few texts are the best part of their day."
+        },
+        {
+          "zh": "上个月，刘爷爷坐了十个小时的车来看爷爷。",
+          "en": "Last month, Grandpa Liu travelled ten hours to come and see Grandpa."
+        },
+        {
+          "zh": "当两个老人重新见面的时候，他们很长时间都没有说话。",
+          "en": "When the two old men saw each other again, neither of them said a word for a long time."
+        },
+        {
+          "zh": "我在旁边看着，突然有点儿羡慕他们。",
+          "en": "Watching them, I suddenly felt a little envious."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,392 @@
+{
+  "level": 4,
+  "lesson": 4,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "郑伟的大计划",
+      "titleEn": "Zheng Wei's big plan",
+      "names": [
+        "周明",
+        "郑伟",
+        "许文"
+      ],
+      "lines": [
+        {
+          "speaker": "郑伟",
+          "zh": "告诉你一个消息，我不想上班了。",
+          "en": "Big news: I'm done with the office."
+        },
+        {
+          "speaker": "周明",
+          "zh": "什么？",
+          "en": "What?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "你上个月不是说已经适应了吗？",
+          "en": "Didn't you say last month you'd finally settled in?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "适应是适应了，但是工资太少，一个月才几千块。",
+          "en": "I've settled in all right, but the pay's rubbish. A few thousand a month."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "我一个朋友做水果生意，去年就赚了几十万！",
+          "en": "A mate of mine sells fruit, and he made hundreds of thousands last year!"
+        },
+        {
+          "speaker": "周明",
+          "zh": "你懂水果吗？",
+          "en": "What do you know about fruit?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "不懂，但是我会吃啊。",
+          "en": "Nothing. But I'm great at eating it."
+        },
+        {
+          "speaker": "周明",
+          "zh": "你以为做生意那么简单？",
+          "en": "You think running a business is that easy?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "我朋友说，其实并不难。",
+          "en": "My mate says it's really not that hard."
+        },
+        {
+          "speaker": "周明",
+          "zh": "他赚了钱，当然这么说。",
+          "en": "Well, he made money. Of course he'd say that."
+        },
+        {
+          "speaker": "周明",
+          "zh": "我不是说你不能做，但是你现在一点儿经验都没有。",
+          "en": "I'm not saying you can't do it. But right now you've got zero experience."
+        },
+        {
+          "speaker": "周明",
+          "zh": "先在公司积累几年经验，学点儿知识，以后再做也不晚。",
+          "en": "Spend a few years at the company building experience and learning the ropes. It won't be too late after that."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "等我积累完经验，人都老了。",
+          "en": "By the time I've built up all that experience, I'll be an old man."
+        },
+        {
+          "speaker": "周明",
+          "zh": "那你跟许文谈过了吗？",
+          "en": "So have you talked to Xu Wen about it?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "嗯，还没。",
+          "en": "Um... not yet."
+        },
+        {
+          "speaker": "周明",
+          "zh": "那你跟经理提了吗？",
+          "en": "Have you told your manager?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "也还没。",
+          "en": "Not yet either."
+        },
+        {
+          "speaker": "周明",
+          "zh": "哈哈，那你在跟谁说？",
+          "en": "Ha! So who exactly have you told?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "你啊，我先跟你练习一下嘛。",
+          "en": "You. I'm practising on you first."
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "第一个星期",
+      "titleEn": "First week",
+      "names": [
+        "宋佳",
+        "何经理",
+        "小宋"
+      ],
+      "lines": [
+        {
+          "speaker": "何经理",
+          "zh": "小宋，第一个星期怎么样？",
+          "en": "Song, how's your first week been?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "挺好的，就是要学的东西太多了。",
+          "en": "Good! There's just so much to learn."
+        },
+        {
+          "speaker": "何经理",
+          "zh": "慢慢来。",
+          "en": "Take it one step at a time."
+        },
+        {
+          "speaker": "何经理",
+          "zh": "下个月我们要做一个顾客调查，我想让你也参加。",
+          "en": "Next month we're running a customer survey, and I'd like you on it."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "我？",
+          "en": "Me?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "我才来一个星期。",
+          "en": "I've only been here a week."
+        },
+        {
+          "speaker": "何经理",
+          "zh": "我原来也担心你经验不够，但是这几天看你做得不错。",
+          "en": "I was worried at first that you didn't have enough experience, but you've done well this week."
+        },
+        {
+          "speaker": "何经理",
+          "zh": "这是调查的计划，按照计划，十五号以前要完成一半。",
+          "en": "Here's the plan for the survey. According to the plan, half of it needs to be done by the fifteenth."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "好，我保证按时完成，甚至可以提前！",
+          "en": "OK. I promise it'll be done on time. Maybe even early!"
+        },
+        {
+          "speaker": "何经理",
+          "zh": "不用提前，做好最重要。",
+          "en": "No need for early. Getting it right is what matters."
+        },
+        {
+          "speaker": "何经理",
+          "zh": "另外，提醒你一下，有问题就来问我，别自己乱做。",
+          "en": "And a word of warning: if you've got questions, come to me. Don't just wing it."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "知道了。",
+          "en": "Understood."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "何经理，我能问您一个问题吗？",
+          "en": "Mr He, can I ask you something?"
+        },
+        {
+          "speaker": "何经理",
+          "zh": "说吧。",
+          "en": "Go ahead."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "那么多人来应聘，您为什么选我？",
+          "en": "So many people applied. Why did you pick me?"
+        },
+        {
+          "speaker": "何经理",
+          "zh": "因为别的人都说自己完全没有缺点。",
+          "en": "Because everyone else claimed they had no weaknesses at all."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "哈哈，原来是这样！",
+          "en": "Ha, so that's why!"
+        },
+        {
+          "speaker": "何经理",
+          "zh": "还有，上班的时候，聊天还是少一点儿好。",
+          "en": "Oh, and a little less chatting during office hours wouldn't hurt."
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "第一份工资",
+      "titleEn": "The first paycheck",
+      "names": [
+        "宋佳",
+        "佳佳",
+        "周明"
+      ],
+      "lines": [
+        {
+          "speaker": "妈妈",
+          "zh": "佳佳，新工作顺利吗？",
+          "en": "Jiajia, how's the new job going?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "很顺利！",
+          "en": "Really well!"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "经理还让我参加一个调查呢。",
+          "en": "My manager's even put me on a survey project."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "才去一个星期就让你做这么多？",
+          "en": "One week in and they've already got you doing all that?"
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "别太累了，要按时吃饭。",
+          "en": "Don't overdo it. And eat proper meals."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "妈，我又不是孩子。",
+          "en": "Mum, I'm not a kid."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "下个星期我就能拿到第一份工资了，我请你和爸爸吃饭吧。",
+          "en": "I get my first paycheck next week. Let me take you and Dad out for dinner."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "吃什么饭啊，钱不要乱花。",
+          "en": "Dinner? Don't go throwing your money around."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "就吃一次嘛，听说做得好还有奖金呢。",
+          "en": "It's just one meal! And I hear there's a bonus if I do well."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "那好吧，叫上周明一起来。",
+          "en": "Oh, all right then. Bring Zhou Ming along."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "你怎么总是想着他？",
+          "en": "Why's it always about him?"
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "我得再看看他。",
+          "en": "I need another look at him."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "你上次不是已经看过了吗？",
+          "en": "Didn't you already have a look last time?"
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "看一次哪儿够啊！",
+          "en": "Once is nowhere near enough!"
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "passage",
+      "title": "年轻人和钱",
+      "titleEn": "Young people and money",
+      "lines": [
+        {
+          "zh": "现在很多年轻人一毕业，就想马上赚很多钱。",
+          "en": "These days, lots of young people want to make a fortune the moment they graduate."
+        },
+        {
+          "zh": "他们觉得工资太少，上班没意思，甚至有人借钱去做生意。",
+          "en": "They think salaries are too low and office jobs are boring. Some even borrow money to start a business."
+        },
+        {
+          "zh": "他们以为，有了钱就有了一切。",
+          "en": "They think that once you have money, you have everything."
+        },
+        {
+          "zh": "我并不是说年轻人不能做生意，但是成功从来没有那么简单。",
+          "en": "I'm not saying young people shouldn't go into business, but success is never that simple."
+        },
+        {
+          "zh": "做生意需要经验，需要知识，也需要好的方法。",
+          "en": "Business takes experience, knowledge and the right approach."
+        },
+        {
+          "zh": "这些东西，学校里学不到，只能一年一年慢慢积累。",
+          "en": "You can't learn those at school. You can only build them up, year by year."
+        },
+        {
+          "zh": "我的一个同学毕业后就开了公司，不到一年，他不得不把公司关了。",
+          "en": "A classmate of mine started a company straight after graduating. Within a year, he had to shut it down."
+        },
+        {
+          "zh": "后来他去别的公司上了三年班，现在又开始做生意了，而且做得很好。",
+          "en": "He then worked for someone else for three years. Now he's back in business, and doing really well."
+        },
+        {
+          "zh": "他说，原来那三年才是他最大的收入。",
+          "en": "He says those three years turned out to be his biggest earnings of all."
+        }
+      ]
+    },
+    {
+      "slot": 5,
+      "kind": "passage",
+      "title": "爸爸的责任",
+      "titleEn": "Dad's sense of duty",
+      "lines": [
+        {
+          "zh": "我爸爸开了二十年饭店。",
+          "en": "My dad has run a restaurant for twenty years."
+        },
+        {
+          "zh": "有一年冬天，饭店前面的路坏了，生意差了很多，三个月都没有赚钱。",
+          "en": "One winter, the road outside the restaurant was torn up. Business fell right off, and for three months he didn't make a penny."
+        },
+        {
+          "zh": "但是每个月一号，爸爸都会按时给大家发工资。",
+          "en": "Yet on the first of every month, Dad paid everyone their wages on time."
+        },
+        {
+          "zh": "过新年的时候，他甚至还给每个人发了奖金。",
+          "en": "At New Year, he even gave everyone a bonus."
+        },
+        {
+          "zh": "那时候我不理解，就问他为什么不先少发一点儿。",
+          "en": "I didn't get it back then, and asked why he didn't just pay them less for a while."
+        },
+        {
+          "zh": "爸爸说：“他们每个人后面都有一个家，这是我的责任”。",
+          "en": "Dad said, \"Every one of them has a family to go home to. That's my responsibility.\""
+        },
+        {
+          "zh": "后来路又能走了，生意也慢慢好了起来。",
+          "en": "Later the road reopened, and business slowly picked up again."
+        },
+        {
+          "zh": "这么多年，饭店里的人很少离开。",
+          "en": "All these years, hardly anyone has left the restaurant."
+        },
+        {
+          "zh": "去年爸爸过生日，大家专门做了一个大蛋糕，蛋糕上写着：感谢您。",
+          "en": "On Dad's birthday last year, they made him a huge cake specially. On it was written: Thank you."
+        },
+        {
+          "zh": "那是我第一次看见爸爸哭。",
+          "en": "It was the first time I ever saw Dad cry."
+        }
+      ]
+    }
+  ]
+}

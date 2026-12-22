@@ -1,0 +1,514 @@
+{
+  "level": 4,
+  "lesson": 19,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "大厨房",
+      "titleEn": "The big kitchen",
+      "names": [
+        "周明",
+        "宋佳"
+      ],
+      "lines": [
+        {
+          "speaker": "宋佳",
+          "zh": "哇，这个厨房真大！",
+          "en": "Wow, this kitchen is huge!"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "比我现在住的地方的客厅还大。",
+          "en": "It's bigger than the living room where I live now."
+        },
+        {
+          "speaker": "周明",
+          "zh": "你别这么高兴，房东在外面听着呢。",
+          "en": "Don't look so pleased. The landlord's right outside listening."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "为什么？",
+          "en": "Why?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "他要是看出来你喜欢，就不便宜了。",
+          "en": "If he can tell you love it, the price goes up."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "哈哈，你想得真多。",
+          "en": "Ha! You overthink everything."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "不过我真的喜欢，你看，窗户外面都是树。",
+          "en": "But I really do love it. Look, there are trees all outside the window."
+        },
+        {
+          "speaker": "周明",
+          "zh": "就是离马路太近，可能有点儿吵。",
+          "en": "It's just a bit close to the road. It might be noisy."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "吵就吵吧，关上窗户就行了。",
+          "en": "So it's noisy. Shut the window and that's that."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "这个地方，我怎么看怎么舒服。",
+          "en": "The more I look at this place, the more at home I feel."
+        },
+        {
+          "speaker": "周明",
+          "zh": "我昨天晚上给房东打电话，他的电话一直占线。",
+          "en": "I tried calling the landlord last night, and his line was busy the whole time."
+        },
+        {
+          "speaker": "周明",
+          "zh": "他说想租的人特别多。",
+          "en": "He says loads of people want to rent it."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "啊？",
+          "en": "What?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "那我们租得上吗？",
+          "en": "So do we even stand a chance?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "不知道，所以我准备了几个问题。",
+          "en": "No idea. That's why I've prepared a few questions."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "你还把问题打印出来了？",
+          "en": "You printed your questions out?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "嗯，还给你复印了一份。",
+          "en": "Yep. And I made you a copy."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "周明！",
+          "en": "Zhou Ming!"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "你今天是来考试的吗？",
+          "en": "What is this, an exam?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "你要不要？",
+          "en": "Do you want it or not?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "要要要，给我吧。",
+          "en": "Yes, yes, give it here."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "要是租不上，我会难过一年的。",
+          "en": "If we don't get it, I'll be sad for a year."
+        },
+        {
+          "speaker": "周明",
+          "zh": "我知道。",
+          "en": "I know."
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "包饺子",
+      "titleEn": "Making dumplings",
+      "names": [
+        "周明",
+        "小周",
+        "佳佳"
+      ],
+      "lines": [
+        {
+          "speaker": "妈妈",
+          "zh": "小周，别在客厅坐着了，过来帮忙。",
+          "en": "Xiao Zhou, stop sitting around in the living room. Come and help."
+        },
+        {
+          "speaker": "周明",
+          "zh": "好，阿姨，我做什么？",
+          "en": "Sure. What can I do?"
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "先把外面的衣服脱了，厨房热。",
+          "en": "Take your jacket off first. It's hot in the kitchen."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "会包饺子吗？",
+          "en": "Can you make dumplings?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "会一点儿。",
+          "en": "A bit."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "那你包一个，我看看。",
+          "en": "Go on then, make one. Let me see."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "你这是饺子还是包子啊？",
+          "en": "Is that a dumpling or a bun?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "饺子吧？",
+          "en": "A dumpling? I think?"
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "太大了，而且这儿都破了。",
+          "en": "Far too big. And it's split right here."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "来，看我的。",
+          "en": "Here, watch me."
+        },
+        {
+          "speaker": "周明",
+          "zh": "阿姨，您太快了，我什么都没看清楚。",
+          "en": "You're too fast. I didn't catch any of that."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "我包了三十年了，这是功夫。",
+          "en": "I've been making them for thirty years. That's skill."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "哎，别拿那把刀，我自己来。",
+          "en": "Hey, put that knife down. I'll do it."
+        },
+        {
+          "speaker": "周明",
+          "zh": "我就是想帮您。",
+          "en": "I was only trying to help."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "按照你这个速度，今天晚上我们还吃得上饺子吗？",
+          "en": "At the rate you're going, will we even be eating dumplings tonight?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "我快一点儿。",
+          "en": "I'll speed up."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "你看这些，哪个是佳佳包的，看得出来吗？",
+          "en": "Look at these. Can you tell which ones Jiajia made?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "看得出来，破了的那几个。",
+          "en": "Easily. The split ones."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "哈哈，你还挺了解她。",
+          "en": "Ha! You know her pretty well."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "再包一个，我去戴个眼镜，好好看看。",
+          "en": "Make another. I'll put my glasses on and have a proper look."
+        },
+        {
+          "speaker": "周明",
+          "zh": "怎么样？",
+          "en": "Well?"
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "嗯，这个像样了。",
+          "en": "Hmm. Now that looks like something."
+        },
+        {
+          "speaker": "周明",
+          "zh": "真的？",
+          "en": "Really?"
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "比佳佳包的好。",
+          "en": "Better than Jiajia's."
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "理发以后",
+      "titleEn": "After the haircut",
+      "names": [
+        "郑伟",
+        "许文",
+        "周明"
+      ],
+      "lines": [
+        {
+          "speaker": "许文",
+          "zh": "郑伟，你在家里戴着帽子干什么？",
+          "en": "Zheng Wei, why are you wearing a hat indoors?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "没什么。",
+          "en": "No reason."
+        },
+        {
+          "speaker": "许文",
+          "zh": "拿下来我看看。",
+          "en": "Take it off. Let me see."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "不拿。",
+          "en": "No."
+        },
+        {
+          "speaker": "许文",
+          "zh": "快点儿！",
+          "en": "Come on!"
+        },
+        {
+          "speaker": "许文",
+          "zh": "哈哈，天啊，你这是在哪儿理发的？",
+          "en": "Ha! Oh my god, where did you get that haircut?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "楼下新开的那家。",
+          "en": "The new place downstairs."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "我理发的时候把眼镜拿下来了，什么都看不清楚。",
+          "en": "I took my glasses off for the cut, so I couldn't see a thing."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "师傅一直跟旁边的人聊天。",
+          "en": "The barber was chatting to the guy next to him the whole time."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "等我戴上眼镜一看，左边短，右边长。",
+          "en": "When I put my glasses back on and looked, the left was short and the right was long."
+        },
+        {
+          "speaker": "许文",
+          "zh": "那他没跟你道歉吗？",
+          "en": "Didn't he apologise?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "道歉了，还没收我的钱。",
+          "en": "He did. He didn't even charge me."
+        },
+        {
+          "speaker": "许文",
+          "zh": "那还不错啊。",
+          "en": "Well, that's not bad."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "不错什么啊？",
+          "en": "Not bad how?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "回来的时候，楼上的阿姨跟我打招呼，问我是不是新搬来的。",
+          "en": "On the way back, the lady upstairs said hello and asked if I'd just moved in."
+        },
+        {
+          "speaker": "许文",
+          "zh": "她不认识你了？",
+          "en": "She didn't recognise you?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "我住在这儿五年了！",
+          "en": "I've lived here five years!"
+        },
+        {
+          "speaker": "许文",
+          "zh": "你转过去，我看看后面。",
+          "en": "Turn around. Let me see the back."
+        },
+        {
+          "speaker": "许文",
+          "zh": "嗯，后面还可以。",
+          "en": "Hmm. The back's all right."
+        },
+        {
+          "speaker": "许文",
+          "zh": "没关系，一个月就长出来了。",
+          "en": "Never mind. It'll grow back in a month."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "一个月？",
+          "en": "A month?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "你站好，我照一张，给周明看看。",
+          "en": "Stand still. I'm taking a picture for Zhou Ming."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "许文！",
+          "en": "Xu Wen!"
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "passage",
+      "title": "家的味道",
+      "titleEn": "The taste of home",
+      "lines": [
+        {
+          "zh": "我出生在北方的一个小城市，从小就爱吃饺子。",
+          "en": "I was born in a small town in the north, and I've loved dumplings since I was little."
+        },
+        {
+          "zh": "小时候，妈妈每天早上给我两块零钱，让我去楼下买包子。",
+          "en": "When I was a kid, Mum gave me two yuan in change every morning to buy steamed buns downstairs."
+        },
+        {
+          "zh": "上大学以后，我去了南方。",
+          "en": "Then I went to university in the south."
+        },
+        {
+          "zh": "第一个学期，学校里的菜，我吃什么都觉得甜。",
+          "en": "That first term, everything I ate at uni tasted sweet to me."
+        },
+        {
+          "zh": "我最想的，还是妈妈包的饺子。",
+          "en": "What I missed most was Mum's dumplings."
+        },
+        {
+          "zh": "放寒假回家那天，我一进门，就看见妈妈在厨房里包饺子。",
+          "en": "The day I came home for the winter holidays, I walked in the door and there was Mum in the kitchen making dumplings."
+        },
+        {
+          "zh": "我一个人吃了三十个，妈妈在旁边一直笑。",
+          "en": "I ate thirty on my own, and Mum just sat there smiling the whole time."
+        },
+        {
+          "zh": "后来我自己也学着包，可是怎么包都不是那个味道。",
+          "en": "Later I learned to make them myself, but however I made them, they never tasted the same."
+        },
+        {
+          "zh": "我问妈妈有什么特别的方法，她说：“没有啊，就是一点儿盐”。",
+          "en": "I asked Mum if she had a secret. She said, \"No, just a little salt.\""
+        },
+        {
+          "zh": "现在我明白了，家的味道不在于菜做得好不好，而在于是谁为你做的。",
+          "en": "Now I understand. The taste of home isn't about how good the food is. It's about who made it for you."
+        },
+        {
+          "zh": "上个星期，我给妈妈打电话，说想吃饺子了。",
+          "en": "Last week I called Mum and said I was craving dumplings."
+        },
+        {
+          "zh": "她说：“那就回来吧”。",
+          "en": "She said, \"Then come home.\""
+        }
+      ]
+    },
+    {
+      "slot": 5,
+      "kind": "passage",
+      "title": "我和乒乓球",
+      "titleEn": "Me and table tennis",
+      "names": [
+        "日本",
+        "美国"
+      ],
+      "lines": [
+        {
+          "zh": "大学第一个学期，我报名参加了学校的乒乓球班。",
+          "en": "In my first term at university, I signed up for the university table tennis class."
+        },
+        {
+          "zh": "报名的表格上要写名字、性别、出生年月和国籍，还要交一张打印的照片。",
+          "en": "On the form you had to put your name, sex, date of birth and nationality, and hand in a printed photo."
+        },
+        {
+          "zh": "来报名的人国籍真的都不一样，有日本的，有美国的。",
+          "en": "The people who signed up really did come from all over: Japan, America and more."
+        },
+        {
+          "zh": "第一次上课，门口写着“禁止穿皮鞋”，大家只好把皮鞋脱了。",
+          "en": "At the first class, there was a sign on the door saying \"No leather shoes\", so we all had to take ours off."
+        },
+        {
+          "zh": "那天我们一直在练习一个动作，第二天我的胳膊都抬不起来了。",
+          "en": "We practised a single move the whole time, and the next day I couldn't even lift my arm."
+        },
+        {
+          "zh": "我这才知道，乒乓球看起来简单，其实很要功夫。",
+          "en": "That's when I learned that table tennis looks easy but takes real skill."
+        },
+        {
+          "zh": "学期结束的时候，学校里有一场比赛。",
+          "en": "At the end of term, there was a match at the university."
+        },
+        {
+          "zh": "那天观众的座位都坐满了，我紧张得不得了。",
+          "en": "Every seat in the stands was full that day, and I was a nervous wreck."
+        },
+        {
+          "zh": "结果我第一场就输了。",
+          "en": "I lost my very first game."
+        },
+        {
+          "zh": "后来我也试过羽毛球，还跟同学学过一段时间舞蹈。",
+          "en": "Since then I've tried badminton too, and spent a while learning dance with a classmate."
+        },
+        {
+          "zh": "总的来说，我还是最喜欢乒乓球。",
+          "en": "All things considered, table tennis is still my favourite."
+        },
+        {
+          "zh": "它不需要很大的地方，也不需要很多人，两个人、一张桌子就够了。",
+          "en": "It doesn't need a big space or lots of people. Two people and a table are enough."
+        },
+        {
+          "zh": "我到现在还没赢过几场，可是每个星期四晚上，我还是第一个到。",
+          "en": "I still hardly ever win, but every Thursday night I'm the first one there."
+        }
+      ]
+    }
+  ]
+}

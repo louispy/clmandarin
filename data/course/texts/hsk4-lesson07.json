@@ -1,0 +1,487 @@
+{
+  "level": 4,
+  "lesson": 7,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "一天一包",
+      "titleEn": "A pack a day",
+      "names": [
+        "郑伟"
+      ],
+      "lines": [
+        {
+          "speaker": "大夫",
+          "zh": "哪儿不舒服？",
+          "en": "What seems to be the problem?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "咳嗽，已经两个星期了。",
+          "en": "A cough. It's been two weeks."
+        },
+        {
+          "speaker": "大夫",
+          "zh": "晚上睡得好吗？",
+          "en": "Are you sleeping well?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "睡得很少。",
+          "en": "Not much."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "最近生意忙，每天工作到两三点。",
+          "en": "Business is busy at the moment. I'm working till two or three every night."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "早上来不及吃饭，中午也经常忘了吃。",
+          "en": "No time for breakfast, and I often forget lunch too."
+        },
+        {
+          "speaker": "大夫",
+          "zh": "你抽烟吗？",
+          "en": "Do you smoke?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "嗯，但是不多。",
+          "en": "Yeah, but not much."
+        },
+        {
+          "speaker": "大夫",
+          "zh": "一天多少？",
+          "en": "How much a day?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "一包吧。",
+          "en": "About a pack."
+        },
+        {
+          "speaker": "大夫",
+          "zh": "一包还不多？",
+          "en": "A pack is \"not much\"?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "嗯，有时候两包。",
+          "en": "Well… sometimes two."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "还有，最近鼻子经常流血。",
+          "en": "Oh, and I've been getting a lot of nosebleeds lately."
+        },
+        {
+          "speaker": "大夫",
+          "zh": "这么严重，怎么现在才来？",
+          "en": "That's serious. Why didn't you come in sooner?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "太忙了。",
+          "en": "Too busy."
+        },
+        {
+          "speaker": "大夫",
+          "zh": "我估计是太累了，还有就是抽烟太多。",
+          "en": "My guess is you're exhausted, and you're smoking far too much."
+        },
+        {
+          "speaker": "大夫",
+          "zh": "我给你开点儿药，但是最好的药是休息。",
+          "en": "I'll give you something for it, but the best medicine is rest."
+        },
+        {
+          "speaker": "大夫",
+          "zh": "以后别抽烟了。",
+          "en": "And no more smoking."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "那少抽烟可以吗？",
+          "en": "What about just cutting down?"
+        },
+        {
+          "speaker": "大夫",
+          "zh": "不可以。",
+          "en": "No."
+        },
+        {
+          "speaker": "大夫",
+          "zh": "要是再这样下去，你以后会后悔的。",
+          "en": "If you carry on like this, you'll regret it."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "好吧，听您的。",
+          "en": "Okay. You're the doctor."
+        },
+        {
+          "speaker": "大夫",
+          "zh": "是你女朋友让你来的吧？",
+          "en": "Your girlfriend made you come, didn't she?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "您怎么知道？",
+          "en": "How did you know?"
+        },
+        {
+          "speaker": "大夫",
+          "zh": "自己愿意来的人，不会等两个星期。",
+          "en": "People who come of their own accord don't wait two weeks."
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "就吃一口",
+      "titleEn": "Just one bite",
+      "names": [
+        "唐芳",
+        "杜海",
+        "豆豆"
+      ],
+      "lines": [
+        {
+          "speaker": "杜海",
+          "zh": "你怎么只吃这么一点儿？",
+          "en": "Why are you only eating that much?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "我在减肥。",
+          "en": "I'm on a diet."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "又减肥？",
+          "en": "Another diet?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "你看我的肚子。",
+          "en": "Look at my belly."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "挺好的啊，我就喜欢这样的。",
+          "en": "It's lovely. That's how I like it."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "别说好听的。",
+          "en": "Don't butter me up."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "我每天晚上都跟着手机运动。",
+          "en": "I'm working out every evening with a video on my phone."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "我知道，那些动作我看着都累。",
+          "en": "I know. I get tired just watching those moves."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "辛苦是辛苦，但是有用啊。",
+          "en": "It's hard work, sure, but it works."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "今天早上一看，掉了一公斤！",
+          "en": "This morning I checked, and I'd dropped a kilo!"
+        },
+        {
+          "speaker": "杜海",
+          "zh": "一公斤？",
+          "en": "A kilo?"
+        },
+        {
+          "speaker": "杜海",
+          "zh": "那是因为你早上没吃东西吧。",
+          "en": "That's because you skipped breakfast."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "杜海！",
+          "en": "Du Hai!"
+        },
+        {
+          "speaker": "杜海",
+          "zh": "好好好，我不反对你减肥，但是饭还是要吃的。",
+          "en": "Okay, okay. I'm not against the diet, but you still have to eat."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "你也应该减肥了。",
+          "en": "You could do with losing a bit yourself."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "我？",
+          "en": "Me?"
+        },
+        {
+          "speaker": "杜海",
+          "zh": "我这样的，叫帅。",
+          "en": "This is what you call handsome."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "你既不运动，又爱吃，还觉得自己帅？",
+          "en": "You don't exercise, you love your food, and you think you're handsome?"
+        },
+        {
+          "speaker": "杜海",
+          "zh": "豆豆说我帅的。",
+          "en": "Doudou says I'm handsome."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "豆豆说的你也相信？",
+          "en": "And you believe Doudou?"
+        },
+        {
+          "speaker": "杜海",
+          "zh": "来，吃一口面条。",
+          "en": "Here, have a bite of noodles."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "不吃。",
+          "en": "No."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "你帮帮忙，别在我旁边吃了。",
+          "en": "Do me a favour and stop eating right next to me."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "很好吃的。",
+          "en": "They're really good."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "就一口。",
+          "en": "Just one bite."
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "早上六点",
+      "titleEn": "Six in the morning",
+      "names": [
+        "周明"
+      ],
+      "lines": [
+        {
+          "speaker": "爷爷",
+          "zh": "周明，起床了！",
+          "en": "Zhou Ming, up you get!"
+        },
+        {
+          "speaker": "周明",
+          "zh": "爷爷，才六点啊。",
+          "en": "Grandpa, it's only six."
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "六点正好，走，散步去。",
+          "en": "Six is perfect. Come on, we're going for a walk."
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "你开窗户看看，空气多好。",
+          "en": "Open the window and see. The air's lovely."
+        },
+        {
+          "speaker": "周明",
+          "zh": "哇，爷爷，您今天穿得挺帅啊。",
+          "en": "Wow, Grandpa, you're looking sharp today."
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "出去散步，也要帅嘛。",
+          "en": "You've got to look good, even for a walk."
+        },
+        {
+          "speaker": "周明",
+          "zh": "爷爷，您慢点儿，我都跟不上了。",
+          "en": "Slow down, Grandpa, I can't keep up."
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "哈哈，你们年轻人啊，还没有我快。",
+          "en": "Ha! You young people. Slower than an old man."
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "我五十岁才开始散步，现在很后悔开始得太晚了。",
+          "en": "I only started walking at fifty. My one regret is starting so late."
+        },
+        {
+          "speaker": "周明",
+          "zh": "所以您精神这么好啊。",
+          "en": "So that's why you're so full of beans."
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "那当然。",
+          "en": "Of course."
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "以前我和你奶奶很少说话，天天一起散步以后，感情越来越好了。",
+          "en": "Your grandma and I used to hardly talk. Since we started walking together every day, we've grown closer and closer."
+        },
+        {
+          "speaker": "周明",
+          "zh": "那奶奶今天怎么没来？",
+          "en": "So why didn't Grandma come today?"
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "她说今天太冷了。",
+          "en": "She said it was too cold."
+        },
+        {
+          "speaker": "周明",
+          "zh": "哈哈！",
+          "en": "Ha!"
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "来，坐一会儿。",
+          "en": "Come on, let's sit for a bit."
+        },
+        {
+          "speaker": "周明",
+          "zh": "等等，椅子上有水，我先擦擦。",
+          "en": "Hang on, the bench is wet. Let me wipe it."
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "明天还来吗？",
+          "en": "Coming again tomorrow?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "明天我估计还在睡觉。",
+          "en": "Tomorrow I'll probably still be asleep."
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "没关系，我六点去叫你！",
+          "en": "No problem. I'll come and wake you at six!"
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "passage",
+      "title": "教授的研究",
+      "titleEn": "The professor's study",
+      "lines": [
+        {
+          "zh": "一位教授做过一个关于散步的研究。",
+          "en": "A professor once did a study on walking."
+        },
+        {
+          "zh": "他找了一千个五六十岁的人，让其中一半的人每天散步，另外一半跟平时一样生活。",
+          "en": "He found a thousand people in their fifties and sixties. Half of them walked every day, and the other half carried on as normal."
+        },
+        {
+          "zh": "这里的“散步”，指的是每天走路超过三十分钟。",
+          "en": "\"Walking\" here means walking for more than thirty minutes a day."
+        },
+        {
+          "zh": "十年以后，教授发现了一些很有意思的数字。",
+          "en": "Ten years later, the professor found some interesting numbers."
+        },
+        {
+          "zh": "每天散步的五百人里，身体出现过严重问题的只有五十多个。",
+          "en": "Of the five hundred walkers, only fifty or so had had serious health problems."
+        },
+        {
+          "zh": "另外一半人里，这个数字却超过了一百五十。",
+          "en": "In the other half, that number was over a hundred and fifty."
+        },
+        {
+          "zh": "这说明，散步既简单，又有用。",
+          "en": "It shows that walking is both simple and useful."
+        },
+        {
+          "zh": "教授还说，散步最好去有很多植物的地方，那里空气好。",
+          "en": "The professor also said it's best to walk somewhere green, where the air is good."
+        },
+        {
+          "zh": "要是气候不好，在家里走走也可以。",
+          "en": "And if the weather's bad, walking around at home will do."
+        },
+        {
+          "zh": "看完这个研究，我马上给爷爷打电话。",
+          "en": "After reading about the study, I called Grandpa."
+        },
+        {
+          "zh": "爷爷笑着说：“这个我二十年前就知道了”。",
+          "en": "He laughed and said, \"I knew that twenty years ago.\""
+        }
+      ]
+    },
+    {
+      "slot": 5,
+      "kind": "passage",
+      "title": "烦恼和身体",
+      "titleEn": "Worry and the body",
+      "lines": [
+        {
+          "zh": "你有没有发现，有烦恼的时候，身体也会不舒服？",
+          "en": "Have you noticed that when something's worrying you, your body feels it too?"
+        },
+        {
+          "zh": "我爸爸就是这样。",
+          "en": "That's what happened to my dad."
+        },
+        {
+          "zh": "前几年，他工作上的烦恼特别多，晚上很难睡着，肚子也经常疼。",
+          "en": "A few years ago he had a lot of worries at work. He struggled to sleep, and his stomach hurt all the time."
+        },
+        {
+          "zh": "他去医院检查了好几次，大夫都说没什么问题。",
+          "en": "He went to the hospital for check-ups several times, and the doctors all said nothing was wrong."
+        },
+        {
+          "zh": "最后一位大夫告诉他：“你的肚子没问题，是烦恼太多了”。",
+          "en": "In the end, one doctor told him, \"There's nothing wrong with your stomach. You're just worrying too much.\""
+        },
+        {
+          "zh": "后来，爸爸开始每天晚上去跑步，回来洗洗澡，然后就去睡觉。",
+          "en": "After that, Dad started going for a run every evening, then a shower and bed."
+        },
+        {
+          "zh": "他晚上越来越容易睡着，精神也好了很多。",
+          "en": "Sleep came more and more easily, and he had much more energy."
+        },
+        {
+          "zh": "我觉得，烦恼谁都有，重要的是别让它留太久。",
+          "en": "I think everyone has worries. What matters is not letting them hang around too long."
+        },
+        {
+          "zh": "现在，每天吃完晚饭，爸爸都会叫我：“走，陪我跑跑步去”。",
+          "en": "Now, every evening after dinner, Dad calls out to me, \"Come on, come for a run with me.\""
+        }
+      ]
+    }
+  ]
+}

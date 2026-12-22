@@ -1,0 +1,494 @@
+{
+  "level": 4,
+  "lesson": 14,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "行李箱为什么这么重",
+      "titleEn": "Why is your suitcase so heavy?",
+      "names": [
+        "周明",
+        "宋佳",
+        "唐芳",
+        "豆豆"
+      ],
+      "lines": [
+        {
+          "speaker": "宋佳",
+          "zh": "到宾馆了吗？",
+          "en": "Made it to the hotel?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "刚到。",
+          "en": "Just got in."
+        },
+        {
+          "speaker": "周明",
+          "zh": "累死了，行李箱太重了。",
+          "en": "I'm wiped out. My suitcase weighs a ton."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "你才出差三天，带那么多东西做什么？",
+          "en": "It's a three-day work trip. What did you pack all that for?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "我自己带了毛巾和牙膏。",
+          "en": "I brought my own towel and toothpaste."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "啊？",
+          "en": "What?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "宾馆没有吗？",
+          "en": "Doesn't the hotel have them?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "有啊，卫生间里毛巾、牙膏、塑料袋什么的都有。",
+          "en": "Sure it does. Towels, toothpaste, plastic bags, the works, all in the bathroom."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "那你还带？",
+          "en": "And you still brought your own?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "那些东西很多都是用一次就扔了，太浪费了。",
+          "en": "Half of that stuff gets used once and thrown away. It's such a waste."
+        },
+        {
+          "speaker": "周明",
+          "zh": "而且还能给宾馆省点儿钱。",
+          "en": "Plus it saves the hotel a bit of money."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "宾馆又不会把钱给你。",
+          "en": "It's not like the hotel's going to hand you that money."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "哈哈，你什么时候这么关心地球了？",
+          "en": "Ha! Since when do you care so much about the planet?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "别笑。",
+          "en": "Don't laugh."
+        },
+        {
+          "speaker": "周明",
+          "zh": "上次唐芳带豆豆来公司，他给我讲了半个小时的污染。",
+          "en": "Last time Tang Fang brought Doudou into the office, he lectured me about pollution for half an hour."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "一个六岁的孩子把你教育了？",
+          "en": "You got schooled by a six-year-old?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "嗯，他说得也没错。",
+          "en": "Well, he wasn't wrong."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "行，那你继续保护地球吧。",
+          "en": "Fine. Carry on saving the planet, then."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "不过空调别开得太冷，小心感冒。",
+          "en": "But don't crank the air-con too cold. You'll catch a cold."
+        },
+        {
+          "speaker": "周明",
+          "zh": "已经关了，现在房间里挺暖的。",
+          "en": "Already turned it off. It's nice and warm in here now."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "那就好。",
+          "en": "Good."
+        },
+        {
+          "speaker": "周明",
+          "zh": "你下次出差，也自己带毛巾吧？",
+          "en": "Next time you travel for work, bring your own towel too?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "我？",
+          "en": "Me?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "我才不带呢，我的行李箱已经够重了。",
+          "en": "No way. My suitcase is heavy enough already."
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "小老师",
+      "titleEn": "The little teacher",
+      "names": [
+        "豆豆",
+        "杜海"
+      ],
+      "lines": [
+        {
+          "speaker": "杜海",
+          "zh": "豆豆，吃完了没有？",
+          "en": "Doudou, have you finished?"
+        },
+        {
+          "speaker": "杜海",
+          "zh": "吃完了我们就回家。",
+          "en": "If you're done, we'll head home."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "爸爸，等一下！",
+          "en": "Dad, wait!"
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "你的空盒子还在椅子上呢。",
+          "en": "Your empty box is still on the bench."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "一会儿再扔，附近又没有垃圾桶。",
+          "en": "I'll chuck it later. There isn't even a bin around here."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "老师说，东西不能乱丢。",
+          "en": "My teacher says you can't just drop stuff anywhere."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "爸爸没有乱丢，就是先放在这儿。",
+          "en": "I'm not dropping it anywhere. I'm just leaving it here for now."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "那也不行。",
+          "en": "That's still not allowed."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "既然附近没有垃圾桶，我们就把它带回家扔。",
+          "en": "If there's no bin around here, then we take it home and throw it away there."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "好好好，带回家。",
+          "en": "All right, all right, we'll take it home."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "还有那个瓶子。",
+          "en": "And that bottle."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "哎呀，你今天怎么这么爱说话？",
+          "en": "Goodness, why are you so chatty today?"
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "因为我们今天学了污染。",
+          "en": "Because we learned about pollution today."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "老师说，地球本来特别美丽，可是人到处乱丢东西，地球就越来越脏了。",
+          "en": "My teacher says the Earth used to be really beautiful, but people drop their stuff everywhere, so it keeps getting dirtier."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "地球会生病的，鱼和小鸟也会生病的！",
+          "en": "The Earth will get sick, and so will the fish and the birds!"
+        },
+        {
+          "speaker": "杜海",
+          "zh": "停，停，爸爸知道了。",
+          "en": "Stop, stop. Daddy gets it."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "你真的知道了吗？",
+          "en": "Do you really get it?"
+        },
+        {
+          "speaker": "杜海",
+          "zh": "真的。",
+          "en": "Really."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "来，盒子给你，你拿着。",
+          "en": "Here, you take the box."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "我保护地球了！",
+          "en": "I saved the Earth!"
+        },
+        {
+          "speaker": "杜海",
+          "zh": "看你得意的。",
+          "en": "Look how pleased you are with yourself."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "好吧，爸爸鼓励你一下，晚上给你做好吃的。",
+          "en": "OK, here's a reward from Daddy. Something tasty for dinner tonight."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "那我明天再教育你一次！",
+          "en": "Then I'll teach you again tomorrow!"
+        },
+        {
+          "speaker": "杜海",
+          "zh": "不用了，不用了。",
+          "en": "No need, no need."
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "是谁的主意",
+      "titleEn": "Whose idea was this?",
+      "names": [
+        "唐芳",
+        "周明",
+        "豆豆"
+      ],
+      "lines": [
+        {
+          "speaker": "唐芳",
+          "zh": "你看到通知了吗？",
+          "en": "Did you see the notice?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "什么通知？",
+          "en": "What notice?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "从下个月开始，公司不再给大家提供杯子了。",
+          "en": "From next month, the company's not handing out disposable cups any more."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "通知里还说，目的是减少每天扔掉的杯子的数量。",
+          "en": "It even says the aim is to cut the number of cups we throw away every day."
+        },
+        {
+          "speaker": "周明",
+          "zh": "挺好的啊。",
+          "en": "Sounds good to me."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "好什么啊，那我以后用什么喝水？",
+          "en": "Good? So what am I supposed to drink out of?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "自己带杯子嘛。",
+          "en": "Bring your own cup."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "等一下。",
+          "en": "Hang on."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "你怎么一点儿都不吃惊？",
+          "en": "How come you're not even a bit surprised?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "嗯…",
+          "en": "Um..."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "是你提的？",
+          "en": "Was it your idea?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "上次出差回来，我觉得我们公司也可以做点儿什么，于是就跟经理提了一下。",
+          "en": "When I got back from my trip, I thought our company could do something too, so I mentioned it to the manager."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "好啊，原来是你！",
+          "en": "Aha, so it was you!"
+        },
+        {
+          "speaker": "周明",
+          "zh": "不过这个主意其实是你儿子的。",
+          "en": "Though actually the idea came from your son."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "豆豆？",
+          "en": "Doudou?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "对，他说大人要是什么东西都只用一次，地球就会生病。",
+          "en": "Yep. He said if grown-ups only ever use things once, the Earth will get sick."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "这孩子，在家教育他爸爸，来公司还教育我同事。",
+          "en": "That kid. At home he lectures his dad, and here he lectures my colleagues."
+        },
+        {
+          "speaker": "周明",
+          "zh": "他还让我鼓励你少用塑料袋。",
+          "en": "He also told me to encourage you to use fewer plastic bags."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "行了行了。",
+          "en": "All right, all right."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "下午我去买咖啡，要是他们给我塑料袋，我就拒绝，可以了吧？",
+          "en": "When I get coffee this afternoon, if they offer me a plastic bag, I'll say no. Happy now?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "抱歉啊，影响你喝咖啡了。",
+          "en": "Sorry for getting in the way of your coffee."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "你等着，我回家就跟他好好谈谈。",
+          "en": "Just you wait. I'm having a word with him when I get home."
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "passage",
+      "title": "为地球做点儿什么",
+      "titleEn": "Doing something for the planet",
+      "lines": [
+        {
+          "zh": "上个月，我把家里的塑料袋都找了出来。",
+          "en": "Last month, I dug out every plastic bag in the flat."
+        },
+        {
+          "zh": "看到它们的数量，我非常吃惊：一共八十多个！",
+          "en": "When I saw how many there were, I was shocked: more than eighty in total!"
+        },
+        {
+          "zh": "每次去超市，我都会拿几个新的，可是从来没想过它们最后去了哪儿。",
+          "en": "Every trip to the supermarket I'd take a few new ones, and I'd never once wondered where they ended up."
+        },
+        {
+          "zh": "于是，我决定改变一些小习惯。",
+          "en": "So I decided to change a few small habits."
+        },
+        {
+          "zh": "买东西的时候自己带包，不要塑料袋。",
+          "en": "When I shop, I bring my own bag and say no to plastic ones."
+        },
+        {
+          "zh": "上班的时候不开车，乘坐地铁。",
+          "en": "I don't drive to work. I take the metro."
+        },
+        {
+          "zh": "夏天把空调的温度开高一点儿，冬天就多穿一件衣服。",
+          "en": "In summer I set the air-con a bit higher, and in winter I just put on another layer."
+        },
+        {
+          "zh": "这些事情都很小，一个人做，好像也没什么用。",
+          "en": "These are all tiny things, and done by one person they hardly seem to matter."
+        },
+        {
+          "zh": "可是我们的地球只有一个，如果每个人都能减少一点儿污染，地球就会更美丽。",
+          "en": "But we've only got one Earth. If everyone cut a little pollution, it would be a more beautiful place."
+        },
+        {
+          "zh": "现在，我家的塑料袋只有三个了。",
+          "en": "These days we're down to just three plastic bags at home."
+        },
+        {
+          "zh": "每次看到它们，我都有点儿得意。",
+          "en": "Every time I see them, I feel a little bit proud of myself."
+        }
+      ]
+    },
+    {
+      "slot": 5,
+      "kind": "passage",
+      "title": "楼下的垃圾桶",
+      "titleEn": "The bins downstairs",
+      "names": [
+        "刘"
+      ],
+      "lines": [
+        {
+          "zh": "我家楼下有四个垃圾桶，每天早上都是满的。",
+          "en": "There are four bins downstairs from my flat, and every morning they're full."
+        },
+        {
+          "zh": "里面有空瓶子、盒子、旧报纸、旧衣服什么的，什么都有。",
+          "en": "Empty bottles, boxes, old newspapers, old clothes: you name it, it's in there."
+        },
+        {
+          "zh": "住在一楼的刘奶奶七十多岁了，每天都会去把空瓶子和盒子拿出来，再一个一个放好。",
+          "en": "Granny Liu, who lives on the ground floor, is over seventy, and every day she goes and picks out the empty bottles and boxes and lines them up one by one."
+        },
+        {
+          "zh": "有人以为她是为了卖钱，其实她是觉得这些东西扔了太可惜。",
+          "en": "Some people assume she does it for the money, but really she just thinks it's a shame to throw these things away."
+        },
+        {
+          "zh": "她说，现在大家的生活好了，扔掉的东西却以很快的速度增加。",
+          "en": "She says life is better for everyone now, but the pile of things we throw away is growing at an alarming speed."
+        },
+        {
+          "zh": "以前一个盒子能用好几年，现在用一次就丢了。",
+          "en": "A box used to last years. Now it's used once and tossed."
+        },
+        {
+          "zh": "这么多没用的东西，地球怎么放得下呢？",
+          "en": "Where is the Earth supposed to put it all?"
+        },
+        {
+          "zh": "刘奶奶说话很慢，但是她说的这些，让我想了很久。",
+          "en": "Granny Liu speaks slowly, but what she said stayed with me for a long time."
+        },
+        {
+          "zh": "现在我扔东西以前，都会先停一下，问问自己：这个真的没用了吗？",
+          "en": "Now, before I throw anything away, I stop for a second and ask myself: is this really no use any more?"
+        }
+      ]
+    }
+  ]
+}

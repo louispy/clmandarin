@@ -1,0 +1,448 @@
+{
+  "level": 4,
+  "lesson": 6,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "两块钱的袜子",
+      "titleEn": "Two-yuan socks",
+      "names": [
+        "周明",
+        "唐芳",
+        "宋佳"
+      ],
+      "lines": [
+        {
+          "speaker": "唐芳",
+          "zh": "周明，你过来一下。",
+          "en": "Zhou Ming, come here a sec."
+        },
+        {
+          "speaker": "周明",
+          "zh": "怎么了？",
+          "en": "What's up?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "你看我的袜子！",
+          "en": "Look at my socks!"
+        },
+        {
+          "speaker": "周明",
+          "zh": "哈哈，怎么坏了？",
+          "en": "Ha! What happened to them?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "上个星期刚买的，才穿了两次，竟然就坏了。",
+          "en": "I only bought them last week. I've worn them twice, and they've already fallen apart."
+        },
+        {
+          "speaker": "周明",
+          "zh": "多少钱买的？",
+          "en": "How much were they?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "打折的时候买的，十双才二十块。",
+          "en": "Got them in a sale. Ten pairs for twenty yuan."
+        },
+        {
+          "speaker": "周明",
+          "zh": "那一双才两块钱啊。",
+          "en": "That's two yuan a pair."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "是啊，那时候觉得太便宜了，不买就是浪费。",
+          "en": "I know. It felt so cheap that not buying them would've been a waste."
+        },
+        {
+          "speaker": "周明",
+          "zh": "你看我这双，三十块一双，穿了一年了，还好好的。",
+          "en": "Look at mine. Thirty yuan a pair, I've had them a year, and they're still fine."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "三十块？",
+          "en": "Thirty?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "那是我的十五倍啊！",
+          "en": "That's fifteen times what mine cost!"
+        },
+        {
+          "speaker": "周明",
+          "zh": "但是又轻又舒服，穿一天都没问题。",
+          "en": "But they're light and comfortable. I can wear them all day."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "一双袜子，值得花那么多钱吗？",
+          "en": "Is a pair of socks really worth that much?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "你想想。",
+          "en": "Think about it."
+        },
+        {
+          "speaker": "周明",
+          "zh": "你的两块钱穿两次，我的三十块穿一年，哪个更便宜？",
+          "en": "Your two yuan got you two wears. My thirty got me a year. Which is cheaper?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "嗯，你什么时候这么会买东西了？",
+          "en": "Hmm. Since when are you any good at shopping?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "其实是宋佳买的。",
+          "en": "Actually, Song Jia bought them."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "我就说嘛！",
+          "en": "I knew it!"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "尝一尝吧",
+      "titleEn": "Have a taste",
+      "names": [
+        "宋佳"
+      ],
+      "lines": [
+        {
+          "speaker": "售货员",
+          "zh": "您好，打扰一下，尝一尝我们的新果汁吧，免费的。",
+          "en": "Hi, sorry to bother you. Try our new juice, it's free."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "哦，谢谢。",
+          "en": "Oh, thanks."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "嗯？",
+          "en": "Hmm?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "这是什么味道？",
+          "en": "What flavour is this?"
+        },
+        {
+          "speaker": "售货员",
+          "zh": "西红柿和苹果的，好喝吧？",
+          "en": "Tomato and apple. Nice, isn't it?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "西红柿？",
+          "en": "Tomato?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "还挺好喝的。",
+          "en": "It's actually pretty good."
+        },
+        {
+          "speaker": "售货员",
+          "zh": "现在买两个送一个。",
+          "en": "Buy two, get one free."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "不用了，我家冰箱里还有很多饮料。",
+          "en": "No thanks, my fridge is full of drinks already."
+        },
+        {
+          "speaker": "售货员",
+          "zh": "那您拿一张会员卡吧，也是免费的。",
+          "en": "Then how about a membership card? That's free too."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "有什么好处？",
+          "en": "What's in it for me?"
+        },
+        {
+          "speaker": "售货员",
+          "zh": "好处很多啊！",
+          "en": "Loads!"
+        },
+        {
+          "speaker": "售货员",
+          "zh": "有了它，买什么都打折。",
+          "en": "With it, everything's discounted."
+        },
+        {
+          "speaker": "售货员",
+          "zh": "一个月内买满五百块，还能获得一个礼物。",
+          "en": "And if you spend five hundred in a month, you get a free gift."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "什么礼物？",
+          "en": "What gift?"
+        },
+        {
+          "speaker": "售货员",
+          "zh": "嗯，这个月送的是果汁。",
+          "en": "Um, this month it's juice."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "哈哈，又是果汁！",
+          "en": "Ha! Juice again!"
+        },
+        {
+          "speaker": "售货员",
+          "zh": "我们的果汁真的不错嘛。",
+          "en": "Our juice really is good!"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "你们售货员都这么会说话吗？",
+          "en": "Are all you shop assistants this good at talking?"
+        },
+        {
+          "speaker": "售货员",
+          "zh": "哈哈，我说的都是真的。",
+          "en": "Ha! Every word of it is true."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "好吧好吧，我拿一张。",
+          "en": "Fine, fine. I'll take one."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "果汁也给我来两个。",
+          "en": "And two of the juices."
+        },
+        {
+          "speaker": "售货员",
+          "zh": "买两个送一个，您拿三个吧！",
+          "en": "Buy two, get one free. Take three!"
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "我自己来",
+      "titleEn": "I'll do it myself",
+      "names": [
+        "许文",
+        "郑伟"
+      ],
+      "lines": [
+        {
+          "speaker": "许文",
+          "zh": "冰箱又不制冷了，牛奶都坏了。",
+          "en": "The fridge has stopped cooling again. The milk's gone off."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "我看看。",
+          "en": "Let me have a look."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "小问题，我自己修理就可以了。",
+          "en": "Small problem. I'll fix it myself."
+        },
+        {
+          "speaker": "许文",
+          "zh": "你？",
+          "en": "You?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "上次你修理电脑，最后花了多少钱？",
+          "en": "Last time you fixed the computer, how much did it end up costing?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "那次的情况不一样。",
+          "en": "That was different."
+        },
+        {
+          "speaker": "许文",
+          "zh": "哪儿不一样？",
+          "en": "Different how?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "那次是电脑，这次是冰箱。",
+          "en": "That was a computer. This is a fridge."
+        },
+        {
+          "speaker": "许文",
+          "zh": "郑伟！",
+          "en": "Zheng Wei!"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "好好好，说真的，找人来修理，要两三百块吧？",
+          "en": "Okay, okay. Seriously, getting someone in will cost two or three hundred, right?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "我问过了，两百。",
+          "en": "I asked. Two hundred."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "我自己来，一分钱都不用花。",
+          "en": "If I do it, it won't cost a cent."
+        },
+        {
+          "speaker": "许文",
+          "zh": "如果修理以后更坏了呢？",
+          "en": "And if it's worse after you've 'fixed' it?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "你要支持我嘛。",
+          "en": "You're supposed to support me!"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "在你的支持下，我什么都能做好。",
+          "en": "With your support, I can do anything."
+        },
+        {
+          "speaker": "许文",
+          "zh": "你做生意，我百分之百支持。",
+          "en": "Your business, I'm a hundred percent behind."
+        },
+        {
+          "speaker": "许文",
+          "zh": "修理冰箱就别了。",
+          "en": "Fridge repairs, not so much."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "哎，你这个人！",
+          "en": "Hey, come on!"
+        },
+        {
+          "speaker": "许文",
+          "zh": "我已经打电话了，修理的人下午就来。",
+          "en": "I've already called someone. They're coming this afternoon."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "那我在旁边学学吧。",
+          "en": "Then I'll watch and learn."
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "passage",
+      "title": "超市十岁了",
+      "titleEn": "The supermarket turns ten",
+      "lines": [
+        {
+          "zh": "各位顾客，大家好！",
+          "en": "Dear customers, hello!"
+        },
+        {
+          "zh": "我们超市已经开了十年了。",
+          "en": "Our supermarket has been open for ten years."
+        },
+        {
+          "zh": "为了感谢大家的支持，下个月一日到十日，超市要举行一次大活动。",
+          "en": "To thank you for your support, we're holding a big sale from the 1st to the 10th of next month."
+        },
+        {
+          "zh": "这十天内，所有的水果都打折。",
+          "en": "For those ten days, all our fruit is on sale."
+        },
+        {
+          "zh": "其中，西红柿和葡萄的价格只有平时的一半。",
+          "en": "Tomatoes and grapes are half price."
+        },
+        {
+          "zh": "二楼的书也参加这次活动，例如小说和故事书，买两本送一本。",
+          "en": "Books upstairs are in the sale too. Novels, storybooks and more: buy two, get one free."
+        },
+        {
+          "zh": "一次买满两百块，还能获得一个小礼物。",
+          "en": "Spend two hundred in one go and you get a little gift."
+        },
+        {
+          "zh": "另外，每个星期六上午，我们还会在门口给孩子们举办小活动。",
+          "en": "And every Saturday morning there'll be something fun for kids by the entrance."
+        },
+        {
+          "zh": "十年了，谢谢你们一直陪着我们。",
+          "en": "It's been ten years. Thank you for sticking with us."
+        }
+      ]
+    },
+    {
+      "slot": 5,
+      "kind": "passage",
+      "title": "贵的就一定好吗",
+      "titleEn": "Is expensive always better?",
+      "lines": [
+        {
+          "zh": "贵的东西就一定好吗？",
+          "en": "Is the expensive thing always the better one?"
+        },
+        {
+          "zh": "在买东西这个方面，我爸爸和妈妈完全不一样。",
+          "en": "When it comes to shopping, my mum and dad couldn't be more different."
+        },
+        {
+          "zh": "妈妈觉得，好东西用得久，多花一点儿钱是值得的。",
+          "en": "Mum thinks good things last, so they're worth paying a bit more for."
+        },
+        {
+          "zh": "爸爸却说，很多东西贵，只是因为广告做得多。",
+          "en": "Dad says a lot of things are only expensive because of all the advertising."
+        },
+        {
+          "zh": "我觉得他们说的都对。",
+          "en": "I think they're both right."
+        },
+        {
+          "zh": "在广告的影响下，很多人花了几倍的钱，买到的却是一样的东西。",
+          "en": "Swayed by adverts, plenty of people pay several times more for exactly the same thing."
+        },
+        {
+          "zh": "但是也有的商店为了降低价格，就用很差的材料。",
+          "en": "But some shops also cut prices by using poor materials."
+        },
+        {
+          "zh": "所以，吃的东西和用在皮肤上的东西，我一般会买好一点儿的。",
+          "en": "So for food, and for anything that goes on my skin, I usually buy the better ones."
+        },
+        {
+          "zh": "上个星期，爸爸买了一把三十块的伞，第一次用竟然就坏了。",
+          "en": "Last week Dad bought a thirty-yuan umbrella. It broke the first time he used it."
+        },
+        {
+          "zh": "妈妈什么都没说，只是笑着把自己的伞给了他。",
+          "en": "Mum didn't say a word. She just smiled and handed him hers."
+        },
+        {
+          "zh": "爸爸拿着妈妈的伞，说：“下次听你的”。",
+          "en": "Dad took her umbrella and said, \"Next time I'll listen to you.\""
+        }
+      ]
+    }
+  ]
+}

@@ -30,7 +30,6 @@ const strict = args.includes('--strict');
 const verbose = args.includes('--verbose');
 const files = args.filter((a) => !a.startsWith('--'));
 
-const HANZI = /\p{Script=Han}/u;
 const NUMBER = /^[零〇一二三四五六七八九十百千万亿两半几第]+$/u;
 const MAX_WORD = 8;
 const SENTENCE_END = /[。！？!?…]/u;
@@ -65,12 +64,60 @@ const DERIVED_FORMS: Record<string, string> = {
   妈: '妈妈',
   们: '我们', // 他们, 她们
   儿: '一点儿', // erhua: 远一点儿
+  饭: '米饭', // 吃饭, 做饭
+  睡: '睡觉',
+  跑: '跑步',
+  选: '选择',
+  事: '事情', // 有事, 没事
+  考: '考试',
+  忘: '忘记', // 忘了
+  网: '上网',
+  纸: '报纸',
+  礼拜: '礼拜天',
 };
 
 // Interjections carry tone, not vocabulary load, but the lists put most of
 // them at HSK 5–6 (哎, 嗯, 哇). Without them dialogues sound robotic, so they
 // are allowed everywhere, like names. Content words stay strict.
 const INTERJECTIONS = ['哎', '哎呀', '哇', '嗯', '哦', '哈哈', '呀', '嘛'];
+
+// Chinese forms a grammar point label teaches: "把……叫作……" → 把, 叫作;
+// "上（可能补语）" → 上. Descriptive labels (离合词重叠, V着V着) add nothing useful
+// but are harmless.
+function grammarForms(label: string): string[] {
+  return label
+    .replace(/（[^）]*）/g, '')
+    .split(/[…/／]+/)
+    .map((p) => p.replace(/[^\p{Script=Han}]/gu, ''))
+    .filter(Boolean);
+}
+
+// Two segmenter mistakes that make a later word appear out of nowhere:
+//   两 | 个人 (for 两个 | 人): a number or 这/那/每/几/多 before 个人
+//   的 | 人才 | 知道 (for 人 | 才知道): 人才/天才 followed by more text, where 才
+//   is the adverb "only then"
+function isSegmentArtifact(tokens: (string | null)[], i: number): boolean {
+  const token = tokens[i]!;
+  const prev = tokens[i - 1] ?? '';
+  if (token === '个人' && /[零〇一二三四五六七八九十百千万两几每这那哪多]$/u.test(prev)) return true;
+  if ((token === '人才' || token === '天才') && tokens[i + 1]) return true;
+  return false;
+}
+
+// Where every known word is first taught, e.g. 要是 → "HSK 4 lesson 7".
+// Used to catch later words that would otherwise pass by splitting into
+// taught characters (要是 → 要 + 是).
+const firstTaught = new Map<string, { level: number; lesson: number; label: string }>();
+function noteTaught(form: string, level: number, lesson: number, label: string) {
+  const prev = firstTaught.get(form);
+  if (!prev || level < prev.level || (level === prev.level && lesson < prev.lesson))
+    firstTaught.set(form, { level, lesson, label });
+}
+for (const [l, data] of levels) {
+  for (const x of data.lessons) for (const w of x.words) formsOf(w.hanzi).forEach((f) => noteTaught(f, l, x.lesson, `HSK ${l} lesson ${x.lesson}`));
+  for (const w of data.supplementary) formsOf(w.hanzi).forEach((f) => noteTaught(f, l, 999, `HSK ${l} 补充`));
+}
+for (const w of mb) formsOf(w.hanzi).forEach((f) => noteTaught(f, w.hskLevel, 999, `HSK ${w.hskLevel}`));
 
 function allowedFor(level: number, lesson: number): Set<string> {
   const allowed = new Set<string>();
@@ -82,6 +129,9 @@ function allowedFor(level: number, lesson: number): Set<string> {
       ...(l < level ? data.supplementary : []),
     ];
     for (const w of words) formsOf(w.hanzi).forEach((f) => allowed.add(f));
+    // A lesson's grammar points count as taught from that lesson on.
+    for (const x of data.lessons)
+      if (l < level || x.lesson <= lesson) (x.grammar ?? []).flatMap(grammarForms).forEach((f) => allowed.add(f));
   }
   for (const [form, from] of Object.entries(DERIVED_FORMS)) if (allowed.has(from)) allowed.add(form);
   INTERJECTIONS.forEach((i) => allowed.add(i));
@@ -102,6 +152,22 @@ function decompose(token: string, allowed: Set<string>): string[] | null {
     }
   }
   return best[token.length];
+}
+
+// Join token i with neighbours (no breaks in between) and try to split the
+// result into taught words; returns the pieces, or null.
+function rejoin(tokens: (string | null)[], i: number, allowed: Set<string>): string[] | null {
+  for (let span = 2; span <= 5; span++) {
+    for (let start = i - span + 1; start <= i; start++) {
+      const end = start + span - 1;
+      if (start < 0 || end >= tokens.length) continue;
+      const window = tokens.slice(start, end + 1);
+      if (window.some((t) => !t)) continue;
+      const parts = decompose(window.join(''), allowed);
+      if (parts) return parts;
+    }
+  }
+  return null;
 }
 
 // Characters of a token that no allowed word covers, for a readable report.
@@ -163,17 +229,37 @@ function checkLesson(path: string): number {
     const checkWords = (zh: string, where: string) => {
       // Blank out names first, so the segmenter can't split them (佳佳 → 佳 | 佳).
       const stripped = byLength.reduce((t, n) => t.split(n).join(' '), zh);
+      // Hanzi-only tokens; null marks a break (punctuation, space, latin).
+      const tokens: (string | null)[] = [];
       for (const { segment, isWordLike } of segmenter.segment(stripped)) {
-        if (!isWordLike || !HANZI.test(segment)) continue;
-        const token = segment.replace(/[^\p{Script=Han}]/gu, '');
-        if (!token || allowed.has(token) || NUMBER.test(token)) continue;
+        const han = segment.replace(/[^\p{Script=Han}]/gu, '');
+        tokens.push(isWordLike && han ? han : null);
+      }
+      tokens.forEach((token, i) => {
+        if (!token || allowed.has(token) || NUMBER.test(token)) return;
+        const later = token.length > 1 && !isSegmentArtifact(tokens, i) ? firstTaught.get(token) : undefined;
+        if (later) {
+          issues.push(`${where}: "${token}" is taught later (${later.label})`);
+          return;
+        }
         const parts = decompose(token, allowed);
         if (parts) {
           if (verbose) notes.push(`${where}: ${token} → ${parts.join(' + ')}`);
-        } else {
-          issues.push(`${where}: untaught "${token}" (${uncovered(token, allowed)})`);
+          return;
         }
-      }
+        // Doubled separable verb (离合词重叠): 散散步, 聊聊天 pass when 散步 / 聊天 do.
+        const doubled = token.match(/^(\p{Script=Han})\1(\p{Script=Han}+)$/u);
+        if (doubled && allowed.has(doubled[1] + doubled[2])) return;
+        // The segmenter sometimes splits a taught word (互联网 → 互 | 联 | 网,
+        // 纸袋 → 纸 | 袋). Accept the token if joining it with up to two
+        // neighbours on each side splits cleanly into taught words.
+        const joined = rejoin(tokens, i, allowed);
+        if (joined) {
+          if (verbose) notes.push(`${where}: ${token} rejoined → ${joined.join(' + ')}`);
+          return;
+        }
+        issues.push(`${where}: untaught "${token}" (${uncovered(token, allowed)})`);
+      });
     };
 
     if (text.title) checkWords(text.title, `text ${text.slot} title`);

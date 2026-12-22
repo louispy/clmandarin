@@ -36,7 +36,7 @@ Goal: the HSK Standard Course (标准教程) as an app module. It covers lesson 
 
 ## Phase 1: HSK 4 texts (first deliverable)
 
-5. **Content.** Write the texts for HSK 4 lessons 1–20 (4上 + 4下), mirroring the book's count and kind per lesson. Save them as `data/course/texts/hsk4-lesson{NN}.json` (one file per lesson, one sentence per line with its English; types in `scraper/course/types.ts`), run the checker, and fix any failures. Work in batches of 2–3 lessons so you can review the tone and difficulty early.
+5. **Content (done 2026-12-22, branch `course/hsk4-texts`).** HSK 4 lessons 1–20 are written in `data/course/texts/hsk4-lesson{NN}.json`. Each has 5 texts (3 dialogues, then 2 passages), with every new word and all 5 grammar points used. They run 729–1,219 hanzi per lesson, and all pass `course:check` with 0 issues. Tone, cast and the story thread are in `docs/course-writing-guide.md`. No native-speaker review has been done yet.
 6. **Data model.** Add optional fields to `MandarinText`:
    - `origin?: { course: 'hsk-standard'; level; lesson; slot }` so the app recognises re-downloads, reusing the existing `sourceId` path for Replace / Keep both.
    - `speakers?: Record<sentenceIndex, string>` so dialogues can show 男/女 or a name.

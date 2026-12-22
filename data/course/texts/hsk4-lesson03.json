@@ -1,0 +1,402 @@
+{
+  "level": 4,
+  "lesson": 3,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "别紧张",
+      "titleEn": "Don't be nervous",
+      "names": [
+        "周明",
+        "宋佳"
+      ],
+      "lines": [
+        {
+          "speaker": "周明",
+          "zh": "这些材料你已经看了一个早上了。",
+          "en": "You've been going over those papers all morning."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "我紧张嘛。",
+          "en": "I'm nervous, OK?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "听说这次来应聘的有一百多个人。",
+          "en": "Apparently over a hundred people applied for this job."
+        },
+        {
+          "speaker": "周明",
+          "zh": "但是他们只通知了十个人，你就是这十个人里的一个。",
+          "en": "But they only called ten of them in, and you're one of the ten."
+        },
+        {
+          "speaker": "周明",
+          "zh": "为什么是你？",
+          "en": "Why you, do you think?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "因为我漂亮？",
+          "en": "Because I'm pretty?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "因为你的能力符合他们的要求。",
+          "en": "Because you've got exactly what they're looking for."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "如果我一紧张，什么都忘了呢？",
+          "en": "What if I freeze up and forget everything?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "不会的。",
+          "en": "You won't."
+        },
+        {
+          "speaker": "周明",
+          "zh": "我第一次去应聘律师，紧张得把自己的名字都说错了。",
+          "en": "The first time I applied for a lawyer's job, I was so nervous I got my own name wrong."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "不会吧？",
+          "en": "You did not."
+        },
+        {
+          "speaker": "周明",
+          "zh": "真的，但是他们最后还是要我了。",
+          "en": "Totally. And they still hired me in the end."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "哈哈，你这么一说，我感觉好多了。",
+          "en": "Ha, now that you put it like that, I feel loads better."
+        },
+        {
+          "speaker": "周明",
+          "zh": "你本来就比我会说话，对自己要有信心。",
+          "en": "You're a much better talker than me anyway. Have some faith in yourself."
+        },
+        {
+          "speaker": "周明",
+          "zh": "不管怎么样，晚上我请你吃饭。",
+          "en": "Whatever happens, dinner's on me tonight."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "如果他们不要我呢？",
+          "en": "And if they don't want me?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "那就吃贵一点儿的。",
+          "en": "Then we'll go somewhere pricier."
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "太紧张了",
+      "titleEn": "Too nervous",
+      "names": [
+        "宋佳",
+        "何经理",
+        "宋小姐"
+      ],
+      "lines": [
+        {
+          "speaker": "何经理",
+          "zh": "宋小姐，我们说的是两点半，你两点就到了？",
+          "en": "Ms Song, we said half past two, and you're here at two?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "我本来想准时到，但是太紧张了，在家里坐不住。",
+          "en": "I meant to arrive right on time, but I was so nervous I couldn't sit still at home."
+        },
+        {
+          "speaker": "何经理",
+          "zh": "挺诚实的。",
+          "en": "Well, that's honest."
+        },
+        {
+          "speaker": "何经理",
+          "zh": "请坐。",
+          "en": "Have a seat."
+        },
+        {
+          "speaker": "何经理",
+          "zh": "我看了你的材料，你的专业是新闻？",
+          "en": "I've looked at your application. You studied journalism?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "对，毕业以后在一家小公司工作了三年。",
+          "en": "Yes. After graduating, I worked at a small company for three years."
+        },
+        {
+          "speaker": "何经理",
+          "zh": "为什么想离开？",
+          "en": "Why do you want to leave?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "那里太小了，我觉得自己很难再学到新东西。",
+          "en": "It's too small. I don't feel I can learn anything new there."
+        },
+        {
+          "speaker": "何经理",
+          "zh": "我们招聘的这个人，要负责跟顾客交流，有时候还得加班。",
+          "en": "The person we hire will be dealing with clients, and will sometimes have to work late."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "没问题，我最喜欢跟人聊天了。",
+          "en": "That's fine. Talking to people is my favourite thing."
+        },
+        {
+          "speaker": "何经理",
+          "zh": "那你最大的缺点是什么？",
+          "en": "Then what's your biggest weakness?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "嗯，可能是太喜欢跟人聊天了。",
+          "en": "Um, probably that I like talking to people a bit too much."
+        },
+        {
+          "speaker": "何经理",
+          "zh": "这个我看出来了。",
+          "en": "Yes, I'd noticed."
+        },
+        {
+          "speaker": "何经理",
+          "zh": "另外，我得告诉你，我们能提供的收入，可能没有你想的那么高。",
+          "en": "I should also tell you that the salary we can offer may not be as high as you're hoping."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "钱当然重要，但是我更想找一个能学习的地方。",
+          "en": "Money matters, of course, but what I really want is somewhere I can learn."
+        },
+        {
+          "speaker": "何经理",
+          "zh": "好，我们这个星期会通知你。",
+          "en": "Good. We'll let you know this week."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "谢谢何经理！",
+          "en": "Thank you, Mr He!"
+        },
+        {
+          "speaker": "何经理",
+          "zh": "还有，下次准时来就可以了。",
+          "en": "Oh, and next time, on time will do."
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "今天晚上的约会",
+      "titleEn": "Tonight's date",
+      "names": [
+        "周明",
+        "唐芳",
+        "佳佳"
+      ],
+      "lines": [
+        {
+          "speaker": "唐芳",
+          "zh": "周明，你今天下午看了多少次手机了？",
+          "en": "Zhou Ming, how many times have you checked your phone this afternoon?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "有吗？",
+          "en": "Have I?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "在等谁的电话呢？",
+          "en": "Whose call are you waiting for?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "佳佳上个星期去应聘了，公司说今天给她打电话。",
+          "en": "Jiajia had an interview last week. The company said they'd call her today."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "哎，快看手机！",
+          "en": "Hey, your phone!"
+        },
+        {
+          "speaker": "周明",
+          "zh": "哇！",
+          "en": "Whoa!"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "怎么样怎么样？",
+          "en": "Well? Well?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "他们正式通知她了，下个月一号去上班！",
+          "en": "They've made it official. She starts on the first of next month!"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "太好了！",
+          "en": "That's fantastic!"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "那今天晚上的约会，你安排好了吗？",
+          "en": "So, tonight's date. Have you got it all planned?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "我想带她去吃面条。",
+          "en": "I was going to take her out for noodles."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "面条？",
+          "en": "Noodles?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "这么重要的一天，你就请她吃面条？",
+          "en": "A day this big, and you're treating her to noodles?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "她最喜欢公司旁边那家的面条了。",
+          "en": "She loves the noodle place next to my office."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "好吧，那你也得买点儿花吧。",
+          "en": "Fine. But you've got to at least get her flowers."
+        },
+        {
+          "speaker": "周明",
+          "zh": "我感觉她不太喜欢花。",
+          "en": "I get the feeling she's not big on flowers."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "你的判断不对，哪个女人不喜欢花？",
+          "en": "You've read that wrong. What woman doesn't like flowers?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "好好好，听你的。",
+          "en": "All right, all right. You win."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "还有，明天来告诉咱们，她喜欢不喜欢那些花！",
+          "en": "And tomorrow you're telling us whether she liked the flowers!"
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "passage",
+      "title": "去应聘以前",
+      "titleEn": "Before the interview",
+      "lines": [
+        {
+          "zh": "我在公司负责招聘已经五年了，遇到过很多来应聘的年轻人。",
+          "en": "I've been in charge of hiring at my company for five years, and I've met a lot of young applicants."
+        },
+        {
+          "zh": "有的人很有能力，却没有留下好印象，这是为什么呢？",
+          "en": "Some of them are very capable but still fail to make a good impression. Why is that?"
+        },
+        {
+          "zh": "首先，一定要准时。",
+          "en": "First, always be on time."
+        },
+        {
+          "zh": "有一次，一个年轻人迟到了二十分钟，进来的时候还在打电话。",
+          "en": "Once, a young man turned up twenty minutes late, and he was still on the phone when he walked in."
+        },
+        {
+          "zh": "他的材料写得再好，我也很难对他有信心。",
+          "en": "However good his application was, it was hard to have any confidence in him."
+        },
+        {
+          "zh": "其次，要了解你应聘的公司。",
+          "en": "Second, know the company you're applying to."
+        },
+        {
+          "zh": "如果你都不知道我们是做什么的，又怎么能说你符合我们的要求呢？",
+          "en": "If you don't even know what we do, how can you say you're what we need?"
+        },
+        {
+          "zh": "另外，不知道的问题，就说不知道。",
+          "en": "And one more thing: if you don't know the answer, say so."
+        },
+        {
+          "zh": "一个诚实的人，比一个什么都会说的人更让我放心。",
+          "en": "An honest person reassures me more than someone who has an answer for everything."
+        }
+      ]
+    },
+    {
+      "slot": 5,
+      "kind": "passage",
+      "title": "少给的二十块钱",
+      "titleEn": "Twenty yuan short",
+      "lines": [
+        {
+          "zh": "大学毕业以后的那个夏天，我在一家超市工作。",
+          "en": "The summer after I graduated, I worked in a supermarket."
+        },
+        {
+          "zh": "有一天，一位老顾客走了以后，我发现找钱的时候少给了他二十块。",
+          "en": "One day, after a regular had left, I realised I'd given him twenty yuan too little in change."
+        },
+        {
+          "zh": "超市里人很多，他也没有发现，我本来可以什么都不说。",
+          "en": "The place was packed and he hadn't noticed. I could easily have kept quiet."
+        },
+        {
+          "zh": "但是我还是在门外叫住了他，把钱还给了他。",
+          "en": "But I caught him outside the door and gave him the money."
+        },
+        {
+          "zh": "第二天，他带了几个同事来买东西。",
+          "en": "The next day, he came back to shop and brought a few of his colleagues."
+        },
+        {
+          "zh": "他说，不管在哪儿，他都更愿意与诚实的人交朋友。",
+          "en": "He said that wherever he was, he'd rather make friends with honest people."
+        },
+        {
+          "zh": "这件小事改变了我对工作的认识。",
+          "en": "That little incident changed the way I see work."
+        },
+        {
+          "zh": "我们判断一个人，经常不是看他说了什么，而是看他做了什么。",
+          "en": "We judge people not so much by what they say as by what they do."
+        },
+        {
+          "zh": "现在每次有顾客对我说“谢谢”，我都会想到那二十块钱。",
+          "en": "Now, every time a customer thanks me, I think of those twenty yuan."
+        }
+      ]
+    }
+  ]
+}

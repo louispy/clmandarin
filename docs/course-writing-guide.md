@@ -50,9 +50,47 @@ Use our own recurring characters, and let their personalities carry across lesso
 | 唐芳 | 周明's colleague. Nosy, teasing, warm. |
 | 郑伟 | 周明's friend. A joker; his girlfriend says he isn't romantic. |
 | 妈妈 | 宋佳's mum. Protective, direct. |
-| 爷爷 / 奶奶 | The narrator's grandparents (passages). |
+| 爷爷 / 奶奶 | In dialogues: 周明's grandparents. 爷爷 is a retired manager who once trained in Beijing opera, walks at 6 a.m. (L7), takes everyone to the opera (L13) and is learning computers and phone payment at 70 (L16, L18). In passages: the narrator's grandparents. |
+| 许文 | 郑伟's girlfriend, and 宋佳's university friend. Practical; teases 郑伟. |
+| 何经理 | Manager at 宋佳's new company (from lesson 3). Strict but fair. |
+| 杜海 | 唐芳's husband. Easy-going. |
+| 豆豆 | 唐芳 and 杜海's son, about 6. Curious, cheeky. |
+| 安娜 | 宋佳's colleague from abroad (from lesson 17, where 安娜 is a vocab word). Keen photographer, first time in Asia. |
+| Minor | 刘爷爷 (爷爷's lifelong friend, L2), 赵阿姨 (grew Mum's grapes, L5), 宋佳's 奶奶, 阿姨 and 叔叔 (L8), 刘奶奶 (neighbour, L14). Unnamed roles: 售货员, 大夫, 师傅, 护士, 记者. |
+
+Running threads in HSK 4:
+- 郑伟's business is never described in detail. It fails in L9.
+- 唐芳 studies for a master's in translation from L10.
+- 许文 works in America for three months from L11.
+- Whenever 周明 says something wise, it turns out 宋佳 said it first.
+- 豆豆 lectures everyone about pollution (L14), and loves tigers (L17, L18).
+
 
 Add new characters as lessons need them, and list them here. **Don't use the book's cast** (小林, 王静, 马克, 小夏, 小雨, 小李, 小张, 孙月, 王经理, 马经理, 高老师, 李老师…). If a vocab word is itself a name, such as 安娜 in HSK 4 lesson 17, use it, but give the character our own story.
+
+## HSK 4 story plan
+
+The lessons stand alone, but the cast carries a light thread through the book. 周明 and 宋佳's relationship grows from lesson 1 to lesson 20, 宋佳 changes jobs in lesson 3, and 郑伟 tries a business in lesson 4, which goes wrong in lesson 9. Below are the starting situations. Bend them to fit each lesson's words, and remember that passages don't need the cast.
+
+- **2 真正的朋友:** 郑伟 can't settle into his new job or make friends; 周明 drags him to a 聚会. 宋佳 and 许文 catch up after not being in touch since 毕业. Passage: friends as a mirror (镜子).
+- **3 经理对我印象不错:** 宋佳 is nervous before an interview, and 周明 builds her 信心. 何经理 interviews her. She gets the offer, so it's a 约会 tonight. Passages: interview advice (首先…其次…); honesty at work.
+- **4 不要太着急赚钱:** 郑伟 wants to quit and do 生意 to 赚 money fast, and 周明 says to build experience first. 宋佳's first week, with 何经理 and a 调查 plan. Passages: young people and money; 责任.
+- **5 只买对的，不买贵的:** 周明 and 宋佳 shop for a 沙发 and an air conditioner (台, 制冷, 效果). 唐芳 is hooked on 打折. Mum 寄s grapes (葡萄). Passages: how people shop; adverts (广告).
+- **6 一分钱一分货:** 唐芳's cheap 袜子 fall apart. A supermarket 售货员 pushes 果汁 and a 会员卡. Something needs 修理. Passages: a shop's anniversary sale notice; you get what you pay for.
+- **7 最好的医生是自己:** 郑伟 is overworking, 咳嗽ing and 抽烟ing; he sees a 大夫. 唐芳 tries to 减肥. 爷爷's daily 散步. Passages: a 教授's walking 研究; worries (烦恼) and health.
+- **8 生活中不缺少美:** 宋佳 and a taxi 师傅 stuck in 堵车 have a nice chat. 巧克力 for a sad colleague. A visit to 亲戚. Passages: small beauty everywhere (到处); a 积极 attitude.
+- **9 阳光总在风雨后:** 郑伟's business 失败, and he thinks about 放弃. 周明 loses a 网球 match but 坚持s. Passages: a 作家's early failures; what failure teaches (总结, 经历).
+- **10 幸福的标准:** 唐芳 weighs a 硕士 degree. 宋佳 and her 母亲 on a 礼拜天. 郑伟 jokes about being 穷 vs 富. Passages: what happiness means (在…看来, 比如).
+- **11 读书好，读好书，好读书:** 豆豆 and 杜海 work through a 填空 homework. 周明 reads 杂志, and 宋佳 wants him to read books. 许文 is learning English 语法. Passages: building a reading habit (养成); how to read.
+- **12 用心发现世界:** 宋佳 cooks with Mum (盐, 勺子). 周明 and 宋佳 have a 误会 that they resolve by 商量. 唐芳 thinks about how to 教育 豆豆. Passages: noticing things (仔细); saving (节约).
+- **13 喝着茶看京剧:** 爷爷 takes 周明 and 宋佳 to 京剧. 宋佳 讨论s an idea at work. A 餐厅 and leftovers in a 纸袋. Passages: opera 演员 and 观众; traditions in the 互联网 age.
+- **14 保护地球母亲:** 周明 is on a 出差 trip and the hotel has 毛巾, 牙膏 and 塑料袋. 豆豆 learns about 污染 and lectures 杜海. The office cuts plastic. Passages: small things for the 地球; 垃圾.
+- **15 教育孩子的艺术:** 豆豆 and 弹钢琴; his 闹钟 rings, and he won't 醒. 打针 with a 护士. 爷爷 and 奶奶 with their 孙子 in the 寒假. Passages: praise vs 批评; raising children.
+- **16 生活可以更美好:** 周明 fills in a 签证 表格 for a trip. 郑伟 输s and loses his cool (冷静). A 记者 interview. Passages: putting things off; 自信 and 尊重.
+- **17 人与自然:** 安娜 arrives, and 周明 and 宋佳 take her to 香山 and the 长城. 豆豆 at the zoo (老虎) on 六一儿童节. A 美人鱼 bedtime story. Passages: forests (森林) and oceans (海洋); people and nature.
+- **18 科技与世界:** 爷爷 learns to 付款 by phone. 唐芳 forgets a 密码. 安娜 迷路s and calls for help. Passages: life in this 世纪; letters (信封, 邮局) vs messages. Keep away from the book's topics: children's science books, computers in schools, dreams.
+- **19 生活的味道:** 周明 and 宋佳 look at a flat to 租 and meet the 房东. They make 饺子 with Mum. A 理发 gone wrong. Passages: the taste of home; sport (乒乓球, 羽毛球).
+- **20 路上的风景:** A trip: the 航班 is 推迟ed, and there's the 登机牌 and the 高速公路. 周明 gives 宋佳 the 钥匙 to their new home, and the friends 干杯 and 祝贺. Passages: travel; the scenery along the way (life as a journey). This lesson closes the arc.
 
 ## Format
 
@@ -68,6 +106,12 @@ Fix flagged words by **rewriting the sentence**. The checker allows only these e
 - **Names:** from each text's `names` list and its speaker labels.
 - **Interjections:** `INTERJECTIONS` (哎, 哎呀, 哇, 嗯, 哦, 哈哈, 呀, 嘛).
 - **Compound-only basics:** `DERIVED_FORMS`, such as 天 from 今天, 妈 from 妈妈 or 们 from 我们. Each counts only once its parent word is taught.
+- **Grammar points:** the Chinese forms in a lesson's grammar point labels (叫作, 除此以外, 在于…) count as taught from that lesson on.
+- **Doubled separable verbs:** 散散步 or 聊聊天 pass once 散步 or 聊天 is taught.
+- **Segmenter splits:** `Intl.Segmenter` sometimes breaks a taught word apart (互联网 → 互 | 联 | 网). A flagged piece passes if it joins with up to two neighbouring pieces to make taught words.
+- **Later words are always caught:** a token that is itself an HSK or course word taught later (要是 before L7, 不行 at HSK 5) is flagged, even if its characters are taught. There are two known segmenter artifacts it ignores: 两 | 个人, and 的 | 人才 | 知道.
+
+Words that are genuinely not taught by HSK 4 include 英语, 不同, 想法 and 床. Write around them.
 
 Add to `DERIVED_FORMS` only when a basic free form never appears alone in the lists *and* its parent word is clearly taught. Note the parent next to it. Any other widening of the rules needs the user's OK.
 

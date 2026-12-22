@@ -1,0 +1,480 @@
+{
+  "level": 4,
+  "lesson": 13,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "喝着茶看京剧",
+      "titleEn": "Tea and opera",
+      "names": [
+        "宋佳",
+        "周明"
+      ],
+      "lines": [
+        {
+          "speaker": "爷爷",
+          "zh": "宋佳，来，喝茶。",
+          "en": "Song Jia, here, have some tea."
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "看京剧，就要喝着茶看。",
+          "en": "Opera is meant to be watched with a cup of tea."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "嗯，这茶稍微有点儿苦。",
+          "en": "Mm, this tea's a little bitter."
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "苦就对了，先苦后甜嘛。",
+          "en": "It's supposed to be. Bitter first, then sweet."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "哇，今天人这么多！",
+          "en": "Wow, it's packed today!"
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "今天的演员十分著名，观众大概有五百多人。",
+          "en": "Tonight's lead is very well known. There must be five hundred people here."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "爷爷，您经常来吗？",
+          "en": "Do you come often, Grandpa?"
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "每个星期都来。",
+          "en": "Every week."
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "有的故事我都看了二十多遍了。",
+          "en": "Some of these stories I've seen twenty-odd times."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "二十多遍？",
+          "en": "Twenty-odd times?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "不会觉得没意思吗？",
+          "en": "Don't you get bored?"
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "不会，一样的故事，每个演员表演得都不一样。",
+          "en": "Not at all. Same story, but every performer does it differently."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "您看那个演员，脸上画得好厚啊。",
+          "en": "Look at that one. His face is painted so thick!"
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "别看他这么轻松，他们从小就开始学，非常苦。",
+          "en": "He makes it look easy, but they start training as kids, and it's really hard."
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "基础不好，观众一看就知道。",
+          "en": "If your basics aren't solid, the audience can tell straight away."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "爷爷，您怎么懂这么多？",
+          "en": "Grandpa, how do you know so much?"
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "我年轻的时候也学过两年。",
+          "en": "I trained for two years myself when I was young."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "真的啊？",
+          "en": "Really?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "周明从来没告诉过我，太让人吃惊了！",
+          "en": "Zhou Ming never told me. I can't believe it!"
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "他啊，偶尔陪我来一次，每次看不到半个小时就想走。",
+          "en": "Him? He comes with me once in a blue moon, and he's itching to leave within half an hour."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "那以后我陪您来。",
+          "en": "Then I'll come with you from now on."
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "好啊！",
+          "en": "Wonderful!"
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "别说话了，开始了。",
+          "en": "Shh, it's starting."
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "五分钟",
+      "titleEn": "Five minutes",
+      "names": [
+        "宋佳",
+        "何经理"
+      ],
+      "lines": [
+        {
+          "speaker": "宋佳",
+          "zh": "何经理，我有个主意，想跟您讨论一下。",
+          "en": "Mr He, I've got an idea I'd like to run past you."
+        },
+        {
+          "speaker": "何经理",
+          "zh": "说吧，五分钟。",
+          "en": "Go ahead. Five minutes."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "上个月的调查结果出来了。",
+          "en": "Last month's survey results are in."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "我们的顾客，大部分都是四十岁到六十岁的人。",
+          "en": "Most of our customers are between forty and sixty."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "年轻人很少。",
+          "en": "Hardly any young people."
+        },
+        {
+          "speaker": "何经理",
+          "zh": "这很正常。",
+          "en": "That's normal."
+        },
+        {
+          "speaker": "何经理",
+          "zh": "我们的东西本来就不是给年轻人做的。",
+          "en": "Our products were never made for young people."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "可是随着年轻人的收入越来越高，他们才是我们将来的顾客。",
+          "en": "But as young people earn more and more, they're our future customers."
+        },
+        {
+          "speaker": "何经理",
+          "zh": "嗯，继续说。",
+          "en": "Hm. Go on."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "我想申请做一个专门给年轻人的活动。",
+          "en": "I'd like to put in a proposal for an event aimed at young people."
+        },
+        {
+          "speaker": "何经理",
+          "zh": "由谁负责？",
+          "en": "Who'd be in charge?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "由我负责。",
+          "en": "I would."
+        },
+        {
+          "speaker": "何经理",
+          "zh": "你来公司才几个月。",
+          "en": "You've only been here a few months."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "我知道我经验不多，所以想先在一个城市做一次。",
+          "en": "I know I'm short on experience, so I'd like to try it in one city first."
+        },
+        {
+          "speaker": "何经理",
+          "zh": "要多少钱？",
+          "en": "How much?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "大约五万块。",
+          "en": "Around fifty thousand yuan."
+        },
+        {
+          "speaker": "何经理",
+          "zh": "稍微多了一点儿。",
+          "en": "That's a little on the high side."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "那三万？",
+          "en": "Thirty, then?"
+        },
+        {
+          "speaker": "何经理",
+          "zh": "还有，你这份材料里有一个错误，这个数字不对。",
+          "en": "And there's a mistake in your document. This figure's wrong."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "啊，对不起！",
+          "en": "Oh, sorry!"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "我马上重新做一份。",
+          "en": "I'll redo it right away."
+        },
+        {
+          "speaker": "何经理",
+          "zh": "下个星期一开会的时候，我们再进行讨论。",
+          "en": "We'll go over it properly at Monday's meeting."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "好的。",
+          "en": "OK."
+        },
+        {
+          "speaker": "何经理",
+          "zh": "宋佳。",
+          "en": "Song Jia."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "嗯？",
+          "en": "Yes?"
+        },
+        {
+          "speaker": "何经理",
+          "zh": "主意不错。",
+          "en": "It's a good idea."
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "带回家",
+      "titleEn": "Taking it home",
+      "names": [
+        "周明",
+        "唐芳",
+        "宋佳",
+        "杜海",
+        "豆豆"
+      ],
+      "lines": [
+        {
+          "speaker": "唐芳",
+          "zh": "吃不下了，吃不下了。",
+          "en": "I can't eat another bite."
+        },
+        {
+          "speaker": "周明",
+          "zh": "还有这么多菜呢。",
+          "en": "There's still loads left."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "你好，麻烦给我一个袋子。",
+          "en": "Excuse me, could I have a bag, please?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "你要把这些带回去？",
+          "en": "You're taking it home?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "当然，不吃完多浪费啊。",
+          "en": "Of course. It'd be such a waste otherwise."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "晚上热一热，我就不用给杜海和豆豆做菜了。",
+          "en": "I'll heat it up tonight, and that's Du Hai and Doudou's dinner sorted."
+        },
+        {
+          "speaker": "周明",
+          "zh": "你真会省钱。",
+          "en": "You really know how to save money."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "那是。",
+          "en": "You bet."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "哎，这家餐厅用的是纸袋，挺好看的。",
+          "en": "Oh, this place uses paper bags. Nice."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "对了，你和宋佳最近怎么样？",
+          "en": "So how are things with Song Jia?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "挺好的。",
+          "en": "Fine."
+        },
+        {
+          "speaker": "周明",
+          "zh": "上个周末，我爷爷带我们去看京剧了。",
+          "en": "Last weekend my grandpa took us to the opera."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "京剧？",
+          "en": "The opera?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "你？",
+          "en": "You?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "我看了一会儿就困了，她看得特别开心。",
+          "en": "I was nodding off after a bit. She loved every minute."
+        },
+        {
+          "speaker": "周明",
+          "zh": "现在她每个星期都陪我爷爷去。",
+          "en": "Now she goes with my grandpa every week."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "哈哈，你爷爷是不是比你还喜欢她？",
+          "en": "Ha! So your grandpa likes her more than you do?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "别说了，他现在打电话都是先找她。",
+          "en": "Don't. When he calls now, it's her he asks for first."
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "passage",
+      "title": "一个人的观众",
+      "titleEn": "An audience of one",
+      "lines": [
+        {
+          "zh": "我的邻居是一个京剧演员。",
+          "en": "My neighbour is a Beijing opera performer."
+        },
+        {
+          "zh": "她来自南方的一个小城市，十一岁就开始学京剧了。",
+          "en": "She's from a small town in the south and started learning opera at eleven."
+        },
+        {
+          "zh": "她告诉我，京剧的基础十分重要，没有十年的时间，无法表演好。",
+          "en": "She told me the basics are everything. Without ten years of training, you can't perform it well."
+        },
+        {
+          "zh": "然而，现在看京剧的年轻人并不普遍。",
+          "en": "But young people who go to the opera are rare these days."
+        },
+        {
+          "zh": "有一次演出，下面的观众大约只有五十个人，大部分都是老人。",
+          "en": "At one performance there were only about fifty people in the audience, mostly elderly."
+        },
+        {
+          "zh": "很多跟她一起学京剧的朋友都离开了，她却继续留了下来。",
+          "en": "Many of the friends she trained with have quit, but she has stayed on."
+        },
+        {
+          "zh": "她说，只要下面还有一个观众，她就要好好表演。",
+          "en": "She says as long as there's even one person in the audience, she'll give it everything."
+        },
+        {
+          "zh": "上个月的一次演出，节目全部由年轻演员表演，来了很多大学生。",
+          "en": "Last month there was a show where every piece was performed by young actors, and lots of university students came."
+        },
+        {
+          "zh": "我也去了，坐在下面，第一次觉得京剧这么有趣。",
+          "en": "I went too. Sitting in the audience, I found opera fun for the first time."
+        },
+        {
+          "zh": "演出结束的时候，我看见她在台上笑着哭了。",
+          "en": "When the show ended, I saw her on stage, laughing and crying at the same time."
+        }
+      ]
+    },
+    {
+      "slot": 5,
+      "kind": "passage",
+      "title": "手机里的叔叔",
+      "titleEn": "Uncle in the phone",
+      "lines": [
+        {
+          "zh": "随着互联网的发展，过节的方法也改变了。",
+          "en": "As the internet has grown, the way we celebrate holidays has changed."
+        },
+        {
+          "zh": "以前过春节，大家要去亲戚家，一家一家地说“新年快乐”。",
+          "en": "It used to be that at Spring Festival you went round your relatives' homes one by one to wish them a happy new year."
+        },
+        {
+          "zh": "现在，很多人只给亲戚发一条短信，这已经十分普遍了。",
+          "en": "Now lots of people just send their relatives a text, and that's become completely normal."
+        },
+        {
+          "zh": "这样确实省时间，也省力气。",
+          "en": "It certainly saves time and effort."
+        },
+        {
+          "zh": "可是也有人说，这样就没有过年的味道了。",
+          "en": "But some people say it takes the flavour out of the new year."
+        },
+        {
+          "zh": "我觉得这个问题没有那么简单。",
+          "en": "I don't think it's that simple."
+        },
+        {
+          "zh": "我叔叔在国外工作，已经三年没回家过春节了。",
+          "en": "My uncle works abroad and hasn't been home for Spring Festival in three years."
+        },
+        {
+          "zh": "以前，他只是偶尔给奶奶打电话，几分钟就说完了。",
+          "en": "He used to call Grandma only now and then, and it'd be over in a few minutes."
+        },
+        {
+          "zh": "今年春节，他在手机里跟我们一起过了年。",
+          "en": "This Spring Festival, he spent the new year with us on the phone."
+        },
+        {
+          "zh": "他看着我们做菜，跟每个人都说了新年快乐。",
+          "en": "He watched us cook and wished every one of us a happy new year."
+        },
+        {
+          "zh": "奶奶一直拿着手机，开心得像个孩子。",
+          "en": "Grandma held the phone the whole time, as happy as a child."
+        }
+      ]
+    }
+  ]
+}

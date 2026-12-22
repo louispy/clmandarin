@@ -1,0 +1,547 @@
+{
+  "level": 4,
+  "lesson": 18,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "爷爷学付款",
+      "titleEn": "Grandpa learns to pay by phone",
+      "names": [
+        "周明"
+      ],
+      "lines": [
+        {
+          "speaker": "爷爷",
+          "zh": "你过来一下，教我用手机付款。",
+          "en": "Come here a sec. Teach me how to pay with my phone."
+        },
+        {
+          "speaker": "周明",
+          "zh": "您？",
+          "en": "You?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "您不是一直说手机付款不安全吗？",
+          "en": "Haven't you always said paying by phone isn't safe?"
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "那是以前。",
+          "en": "That was before."
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "现在楼下卖菜的都不收现金了。",
+          "en": "Now the vegetable stall downstairs won't take cash."
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "昨天我想买个矿泉水，在那儿站了半天，最后还是你奶奶拿手机帮我买的。",
+          "en": "Yesterday all I wanted was some water. I stood there forever, and in the end your grandma had to buy it for me on her phone."
+        },
+        {
+          "speaker": "周明",
+          "zh": "哈哈，奶奶肯定笑您了吧？",
+          "en": "Ha! I bet Grandma laughed at you."
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "笑了一个晚上，我真受不了。",
+          "en": "All evening. I couldn't stand it."
+        },
+        {
+          "speaker": "周明",
+          "zh": "好好好，我教您。",
+          "en": "Okay, okay, I'll teach you."
+        },
+        {
+          "speaker": "周明",
+          "zh": "先点这个，对，接着点这儿。",
+          "en": "Tap this first. That's it. Now tap here."
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "慢点儿，慢点儿！",
+          "en": "Slow down, slow down!"
+        },
+        {
+          "speaker": "周明",
+          "zh": "然后把手机举起来，对着我的手机。",
+          "en": "Then hold your phone up to mine."
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "举这么高干什么？",
+          "en": "What are we holding it up so high for?"
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "又不是上课。",
+          "en": "I'm not putting my hand up in class."
+        },
+        {
+          "speaker": "周明",
+          "zh": "好，现在要密码了，就是您的生日。",
+          "en": "Right, now it wants your password. That's your birthday."
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "哎，你怎么知道我的密码？",
+          "en": "Hey, how do you know my password?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "您昨天自己告诉我的啊。",
+          "en": "You told me yourself yesterday."
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "哦，那你快忘了吧。",
+          "en": "Oh. Well, forget it, quick."
+        },
+        {
+          "speaker": "周明",
+          "zh": "好了，可以了。",
+          "en": "There. Done."
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "这就好了？",
+          "en": "That's it?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "对啊，几秒的事。",
+          "en": "Yep. A matter of seconds."
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "那我的一块钱呢？",
+          "en": "So where's my one yuan?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "在我这儿呢。",
+          "en": "It's with me now."
+        },
+        {
+          "speaker": "爷爷",
+          "zh": "一块钱也是钱，还我。",
+          "en": "One yuan is still money. Give it back."
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "老虎吃了密码",
+      "titleEn": "The tiger ate my password",
+      "names": [
+        "周明",
+        "唐芳",
+        "豆豆"
+      ],
+      "lines": [
+        {
+          "speaker": "唐芳",
+          "zh": "周明，你快过来帮我看看，这个网站又不让我进去了。",
+          "en": "Zhou Ming, come and have a look. This website's locked me out again."
+        },
+        {
+          "speaker": "周明",
+          "zh": "密码错了吧？",
+          "en": "Wrong password?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "我都试了五次了！",
+          "en": "I've tried five times!"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "现在它说十分钟之内不允许再试。",
+          "en": "Now it says I'm not allowed to try again for ten minutes."
+        },
+        {
+          "speaker": "周明",
+          "zh": "那你点“忘记密码”。",
+          "en": "Then click \"Forgot password\"."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "你看，它问我是否记得自己小学第一个老师叫什么名字。",
+          "en": "Look, it's asking me if I remember the name of my first primary-school teacher."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "我哪儿记得啊！",
+          "en": "How would I remember that?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "你没把密码写下来吗？",
+          "en": "Didn't you write your password down?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "写了，写在我的日记本里。",
+          "en": "I did. In my diary."
+        },
+        {
+          "speaker": "周明",
+          "zh": "你还写日记？",
+          "en": "You keep a diary?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "写啊，怎么了？",
+          "en": "I do. So?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "可是上个星期豆豆拿去画画，那页上现在都是老虎。",
+          "en": "Except last week Doudou took it to draw in, and now that whole page is tigers."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "他还把那张画叫作“老虎吃密码”。",
+          "en": "He even called the picture \"Tiger Eats Password\"."
+        },
+        {
+          "speaker": "周明",
+          "zh": "哈哈！",
+          "en": "Ha!"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "别笑了，快帮我想想！",
+          "en": "Stop laughing and help me think!"
+        },
+        {
+          "speaker": "周明",
+          "zh": "是不是豆豆的名字和他的生日？",
+          "en": "Is it Doudou's name and his birthday?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "你怎么知道？",
+          "en": "How do you know that?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "上次你自己说的，大家都听到了。",
+          "en": "You said it yourself last time. Everyone heard."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "哎呀！",
+          "en": "Oh no!"
+        },
+        {
+          "speaker": "周明",
+          "zh": "说真的，这样不太安全。",
+          "en": "Seriously, that's not very safe."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "安全？",
+          "en": "Safe?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "连我自己都进不去，谁还进得去？",
+          "en": "I can't even get in myself. Who else is going to?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "哎，进去了！",
+          "en": "Oh, I'm in!"
+        },
+        {
+          "speaker": "周明",
+          "zh": "你还是换个密码吧。",
+          "en": "You really should change your password."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "换了我又会忘记的。",
+          "en": "If I change it I'll only forget it again."
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "桥上的安娜",
+      "titleEn": "Anna on the bridge",
+      "names": [
+        "安娜",
+        "宋佳"
+      ],
+      "lines": [
+        {
+          "speaker": "安娜",
+          "zh": "喂，宋佳，你现在方便说话吗？",
+          "en": "Hi, Song Jia. Can you talk?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "方便啊，你到了吗？",
+          "en": "Sure. Are you here?"
+        },
+        {
+          "speaker": "安娜",
+          "zh": "嗯，我好像迷路了。",
+          "en": "Well, I think I'm lost."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "啊？",
+          "en": "What?"
+        },
+        {
+          "speaker": "安娜",
+          "zh": "我想试试自己找过去。",
+          "en": "I wanted to try and find my own way."
+        },
+        {
+          "speaker": "安娜",
+          "zh": "手机地图上说，走过去只要十分钟。",
+          "en": "The map on my phone said it was only a ten-minute walk."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "那你走了多久了？",
+          "en": "So how long have you been walking?"
+        },
+        {
+          "speaker": "安娜",
+          "zh": "四十分钟。",
+          "en": "Forty minutes."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "安娜！",
+          "en": "Anna!"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "好，别着急，你周围有什么？",
+          "en": "Okay, don't panic. What's around you?"
+        },
+        {
+          "speaker": "安娜",
+          "zh": "我在一座桥上，车特别多。",
+          "en": "I'm on a bridge. There's loads of traffic."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "桥上？",
+          "en": "On a bridge?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "那儿太危险了，你先下来。",
+          "en": "That's way too dangerous. Get off it first."
+        },
+        {
+          "speaker": "安娜",
+          "zh": "下来了，下来了。",
+          "en": "I'm off, I'm off."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "你把现在的地点发给我。",
+          "en": "Send me where you are right now."
+        },
+        {
+          "speaker": "安娜",
+          "zh": "发了，收到了吗？",
+          "en": "Sent. Did you get it?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "收到了。",
+          "en": "Got it."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "哎呀，你方向错了，越走越远了。",
+          "en": "Oh dear. You went the wrong way. You've been walking further and further away."
+        },
+        {
+          "speaker": "安娜",
+          "zh": "不会吧！",
+          "en": "No way!"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "你旁边有警察吗？",
+          "en": "Are there any police near you?"
+        },
+        {
+          "speaker": "安娜",
+          "zh": "有一个，正在管理交通。",
+          "en": "There's one directing traffic."
+        },
+        {
+          "speaker": "安娜",
+          "zh": "他刚才一直看着我，好像觉得我很奇怪。",
+          "en": "He's been staring at me. I think he finds me a bit odd."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "哈哈，你一只手抓着手机，一只手拿着蛋糕，在桥上走来走去，谁不看你啊？",
+          "en": "Ha! You're clutching a phone in one hand and a cake in the other, pacing up and down a bridge. Who wouldn't stare?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "你去问问他吧，把我家的地址给他看。",
+          "en": "Go and ask him. Show him my address."
+        },
+        {
+          "speaker": "安娜",
+          "zh": "他说走过去要四十分钟。",
+          "en": "He says it's a forty-minute walk."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "你还是叫辆车吧。",
+          "en": "Just get a cab."
+        },
+        {
+          "speaker": "安娜",
+          "zh": "那蛋糕呢？",
+          "en": "What about the cake?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "蛋糕也坐车。",
+          "en": "The cake gets a cab too."
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "passage",
+      "title": "这个世纪的生活",
+      "titleEn": "Life in this century",
+      "lines": [
+        {
+          "zh": "有一位作者把二十一世纪叫作“手机的世纪”。",
+          "en": "One writer calls the twenty-first century \"the century of the phone\"."
+        },
+        {
+          "zh": "我爷爷年轻的时候，从我们那个小城市去北京，要坐两天火车。",
+          "en": "When my grandpa was young, getting from our little town to Beijing took two days on the train."
+        },
+        {
+          "zh": "现在交通方便多了，早上的飞机，中午就降落了。",
+          "en": "Getting around is so much easier now. You take a morning flight and land by lunchtime."
+        },
+        {
+          "zh": "那时候想了解一个信息，可能要找好几天，现在几秒就能在网站上找到。",
+          "en": "Back then, finding something out could take days. Now you can find it online in seconds."
+        },
+        {
+          "zh": "除此以外，买东西、付款、交朋友，也都能在手机上完成。",
+          "en": "On top of that, shopping, paying and making friends can all be done on a phone."
+        },
+        {
+          "zh": "技术让我们的生活方式发生了很大的变化。",
+          "en": "Technology has changed the way we live enormously."
+        },
+        {
+          "zh": "但是我经常想，这些变化是否都让我们更幸福了呢？",
+          "en": "But I often wonder: have all these changes actually made us happier?"
+        },
+        {
+          "zh": "爷爷说，以前冬天的晚上，一家人就坐在火旁边聊天，那是他最好的回忆。",
+          "en": "Grandpa says that on winter evenings the whole family used to sit round the fire and talk. Those are his favourite memories."
+        },
+        {
+          "zh": "现在我们家冬天暖和了，可是吃饭的时候，每个人都看着自己的手机。",
+          "en": "Our home is warm in winter now, but at dinner everyone is looking at their own phone."
+        },
+        {
+          "zh": "我不反对技术，它确实给我们带来了很多方便。",
+          "en": "I'm not against technology. It really has made life a lot easier."
+        },
+        {
+          "zh": "我只是希望吃饭的时候，大家能把手机放下几分钟。",
+          "en": "I just wish that at dinner we could all put our phones down for a few minutes."
+        },
+        {
+          "zh": "上个周末，我先把手机放下了，接着爸爸也放下了。",
+          "en": "Last weekend I put my phone down first, and then Dad put his down too."
+        },
+        {
+          "zh": "那天的晚饭，我们吃了两个小时。",
+          "en": "That dinner lasted two hours."
+        }
+      ]
+    },
+    {
+      "slot": 5,
+      "kind": "passage",
+      "title": "一个旧信封",
+      "titleEn": "An old envelope",
+      "lines": [
+        {
+          "zh": "前几天，我帮奶奶整理旧东西，发现了一个很厚的信封。",
+          "en": "A few days ago I was helping Grandma sort through some old things, and I found a very thick envelope."
+        },
+        {
+          "zh": "信封里有三十多页，都是爷爷年轻的时候写给奶奶的。",
+          "en": "Inside were more than thirty pages, all written to Grandma by Grandpa when he was young."
+        },
+        {
+          "zh": "那时候爷爷在外地工作，一年只能回家一次。",
+          "en": "Back then Grandpa worked in another city and could only come home once a year."
+        },
+        {
+          "zh": "他每个星期都写几页，去邮局寄给奶奶。",
+          "en": "Every week he wrote a few pages and took them to the post office to send to her."
+        },
+        {
+          "zh": "奶奶十几天以后才能收到，所以爷爷说的事情，往往已经过去很久了。",
+          "en": "It took more than ten days for them to reach her, so whatever he wrote about had usually happened long before."
+        },
+        {
+          "zh": "可是奶奶说，那是她最幸福的时候。",
+          "en": "But Grandma says it was the happiest time of her life."
+        },
+        {
+          "zh": "爷爷写的每一页，她都看了一遍又一遍。",
+          "en": "She read every page he wrote over and over."
+        },
+        {
+          "zh": "有一页上写着：“这里的菜太咸了，我想吃你做的饭”。",
+          "en": "One page says: \"The food here is far too salty. I miss your cooking.\""
+        },
+        {
+          "zh": "我看了以后，笑了很久。",
+          "en": "I laughed for a long time after I read that."
+        },
+        {
+          "zh": "爷爷从来不写日记，这个信封就是他的日记。",
+          "en": "Grandpa never kept a diary. This envelope is his diary."
+        },
+        {
+          "zh": "现在我们发信息，一秒就能收到，却很少有人会把一条信息看一遍又一遍。",
+          "en": "These days a message arrives in a second, but hardly anyone reads one over and over."
+        },
+        {
+          "zh": "那天晚上，我也给奶奶写了一页，放进一个新信封里。",
+          "en": "That night I wrote Grandma a page of my own and put it in a new envelope."
+        },
+        {
+          "zh": "第二天，我去了一趟邮局。",
+          "en": "The next day, I went to the post office."
+        }
+      ]
+    }
+  ]
+}

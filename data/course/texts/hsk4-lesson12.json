@@ -1,0 +1,457 @@
+{
+  "level": 4,
+  "lesson": 12,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "放多少盐",
+      "titleEn": "How much salt?",
+      "names": [
+        "宋佳",
+        "周明"
+      ],
+      "lines": [
+        {
+          "speaker": "宋佳",
+          "zh": "妈，放多少盐？",
+          "en": "Mum, how much salt?"
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "一勺。",
+          "en": "A spoonful."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "大勺还是小勺？",
+          "en": "Big spoon or little spoon?"
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "你看我的勺子啊。",
+          "en": "Look at my spoon."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "妈，你能不能说得详细一点儿？",
+          "en": "Mum, can you be a bit more specific?"
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "做菜哪有那么多规定，尝一尝不就知道了。",
+          "en": "Cooking doesn't come with rules. Just taste it and you'll know."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "你每次都这么说！",
+          "en": "You always say that!"
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "你小时候我让你在旁边仔细看，你就是不看。",
+          "en": "When you were little I told you to stand there and watch carefully, and you never would."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "现在怎么想学了？",
+          "en": "So why the sudden interest?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "周明下个星期过生日，我想给他做这个鱼。",
+          "en": "It's Zhou Ming's birthday next week. I want to make him this fish."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "哦，原来是给他做的啊。",
+          "en": "Oh, so it's for him."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "妈！",
+          "en": "Mum!"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "你就直接告诉我吧，我再不会做菜，也能学会。",
+          "en": "Just tell me straight. I'm hopeless in the kitchen, but I can learn this."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "好好好，你先放盐，我看着。",
+          "en": "All right, all right. You add the salt, I'll watch."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "哎呀，你放了多少？",
+          "en": "Oh no, how much did you put in?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "两勺。",
+          "en": "Two spoons."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "可惜了这条鱼。",
+          "en": "That poor fish."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "也许周明就喜欢这个味道呢？",
+          "en": "Maybe Zhou Ming likes it like this?"
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "那他是真的爱你。",
+          "en": "Then he really must love you."
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "随便",
+      "titleEn": "Whatever",
+      "names": [
+        "周明",
+        "宋佳"
+      ],
+      "lines": [
+        {
+          "speaker": "宋佳",
+          "zh": "周明，我们得谈谈。",
+          "en": "Zhou Ming, we need to talk."
+        },
+        {
+          "speaker": "周明",
+          "zh": "怎么了？",
+          "en": "What's wrong?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "昨天我问你周末去哪儿，你说“随便”。",
+          "en": "Yesterday I asked where you wanted to go this weekend, and you said \"whatever\"."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "我问你想吃什么，你也说“随便”。",
+          "en": "I asked what you wanted to eat, and you said \"whatever\" again."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "你是不是对我有什么意见？",
+          "en": "Do you have some kind of problem with me?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "啊？",
+          "en": "What?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "没有啊！",
+          "en": "No!"
+        },
+        {
+          "speaker": "周明",
+          "zh": "这是误会。",
+          "en": "This is a misunderstanding."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "那你解释一下。",
+          "en": "Then explain."
+        },
+        {
+          "speaker": "周明",
+          "zh": "我说“随便”，是想让你选择你喜欢的。",
+          "en": "When I say \"whatever\", I mean you should pick what you like."
+        },
+        {
+          "speaker": "周明",
+          "zh": "你高兴，我就高兴。",
+          "en": "If you're happy, I'm happy."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "可是你的“随便”，听起来就像你一点儿也不关心。",
+          "en": "But your \"whatever\" sounds like you couldn't care less."
+        },
+        {
+          "speaker": "周明",
+          "zh": "我真不知道“随便”能引起这么大的误会。",
+          "en": "I had no idea \"whatever\" could cause such a big misunderstanding."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "那以后你想要什么，就直接说，好不好？",
+          "en": "So from now on, if you want something, just say it, OK?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "好，那我们现在就商量一下。",
+          "en": "OK. Then let's sort it out right now."
+        },
+        {
+          "speaker": "周明",
+          "zh": "这个周末，我想去看电影，然后去吃那家新开的饭店。",
+          "en": "This weekend, I'd like to see a film and then try that new restaurant."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "你看，这样说多好。",
+          "en": "See? Isn't that better?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "不过我不想看电影。",
+          "en": "Only I don't feel like a film."
+        },
+        {
+          "speaker": "周明",
+          "zh": "那你说去哪儿？",
+          "en": "So where do you want to go?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "随便。",
+          "en": "Whatever."
+        },
+        {
+          "speaker": "周明",
+          "zh": "宋佳！",
+          "en": "Song Jia!"
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "半个小时",
+      "titleEn": "Half an hour",
+      "names": [
+        "唐芳",
+        "杜海",
+        "豆豆"
+      ],
+      "lines": [
+        {
+          "speaker": "唐芳",
+          "zh": "你看看豆豆，又在玩手机。",
+          "en": "Look at Doudou, on the phone again."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "让他玩一会儿吧，今天是周末。",
+          "en": "Let him play for a bit. It's the weekend."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "他天天都这么说。",
+          "en": "He says that every day."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "我最近看了一本书，书上说，教育孩子一定要有规定。",
+          "en": "I've been reading a book that says you have to set rules when you're raising kids."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "从今天开始，他每天只能使用手机半个小时。",
+          "en": "From today, he gets half an hour of phone a day, tops."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "半个小时？",
+          "en": "Half an hour?"
+        },
+        {
+          "speaker": "杜海",
+          "zh": "他会哭的。",
+          "en": "He'll cry."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "他再哭，我也不给。",
+          "en": "He can cry all he likes. He's not getting it."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "对于豆豆这样的孩子，你越不让他玩，他越想玩。",
+          "en": "With a kid like Doudou, the more you stop him, the more he wants it."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "那你说呢？",
+          "en": "So what do you suggest?"
+        },
+        {
+          "speaker": "杜海",
+          "zh": "你跟他说话，语言能不能友好一点儿？",
+          "en": "And when you talk to him, could you be a bit friendlier about it?"
+        },
+        {
+          "speaker": "杜海",
+          "zh": "别每次都是“不可以”。",
+          "en": "Not \"no\" every single time."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "我哪有！",
+          "en": "I don't do that!"
+        },
+        {
+          "speaker": "杜海",
+          "zh": "相反，你带他出去玩一天，他连手机都会忘记。",
+          "en": "Do the opposite. Take him out for a day, and he'll forget the phone even exists."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "说得容易，谁有那么多力气陪他？",
+          "en": "Easy for you to say. Who has the energy to keep up with him?"
+        },
+        {
+          "speaker": "杜海",
+          "zh": "我啊。",
+          "en": "Me."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "你？",
+          "en": "You?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "你上个周末陪他去公园，回来就在沙发上躺了一个下午。",
+          "en": "Last weekend you took him to the park, and you came back and lay on the sofa all afternoon."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "那是我在休息。",
+          "en": "I was resting."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "好，那这个周末你陪他，从早上到晚上。",
+          "en": "Fine. This weekend you're on Doudou duty, from morning to night."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "从早上到晚上？",
+          "en": "Morning to night?"
+        },
+        {
+          "speaker": "杜海",
+          "zh": "那还是给他一个小时的手机吧。",
+          "en": "Maybe we just give him an hour on the phone."
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "passage",
+      "title": "十种叶子",
+      "titleEn": "Ten kinds of leaves",
+      "lines": [
+        {
+          "zh": "小学的时候，有一节自然课让我到现在都还记得。",
+          "en": "There's one science lesson from primary school I still remember."
+        },
+        {
+          "zh": "那天老师给了我们一个任务，去学校外面找十种不一样的叶子，并且画下它们的样子。",
+          "en": "That day the teacher gave us a task: go outside the school, find ten different kinds of leaves, and draw them."
+        },
+        {
+          "zh": "我觉得这个任务太简单了，叶子不是个个都一样吗？",
+          "en": "I thought it was far too easy. Aren't all leaves the same?"
+        },
+        {
+          "zh": "然而，仔细看了以后，我才发现它们完全不一样。",
+          "en": "But once I looked closely, I found they were completely different."
+        },
+        {
+          "zh": "有的大，有的小，有的像鱼，有的像一只手。",
+          "en": "Some were big, some were small. Some were shaped like fish, some like a hand."
+        },
+        {
+          "zh": "我找了一个下午，才达到老师的要求。",
+          "en": "It took me the whole afternoon to meet the teacher's target."
+        },
+        {
+          "zh": "老师还告诉我们，叶子对于植物的作用非常大，没有叶子，植物就会死。",
+          "en": "The teacher also told us that leaves matter enormously to a plant. Without them, it dies."
+        },
+        {
+          "zh": "所以我们要好好保护它们。",
+          "en": "So we should take good care of them."
+        },
+        {
+          "zh": "从那以后，我走路的时候总是喜欢看看旁边的树。",
+          "en": "Since then, I've always liked looking at the trees as I walk."
+        },
+        {
+          "zh": "原来不是世界无聊，而是我以前没有仔细看。",
+          "en": "It turned out the world wasn't boring. I just hadn't been paying attention."
+        },
+        {
+          "zh": "那十种叶子，我到现在还留着。",
+          "en": "I've still got those ten leaves."
+        }
+      ]
+    },
+    {
+      "slot": 5,
+      "kind": "passage",
+      "title": "奶奶的水",
+      "titleEn": "Grandma's water",
+      "lines": [
+        {
+          "zh": "奶奶是一个特别节约的人。",
+          "en": "Grandma is incredibly thrifty."
+        },
+        {
+          "zh": "洗菜的水，她从来不浪费，全部留下来洗地。",
+          "en": "She never wastes the water she washes vegetables in. She keeps all of it for washing the floor."
+        },
+        {
+          "zh": "她说，这样不用多花一点儿力气，却能节约很多水。",
+          "en": "She says it doesn't take an ounce of extra effort, and it saves a lot of water."
+        },
+        {
+          "zh": "以前我觉得，现在生活条件好了，不用这么节约。",
+          "en": "I used to think that with life as comfortable as it is now, there was no need to be so careful."
+        },
+        {
+          "zh": "奶奶说，节约不是因为穷。",
+          "en": "Grandma says saving isn't about being poor."
+        },
+        {
+          "zh": "相反，就是因为东西来得不容易，才更要好好使用。",
+          "en": "It's the opposite. It's because nothing comes easily that you should make good use of it."
+        },
+        {
+          "zh": "去年夏天，我们这里很久没有下雨，有好几天无法用水。",
+          "en": "Last summer it didn't rain here for ages, and for several days we couldn't use the water at all."
+        },
+        {
+          "zh": "那几天，奶奶留下的水作用特别大。",
+          "en": "Those few days, the water Grandma had kept made all the difference."
+        },
+        {
+          "zh": "邻居们个个都来问奶奶是怎么做的。",
+          "en": "One neighbour after another came round to ask Grandma how she did it."
+        },
+        {
+          "zh": "奶奶笑着说，这个方法很简单，却能事半功倍。",
+          "en": "Grandma laughed and said the trick was simple, but it gave you a lot back for very little."
+        },
+        {
+          "zh": "从那以后，我洗菜的时候，也会在下面放一个大碗。",
+          "en": "Ever since then, when I wash vegetables, I put a big bowl underneath too."
+        }
+      ]
+    }
+  ]
+}
