@@ -58,6 +58,11 @@
         },
         {
           "speaker": "周明",
+          "zh": "我们先试一下，您给我付一块钱。",
+          "en": "Let's do a trial run. You pay me one yuan."
+        },
+        {
+          "speaker": "周明",
           "zh": "先点这个，对，接着点这儿。",
           "en": "Tap this first. That's it. Now tap here."
         },
@@ -303,8 +308,8 @@
         },
         {
           "speaker": "安娜",
-          "zh": "我想试试自己找过去。",
-          "en": "I wanted to try and find my own way."
+          "zh": "买完蛋糕，我想试试自己找过去。",
+          "en": "After I picked up the cake, I thought I'd try to find my own way."
         },
         {
           "speaker": "安娜",

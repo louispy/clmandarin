@@ -81,18 +81,18 @@
         },
         {
           "speaker": "周明",
-          "zh": "杜海怎么说？",
-          "en": "What does Du Hai say?"
+          "zh": "你丈夫怎么说？",
+          "en": "What does your husband say?"
         },
         {
           "speaker": "唐芳",
-          "zh": "他说不管我选择什么职业，他永远支持我。",
-          "en": "He says whatever career I pick, he'll always back me."
+          "zh": "杜海说，不管我选择什么职业，他永远支持我。",
+          "en": "Du Hai says whatever career I pick, he'll always back me."
         },
         {
           "speaker": "周明",
-          "zh": "那豆豆呢？",
-          "en": "And Doudou?"
+          "zh": "那你儿子呢？",
+          "en": "And your son?"
         },
         {
           "speaker": "唐芳",
@@ -284,8 +284,8 @@
         },
         {
           "speaker": "妈妈",
-          "zh": "那这个周末带他回来，我多放点儿糖。",
-          "en": "Well then... bring him round this weekend. I'll put extra sugar in."
+          "zh": "那下次带他一起回来，我多放点儿糖。",
+          "en": "Well then... bring him with you next time. I'll put extra sugar in."
         }
       ]
     },

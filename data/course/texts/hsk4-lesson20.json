@@ -80,7 +80,7 @@
         },
         {
           "speaker": "周明",
-          "zh": "没什么，郑伟给我讲了个笑话。",
+          "zh": "没什么，郑伟给我发了个笑话。",
           "en": "No reason. Zheng Wei sent me a joke."
         },
         {
@@ -149,8 +149,8 @@
         },
         {
           "speaker": "郑伟",
-          "zh": "我们出发太晚了，他们的飞机快到了。",
-          "en": "We left way too late. Their plane's nearly in."
+          "zh": "我们出发太晚了，周明和宋佳的飞机快到了，我们得去机场接他们。",
+          "en": "We left way too late. Zhou Ming and Song Jia's plane is nearly in, and we've got to pick them up."
         },
         {
           "speaker": "许文",
@@ -184,8 +184,8 @@
         },
         {
           "speaker": "许文",
-          "zh": "东西都准备好了吧？",
-          "en": "Is everything ready?"
+          "zh": "新房子那边都准备好了吧？",
+          "en": "Is everything ready at the new flat?"
         },
         {
           "speaker": "郑伟",
@@ -196,6 +196,21 @@
           "speaker": "郑伟",
           "zh": "花也放好了，是周明让我买的。",
           "en": "The flowers are in place too. Zhou Ming asked me to get them."
+        },
+        {
+          "speaker": "许文",
+          "zh": "宋佳真的一点儿都不知道？",
+          "en": "And Song Jia really has no idea?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "不知道，房子的事周明还没告诉她呢。",
+          "en": "Not a clue. He hasn't even told her about the flat yet."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "一会儿接到他们，我们就直接开到新房子那儿。",
+          "en": "Once we've picked them up, we drive straight to the new flat."
         },
         {
           "speaker": "许文",
@@ -269,18 +284,19 @@
         "宋佳",
         "郑伟",
         "唐芳",
-        "豆豆"
+        "豆豆",
+        "许文"
       ],
       "lines": [
         {
           "speaker": "宋佳",
-          "zh": "郑伟怎么把我们放在这儿就走了？",
-          "en": "Why did Zheng Wei just drop us here and drive off?"
+          "zh": "郑伟和许文怎么把我们放在这儿就走了？",
+          "en": "Why did Zheng Wei and Xu Wen just drop us here and drive off?"
         },
         {
           "speaker": "周明",
-          "zh": "他去停车了。",
-          "en": "He's gone to park."
+          "zh": "他们去停车了。",
+          "en": "They've gone to park."
         },
         {
           "speaker": "宋佳",
@@ -359,8 +375,8 @@
         },
         {
           "speaker": "宋佳",
-          "zh": "那郑伟的笑话呢？",
-          "en": "And Zheng Wei's joke?"
+          "zh": "那郑伟给你发的笑话呢？",
+          "en": "And that \"joke\" Zheng Wei sent you?"
         },
         {
           "speaker": "周明",

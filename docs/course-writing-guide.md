@@ -31,6 +31,9 @@ The goal is people talking, not a textbook drilling words.
   - lines that exist only to show off a vocab word
   - everyone being equally polite and articulate
 
+- **Each text must make sense on its own.** A reader may open any text alone, including from a shared link. Say who is meant and where things are: write 周明和宋佳的飞机, not 他们的飞机, and 新房子那边都准备好了吧, not 东西都准备好了吧. When a text sets up something a later text pays off, such as a surprise, give the reader enough in this text to follow it. Dramatic irony is fine. Leaving the reader confused is not.
+- **Re-read every text cold**, as someone who hasn't read the rest of the lesson. If a line only makes sense once you know the next text, add the missing context.
+
 **Passages**
 - **Be concrete and personal:** a specific person, habit, image or number (Grandpa warming a glass of milk every night) rather than general statements.
 - **Opinion pieces need a voice.** Ask a question, weigh views, then take a position ("我觉得…").

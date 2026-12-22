@@ -44,8 +44,8 @@
         },
         {
           "speaker": "周明",
-          "zh": "上个月一个朋友过生日，她也去了。",
-          "en": "A friend had a birthday party last month, and she was there too."
+          "zh": "一个朋友过生日，她也去了。",
+          "en": "It was a friend's birthday party, and she was there too."
         },
         {
           "speaker": "周明",
@@ -203,13 +203,14 @@
       "titleEn": "A hundred days",
       "names": [
         "周明",
-        "郑伟"
+        "郑伟",
+        "宋佳"
       ],
       "lines": [
         {
           "speaker": "郑伟",
-          "zh": "下个星期就是你们认识一百天了吧？",
-          "en": "Next week's your hundred days, right?"
+          "zh": "你和宋佳下个星期就认识一百天了吧？",
+          "en": "You and Song Jia hit a hundred days next week, right?"
         },
         {
           "speaker": "郑伟",
