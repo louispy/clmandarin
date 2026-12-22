@@ -16,6 +16,8 @@ import { ImportShareModal } from './components/ImportShareModal';
 import { ImportTextShareModal } from './components/ImportTextShareModal';
 import { exportList } from './utils/import-export';
 import { isSharingConfigured } from './utils/share';
+import { IS_ONLINE } from './config';
+import { AccountButton } from './components/AccountButton';
 import { getWordsByIds } from './utils/vocab-loader';
 import { db } from './db';
 import type { VocabWord } from './types';
@@ -348,6 +350,9 @@ export function App() {
                   </svg>
                 )}
               </button>
+
+              {/* Account (online build only) */}
+              {IS_ONLINE && <AccountButton />}
             </div>
           </div>
         </header>
