@@ -1,34 +1,12 @@
 import { useEffect, useRef, useState } from 'react';
-import { lessonNoteId, noteRepo } from '../../data/notes';
-
-const SAVE_DELAY = 500;
+import { lessonNoteId } from '../../data/notes';
+import { useNote } from '../../hooks/useNote';
 
 // "My notes" at the end of a lesson: free text, saved locally as you type.
 export function LessonNotes({ level, lesson }: { level: number; lesson: number }) {
-  const id = lessonNoteId(level, lesson);
-  const [body, setBody] = useState<string | null>(null); // null until loaded
+  const { body, saved, change } = useNote(lessonNoteId(level, lesson));
   const [open, setOpen] = useState(false);
-  const [saved, setSaved] = useState(true);
-  const timer = useRef<number | undefined>(undefined);
-  const pending = useRef<string | null>(null);
   const areaRef = useRef<HTMLTextAreaElement>(null);
-
-  useEffect(() => {
-    let cancelled = false;
-    noteRepo.get(id).then((n) => !cancelled && setBody(n?.body ?? ''));
-    return () => {
-      cancelled = true;
-    };
-  }, [id]);
-
-  // Write any unsaved edit when the lesson unmounts (level change, tab switch).
-  useEffect(
-    () => () => {
-      window.clearTimeout(timer.current);
-      if (pending.current != null) void noteRepo.save(id, pending.current);
-    },
-    [id]
-  );
 
   // Grow with the text instead of scrolling inside a small box.
   useEffect(() => {
@@ -39,18 +17,6 @@ export function LessonNotes({ level, lesson }: { level: number; lesson: number }
   }, [body, open]);
 
   if (body == null) return null;
-
-  const change = (value: string) => {
-    setBody(value);
-    setSaved(false);
-    pending.current = value;
-    window.clearTimeout(timer.current);
-    timer.current = window.setTimeout(async () => {
-      await noteRepo.save(id, value);
-      pending.current = null;
-      setSaved(true);
-    }, SAVE_DELAY);
-  };
 
   if (!open && !body) {
     return (

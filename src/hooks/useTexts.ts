@@ -1,5 +1,6 @@
 import { useState, useEffect, useCallback } from 'react';
 import { textRepo } from '../data/texts';
+import { noteRepo, textNoteId } from '../data/notes';
 import type { MandarinText, MandarinTextFile } from '../types';
 import { uuid } from '../utils/uuid';
 
@@ -123,6 +124,7 @@ export function useTexts() {
   const deleteText = useCallback(
     async (id: string) => {
       await textRepo.remove(id);
+      await noteRepo.save(textNoteId(id), ''); // its note goes with it
       setSelectedTextId((curr) => (curr === id ? null : curr));
       await refresh();
     },

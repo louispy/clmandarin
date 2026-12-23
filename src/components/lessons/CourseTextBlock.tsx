@@ -5,6 +5,7 @@ import { usePinyinTokens } from '../../hooks/usePinyinTokens';
 import { slotLabel } from '../../utils/course';
 import { RubyLine } from '../reader/RubyLine';
 import { CopyLinkButton } from '../CopyLinkButton';
+import { NoteButton } from '../notes/NoteButton';
 import { NewWords } from './NewWords';
 import type { LookupTarget } from '../../hooks/useWordLookup';
 
@@ -19,6 +20,7 @@ export const CourseTextBlock = memo(function CourseTextBlock({
   highlight,
   onLookup,
   linkPath,
+  noteId,
   words,
 }: {
   text: CourseText;
@@ -27,6 +29,7 @@ export const CourseTextBlock = memo(function CourseTextBlock({
   highlight: { key: string; range: [number, number] } | null;
   onLookup: (target: LookupTarget) => void;
   linkPath: string;
+  noteId: string;
   words: CourseWord[];
 }) {
   const lines = useMemo(() => text.lines.map((l) => l.zh), [text.lines]);
@@ -53,6 +56,7 @@ export const CourseTextBlock = memo(function CourseTextBlock({
           {text.title && <h3 className="text-lg font-bold text-cn-ink dark:text-cn-cream">{text.title}</h3>}
           {text.titleEn && <p className="text-xs text-cn-muted dark:text-cn-muted-dark">{text.titleEn}</p>}
         </div>
+        <NoteButton noteId={noteId} title={text.title ?? slotLabel(text.slot)} />
         <CopyLinkButton path={linkPath} label="Copy a link to this text" />
       </div>
 

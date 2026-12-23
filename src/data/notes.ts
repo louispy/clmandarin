@@ -15,3 +15,5 @@ export const noteRepo = {
 };
 
 export const lessonNoteId = (level: number, lesson: number) => `hsk${level}:${lesson}`;
+export const lessonTextNoteId = (level: number, lesson: number, slot: number) => `hsk${level}:${lesson}:${slot}`;
+export const textNoteId = (textId: string) => `text:${textId}`;

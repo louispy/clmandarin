@@ -4,6 +4,8 @@ import { TextReader } from '../components/TextReader';
 import { ReaderToggles } from '../components/reader/ReaderToggles';
 import type { ReaderToggleKey, ReaderToggleState } from '../hooks/useReaderToggles';
 import { isSharingConfigured } from '../utils/share';
+import { NoteButton } from '../components/notes/NoteButton';
+import { textNoteId } from '../data/notes';
 
 export function TextsScreen({
   texts,
@@ -54,8 +56,9 @@ export function TextsScreen({
         </div>
       ) : (
         <>
-          <div className="px-0.5">
+          <div className="flex items-center justify-between gap-2 px-0.5">
             <ReaderToggles toggles={toggles} onToggle={onToggle} />
+            <NoteButton key={activeText.id} noteId={textNoteId(activeText.id)} title={activeText.title} />
           </div>
 
           <TextReader

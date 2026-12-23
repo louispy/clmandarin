@@ -2,6 +2,7 @@ import { memo, useMemo } from 'react';
 import type { ReaderToggleState } from '../../hooks/useReaderToggles';
 import type { LookupTarget } from '../../hooks/useWordLookup';
 import { wordsByText, type CourseLessonFull } from '../../utils/course';
+import { lessonTextNoteId } from '../../data/notes';
 import { CourseTextBlock } from './CourseTextBlock';
 import { LessonNotes } from './LessonNotes';
 import { NewWords } from './NewWords';
@@ -75,6 +76,7 @@ export const LessonSection = memo(function LessonSection({
             highlight={highlight && highlight.key.startsWith(`${textKey}:`) ? highlight : null}
             onLookup={onLookup}
             linkPath={`lessons/hsk${level}/${lesson.lesson}/${t.slot}`}
+            noteId={lessonTextNoteId(level, lesson.lesson, t.slot)}
             words={words.get(t.slot) ?? EMPTY_WORDS}
           />
         );
