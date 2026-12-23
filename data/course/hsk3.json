@@ -30,16 +30,6 @@
           "vocabId": "hsk3-077"
         },
         {
-          "hanzi": "小丽",
-          "pinyin": "Xiǎolì",
-          "vocabId": null
-        },
-        {
-          "hanzi": "小刚",
-          "pinyin": "Xiǎogāng",
-          "vocabId": null
-        },
-        {
           "hanzi": "一直",
           "pinyin": "yìzhí",
           "vocabId": "hsk3-261"
@@ -94,6 +84,19 @@
           "pinyin": "bān",
           "vocabId": "hsk3-008"
         }
+      ],
+      "title": "周末你有什么打算",
+      "titleEn": "What are your plans for the weekend?",
+      "grammar": [
+        "Result complement 好",
+        "一……也/都 + 不/没",
+        "那 (in that case)"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "dialogue"
       ]
     },
     {
@@ -152,12 +155,14 @@
         {
           "hanzi": "周明",
           "pinyin": "Zhōu Míng",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "Zhou Ming (name)"
         },
         {
           "hanzi": "周",
           "pinyin": "Zhōu",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "Zhou (surname); week"
         },
         {
           "hanzi": "辆",
@@ -199,6 +204,19 @@
           "pinyin": "shòu",
           "vocabId": "hsk3-203"
         }
+      ],
+      "title": "他什么时候回来",
+      "titleEn": "When is he coming back?",
+      "grammar": [
+        "Simple direction complements: 来, 去",
+        "Two actions in a row with 了",
+        "能……吗 (rhetorical)"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "dialogue"
       ]
     },
     {
@@ -289,6 +307,19 @@
           "pinyin": "lǜ",
           "vocabId": "hsk3-158"
         }
+      ],
+      "title": "桌子上放着很多饮料",
+      "titleEn": "There are lots of drinks on the table",
+      "grammar": [
+        "还是, 或者",
+        "Place + verb着 + number + noun",
+        "会 (likely)"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "dialogue"
       ]
     },
     {
@@ -313,16 +344,6 @@
           "hanzi": "又",
           "pinyin": "yòu",
           "vocabId": "hsk3-270"
-        },
-        {
-          "hanzi": "马可",
-          "pinyin": "Mǎkě",
-          "vocabId": null
-        },
-        {
-          "hanzi": "小明",
-          "pinyin": "Xiǎomíng",
-          "vocabId": null
         },
         {
           "hanzi": "聪明",
@@ -383,12 +404,19 @@
           "hanzi": "客人",
           "pinyin": "kèrén",
           "vocabId": "hsk3-139"
-        },
-        {
-          "hanzi": "李小美",
-          "pinyin": "Lǐ Xiǎoměi",
-          "vocabId": null
         }
+      ],
+      "title": "她总是笑着跟客人说话",
+      "titleEn": "She always smiles when she talks to guests",
+      "grammar": [
+        "又……又……",
+        "Verb着 + verb (doing two things at once)"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "dialogue"
       ]
     },
     {
@@ -464,6 +492,18 @@
           "pinyin": "yuè",
           "vocabId": "hsk3-275"
         }
+      ],
+      "title": "我最近越来越胖了",
+      "titleEn": "I've been getting fatter lately",
+      "grammar": [
+        "了 (change)",
+        "越来越"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "dialogue"
       ]
     },
     {
@@ -537,13 +577,27 @@
         {
           "hanzi": "睡着",
           "pinyin": "shuìzháo",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to fall asleep"
         },
         {
           "hanzi": "更",
           "pinyin": "gèng",
           "vocabId": "hsk3-079"
         }
+      ],
+      "title": "怎么突然找不到了",
+      "titleEn": "Why can't I find it all of a sudden?",
+      "grammar": [
+        "Potential complements: verb + 得/不 + complement",
+        "Noun + 呢 (where is…?)",
+        "刚, 刚才"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "dialogue"
       ]
     },
     {
@@ -609,6 +663,19 @@
           "pinyin": "chà",
           "vocabId": "hsk3-029"
         }
+      ],
+      "title": "我跟她都认识五年了",
+      "titleEn": "I've known her for five years",
+      "grammar": [
+        "Duration",
+        "感兴趣 (to be interested in)",
+        "半, 刻, 差 (telling the time)"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "dialogue"
       ]
     },
     {
@@ -657,7 +724,8 @@
         {
           "hanzi": "可乐",
           "pinyin": "kělè",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "cola"
         },
         {
           "hanzi": "一会儿",
@@ -699,6 +767,18 @@
           "pinyin": "zhòngyào",
           "vocabId": "hsk3-290"
         }
+      ],
+      "title": "你去哪儿我就去哪儿",
+      "titleEn": "I'll go wherever you go",
+      "grammar": [
+        "又, 再",
+        "Question words for anything (1)"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "dialogue"
       ]
     },
     {
@@ -769,6 +849,18 @@
           "pinyin": "yǐngxiǎng",
           "vocabId": "hsk3-266"
         }
+      ],
+      "title": "她的汉语说得跟中国人一样好",
+      "titleEn": "Her Chinese is as good as a native speaker's",
+      "grammar": [
+        "越……越……",
+        "A跟B一样 (as … as)"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "dialogue"
       ]
     },
     {
@@ -849,6 +941,18 @@
           "pinyin": "fùjìn",
           "vocabId": "hsk3-070"
         }
+      ],
+      "title": "数学比历史难多了",
+      "titleEn": "Maths is much harder than history",
+      "grammar": [
+        "A比B + adjective + 一点儿/一些/得多/多了",
+        "Approximate numbers (1)"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "dialogue"
       ]
     },
     {
@@ -949,6 +1053,18 @@
           "pinyin": "xíguàn",
           "vocabId": "hsk3-234"
         }
+      ],
+      "title": "别忘了把空调关了",
+      "titleEn": "Don't forget to turn off the air conditioning",
+      "grammar": [
+        "把 sentences (1)",
+        "左右 (about)"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "passage"
       ]
     },
     {
@@ -1024,6 +1140,18 @@
           "pinyin": "hēibǎn",
           "vocabId": "hsk3-093"
         }
+      ],
+      "title": "把重要的东西放在我这儿吧",
+      "titleEn": "Leave the important things with me",
+      "grammar": [
+        "才, 就",
+        "把 + verb + 在/到/给"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "passage"
       ]
     },
     {
@@ -1104,6 +1232,18 @@
           "pinyin": "jīngcháng",
           "vocabId": "hsk3-129"
         }
+      ],
+      "title": "我是走回来的",
+      "titleEn": "I walked back",
+      "grammar": [
+        "Compound direction complements",
+        "一边……一边……"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "passage"
       ]
     },
     {
@@ -1194,6 +1334,18 @@
           "pinyin": "xiāngjiāo",
           "vocabId": "hsk3-239"
         }
+      ],
+      "title": "你把水果拿过来",
+      "titleEn": "Bring the fruit over here",
+      "grammar": [
+        "把 + verb + result or direction complement",
+        "先……再/又……然后……"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "passage"
       ]
     },
     {
@@ -1250,11 +1402,6 @@
           "vocabId": "hsk3-293"
         },
         {
-          "hanzi": "小云",
-          "pinyin": "Xiǎoyún",
-          "vocabId": null
-        },
-        {
           "hanzi": "上网",
           "pinyin": "shàngwǎng",
           "vocabId": "hsk3-198"
@@ -1309,6 +1456,19 @@
           "pinyin": "wénhuà",
           "vocabId": "hsk3-232"
         }
+      ],
+      "title": "其他都没什么问题",
+      "titleEn": "Everything else is fine",
+      "grammar": [
+        "除了……以外，都/还/也……",
+        "Question words for anything (2)",
+        "极了 (extremely)"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "passage"
       ]
     },
     {
@@ -1394,6 +1554,19 @@
           "pinyin": "cíyǔ",
           "vocabId": "hsk4-059"
         }
+      ],
+      "title": "我现在累得下了班就想睡觉",
+      "titleEn": "I'm so tired I just want to sleep after work",
+      "grammar": [
+        "如果……(的话)，就……",
+        "Complex state complements",
+        "Reduplicated one-syllable adjectives"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "passage"
       ]
     },
     {
@@ -1479,6 +1652,18 @@
           "pinyin": "kě",
           "vocabId": "hsk3-136"
         }
+      ],
+      "title": "谁都有办法看好你的“病”",
+      "titleEn": "Anyone can cure what ails you",
+      "grammar": [
+        "Reduplicated two-syllable verbs",
+        "Question words for anything (3)"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "passage"
       ]
     },
     {
@@ -1569,6 +1754,18 @@
           "pinyin": "de",
           "vocabId": "hsk3-046"
         }
+      ],
+      "title": "我相信他们会同意的",
+      "titleEn": "I'm sure they'll agree",
+      "grammar": [
+        "只要……就……",
+        "关于 (about)"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "passage"
       ]
     },
     {
@@ -1644,6 +1841,18 @@
           "pinyin": "jīngguò",
           "vocabId": "hsk3-130"
         }
+      ],
+      "title": "你没看出来吗",
+      "titleEn": "Couldn't you tell?",
+      "grammar": [
+        "下来, 出来, 起来 (extended meanings)",
+        "使, 叫, 让 (to make someone do)"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "passage"
       ]
     },
     {
@@ -1719,6 +1928,18 @@
           "pinyin": "duōme",
           "vocabId": "hsk3-059"
         }
+      ],
+      "title": "我被他影响了",
+      "titleEn": "He rubbed off on me",
+      "grammar": [
+        "被 sentences",
+        "只有……才……"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "passage"
       ]
     }
   ],

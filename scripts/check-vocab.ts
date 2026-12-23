@@ -4,6 +4,8 @@
 //   - every word of HSK 1 … L-1 (course lessons, 补充, and the MandarinBean list)
 //   - words from HSK L lessons 1 … N
 //   - the names listed on the text, and its dialogue speakers
+//   - up to 2 untaught words listed in the text's `extraWords` (with pinyin and
+//     English), for sentences that would be unnatural without them
 // It also checks that every new word of lesson N appears somewhere in that
 // lesson's texts, and that the lesson has the book's number and kind of texts.
 //
@@ -33,6 +35,7 @@ const files = args.filter((a) => !a.startsWith('--'));
 const NUMBER = /^[零〇一二三四五六七八九十百千万亿两半几第]+$/u;
 const MAX_WORD = 8;
 const SENTENCE_END = /[。！？!?…]/u;
+const MAX_EXTRA_WORDS = 2;
 
 const levels = new Map<number, CourseLevel>();
 for (let l = 1; l <= 6; l++) {
@@ -61,15 +64,11 @@ const BASIC_WORDS = ['英语'];
 // are allowed everywhere, like names. Content words stay strict.
 const INTERJECTIONS = ['哎', '哎呀', '哇', '嗯', '哦', '哈哈', '呀', '嘛'];
 
-// Chinese forms a grammar point label teaches: "把……叫作……" → 把, 叫作;
-// "上（可能补语）" → 上. Descriptive labels (离合词重叠, V着V着) add nothing useful
-// but are harmless.
+// Chinese forms a grammar point label teaches: every run of hanzi outside
+// fullwidth brackets. "把……叫作……" → 把, 叫作; "上（可能补语）" → 上;
+// "谁, 哪 (who, which)" → 谁, 哪.
 function grammarForms(label: string): string[] {
-  return label
-    .replace(/（[^）]*）/g, '')
-    .split(/[…/／]+/)
-    .map((p) => p.replace(/[^\p{Script=Han}]/gu, ''))
-    .filter(Boolean);
+  return label.replace(/（[^）]*）/g, '').match(/\p{Script=Han}+/gu) ?? [];
 }
 
 // Two segmenter mistakes that make a later word appear out of nowhere:
@@ -199,6 +198,18 @@ function checkLesson(path: string): number {
     const allowed = new Set(base);
     const names = [...(text.names ?? []), ...text.lines.map((l) => l.speaker ?? '')].filter(Boolean);
     names.forEach((n) => allowed.add(n));
+
+    // Listed untaught words: allowed in this text only, and kept honest.
+    const extras = text.extraWords ?? [];
+    const body = (text.title ?? '') + text.lines.map((l) => l.zh).join('');
+    if (extras.length > MAX_EXTRA_WORDS)
+      issues.push(`text ${text.slot}: ${extras.length} extra words (at most ${MAX_EXTRA_WORDS})`);
+    for (const x of extras) {
+      if (!x.pinyin?.trim() || !x.en?.trim()) issues.push(`text ${text.slot}: extra word ${x.hanzi} needs pinyin and English`);
+      if (base.has(x.hanzi)) issues.push(`text ${text.slot}: extra word ${x.hanzi} is already taught, so don't list it`);
+      else if (!body.includes(x.hanzi)) issues.push(`text ${text.slot}: extra word ${x.hanzi} is not used`);
+      allowed.add(x.hanzi);
+    }
 
     const speakers = new Set(text.lines.map((l) => l.speaker).filter(Boolean));
     if (text.kind === 'dialogue' && speakers.size !== 2) issues.push(`text ${text.slot}: dialogue has ${speakers.size} speakers`);

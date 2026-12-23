@@ -60,9 +60,9 @@ export const CourseTextBlock = memo(function CourseTextBlock({
         <CopyLinkButton path={linkPath} label="Copy a link to this text" />
       </div>
 
-      {words.length > 0 && (
+      {(words.length > 0 || !!text.extraWords?.length) && (
         <div className="mb-3">
-          <NewWords words={words} lookupKey={`${textKey}:w`} onLookup={onLookup} />
+          <NewWords words={words} extra={text.extraWords} lookupKey={`${textKey}:w`} onLookup={onLookup} />
         </div>
       )}
 

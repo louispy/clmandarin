@@ -6,5 +6,6 @@ export type {
   CourseLevel,
   CourseTextLine,
   CourseText,
+  CourseExtraWord,
   CourseLessonTexts,
 } from '../../src/types';

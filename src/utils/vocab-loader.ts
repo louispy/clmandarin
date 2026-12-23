@@ -10,7 +10,7 @@ export function stripTones(s: string): string {
     .replace(/ü/g, 'u');
 }
 
-const DATA_VERSION = 3;
+const DATA_VERSION = 4;
 const DATA_VERSION_KEY = 'clmandarin-data-version';
 
 // On a fresh device the service worker is still installing and precaching

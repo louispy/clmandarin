@@ -27,7 +27,8 @@
         {
           "hanzi": "你们",
           "pinyin": "nǐmen",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "you (plural)"
         },
         {
           "hanzi": "对不起",
@@ -39,6 +40,14 @@
           "pinyin": "",
           "vocabId": "hsk1-111"
         }
+      ],
+      "title": "你好",
+      "titleEn": "Hello",
+      "grammar": [],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue"
       ]
     },
     {
@@ -64,6 +73,14 @@
           "pinyin": "zàijiàn",
           "vocabId": "hsk1-108"
         }
+      ],
+      "title": "谢谢你",
+      "titleEn": "Thank you",
+      "grammar": [],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue"
       ]
     },
     {
@@ -117,13 +134,26 @@
         {
           "hanzi": "美国",
           "pinyin": "Měiguó",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "the United States"
         },
         {
           "hanzi": "中国",
           "pinyin": "Zhōngguó",
           "vocabId": "hsk1-049"
         }
+      ],
+      "title": "你叫什么名字",
+      "titleEn": "What's your name?",
+      "grammar": [
+        "什么 (what)",
+        "是 sentences",
+        "吗 questions"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue"
       ]
     },
     {
@@ -157,7 +187,8 @@
         {
           "hanzi": "国",
           "pinyin": "guó",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "country"
         },
         {
           "hanzi": "呢",
@@ -179,6 +210,18 @@
           "pinyin": "péngyou",
           "vocabId": "hsk1-077"
         }
+      ],
+      "title": "她是我的汉语老师",
+      "titleEn": "She is my Chinese teacher",
+      "grammar": [
+        "谁, 哪 (who, which)",
+        "的 (possession)",
+        "呢 (and you?)"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue"
       ]
     },
     {
@@ -222,7 +265,8 @@
         {
           "hanzi": "今年",
           "pinyin": "jīnnián",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "this year"
         },
         {
           "hanzi": "多",
@@ -234,6 +278,19 @@
           "pinyin": "dà",
           "vocabId": "hsk1-143"
         }
+      ],
+      "title": "她女儿今年二十岁",
+      "titleEn": "Her daughter is twenty this year",
+      "grammar": [
+        "几 (how many)",
+        "Numbers under 100",
+        "了 (change)",
+        "多+大 (how old)"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue"
       ]
     },
     {
@@ -282,7 +339,8 @@
         {
           "hanzi": "汉字",
           "pinyin": "hànzì",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "Chinese character"
         },
         {
           "hanzi": "字",
@@ -299,6 +357,18 @@
           "pinyin": "dú",
           "vocabId": "hsk1-117"
         }
+      ],
+      "title": "我会说汉语",
+      "titleEn": "I can speak Chinese",
+      "grammar": [
+        "会 (can, learned skill)",
+        "Adjective predicates with 很",
+        "怎么 (how)"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue"
       ]
     },
     {
@@ -364,6 +434,18 @@
           "pinyin": "shū",
           "vocabId": "hsk1-101"
         }
+      ],
+      "title": "今天几号",
+      "titleEn": "What's the date today?",
+      "grammar": [
+        "Dates: 月, 号, 星期",
+        "Noun predicates",
+        "去 + place + verb"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue"
       ]
     },
     {
@@ -444,6 +526,19 @@
           "pinyin": "nà",
           "vocabId": "hsk1-007"
         }
+      ],
+      "title": "我想喝茶",
+      "titleEn": "I'd like some tea",
+      "grammar": [
+        "想 (would like to)",
+        "多少 (how much)",
+        "个, 口 (measure words)",
+        "Prices: 块, 钱"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue"
       ]
     },
     {
@@ -482,7 +577,8 @@
         {
           "hanzi": "下面",
           "pinyin": "xiàmian",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "under; below"
         },
         {
           "hanzi": "哪儿",
@@ -514,6 +610,19 @@
           "pinyin": "bàba",
           "vocabId": "hsk1-070"
         }
+      ],
+      "title": "你儿子在哪儿工作",
+      "titleEn": "Where does your son work?",
+      "grammar": [
+        "在 (to be at)",
+        "哪儿 (where)",
+        "在 + place + verb",
+        "呢 (where is…?)"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue"
       ]
     },
     {
@@ -547,7 +656,8 @@
         {
           "hanzi": "里",
           "pinyin": "lǐ",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "in; inside"
         },
         {
           "hanzi": "前面",
@@ -560,16 +670,6 @@
           "vocabId": "hsk1-054"
         },
         {
-          "hanzi": "王方",
-          "pinyin": "wáng fāng",
-          "vocabId": null
-        },
-        {
-          "hanzi": "谢朋",
-          "pinyin": "xiè péng",
-          "vocabId": null
-        },
-        {
           "hanzi": "这儿",
           "pinyin": "zhèr",
           "vocabId": "hsk1-006"
@@ -577,7 +677,8 @@
         {
           "hanzi": "没有",
           "pinyin": "méiyǒu",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "not have; there is not"
         },
         {
           "hanzi": "能",
@@ -589,6 +690,19 @@
           "pinyin": "zuò",
           "vocabId": "hsk1-131"
         }
+      ],
+      "title": "我能坐这儿吗",
+      "titleEn": "May I sit here?",
+      "grammar": [
+        "有 (there is)",
+        "和 (and)",
+        "能 (can, may)",
+        "请 (please)"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue"
       ]
     },
     {
@@ -617,7 +731,8 @@
         {
           "hanzi": "吃饭",
           "pinyin": "chīfàn",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to eat; to have a meal"
         },
         {
           "hanzi": "时候",
@@ -647,13 +762,26 @@
         {
           "hanzi": "前",
           "pinyin": "qián",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "before; front"
         },
         {
           "hanzi": "北京",
           "pinyin": "Běijīng",
           "vocabId": "hsk1-050"
         }
+      ],
+      "title": "现在几点",
+      "titleEn": "What time is it now?",
+      "grammar": [
+        "Telling the time: 点, 分",
+        "Time words before the verb",
+        "前 (before)"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue"
       ]
     },
     {
@@ -702,7 +830,8 @@
         {
           "hanzi": "雨",
           "pinyin": "yǔ",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "rain"
         },
         {
           "hanzi": "下",
@@ -734,6 +863,19 @@
           "pinyin": "shuǐ",
           "vocabId": "hsk1-082"
         }
+      ],
+      "title": "明天天气怎么样",
+      "titleEn": "What will the weather be like tomorrow?",
+      "grammar": [
+        "怎么样 (how is…?)",
+        "Subject-predicate predicates",
+        "太 (too)",
+        "会 (will, likely)"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue"
       ]
     },
     {
@@ -753,11 +895,6 @@
           "hanzi": "学习",
           "pinyin": "xuéxí",
           "vocabId": "hsk1-133"
-        },
-        {
-          "hanzi": "大卫",
-          "pinyin": "Dàwèi",
-          "vocabId": null
         },
         {
           "hanzi": "上午",
@@ -794,6 +931,19 @@
           "pinyin": "ba",
           "vocabId": "hsk2-033"
         }
+      ],
+      "title": "他在学做中国菜呢",
+      "titleEn": "He's learning to cook Chinese food",
+      "grammar": [
+        "喂 (on the phone)",
+        "在……呢 (action in progress)",
+        "Phone numbers",
+        "吧 (suggestion)"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue"
       ]
     },
     {
@@ -832,12 +982,14 @@
         {
           "hanzi": "车",
           "pinyin": "chē",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "car; vehicle"
         },
         {
           "hanzi": "回来",
           "pinyin": "huílai",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to come back"
         },
         {
           "hanzi": "分钟",
@@ -847,7 +999,8 @@
         {
           "hanzi": "后",
           "pinyin": "hòu",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "after; back"
         },
         {
           "hanzi": "张",
@@ -877,13 +1030,27 @@
         {
           "hanzi": "这些",
           "pinyin": "zhèxiē",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "these"
         },
         {
           "hanzi": "都",
           "pinyin": "dōu",
           "vocabId": "hsk1-035"
         }
+      ],
+      "title": "她买了不少衣服",
+      "titleEn": "She bought quite a few clothes",
+      "grammar": [
+        "了 (completed action)",
+        "后 (after)",
+        "啊 (tone)",
+        "都 (all)"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue"
       ]
     },
     {
@@ -902,7 +1069,8 @@
         {
           "hanzi": "大学",
           "pinyin": "dàxué",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "university"
         },
         {
           "hanzi": "饭店",
@@ -934,6 +1102,17 @@
           "pinyin": "fēijī",
           "vocabId": "hsk1-090"
         }
+      ],
+      "title": "我是坐飞机来的",
+      "titleEn": "I came by plane",
+      "grammar": [
+        "是……的 (when, where, how)",
+        "Dates: 年, 月, 号, 星期"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue"
       ]
     }
   ],

@@ -68,12 +68,20 @@
           "hanzi": "眼睛",
           "pinyin": "yǎnjing",
           "vocabId": "hsk2-070"
-        },
-        {
-          "hanzi": "花花",
-          "pinyin": "huā huā",
-          "vocabId": null
         }
+      ],
+      "title": "九月去北京旅游最好",
+      "titleEn": "September is the best time to visit Beijing",
+      "grammar": [
+        "要 (want to, going to)",
+        "最 (most)",
+        "几, 多 (approximate numbers)"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "dialogue"
       ]
     },
     {
@@ -117,7 +125,8 @@
         {
           "hanzi": "出院",
           "pinyin": "chūyuàn",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to leave hospital"
         },
         {
           "hanzi": "出",
@@ -154,6 +163,19 @@
           "pinyin": "shíjiān",
           "vocabId": "hsk2-046"
         }
+      ],
+      "title": "我每天六点起床",
+      "titleEn": "I get up at six every day",
+      "grammar": [
+        "是不是 questions",
+        "每 (every)",
+        "多 (how + adjective)"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "dialogue"
       ]
     },
     {
@@ -222,7 +244,8 @@
         {
           "hanzi": "粉",
           "pinyin": "fěn",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "pink; powder"
         },
         {
           "hanzi": "左边",
@@ -232,13 +255,27 @@
         {
           "hanzi": "红色",
           "pinyin": "hóngsè",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "red"
         },
         {
           "hanzi": "红",
           "pinyin": "hóng",
           "vocabId": "hsk2-131"
         }
+      ],
+      "title": "左边那个红色的是我的",
+      "titleEn": "The red one on the left is mine",
+      "grammar": [
+        "的 phrases (the red one)",
+        "一下 (briefly)",
+        "真 (really)"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "dialogue"
       ]
     },
     {
@@ -302,13 +339,27 @@
         {
           "hanzi": "帮",
           "pinyin": "bāng",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to help"
         },
         {
           "hanzi": "介绍",
           "pinyin": "jièshào",
           "vocabId": "hsk2-106"
         }
+      ],
+      "title": "这个工作是他帮我介绍的",
+      "titleEn": "He helped me find this job",
+      "grammar": [
+        "是……的 (who did it)",
+        "……的时候 (when)",
+        "已经 (already)"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "dialogue"
       ]
     },
     {
@@ -317,7 +368,8 @@
         {
           "hanzi": "外面",
           "pinyin": "wàimiàn",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "outside"
         },
         {
           "hanzi": "准备",
@@ -357,7 +409,8 @@
         {
           "hanzi": "不错",
           "pinyin": "bùcuò",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "not bad; pretty good"
         },
         {
           "hanzi": "考试",
@@ -382,8 +435,22 @@
         {
           "hanzi": "以后",
           "pinyin": "yǐhòu",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "after; later"
         }
+      ],
+      "title": "就买这件吧",
+      "titleEn": "Let's just buy this one",
+      "grammar": [
+        "就 (then, just)",
+        "还 (fairly)",
+        "有点儿 (a bit)"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "dialogue"
       ]
     },
     {
@@ -427,12 +494,14 @@
         {
           "hanzi": "因为",
           "pinyin": "yīnwèi",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "because"
         },
         {
           "hanzi": "所以",
           "pinyin": "suǒyǐ",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "so; therefore"
         },
         {
           "hanzi": "游泳",
@@ -454,6 +523,19 @@
           "pinyin": "jiějie",
           "vocabId": "hsk2-051"
         }
+      ],
+      "title": "你怎么不吃了",
+      "titleEn": "Why aren't you eating any more?",
+      "grammar": [
+        "怎么 (how come)",
+        "Reduplicated measure words",
+        "因为……所以……"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "dialogue"
       ]
     },
     {
@@ -524,6 +606,20 @@
           "pinyin": "dào",
           "vocabId": "hsk2-096"
         }
+      ],
+      "title": "你家离公司远吗",
+      "titleEn": "Is your home far from the office?",
+      "grammar": [
+        "还 (still)",
+        "就 (as early as)",
+        "离 (distance from)",
+        "呢 (ongoing state)"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "dialogue"
       ]
     },
     {
@@ -579,6 +675,20 @@
           "pinyin": "guì",
           "vocabId": "hsk2-143"
         }
+      ],
+      "title": "让我想想再告诉你",
+      "titleEn": "Let me think and get back to you",
+      "grammar": [
+        "……，好吗 (shall we?)",
+        "再 (and then)",
+        "让 (to let, to have someone do)",
+        "Reduplicated verbs"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "dialogue"
       ]
     },
     {
@@ -639,6 +749,19 @@
           "pinyin": "tí",
           "vocabId": "hsk2-075"
         }
+      ],
+      "title": "题太多，我没做完",
+      "titleEn": "Too many questions, I didn't finish",
+      "grammar": [
+        "Result complements: 完, 错, 懂",
+        "从 (from)",
+        "第 (ordinal numbers)"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "dialogue"
       ]
     },
     {
@@ -689,6 +812,18 @@
           "pinyin": "xǐ",
           "vocabId": "hsk2-098"
         }
+      ],
+      "title": "别找了，手机在桌子上呢",
+      "titleEn": "Stop looking, the phone is on the table",
+      "grammar": [
+        "别……了, 不要……了 (stop doing)",
+        "对 (to, towards)"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "dialogue"
       ]
     },
     {
@@ -702,12 +837,14 @@
         {
           "hanzi": "男",
           "pinyin": "nán",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "male"
         },
         {
           "hanzi": "女",
           "pinyin": "nǚ",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "female"
         },
         {
           "hanzi": "孩子",
@@ -749,6 +886,19 @@
           "pinyin": "xìng",
           "vocabId": "hsk2-077"
         }
+      ],
+      "title": "他比我大三岁",
+      "titleEn": "He's three years older than me",
+      "grammar": [
+        "Verb phrases as attributives",
+        "比 (comparison)",
+        "可能 (may, possibly)"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "dialogue"
       ]
     },
     {
@@ -777,7 +927,8 @@
         {
           "hanzi": "度",
           "pinyin": "dù",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "degree"
         },
         {
           "hanzi": "穿",
@@ -799,6 +950,18 @@
           "pinyin": "jìn",
           "vocabId": "hsk2-138"
         }
+      ],
+      "title": "你穿得太少了",
+      "titleEn": "You're not wearing enough",
+      "grammar": [
+        "得 (state complement)",
+        "比 with a complement"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "dialogue"
       ]
     },
     {
@@ -812,7 +975,8 @@
         {
           "hanzi": "手",
           "pinyin": "shǒu",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "hand"
         },
         {
           "hanzi": "拿",
@@ -823,11 +987,6 @@
           "hanzi": "铅笔",
           "pinyin": "qiānbǐ",
           "vocabId": "hsk2-084"
-        },
-        {
-          "hanzi": "杨笑笑",
-          "pinyin": "yáng xiào xiào",
-          "vocabId": null
         },
         {
           "hanzi": "班",
@@ -862,8 +1021,22 @@
         {
           "hanzi": "路口",
           "pinyin": "lùkǒu",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "crossing; junction"
         }
+      ],
+      "title": "门开着呢",
+      "titleEn": "The door is open",
+      "grammar": [
+        "着 (ongoing state)",
+        "不是……吗 (rhetorical question)",
+        "往 (towards)"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "dialogue"
       ]
     },
     {
@@ -872,17 +1045,20 @@
         {
           "hanzi": "有意思",
           "pinyin": "yǒuyìsi",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "interesting; fun"
         },
         {
           "hanzi": "但是",
           "pinyin": "dànshì",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "but"
         },
         {
           "hanzi": "虽然",
           "pinyin": "suīrán",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "although"
         },
         {
           "hanzi": "次",
@@ -892,7 +1068,8 @@
         {
           "hanzi": "玩儿",
           "pinyin": "wánr",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to play; to have fun"
         },
         {
           "hanzi": "晴",
@@ -904,6 +1081,19 @@
           "pinyin": "bǎi",
           "vocabId": "hsk2-008"
         }
+      ],
+      "title": "你看过那个电影吗",
+      "titleEn": "Have you seen that film?",
+      "grammar": [
+        "过 (experience)",
+        "虽然……但是……",
+        "次 (number of times)"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "dialogue"
       ]
     },
     {
@@ -917,7 +1107,8 @@
         {
           "hanzi": "新年",
           "pinyin": "xīnnián",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "New Year"
         },
         {
           "hanzi": "票",
@@ -949,6 +1140,18 @@
           "pinyin": "yīn",
           "vocabId": "hsk2-146"
         }
+      ],
+      "title": "新年就要到了",
+      "titleEn": "New Year is almost here",
+      "grammar": [
+        "要……了 (about to)",
+        "都……了 (already)"
+      ],
+      "textSlots": [
+        "dialogue",
+        "dialogue",
+        "dialogue",
+        "dialogue"
       ]
     }
   ],

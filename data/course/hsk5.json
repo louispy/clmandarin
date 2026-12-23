@@ -22,7 +22,8 @@
         {
           "hanzi": "恩爱",
           "pinyin": "ēn'ài",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "loving (of a married couple)"
         },
         {
           "hanzi": "对比",
@@ -32,12 +33,14 @@
         {
           "hanzi": "入围",
           "pinyin": "rùwéi",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to be shortlisted"
         },
         {
           "hanzi": "评委",
           "pinyin": "píngwěi",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "judge; panel member"
         },
         {
           "hanzi": "如何",
@@ -57,7 +60,8 @@
         {
           "hanzi": "自杀",
           "pinyin": "zìshā",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to commit suicide"
         },
         {
           "hanzi": "抱怨",
@@ -82,17 +86,20 @@
         {
           "hanzi": "相敬如宾",
           "pinyin": "xiāngjìngrúbīn",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "(of a couple) to treat each other with respect, like guests"
         },
         {
           "hanzi": "暗暗",
           "pinyin": "àn'àn",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "secretly; inwardly"
         },
         {
           "hanzi": "轮",
           "pinyin": "lún",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "round (of a contest); to take turns"
         },
         {
           "hanzi": "不耐烦",
@@ -127,7 +134,8 @@
         {
           "hanzi": "歪歪曲曲",
           "pinyin": "wāiwāiqūqū",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "crooked; wobbly"
         },
         {
           "hanzi": "递",
@@ -167,17 +175,20 @@
         {
           "hanzi": "蚊子",
           "pinyin": "wénzi",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "mosquito"
         },
         {
           "hanzi": "半夜",
           "pinyin": "bànyè",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "midnight; the middle of the night"
         },
         {
           "hanzi": "叮",
           "pinyin": "dīng",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to bite, to sting (of insects)"
         },
         {
           "hanzi": "老婆",
@@ -197,7 +208,8 @@
         {
           "hanzi": "患难与共",
           "pinyin": "huànnànyǔgòng",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to go through hardship together"
         },
         {
           "hanzi": "眉毛",
@@ -209,6 +221,17 @@
           "pinyin": "sǎngzi",
           "vocabId": "hsk5-399"
         }
+      ],
+      "title": "爱的细节",
+      "titleEn": "The details of love",
+      "grammar": [
+        "如何",
+        "靠",
+        "居然",
+        "如何／怎么（辨析）"
+      ],
+      "textSlots": [
+        "passage"
       ]
     },
     {
@@ -317,7 +340,8 @@
         {
           "hanzi": "临",
           "pinyin": "lín",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "just before; on the point of"
         },
         {
           "hanzi": "悄悄",
@@ -424,6 +448,17 @@
           "pinyin": "tǎnshuài",
           "vocabId": "hsk5-1098"
         }
+      ],
+      "title": "留串钥匙给父母",
+      "titleEn": "Leave a set of keys for your parents",
+      "grammar": [
+        "以来",
+        "临",
+        "立刻",
+        "悄悄／偷偷（辨析）"
+      ],
+      "textSlots": [
+        "passage"
       ]
     },
     {
@@ -462,7 +497,8 @@
         {
           "hanzi": "帆船",
           "pinyin": "fānchuán",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "sailing boat"
         },
         {
           "hanzi": "撞",
@@ -482,12 +518,14 @@
         {
           "hanzi": "积蓄",
           "pinyin": "jīxù",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "savings; to save up"
         },
         {
           "hanzi": "二手",
           "pinyin": "èrshǒu",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "second-hand"
         },
         {
           "hanzi": "彩虹",
@@ -502,7 +540,8 @@
         {
           "hanzi": "疯",
           "pinyin": "fēng",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "mad; crazy"
         },
         {
           "hanzi": "辞职",
@@ -602,7 +641,8 @@
         {
           "hanzi": "击",
           "pinyin": "jī",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to strike; to hit"
         },
         {
           "hanzi": "拥抱",
@@ -612,7 +652,8 @@
         {
           "hanzi": "海里",
           "pinyin": "hǎilǐ",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "nautical mile"
         },
         {
           "hanzi": "台阶",
@@ -659,6 +700,18 @@
           "pinyin": "wéixiū",
           "vocabId": "hsk5-485"
         }
+      ],
+      "title": "人生有选择，一切可改变",
+      "titleEn": "Life has choices, and everything can change",
+      "grammar": [
+        "各自",
+        "勿",
+        "包括",
+        "时刻",
+        "舒适／舒服（辨析）"
+      ],
+      "textSlots": [
+        "passage"
       ]
     },
     {
@@ -692,7 +745,8 @@
         {
           "hanzi": "孝敬",
           "pinyin": "xiàojìng",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to show respect and care for (one's elders)"
         },
         {
           "hanzi": "农民",
@@ -746,8 +800,9 @@
         },
         {
           "hanzi": "银子",
-          "pinyin": "yínzǐ",
-          "vocabId": null
+          "pinyin": "yínzi",
+          "vocabId": null,
+          "gloss": "silver (as money)"
         },
         {
           "hanzi": "老实",
@@ -757,7 +812,8 @@
         {
           "hanzi": "镇",
           "pinyin": "zhèn",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "town"
         },
         {
           "hanzi": "后背",
@@ -787,7 +843,8 @@
         {
           "hanzi": "不行",
           "pinyin": "bùxíng",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "(after 得) extremely; won't do"
         },
         {
           "hanzi": "团圆",
@@ -802,7 +859,8 @@
         {
           "hanzi": "国君",
           "pinyin": "guójūn",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "ruler of a state; monarch"
         },
         {
           "hanzi": "本领",
@@ -852,7 +910,8 @@
         {
           "hanzi": "美德",
           "pinyin": "měidé",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "virtue"
         },
         {
           "hanzi": "占",
@@ -889,6 +948,18 @@
           "pinyin": "zhǔrèn",
           "vocabId": "hsk5-615"
         }
+      ],
+      "title": "子路背米",
+      "titleEn": "Zilu carries rice",
+      "grammar": [
+        "至今",
+        "顶",
+        "……得+不行",
+        "反而",
+        "满足／满意（辨析）"
+      ],
+      "textSlots": [
+        "passage"
       ]
     },
     {
@@ -1002,7 +1073,8 @@
         {
           "hanzi": "埋",
           "pinyin": "mái",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to bury"
         },
         {
           "hanzi": "躲藏",
@@ -1022,7 +1094,8 @@
         {
           "hanzi": "天然",
           "pinyin": "tiānrán",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "natural"
         },
         {
           "hanzi": "优美",
@@ -1052,7 +1125,8 @@
         {
           "hanzi": "于",
           "pinyin": "yú",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "in; at; to; than"
         },
         {
           "hanzi": "广大",
@@ -1072,7 +1146,8 @@
         {
           "hanzi": "石灰岩",
           "pinyin": "shíhuīyán",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "limestone"
         },
         {
           "hanzi": "地区",
@@ -1102,7 +1177,8 @@
         {
           "hanzi": "火成岩",
           "pinyin": "huǒchéngyán",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "igneous rock"
         },
         {
           "hanzi": "碰",
@@ -1139,6 +1215,18 @@
           "pinyin": "shēngdòng",
           "vocabId": "hsk5-414"
         }
+      ],
+      "title": "济南的泉水",
+      "titleEn": "The springs of Jinan",
+      "grammar": [
+        "起来",
+        "于",
+        "从而",
+        "为",
+        "美丽／优美（辨析）"
+      ],
+      "textSlots": [
+        "passage"
       ]
     },
     {
@@ -1152,7 +1240,8 @@
         {
           "hanzi": "由来",
           "pinyin": "yóulái",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "origin"
         },
         {
           "hanzi": "农历",
@@ -1162,12 +1251,14 @@
         {
           "hanzi": "守岁",
           "pinyin": "shǒusuì",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to stay up on New Year's Eve"
         },
         {
           "hanzi": "怪物",
           "pinyin": "guàiwu",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "monster"
         },
         {
           "hanzi": "伤害",
@@ -1286,8 +1377,9 @@
         },
         {
           "hanzi": "盆子",
-          "pinyin": "pénzǐ",
-          "vocabId": null
+          "pinyin": "pénzi",
+          "vocabId": null,
+          "gloss": "basin; tub"
         },
         {
           "hanzi": "整个",
@@ -1312,7 +1404,8 @@
         {
           "hanzi": "箭",
           "pinyin": "jiàn",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "arrow"
         },
         {
           "hanzi": "射击",
@@ -1389,6 +1482,18 @@
           "pinyin": "guǒrán",
           "vocabId": "hsk5-836"
         }
+      ],
+      "title": "除夕的由来",
+      "titleEn": "The origin of New Year's Eve",
+      "grammar": [
+        "替",
+        "说不定",
+        "似的",
+        "纷纷",
+        "打听／询问（辨析）"
+      ],
+      "textSlots": [
+        "passage"
       ]
     },
     {
@@ -1407,7 +1512,8 @@
         {
           "hanzi": "盲人",
           "pinyin": "mángrén",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "blind person"
         },
         {
           "hanzi": "摸",
@@ -1491,8 +1597,9 @@
         },
         {
           "hanzi": "精诚所至，金石为开",
-          "pinyin": "jīngchéngsuǒzhì， jīnshí wéi kāi",
-          "vocabId": null
+          "pinyin": "jīngchéng suǒ zhì, jīnshí wéi kāi",
+          "vocabId": null,
+          "gloss": "complete sincerity can move even metal and stone"
         },
         {
           "hanzi": "将军",
@@ -1552,7 +1659,8 @@
         {
           "hanzi": "全神贯注",
           "pinyin": "quánshénguànzhù",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "with full concentration"
         },
         {
           "hanzi": "尽力",
@@ -1592,7 +1700,8 @@
         {
           "hanzi": "杆",
           "pinyin": "gān",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "pole; (measure word for long thin things)"
         },
         {
           "hanzi": "唉",
@@ -1644,6 +1753,19 @@
           "pinyin": "shěnglüè",
           "vocabId": "hsk5-1059"
         }
+      ],
+      "title": "成语故事两则",
+      "titleEn": "Two idiom stories",
+      "grammar": [
+        "瞎",
+        "分别",
+        "根",
+        "便",
+        "忽然／突然（辨析）"
+      ],
+      "textSlots": [
+        "passage",
+        "passage"
       ]
     },
     {
@@ -1652,7 +1774,8 @@
         {
           "hanzi": "朝三暮四",
           "pinyin": "zhāosānmùsì",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to keep changing one's mind (lit. three in the morning, four in the evening)"
         },
         {
           "hanzi": "词汇",
@@ -1687,7 +1810,8 @@
         {
           "hanzi": "哲学家",
           "pinyin": "zhéxuéjiā",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "philosopher"
         },
         {
           "hanzi": "寓言",
@@ -1697,7 +1821,8 @@
         {
           "hanzi": "喂养",
           "pinyin": "wèiyǎng",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to feed; to raise"
         },
         {
           "hanzi": "群",
@@ -1791,8 +1916,9 @@
         },
         {
           "hanzi": "橡子",
-          "pinyin": "xiàngzǐ",
-          "vocabId": null
+          "pinyin": "xiàngzi",
+          "vocabId": null,
+          "gloss": "acorn"
         },
         {
           "hanzi": "果实",
@@ -1894,6 +2020,17 @@
           "pinyin": "xiāngcháng",
           "vocabId": "hsk5-510"
         }
+      ],
+      "title": "“朝三暮四”的古今义",
+      "titleEn": "\"Three at dawn, four at dusk\", then and now",
+      "grammar": [
+        "倒",
+        "……来……去",
+        "要不",
+        "彼此／互相（辨析）"
+      ],
+      "textSlots": [
+        "passage"
       ]
     },
     {
@@ -1912,12 +2049,14 @@
         {
           "hanzi": "文学家",
           "pinyin": "wénxuéjiā",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "writer; man of letters"
         },
         {
           "hanzi": "算",
           "pinyin": "suàn",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to count as; to calculate"
         },
         {
           "hanzi": "地道",
@@ -1927,7 +2066,8 @@
         {
           "hanzi": "行家",
           "pinyin": "hángjiā",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "expert; connoisseur"
         },
         {
           "hanzi": "亲自",
@@ -2021,8 +2161,9 @@
         },
         {
           "hanzi": "呼朋唤友",
-          "pinyin": "hū péng huàn yǒu",
-          "vocabId": null
+          "pinyin": "hūpénghuànyǒu",
+          "vocabId": null,
+          "gloss": "to call one's friends together"
         },
         {
           "hanzi": "招待",
@@ -2077,12 +2218,14 @@
         {
           "hanzi": "朦胧",
           "pinyin": "ménglóng",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "hazy; dim"
         },
         {
           "hanzi": "悠悠",
           "pinyin": "yōuyōu",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "leisurely; long and drawn out"
         },
         {
           "hanzi": "形象",
@@ -2114,6 +2257,17 @@
           "pinyin": "jítǐ",
           "vocabId": "hsk5-867"
         }
+      ],
+      "title": "别样鲁迅",
+      "titleEn": "A different Lu Xun",
+      "grammar": [
+        "算",
+        "作为",
+        "曾经",
+        "亲自／自己（辨析）"
+      ],
+      "textSlots": [
+        "passage"
       ]
     },
     {
@@ -2137,12 +2291,14 @@
         {
           "hanzi": "奔跑",
           "pinyin": "bēnpǎo",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to run fast"
         },
         {
           "hanzi": "蹄子",
-          "pinyin": "tízǐ",
-          "vocabId": null
+          "pinyin": "tízi",
+          "vocabId": null,
+          "gloss": "hoof"
         },
         {
           "hanzi": "辩论",
@@ -2152,7 +2308,8 @@
         {
           "hanzi": "青蛙",
           "pinyin": "qīngwā",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "frog"
         },
         {
           "hanzi": "啦",
@@ -2177,7 +2334,8 @@
         {
           "hanzi": "摄影师",
           "pinyin": "shèyǐngshī",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "photographer"
         },
         {
           "hanzi": "毕竟",
@@ -2202,7 +2360,8 @@
         {
           "hanzi": "棍",
           "pinyin": "gùn",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "stick; rod"
         },
         {
           "hanzi": "系",
@@ -2312,7 +2471,8 @@
         {
           "hanzi": "领带",
           "pinyin": "lǐngdài",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "necktie"
         },
         {
           "hanzi": "手套",
@@ -2339,6 +2499,17 @@
           "pinyin": "jièzhi",
           "vocabId": "hsk5-895"
         }
+      ],
+      "title": "争论的奇迹",
+      "titleEn": "The miracle of an argument",
+      "grammar": [
+        "毕竟",
+        "逐渐",
+        "或许",
+        "显示／显得（辨析）"
+      ],
+      "textSlots": [
+        "passage"
       ]
     },
     {
@@ -2363,7 +2534,8 @@
         {
           "hanzi": "机制",
           "pinyin": "jīzhì",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "mechanism"
         },
         {
           "hanzi": "生物",
@@ -2378,7 +2550,8 @@
         {
           "hanzi": "光线",
           "pinyin": "guāngxiàn",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "light; ray of light"
         },
         {
           "hanzi": "必要",
@@ -2458,7 +2631,8 @@
         {
           "hanzi": "低落",
           "pinyin": "dīluò",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "low (in spirits)"
         },
         {
           "hanzi": "记忆",
@@ -2508,7 +2682,8 @@
         {
           "hanzi": "采用",
           "pinyin": "cǎiyòng",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to adopt; to use"
         },
         {
           "hanzi": "柔和",
@@ -2585,6 +2760,18 @@
           "pinyin": "bāoguǒ",
           "vocabId": "hsk5-648"
         }
+      ],
+      "title": "闹钟的危害",
+      "titleEn": "The harm of alarm clocks",
+      "grammar": [
+        "来/过来",
+        "所",
+        "相当",
+        "数",
+        "持续／继续（辨析）"
+      ],
+      "textSlots": [
+        "passage"
       ]
     },
     {
@@ -2597,8 +2784,9 @@
         },
         {
           "hanzi": "颠球",
-          "pinyin": "diān qiú",
-          "vocabId": null
+          "pinyin": "diānqiú",
+          "vocabId": null,
+          "gloss": "to juggle a ball (keep it up)"
         },
         {
           "hanzi": "明星",
@@ -2628,7 +2816,8 @@
         {
           "hanzi": "手笔",
           "pinyin": "shǒubǐ",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "a bold move; lavish spending; (someone's) own hand"
         },
         {
           "hanzi": "推广",
@@ -2678,7 +2867,8 @@
         {
           "hanzi": "通信",
           "pinyin": "tōngxìn",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to communicate; communications"
         },
         {
           "hanzi": "应用",
@@ -2693,7 +2883,8 @@
         {
           "hanzi": "称霸",
           "pinyin": "chēngbà",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to dominate"
         },
         {
           "hanzi": "背景",
@@ -2793,7 +2984,8 @@
         {
           "hanzi": "代言",
           "pinyin": "dàiyán",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to endorse; to be a spokesperson for"
         },
         {
           "hanzi": "华裔",
@@ -2845,6 +3037,16 @@
           "pinyin": "chōngdiànqì",
           "vocabId": "hsk5-705"
         }
+      ],
+      "title": "海外用户玩儿微信",
+      "titleEn": "Overseas users take to WeChat",
+      "grammar": [
+        "以及",
+        "程度",
+        "发达／发展（辨析）"
+      ],
+      "textSlots": [
+        "passage"
       ]
     },
     {
@@ -2853,7 +3055,8 @@
         {
           "hanzi": "锯子",
           "pinyin": "jùzi",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "saw"
         },
         {
           "hanzi": "筐",
@@ -2898,7 +3101,8 @@
         {
           "hanzi": "栏杆",
           "pinyin": "lángān",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "railing"
         },
         {
           "hanzi": "甲",
@@ -2918,7 +3122,8 @@
         {
           "hanzi": "投篮",
           "pinyin": "tóulán",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to shoot (a basketball)"
         },
         {
           "hanzi": "踩",
@@ -2938,7 +3143,8 @@
         {
           "hanzi": "断断续续",
           "pinyin": "duànduànxùxù",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "on and off"
         },
         {
           "hanzi": "激烈",
@@ -2973,7 +3179,8 @@
         {
           "hanzi": "顺畅",
           "pinyin": "shùnchàng",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "smooth; unhindered"
         },
         {
           "hanzi": "幼儿园",
@@ -3008,7 +3215,8 @@
         {
           "hanzi": "困扰",
           "pinyin": "kùnrǎo",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to trouble; to bother"
         },
         {
           "hanzi": "思维",
@@ -3050,6 +3258,17 @@
           "pinyin": "jìlù",
           "vocabId": "hsk5-218"
         }
+      ],
+      "title": "锯掉生活的“筐底”",
+      "titleEn": "Saw the bottom off life's basket",
+      "grammar": [
+        "何况",
+        "何必",
+        "多亏",
+        "激烈／强烈（辨析）"
+      ],
+      "textSlots": [
+        "passage"
       ]
     },
     {
@@ -3058,12 +3277,14 @@
         {
           "hanzi": "四合院",
           "pinyin": "sìhéyuàn",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "courtyard house"
         },
         {
           "hanzi": "民居",
           "pinyin": "mínjū",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "traditional home; folk dwelling"
         },
         {
           "hanzi": "组合",
@@ -3083,7 +3304,8 @@
         {
           "hanzi": "所谓",
           "pinyin": "suǒwèi",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "so-called; what is called"
         },
         {
           "hanzi": "方",
@@ -3138,7 +3360,8 @@
         {
           "hanzi": "起居",
           "pinyin": "qǐjū",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "daily life"
         },
         {
           "hanzi": "接待",
@@ -3153,7 +3376,8 @@
         {
           "hanzi": "厢房",
           "pinyin": "xiāngfáng",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "side room (of a courtyard house)"
         },
         {
           "hanzi": "走廊",
@@ -3183,7 +3407,8 @@
         {
           "hanzi": "金鱼",
           "pinyin": "jīnyú",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "goldfish"
         },
         {
           "hanzi": "创造",
@@ -3193,7 +3418,8 @@
         {
           "hanzi": "情趣",
           "pinyin": "qíngqù",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "charm; delight"
         },
         {
           "hanzi": "因而",
@@ -3233,7 +3459,8 @@
         {
           "hanzi": "令",
           "pinyin": "lìng",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to make; to cause"
         },
         {
           "hanzi": "亲切",
@@ -3248,7 +3475,8 @@
         {
           "hanzi": "人民",
           "pinyin": "rénmín",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "the people"
         },
         {
           "hanzi": "矛盾",
@@ -3280,6 +3508,18 @@
           "pinyin": "gébì",
           "vocabId": "hsk5-153"
         }
+      ],
+      "title": "北京的四合院",
+      "titleEn": "The courtyard houses of Beijing",
+      "grammar": [
+        "所谓",
+        "则",
+        "为……所……",
+        "起",
+        "通常／常常（辨析）"
+      ],
+      "textSlots": [
+        "passage"
       ]
     },
     {
@@ -3288,7 +3528,8 @@
         {
           "hanzi": "纸上谈兵",
           "pinyin": "zhǐshàngtánbīng",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "armchair strategy (lit. to discuss war on paper)"
         },
         {
           "hanzi": "军事",
@@ -3308,7 +3549,8 @@
         {
           "hanzi": "作战",
           "pinyin": "zuòzhàn",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to fight; to do battle"
         },
         {
           "hanzi": "毛病",
@@ -3353,7 +3595,8 @@
         {
           "hanzi": "守",
           "pinyin": "shǒu",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to guard; to defend"
         },
         {
           "hanzi": "阵地",
@@ -3485,6 +3728,17 @@
           "pinyin": "qiāng",
           "vocabId": "hsk5-364"
         }
+      ],
+      "title": "纸上谈兵",
+      "titleEn": "War on paper",
+      "grammar": [
+        "过",
+        "迟早",
+        "再三",
+        "胜利／成功（辨析）"
+      ],
+      "textSlots": [
+        "passage"
       ]
     },
     {
@@ -3493,7 +3747,8 @@
         {
           "hanzi": "节食",
           "pinyin": "jiéshí",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to diet"
         },
         {
           "hanzi": "报道",
@@ -3508,7 +3763,8 @@
         {
           "hanzi": "摄入",
           "pinyin": "shèrù",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to take in; intake"
         },
         {
           "hanzi": "模式",
@@ -3518,7 +3774,8 @@
         {
           "hanzi": "波动",
           "pinyin": "bōdòng",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to fluctuate"
         },
         {
           "hanzi": "总共",
@@ -3558,7 +3815,8 @@
         {
           "hanzi": "纳入",
           "pinyin": "nàrù",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to bring into; to include in"
         },
         {
           "hanzi": "分析",
@@ -3588,7 +3846,8 @@
         {
           "hanzi": "即",
           "pinyin": "jí",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "namely; that is"
         },
         {
           "hanzi": "升",
@@ -3633,7 +3892,8 @@
         {
           "hanzi": "差异",
           "pinyin": "chāyì",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "difference"
         },
         {
           "hanzi": "联合",
@@ -3668,12 +3928,14 @@
         {
           "hanzi": "就餐",
           "pinyin": "jiùcān",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to have a meal; to dine"
         },
         {
           "hanzi": "放纵",
           "pinyin": "fàngzòng",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to indulge"
         },
         {
           "hanzi": "苗条",
@@ -3718,7 +3980,8 @@
         {
           "hanzi": "医务",
           "pinyin": "yīwù",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "medical work"
         },
         {
           "hanzi": "过敏",
@@ -3750,6 +4013,17 @@
           "pinyin": "xiāohuà",
           "vocabId": "hsk5-1166"
         }
+      ],
+      "title": "体重与节食",
+      "titleEn": "Weight and dieting",
+      "grammar": [
+        "即",
+        "个别",
+        "非",
+        "临时／暂时（辨析）"
+      ],
+      "textSlots": [
+        "passage"
       ]
     },
     {
@@ -3803,7 +4077,8 @@
         {
           "hanzi": "道具",
           "pinyin": "dàojù",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "prop (stage)"
         },
         {
           "hanzi": "美术",
@@ -3878,7 +4153,8 @@
         {
           "hanzi": "淋漓尽致",
           "pinyin": "línlíjìnzhì",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "vividly and thoroughly"
         },
         {
           "hanzi": "评价",
@@ -3950,6 +4226,17 @@
           "pinyin": "shòumìng",
           "vocabId": "hsk5-436"
         }
+      ],
+      "title": "在最美好的时刻离开",
+      "titleEn": "Leave at the best moment",
+      "grammar": [
+        "以",
+        "平常",
+        "宁可",
+        "忽视／轻视（辨析）"
+      ],
+      "textSlots": [
+        "passage"
       ]
     },
     {
@@ -4008,7 +4295,8 @@
         {
           "hanzi": "丑陋",
           "pinyin": "chǒulòu",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "ugly"
         },
         {
           "hanzi": "自由",
@@ -4033,7 +4321,8 @@
         {
           "hanzi": "出自",
           "pinyin": "chūzì",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to come from"
         },
         {
           "hanzi": "业余",
@@ -4048,12 +4337,14 @@
         {
           "hanzi": "猩猩",
           "pinyin": "xīngxing",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "orangutan; ape"
         },
         {
           "hanzi": "涂鸦",
           "pinyin": "túyā",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "graffiti; to scribble"
         },
         {
           "hanzi": "签",
@@ -4118,7 +4409,8 @@
         {
           "hanzi": "含意",
           "pinyin": "hányì",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "meaning; implication"
         },
         {
           "hanzi": "区域",
@@ -4180,6 +4472,17 @@
           "pinyin": "yuèqì",
           "vocabId": "hsk5-1225"
         }
+      ],
+      "title": "抽象艺术美不美",
+      "titleEn": "Is abstract art beautiful?",
+      "grammar": [
+        "极其",
+        "其余",
+        "可见",
+        "目前／现在（辨析）"
+      ],
+      "textSlots": [
+        "passage"
       ]
     },
     {
@@ -4193,7 +4496,8 @@
         {
           "hanzi": "萝卜",
           "pinyin": "luóbo",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "radish"
         },
         {
           "hanzi": "怀念",
@@ -4223,12 +4527,14 @@
         {
           "hanzi": "赏心悦目",
           "pinyin": "shǎngxīn-yuèmù",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "pleasing to the eye and the heart"
         },
         {
           "hanzi": "般",
           "pinyin": "bān",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "like; sort"
         },
         {
           "hanzi": "清淡",
@@ -4248,7 +4554,8 @@
         {
           "hanzi": "橘子",
           "pinyin": "júzi",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "tangerine"
         },
         {
           "hanzi": "梨",
@@ -4278,7 +4585,8 @@
         {
           "hanzi": "丝",
           "pinyin": "sī",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "shred; silk"
         },
         {
           "hanzi": "搅拌",
@@ -4298,7 +4606,8 @@
         {
           "hanzi": "擀",
           "pinyin": "gǎn",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to roll out (dough)"
         },
         {
           "hanzi": "薄",
@@ -4308,7 +4617,8 @@
         {
           "hanzi": "折叠",
           "pinyin": "zhédié",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to fold"
         },
         {
           "hanzi": "透明",
@@ -4343,12 +4653,14 @@
         {
           "hanzi": "糊",
           "pinyin": "hú",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "burnt; scorched (of food)"
         },
         {
           "hanzi": "文火",
           "pinyin": "wénhuǒ",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "low heat"
         },
         {
           "hanzi": "闻",
@@ -4368,7 +4680,8 @@
         {
           "hanzi": "少许",
           "pinyin": "shǎoxǔ",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "a little"
         },
         {
           "hanzi": "酱油",
@@ -4383,7 +4696,8 @@
         {
           "hanzi": "焦",
           "pinyin": "jiāo",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "burnt; scorched"
         },
         {
           "hanzi": "嫩",
@@ -4398,7 +4712,8 @@
         {
           "hanzi": "痰",
           "pinyin": "tán",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "phlegm"
         },
         {
           "hanzi": "平安",
@@ -4430,6 +4745,17 @@
           "pinyin": "guòqī",
           "vocabId": "hsk5-838"
         }
+      ],
+      "title": "家乡的萝卜饼",
+      "titleEn": "The radish cakes of home",
+      "grammar": [
+        "般",
+        "闻",
+        "趁",
+        "怀念／想念（辨析）"
+      ],
+      "textSlots": [
+        "passage"
       ]
     },
     {
@@ -4448,7 +4774,8 @@
         {
           "hanzi": "连环画",
           "pinyin": "liánhuánhuà",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "picture-story book"
         },
         {
           "hanzi": "年代",
@@ -4503,12 +4830,14 @@
         {
           "hanzi": "棚子",
           "pinyin": "péngzi",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "shed"
         },
         {
           "hanzi": "转头",
-          "pinyin": "zhuāntóu",
-          "vocabId": null
+          "pinyin": "zhuǎntóu",
+          "vocabId": null,
+          "gloss": "to turn one's head"
         },
         {
           "hanzi": "支",
@@ -4650,6 +4979,17 @@
           "pinyin": "gōngpíng",
           "vocabId": "hsk5-158"
         }
+      ],
+      "title": "小人书摊",
+      "titleEn": "The picture-book stall",
+      "grammar": [
+        "V+得/不+起",
+        "支",
+        "凭",
+        "记录／纪录（辨析）"
+      ],
+      "textSlots": [
+        "passage"
       ]
     },
     {
@@ -4658,7 +4998,8 @@
         {
           "hanzi": "情缘",
           "pinyin": "qíngyuán",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "bond of affection"
         },
         {
           "hanzi": "逻辑",
@@ -4673,7 +5014,8 @@
         {
           "hanzi": "死记硬背",
           "pinyin": "sǐjìyìngbèi",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to learn by rote"
         },
         {
           "hanzi": "偶然",
@@ -4718,7 +5060,8 @@
         {
           "hanzi": "库",
           "pinyin": "kù",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "database; storehouse"
         },
         {
           "hanzi": "输入",
@@ -4738,7 +5081,8 @@
         {
           "hanzi": "创办",
           "pinyin": "chuàngbàn",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to found; to set up"
         },
         {
           "hanzi": "公开",
@@ -4758,7 +5102,8 @@
         {
           "hanzi": "微博",
           "pinyin": "wēibó",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "Weibo; microblog"
         },
         {
           "hanzi": "称呼",
@@ -4773,7 +5118,8 @@
         {
           "hanzi": "收集",
           "pinyin": "shōují",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to collect"
         },
         {
           "hanzi": "包含",
@@ -4833,7 +5179,8 @@
         {
           "hanzi": "查询",
           "pinyin": "cháxún",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to look up; to query"
         },
         {
           "hanzi": "物理",
@@ -4907,9 +5254,21 @@
         },
         {
           "hanzi": "插件",
-          "pinyin": "chā jiàn",
-          "vocabId": null
+          "pinyin": "chājiàn",
+          "vocabId": null,
+          "gloss": "plug-in"
         }
+      ],
+      "title": "汉字叔叔：一个美国人的汉字情缘",
+      "titleEn": "Uncle Hanzi: an American's love of Chinese characters",
+      "grammar": [
+        "硬",
+        "偶然",
+        "尽快",
+        "偶然／偶尔（辨析）"
+      ],
+      "textSlots": [
+        "passage"
       ]
     },
     {
@@ -4973,7 +5332,8 @@
         {
           "hanzi": "王宫",
           "pinyin": "wánggōng",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "royal palace"
         },
         {
           "hanzi": "王子",
@@ -5082,8 +5442,9 @@
         },
         {
           "hanzi": "知感",
-          "pinyin": "zhī gǎn",
-          "vocabId": null
+          "pinyin": "zhīgǎn",
+          "vocabId": null,
+          "gloss": "to be aware and grateful"
         },
         {
           "hanzi": "论文",
@@ -5110,6 +5471,17 @@
           "pinyin": "fèihuà",
           "vocabId": "hsk5-777"
         }
+      ],
+      "title": "阅读与思考",
+      "titleEn": "Reading and thinking",
+      "grammar": [
+        "一旦",
+        "难免",
+        "自从",
+        "平等／公平（辨析）"
+      ],
+      "textSlots": [
+        "passage"
       ]
     },
     {
@@ -5350,6 +5722,17 @@
           "pinyin": "fābiǎo",
           "vocabId": "hsk5-121"
         }
+      ],
+      "title": "放手",
+      "titleEn": "Letting go",
+      "grammar": [
+        "一致",
+        "某",
+        "幸亏",
+        "单独／独自（辨析）"
+      ],
+      "textSlots": [
+        "passage"
       ]
     },
     {
@@ -5358,7 +5741,8 @@
         {
           "hanzi": "支教",
           "pinyin": "zhījiào",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to teach in a poor rural area"
         },
         {
           "hanzi": "行动",
@@ -5367,8 +5751,9 @@
         },
         {
           "hanzi": "家访",
-          "pinyin": "jiā fǎng",
-          "vocabId": null
+          "pinyin": "jiāfǎng",
+          "vocabId": null,
+          "gloss": "home visit (by a teacher)"
         },
         {
           "hanzi": "发言",
@@ -5458,7 +5843,8 @@
         {
           "hanzi": "青壮年",
           "pinyin": "qīngzhuàngnián",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "young and middle-aged adults"
         },
         {
           "hanzi": "闯",
@@ -5468,7 +5854,8 @@
         {
           "hanzi": "留守",
           "pinyin": "liúshǒu",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to stay behind"
         },
         {
           "hanzi": "主题",
@@ -5570,6 +5957,16 @@
           "pinyin": "gǎizhèng",
           "vocabId": "hsk5-146"
         }
+      ],
+      "title": "支教行动",
+      "titleEn": "Teaching in the countryside",
+      "grammar": [
+        "行动",
+        "义务",
+        "发言／发表（辨析）"
+      ],
+      "textSlots": [
+        "passage"
       ]
     },
     {
@@ -5578,7 +5975,8 @@
         {
           "hanzi": "返航",
           "pinyin": "fǎnháng",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to sail or fly back"
         },
         {
           "hanzi": "恶劣",
@@ -5593,7 +5991,8 @@
         {
           "hanzi": "风浪",
           "pinyin": "fēnglàng",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "wind and waves"
         },
         {
           "hanzi": "慌张",
@@ -5623,7 +6022,8 @@
         {
           "hanzi": "沉",
           "pinyin": "chén",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to sink; heavy"
         },
         {
           "hanzi": "严肃",
@@ -5638,7 +6038,8 @@
         {
           "hanzi": "狂",
           "pinyin": "kuáng",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "wild; violent"
         },
         {
           "hanzi": "威胁",
@@ -5663,7 +6064,8 @@
         {
           "hanzi": "根基",
           "pinyin": "gēnjī",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "foundation"
         },
         {
           "hanzi": "重量",
@@ -5688,12 +6090,14 @@
         {
           "hanzi": "万丈",
           "pinyin": "wànzhàng",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "immensely high or deep"
         },
         {
           "hanzi": "深渊",
           "pinyin": "shēnyuān",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "abyss"
         },
         {
           "hanzi": "游览",
@@ -5707,8 +6111,9 @@
         },
         {
           "hanzi": "负重",
-          "pinyin": "fù zhòng",
-          "vocabId": null
+          "pinyin": "fùzhòng",
+          "vocabId": null,
+          "gloss": "to carry a heavy load"
         },
         {
           "hanzi": "摔倒",
@@ -5723,7 +6128,8 @@
         {
           "hanzi": "起",
           "pinyin": "qǐ",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "case; (measure word for incidents)"
         },
         {
           "hanzi": "丝毫",
@@ -5748,7 +6154,8 @@
         {
           "hanzi": "效应",
           "pinyin": "xiàoyìng",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "effect"
         },
         {
           "hanzi": "胸",
@@ -5763,12 +6170,14 @@
         {
           "hanzi": "和尚",
           "pinyin": "héshang",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "Buddhist monk"
         },
         {
           "hanzi": "钟",
           "pinyin": "zhōng",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "bell; clock"
         },
         {
           "hanzi": "彻底",
@@ -5800,6 +6209,16 @@
           "pinyin": "jiāoshuǐ",
           "vocabId": "hsk5-889"
         }
+      ],
+      "title": "给自己加满水",
+      "titleEn": "Fill yourself up with water",
+      "grammar": [
+        "朝",
+        "简直",
+        "严肃／严格（辨析）"
+      ],
+      "textSlots": [
+        "passage"
       ]
     },
     {
@@ -5833,7 +6252,8 @@
         {
           "hanzi": "反省",
           "pinyin": "fǎnxǐng",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to reflect on oneself"
         },
         {
           "hanzi": "据说",
@@ -5853,7 +6273,8 @@
         {
           "hanzi": "丛林",
           "pinyin": "cónglín",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "jungle"
         },
         {
           "hanzi": "文明",
@@ -5868,7 +6289,8 @@
         {
           "hanzi": "雇",
           "pinyin": "gù",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to hire"
         },
         {
           "hanzi": "来",
@@ -5888,12 +6310,14 @@
         {
           "hanzi": "健步如飞",
           "pinyin": "jiànbùrúfēi",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to walk as if flying"
         },
         {
           "hanzi": "一连",
           "pinyin": "yīlián",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "in a row; running"
         },
         {
           "hanzi": "耽误",
@@ -5948,7 +6372,8 @@
         {
           "hanzi": "哲理",
           "pinyin": "zhélǐ",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "philosophical truth"
         },
         {
           "hanzi": "提倡",
@@ -5963,7 +6388,8 @@
         {
           "hanzi": "闭关",
           "pinyin": "bìguān",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to go into seclusion"
         },
         {
           "hanzi": "一律",
@@ -6025,6 +6451,17 @@
           "pinyin": "huáiyùn",
           "vocabId": "hsk5-202"
         }
+      ],
+      "title": "你属于哪一种“忙”",
+      "titleEn": "Which kind of \"busy\" are you?",
+      "grammar": [
+        "来",
+        "至于",
+        "总算",
+        "总算／终于（辨析）"
+      ],
+      "textSlots": [
+        "passage"
       ]
     },
     {
@@ -6058,7 +6495,8 @@
         {
           "hanzi": "眼睁睁",
           "pinyin": "yǎnzhēngzhēng",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "(to watch) helplessly"
         },
         {
           "hanzi": "将军",
@@ -6078,7 +6516,8 @@
         {
           "hanzi": "局",
           "pinyin": "jú",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "game; round"
         },
         {
           "hanzi": "发挥",
@@ -6158,12 +6597,14 @@
         {
           "hanzi": "不假思索",
           "pinyin": "bùjiǎsīsuǒ",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "without thinking"
         },
         {
           "hanzi": "犯",
           "pinyin": "fàn",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to commit (a mistake or crime)"
         },
         {
           "hanzi": "过于",
@@ -6203,7 +6644,8 @@
         {
           "hanzi": "屡",
           "pinyin": "lǚ",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "repeatedly"
         },
         {
           "hanzi": "夹子",
@@ -6220,6 +6662,16 @@
           "pinyin": "pén",
           "vocabId": "hsk5-991"
         }
+      ],
+      "title": "下棋",
+      "titleEn": "Playing chess",
+      "grammar": [
+        "V+下来",
+        "舍不得",
+        "损失／失去（辨析）"
+      ],
+      "textSlots": [
+        "passage"
       ]
     },
     {
@@ -6293,7 +6745,8 @@
         {
           "hanzi": "初级中学",
           "pinyin": "chūjí zhōngxué",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "junior secondary school"
         },
         {
           "hanzi": "顾问",
@@ -6318,7 +6771,8 @@
         {
           "hanzi": "才艺",
           "pinyin": "cáiyì",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "talent and skill"
         },
         {
           "hanzi": "假设",
@@ -6363,12 +6817,14 @@
         {
           "hanzi": "情侣",
           "pinyin": "qínglǚ",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "couple; sweethearts"
         },
         {
           "hanzi": "制订",
           "pinyin": "zhìdìng",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to draw up; to work out"
         },
         {
           "hanzi": "休闲",
@@ -6383,7 +6839,8 @@
         {
           "hanzi": "专注",
           "pinyin": "zhuānzhù",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "focused; absorbed"
         },
         {
           "hanzi": "显然",
@@ -6455,6 +6912,17 @@
           "pinyin": "jiānzhí",
           "vocabId": "hsk5-883"
         }
+      ],
+      "title": "最受欢迎的毕业生",
+      "titleEn": "The most popular graduate",
+      "grammar": [
+        "从此",
+        "假设",
+        "堆",
+        "反应／反映（辨析）"
+      ],
+      "textSlots": [
+        "passage"
       ]
     },
     {
@@ -6498,7 +6966,8 @@
         {
           "hanzi": "诚信",
           "pinyin": "chéngxìn",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "honesty; good faith"
         },
         {
           "hanzi": "媒体",
@@ -6518,7 +6987,8 @@
         {
           "hanzi": "额",
           "pinyin": "é",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "amount; quota"
         },
         {
           "hanzi": "不如",
@@ -6533,12 +7003,14 @@
         {
           "hanzi": "挤",
           "pinyin": "jǐ",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to squeeze; crowded"
         },
         {
           "hanzi": "垮",
           "pinyin": "kuǎ",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to collapse"
         },
         {
           "hanzi": "垄断",
@@ -6588,7 +7060,8 @@
         {
           "hanzi": "适当",
           "pinyin": "shìdàng",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "suitable; proper"
         },
         {
           "hanzi": "促使",
@@ -6700,6 +7173,17 @@
           "pinyin": "fēnpèi",
           "vocabId": "hsk5-779"
         }
+      ],
+      "title": "培养对手",
+      "titleEn": "Raising a rival",
+      "grammar": [
+        "不如",
+        "干脆",
+        "万一",
+        "挤／拥挤（辨析）"
+      ],
+      "textSlots": [
+        "passage"
       ]
     },
     {
@@ -6708,7 +7192,8 @@
         {
           "hanzi": "沙丁鱼",
           "pinyin": "shādīngyú",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "sardine"
         },
         {
           "hanzi": "运输",
@@ -6733,7 +7218,8 @@
         {
           "hanzi": "存活",
           "pinyin": "cúnhuó",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to survive"
         },
         {
           "hanzi": "改善",
@@ -6743,7 +7229,8 @@
         {
           "hanzi": "无意",
           "pinyin": "wúyì",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to have no wish to; unintentionally"
         },
         {
           "hanzi": "巧妙",
@@ -6758,12 +7245,14 @@
         {
           "hanzi": "天敌",
           "pinyin": "tiāndí",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "natural enemy"
         },
         {
           "hanzi": "鲇鱼",
-          "pinyin": "nián yú",
-          "vocabId": null
+          "pinyin": "niányú",
+          "vocabId": null,
+          "gloss": "catfish"
         },
         {
           "hanzi": "设备",
@@ -6793,7 +7282,8 @@
         {
           "hanzi": "旺盛",
           "pinyin": "wàngshèng",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "vigorous"
         },
         {
           "hanzi": "比例",
@@ -6878,7 +7368,8 @@
         {
           "hanzi": "佳",
           "pinyin": "jiā",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "good; fine"
         },
         {
           "hanzi": "的确",
@@ -6945,6 +7436,17 @@
           "pinyin": "huìlǜ",
           "vocabId": "hsk5-861"
         }
+      ],
+      "title": "竞争让市场更高效",
+      "titleEn": "Competition makes markets work better",
+      "grammar": [
+        "无意",
+        "有利",
+        "的确",
+        "接近／靠近（辨析）"
+      ],
+      "textSlots": [
+        "passage"
       ]
     },
     {
@@ -6953,7 +7455,8 @@
         {
           "hanzi": "门槛",
           "pinyin": "ménkǎn",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "threshold"
         },
         {
           "hanzi": "报社",
@@ -7013,7 +7516,8 @@
         {
           "hanzi": "请愿书",
           "pinyin": "qǐngyuànshū",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "petition"
         },
         {
           "hanzi": "恋爱",
@@ -7053,7 +7557,8 @@
         {
           "hanzi": "八成儿",
           "pinyin": "bāchéngr",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "most likely"
         },
         {
           "hanzi": "模糊",
@@ -7073,7 +7578,8 @@
         {
           "hanzi": "身段",
           "pinyin": "shēnduàn",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "posture; figure"
         },
         {
           "hanzi": "缩短",
@@ -7155,6 +7661,16 @@
           "pinyin": "dāngxīn",
           "vocabId": "hsk5-739"
         }
+      ],
+      "title": "登门槛效应",
+      "titleEn": "The foot-in-the-door effect",
+      "grammar": [
+        "嗯",
+        "轻易",
+        "轻易／容易（辨析）"
+      ],
+      "textSlots": [
+        "passage"
       ]
     },
     {
@@ -7223,7 +7739,8 @@
         {
           "hanzi": "车祸",
           "pinyin": "chēhuò",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "car accident"
         },
         {
           "hanzi": "不安",
@@ -7258,7 +7775,8 @@
         {
           "hanzi": "废",
           "pinyin": "fèi",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "waste; to scrap"
         },
         {
           "hanzi": "燃烧",
@@ -7278,7 +7796,8 @@
         {
           "hanzi": "尾气",
           "pinyin": "wěiqì",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "exhaust fumes"
         },
         {
           "hanzi": "幸运",
@@ -7365,6 +7884,17 @@
           "pinyin": "yín",
           "vocabId": "hsk5-1206"
         }
+      ],
+      "title": "身边的环保",
+      "titleEn": "Green living close to home",
+      "grammar": [
+        "密切",
+        "尽量",
+        "逐步",
+        "鼓励／鼓舞（辨析）"
+      ],
+      "textSlots": [
+        "passage"
       ]
     },
     {
@@ -7378,7 +7908,8 @@
         {
           "hanzi": "招儿",
           "pinyin": "zhāor",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "trick; move"
         },
         {
           "hanzi": "繁荣",
@@ -7423,7 +7954,8 @@
         {
           "hanzi": "根治",
           "pinyin": "gēnzhì",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to cure once and for all"
         },
         {
           "hanzi": "不妨",
@@ -7468,7 +8000,8 @@
         {
           "hanzi": "图",
           "pinyin": "tú",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to seek; to be after; picture"
         },
         {
           "hanzi": "受伤",
@@ -7600,6 +8133,17 @@
           "pinyin": "fákuǎn",
           "vocabId": "hsk5-126"
         }
+      ],
+      "title": "以堵治堵——缓解交通有妙招",
+      "titleEn": "Fighting jams with jams: clever ways to ease traffic",
+      "grammar": [
+        "照常",
+        "难怪",
+        "与其",
+        "表现／体现（辨析）"
+      ],
+      "textSlots": [
+        "passage"
       ]
     },
     {
@@ -7678,7 +8222,8 @@
         {
           "hanzi": "啄",
           "pinyin": "zhuó",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to peck"
         },
         {
           "hanzi": "随身",
@@ -7703,7 +8248,8 @@
         {
           "hanzi": "寄生",
           "pinyin": "jìshēng",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to live as a parasite"
         },
         {
           "hanzi": "肥皂",
@@ -7728,7 +8274,8 @@
         {
           "hanzi": "知更鸟",
           "pinyin": "zhīgēngniǎo",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "robin"
         },
         {
           "hanzi": "坑",
@@ -7743,7 +8290,8 @@
         {
           "hanzi": "老鹰",
           "pinyin": "lǎoyīng",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "eagle; hawk"
         },
         {
           "hanzi": "痛快",
@@ -7758,12 +8306,14 @@
         {
           "hanzi": "洗礼",
           "pinyin": "xǐlǐ",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "baptism; severe test"
         },
         {
           "hanzi": "沙子",
           "pinyin": "shāzi",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "sand"
         },
         {
           "hanzi": "干燥",
@@ -7780,6 +8330,17 @@
           "pinyin": "tǔdì",
           "vocabId": "hsk5-1114"
         }
+      ],
+      "title": "鸟儿的护肤术",
+      "titleEn": "How birds look after their skin",
+      "grammar": [
+        "总之",
+        "V+过",
+        "V+开",
+        "反复／重复（辨析）"
+      ],
+      "textSlots": [
+        "passage"
       ]
     },
     {
@@ -7823,7 +8384,8 @@
         {
           "hanzi": "荫凉",
           "pinyin": "yìnliáng",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "shady and cool"
         },
         {
           "hanzi": "指挥",
@@ -7838,17 +8400,20 @@
         {
           "hanzi": "汗腺",
           "pinyin": "hànxiàn",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "sweat gland"
         },
         {
           "hanzi": "毛孔",
           "pinyin": "máokǒng",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "pore"
         },
         {
           "hanzi": "冒",
           "pinyin": "mào",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to give off; to emit"
         },
         {
           "hanzi": "片",
@@ -7907,8 +8472,9 @@
         },
         {
           "hanzi": "枝干",
-          "pinyin": "zhī gàn",
-          "vocabId": null
+          "pinyin": "zhīgàn",
+          "vocabId": null,
+          "gloss": "branches and trunk"
         },
         {
           "hanzi": "释放",
@@ -7928,12 +8494,14 @@
         {
           "hanzi": "抽",
           "pinyin": "chōu",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to draw out; to pump"
         },
         {
           "hanzi": "蒸腾",
           "pinyin": "zhēngténg",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "transpiration; (of steam) to rise"
         },
         {
           "hanzi": "特殊",
@@ -7990,6 +8558,17 @@
           "pinyin": "xiǎomài",
           "vocabId": "hsk5-1168"
         }
+      ],
+      "title": "植物会出汗",
+      "titleEn": "Plants sweat too",
+      "grammar": [
+        "赶快",
+        "片",
+        "根本",
+        "特殊／特别（辨析）"
+      ],
+      "textSlots": [
+        "passage"
       ]
     },
     {
@@ -7998,7 +8577,8 @@
         {
           "hanzi": "养",
           "pinyin": "yǎng",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to grow; to raise; to keep"
         },
         {
           "hanzi": "除非",
@@ -8048,7 +8628,8 @@
         {
           "hanzi": "暴雨",
           "pinyin": "bàoyǔ",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "rainstorm"
         },
         {
           "hanzi": "紧急",
@@ -8103,7 +8684,8 @@
         {
           "hanzi": "施肥",
           "pinyin": "shīféi",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to apply fertiliser"
         },
         {
           "hanzi": "熟练",
@@ -8138,12 +8720,14 @@
         {
           "hanzi": "分享",
           "pinyin": "fēnxiǎng",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "to share"
         },
         {
           "hanzi": "昙花",
           "pinyin": "tánhuā",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "night-blooming cereus"
         },
         {
           "hanzi": "庆祝",
@@ -8158,7 +8742,8 @@
         {
           "hanzi": "菊花",
           "pinyin": "júhuā",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "chrysanthemum"
         },
         {
           "hanzi": "砸",
@@ -8168,7 +8753,8 @@
         {
           "hanzi": "悲伤",
           "pinyin": "bēishāng",
-          "vocabId": null
+          "vocabId": null,
+          "gloss": "sad; sorrowful"
         },
         {
           "hanzi": "反正",
@@ -8215,6 +8801,17 @@
           "pinyin": "tuì",
           "vocabId": "hsk5-478"
         }
+      ],
+      "title": "老舍与养花",
+      "titleEn": "Lao She and his flowers",
+      "grammar": [
+        "除非",
+        "直",
+        "反正",
+        "应付／处理（辨析）"
+      ],
+      "textSlots": [
+        "passage"
       ]
     }
   ],

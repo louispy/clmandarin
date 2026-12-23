@@ -16,7 +16,7 @@ import { DatabaseSync } from 'node:sqlite';
 import { fileURLToPath } from 'node:url';
 import { Converter } from 'opencc-js';
 import type { VocabWord } from '../../src/types';
-import { EXTRA_GLOSSES, LESSON_META, PINYIN_FIXES } from './lesson-meta';
+import { BOOK_NAMES, EXTRA_GLOSSES, LESSON_META, PINYIN_FIXES } from './lesson-meta';
 import type { CourseLesson, CourseLevel, CourseWord } from './types';
 import { hanziForms, isPattern, loadMbWords } from './vocab';
 
@@ -104,6 +104,7 @@ async function main() {
   mkdirSync(OUT_DIR, { recursive: true });
   let problems = 0;
   const extraVocab: VocabWord[] = [];
+  const extraSeen = new Set<string>();
 
   for (const level of [1, 2, 3, 4, 5, 6]) {
     const meta = LESSON_META[level];
@@ -121,10 +122,12 @@ async function main() {
     const levelNotes = notes.filter((n) => n.level === level);
     const lessons: CourseLesson[] = [];
     for (let lesson = 1; lesson <= LESSON_COUNTS[level]; lesson++) {
-      const words = dedupe(levelNotes.filter((n) => n.chapter === String(lesson)).map(toWord));
+      const words = dedupe(
+        levelNotes.filter((n) => n.chapter === String(lesson) && !BOOK_NAMES.has(n.hanzi.replace(/\s+/g, ''))).map(toWord),
+      );
       const entry: CourseLesson = { lesson, words };
       const m = meta?.meta[lesson - 1];
-      if (m) Object.assign(entry, { title: m.title, titleEn: m.titleEn, grammar: m.grammar, textSlots: meta.slots });
+      if (m) Object.assign(entry, { title: m.title, titleEn: m.titleEn, grammar: m.grammar, textSlots: m.slots ?? meta.slots });
       lessons.push(entry);
     }
     const supplementary = dedupe(levelNotes.filter((n) => n.chapter === '补充').map(toWord));
@@ -157,10 +160,12 @@ async function main() {
     // ids (hsk4-c01 …) and numbers continue after the MandarinBean words.
     if (meta) {
       const lastNumber = Math.max(0, ...mb.filter((w) => w.hskLevel === level).map((w) => w.number));
+      // A word an earlier level already added (闹钟, HSK 4 and 5) keeps that one entry.
       const extras = [
         ...lessons.flatMap((l) => l.words.filter((w) => !w.vocabId).map((w) => ({ w, lesson: l.lesson as number | undefined }))),
         ...supplementary.filter((w) => !w.vocabId).map((w) => ({ w, lesson: undefined })),
-      ];
+      ].filter(({ w }, i, all) => !extraSeen.has(w.hanzi) && all.findIndex((o) => o.w.hanzi === w.hanzi) === i);
+      extras.forEach(({ w }) => extraSeen.add(w.hanzi));
       extras.forEach(({ w, lesson }, i) => {
         const entry: VocabWord = {
           id: `hsk${level}-c${String(i + 1).padStart(2, '0')}`,

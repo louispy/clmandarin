@@ -102,12 +102,21 @@ export interface CourseTextLine {
   en: string;
 }
 
+// A word a text needs that hasn't been taught yet. At most 2 per text, and only
+// when the sentence would be unnatural without it. Shown as "Extra".
+export interface CourseExtraWord {
+  hanzi: string;
+  pinyin: string;
+  en: string;
+}
+
 export interface CourseText {
   slot: number;      // 1-based position in the lesson
   kind: TextKind;
   title?: string;
   titleEn?: string;
   names?: string[];  // people/place names used, always allowed by the checker
+  extraWords?: CourseExtraWord[]; // untaught words this text uses (max 2)
   lines: CourseTextLine[];
 }
 

@@ -1,5 +1,377 @@
 [
   {
+    "id": "hsk1-c01",
+    "hskLevel": 1,
+    "number": 151,
+    "hanzi": "你们",
+    "pinyin": "nǐmen",
+    "english": "you (plural)",
+    "traditional": "你們",
+    "courseLesson": 1
+  },
+  {
+    "id": "hsk1-c02",
+    "hskLevel": 1,
+    "number": 152,
+    "hanzi": "美国",
+    "pinyin": "Měiguó",
+    "english": "the United States",
+    "traditional": "美國",
+    "courseLesson": 3
+  },
+  {
+    "id": "hsk1-c03",
+    "hskLevel": 1,
+    "number": 153,
+    "hanzi": "国",
+    "pinyin": "guó",
+    "english": "country",
+    "traditional": "國",
+    "courseLesson": 4
+  },
+  {
+    "id": "hsk1-c04",
+    "hskLevel": 1,
+    "number": 154,
+    "hanzi": "今年",
+    "pinyin": "jīnnián",
+    "english": "this year",
+    "courseLesson": 5
+  },
+  {
+    "id": "hsk1-c05",
+    "hskLevel": 1,
+    "number": 155,
+    "hanzi": "汉字",
+    "pinyin": "hànzì",
+    "english": "Chinese character",
+    "traditional": "漢字",
+    "courseLesson": 6
+  },
+  {
+    "id": "hsk1-c06",
+    "hskLevel": 1,
+    "number": 156,
+    "hanzi": "下面",
+    "pinyin": "xiàmian",
+    "english": "under; below",
+    "courseLesson": 9
+  },
+  {
+    "id": "hsk1-c07",
+    "hskLevel": 1,
+    "number": 157,
+    "hanzi": "里",
+    "pinyin": "lǐ",
+    "english": "in; inside",
+    "traditional": "裡",
+    "courseLesson": 10
+  },
+  {
+    "id": "hsk1-c08",
+    "hskLevel": 1,
+    "number": 158,
+    "hanzi": "没有",
+    "pinyin": "méiyǒu",
+    "english": "not have; there is not",
+    "traditional": "沒有",
+    "courseLesson": 10
+  },
+  {
+    "id": "hsk1-c09",
+    "hskLevel": 1,
+    "number": 159,
+    "hanzi": "吃饭",
+    "pinyin": "chīfàn",
+    "english": "to eat; to have a meal",
+    "traditional": "吃飯",
+    "courseLesson": 11
+  },
+  {
+    "id": "hsk1-c10",
+    "hskLevel": 1,
+    "number": 160,
+    "hanzi": "前",
+    "pinyin": "qián",
+    "english": "before; front",
+    "courseLesson": 11
+  },
+  {
+    "id": "hsk1-c11",
+    "hskLevel": 1,
+    "number": 161,
+    "hanzi": "雨",
+    "pinyin": "yǔ",
+    "english": "rain",
+    "courseLesson": 12
+  },
+  {
+    "id": "hsk1-c12",
+    "hskLevel": 1,
+    "number": 162,
+    "hanzi": "车",
+    "pinyin": "chē",
+    "english": "car; vehicle",
+    "traditional": "車",
+    "courseLesson": 14
+  },
+  {
+    "id": "hsk1-c13",
+    "hskLevel": 1,
+    "number": 163,
+    "hanzi": "回来",
+    "pinyin": "huílai",
+    "english": "to come back",
+    "traditional": "回來",
+    "courseLesson": 14
+  },
+  {
+    "id": "hsk1-c14",
+    "hskLevel": 1,
+    "number": 164,
+    "hanzi": "后",
+    "pinyin": "hòu",
+    "english": "after; back",
+    "traditional": "後",
+    "courseLesson": 14
+  },
+  {
+    "id": "hsk1-c15",
+    "hskLevel": 1,
+    "number": 165,
+    "hanzi": "这些",
+    "pinyin": "zhèxiē",
+    "english": "these",
+    "traditional": "這些",
+    "courseLesson": 14
+  },
+  {
+    "id": "hsk1-c16",
+    "hskLevel": 1,
+    "number": 166,
+    "hanzi": "大学",
+    "pinyin": "dàxué",
+    "english": "university",
+    "traditional": "大學",
+    "courseLesson": 15
+  },
+  {
+    "id": "hsk2-c01",
+    "hskLevel": 2,
+    "number": 151,
+    "hanzi": "出院",
+    "pinyin": "chūyuàn",
+    "english": "to leave hospital",
+    "courseLesson": 2
+  },
+  {
+    "id": "hsk2-c02",
+    "hskLevel": 2,
+    "number": 152,
+    "hanzi": "粉",
+    "pinyin": "fěn",
+    "english": "pink; powder",
+    "courseLesson": 3
+  },
+  {
+    "id": "hsk2-c03",
+    "hskLevel": 2,
+    "number": 153,
+    "hanzi": "红色",
+    "pinyin": "hóngsè",
+    "english": "red",
+    "traditional": "紅色",
+    "courseLesson": 3
+  },
+  {
+    "id": "hsk2-c04",
+    "hskLevel": 2,
+    "number": 154,
+    "hanzi": "帮",
+    "pinyin": "bāng",
+    "english": "to help",
+    "traditional": "幫",
+    "courseLesson": 4
+  },
+  {
+    "id": "hsk2-c05",
+    "hskLevel": 2,
+    "number": 155,
+    "hanzi": "外面",
+    "pinyin": "wàimiàn",
+    "english": "outside",
+    "courseLesson": 5
+  },
+  {
+    "id": "hsk2-c06",
+    "hskLevel": 2,
+    "number": 156,
+    "hanzi": "不错",
+    "pinyin": "bùcuò",
+    "english": "not bad; pretty good",
+    "traditional": "不錯",
+    "courseLesson": 5
+  },
+  {
+    "id": "hsk2-c07",
+    "hskLevel": 2,
+    "number": 157,
+    "hanzi": "以后",
+    "pinyin": "yǐhòu",
+    "english": "after; later",
+    "traditional": "以後",
+    "courseLesson": 5
+  },
+  {
+    "id": "hsk2-c08",
+    "hskLevel": 2,
+    "number": 158,
+    "hanzi": "因为",
+    "pinyin": "yīnwèi",
+    "english": "because",
+    "traditional": "因為",
+    "courseLesson": 6
+  },
+  {
+    "id": "hsk2-c09",
+    "hskLevel": 2,
+    "number": 159,
+    "hanzi": "所以",
+    "pinyin": "suǒyǐ",
+    "english": "so; therefore",
+    "courseLesson": 6
+  },
+  {
+    "id": "hsk2-c10",
+    "hskLevel": 2,
+    "number": 160,
+    "hanzi": "男",
+    "pinyin": "nán",
+    "english": "male",
+    "courseLesson": 11
+  },
+  {
+    "id": "hsk2-c11",
+    "hskLevel": 2,
+    "number": 161,
+    "hanzi": "女",
+    "pinyin": "nǚ",
+    "english": "female",
+    "courseLesson": 11
+  },
+  {
+    "id": "hsk2-c12",
+    "hskLevel": 2,
+    "number": 162,
+    "hanzi": "度",
+    "pinyin": "dù",
+    "english": "degree",
+    "courseLesson": 12
+  },
+  {
+    "id": "hsk2-c13",
+    "hskLevel": 2,
+    "number": 163,
+    "hanzi": "手",
+    "pinyin": "shǒu",
+    "english": "hand",
+    "courseLesson": 13
+  },
+  {
+    "id": "hsk2-c14",
+    "hskLevel": 2,
+    "number": 164,
+    "hanzi": "路口",
+    "pinyin": "lùkǒu",
+    "english": "crossing; junction",
+    "courseLesson": 13
+  },
+  {
+    "id": "hsk2-c15",
+    "hskLevel": 2,
+    "number": 165,
+    "hanzi": "有意思",
+    "pinyin": "yǒuyìsi",
+    "english": "interesting; fun",
+    "courseLesson": 14
+  },
+  {
+    "id": "hsk2-c16",
+    "hskLevel": 2,
+    "number": 166,
+    "hanzi": "但是",
+    "pinyin": "dànshì",
+    "english": "but",
+    "courseLesson": 14
+  },
+  {
+    "id": "hsk2-c17",
+    "hskLevel": 2,
+    "number": 167,
+    "hanzi": "虽然",
+    "pinyin": "suīrán",
+    "english": "although",
+    "traditional": "雖然",
+    "courseLesson": 14
+  },
+  {
+    "id": "hsk2-c18",
+    "hskLevel": 2,
+    "number": 168,
+    "hanzi": "玩儿",
+    "pinyin": "wánr",
+    "english": "to play; to have fun",
+    "traditional": "玩兒",
+    "courseLesson": 14
+  },
+  {
+    "id": "hsk2-c19",
+    "hskLevel": 2,
+    "number": 169,
+    "hanzi": "新年",
+    "pinyin": "xīnnián",
+    "english": "New Year",
+    "courseLesson": 15
+  },
+  {
+    "id": "hsk3-c01",
+    "hskLevel": 3,
+    "number": 301,
+    "hanzi": "周明",
+    "pinyin": "Zhōu Míng",
+    "english": "Zhou Ming (name)",
+    "courseLesson": 2
+  },
+  {
+    "id": "hsk3-c02",
+    "hskLevel": 3,
+    "number": 302,
+    "hanzi": "周",
+    "pinyin": "Zhōu",
+    "english": "Zhou (surname); week",
+    "courseLesson": 2
+  },
+  {
+    "id": "hsk3-c03",
+    "hskLevel": 3,
+    "number": 303,
+    "hanzi": "睡着",
+    "pinyin": "shuìzháo",
+    "english": "to fall asleep",
+    "traditional": "睡著",
+    "courseLesson": 6
+  },
+  {
+    "id": "hsk3-c04",
+    "hskLevel": 3,
+    "number": 304,
+    "hanzi": "可乐",
+    "pinyin": "kělè",
+    "english": "cola",
+    "traditional": "可樂",
+    "courseLesson": 8
+  },
+  {
     "id": "hsk4-c01",
     "hskLevel": 4,
     "number": 601,
@@ -178,5 +550,2336 @@
     "pinyin": "guài",
     "english": "strange; to blame",
     "courseLesson": 20
+  },
+  {
+    "id": "hsk5-c01",
+    "hskLevel": 5,
+    "number": 1301,
+    "hanzi": "恩爱",
+    "pinyin": "ēn'ài",
+    "english": "loving (of a married couple)",
+    "traditional": "恩愛",
+    "courseLesson": 1
+  },
+  {
+    "id": "hsk5-c02",
+    "hskLevel": 5,
+    "number": 1302,
+    "hanzi": "入围",
+    "pinyin": "rùwéi",
+    "english": "to be shortlisted",
+    "traditional": "入圍",
+    "courseLesson": 1
+  },
+  {
+    "id": "hsk5-c03",
+    "hskLevel": 5,
+    "number": 1303,
+    "hanzi": "评委",
+    "pinyin": "píngwěi",
+    "english": "judge; panel member",
+    "traditional": "評委",
+    "courseLesson": 1
+  },
+  {
+    "id": "hsk5-c04",
+    "hskLevel": 5,
+    "number": 1304,
+    "hanzi": "自杀",
+    "pinyin": "zìshā",
+    "english": "to commit suicide",
+    "traditional": "自殺",
+    "courseLesson": 1
+  },
+  {
+    "id": "hsk5-c05",
+    "hskLevel": 5,
+    "number": 1305,
+    "hanzi": "相敬如宾",
+    "pinyin": "xiāngjìngrúbīn",
+    "english": "(of a couple) to treat each other with respect, like guests",
+    "traditional": "相敬如賓",
+    "courseLesson": 1
+  },
+  {
+    "id": "hsk5-c06",
+    "hskLevel": 5,
+    "number": 1306,
+    "hanzi": "暗暗",
+    "pinyin": "àn'àn",
+    "english": "secretly; inwardly",
+    "courseLesson": 1
+  },
+  {
+    "id": "hsk5-c07",
+    "hskLevel": 5,
+    "number": 1307,
+    "hanzi": "轮",
+    "pinyin": "lún",
+    "english": "round (of a contest); to take turns",
+    "traditional": "輪",
+    "courseLesson": 1
+  },
+  {
+    "id": "hsk5-c08",
+    "hskLevel": 5,
+    "number": 1308,
+    "hanzi": "歪歪曲曲",
+    "pinyin": "wāiwāiqūqū",
+    "english": "crooked; wobbly",
+    "courseLesson": 1
+  },
+  {
+    "id": "hsk5-c09",
+    "hskLevel": 5,
+    "number": 1309,
+    "hanzi": "蚊子",
+    "pinyin": "wénzi",
+    "english": "mosquito",
+    "courseLesson": 1
+  },
+  {
+    "id": "hsk5-c10",
+    "hskLevel": 5,
+    "number": 1310,
+    "hanzi": "半夜",
+    "pinyin": "bànyè",
+    "english": "midnight; the middle of the night",
+    "courseLesson": 1
+  },
+  {
+    "id": "hsk5-c11",
+    "hskLevel": 5,
+    "number": 1311,
+    "hanzi": "叮",
+    "pinyin": "dīng",
+    "english": "to bite, to sting (of insects)",
+    "courseLesson": 1
+  },
+  {
+    "id": "hsk5-c12",
+    "hskLevel": 5,
+    "number": 1312,
+    "hanzi": "患难与共",
+    "pinyin": "huànnànyǔgòng",
+    "english": "to go through hardship together",
+    "traditional": "患難與共",
+    "courseLesson": 1
+  },
+  {
+    "id": "hsk5-c13",
+    "hskLevel": 5,
+    "number": 1313,
+    "hanzi": "临",
+    "pinyin": "lín",
+    "english": "just before; on the point of",
+    "traditional": "臨",
+    "courseLesson": 2
+  },
+  {
+    "id": "hsk5-c14",
+    "hskLevel": 5,
+    "number": 1314,
+    "hanzi": "帆船",
+    "pinyin": "fānchuán",
+    "english": "sailing boat",
+    "courseLesson": 3
+  },
+  {
+    "id": "hsk5-c15",
+    "hskLevel": 5,
+    "number": 1315,
+    "hanzi": "积蓄",
+    "pinyin": "jīxù",
+    "english": "savings; to save up",
+    "traditional": "積蓄",
+    "courseLesson": 3
+  },
+  {
+    "id": "hsk5-c16",
+    "hskLevel": 5,
+    "number": 1316,
+    "hanzi": "二手",
+    "pinyin": "èrshǒu",
+    "english": "second-hand",
+    "courseLesson": 3
+  },
+  {
+    "id": "hsk5-c17",
+    "hskLevel": 5,
+    "number": 1317,
+    "hanzi": "疯",
+    "pinyin": "fēng",
+    "english": "mad; crazy",
+    "traditional": "瘋",
+    "courseLesson": 3
+  },
+  {
+    "id": "hsk5-c18",
+    "hskLevel": 5,
+    "number": 1318,
+    "hanzi": "击",
+    "pinyin": "jī",
+    "english": "to strike; to hit",
+    "traditional": "擊",
+    "courseLesson": 3
+  },
+  {
+    "id": "hsk5-c19",
+    "hskLevel": 5,
+    "number": 1319,
+    "hanzi": "海里",
+    "pinyin": "hǎilǐ",
+    "english": "nautical mile",
+    "courseLesson": 3
+  },
+  {
+    "id": "hsk5-c20",
+    "hskLevel": 5,
+    "number": 1320,
+    "hanzi": "孝敬",
+    "pinyin": "xiàojìng",
+    "english": "to show respect and care for (one's elders)",
+    "courseLesson": 4
+  },
+  {
+    "id": "hsk5-c21",
+    "hskLevel": 5,
+    "number": 1321,
+    "hanzi": "银子",
+    "pinyin": "yínzi",
+    "english": "silver (as money)",
+    "traditional": "銀子",
+    "courseLesson": 4
+  },
+  {
+    "id": "hsk5-c22",
+    "hskLevel": 5,
+    "number": 1322,
+    "hanzi": "镇",
+    "pinyin": "zhèn",
+    "english": "town",
+    "traditional": "鎮",
+    "courseLesson": 4
+  },
+  {
+    "id": "hsk5-c23",
+    "hskLevel": 5,
+    "number": 1323,
+    "hanzi": "不行",
+    "pinyin": "bùxíng",
+    "english": "(after 得) extremely; won't do",
+    "courseLesson": 4
+  },
+  {
+    "id": "hsk5-c24",
+    "hskLevel": 5,
+    "number": 1324,
+    "hanzi": "国君",
+    "pinyin": "guójūn",
+    "english": "ruler of a state; monarch",
+    "traditional": "國君",
+    "courseLesson": 4
+  },
+  {
+    "id": "hsk5-c25",
+    "hskLevel": 5,
+    "number": 1325,
+    "hanzi": "美德",
+    "pinyin": "měidé",
+    "english": "virtue",
+    "courseLesson": 4
+  },
+  {
+    "id": "hsk5-c26",
+    "hskLevel": 5,
+    "number": 1326,
+    "hanzi": "埋",
+    "pinyin": "mái",
+    "english": "to bury",
+    "courseLesson": 5
+  },
+  {
+    "id": "hsk5-c27",
+    "hskLevel": 5,
+    "number": 1327,
+    "hanzi": "天然",
+    "pinyin": "tiānrán",
+    "english": "natural",
+    "courseLesson": 5
+  },
+  {
+    "id": "hsk5-c28",
+    "hskLevel": 5,
+    "number": 1328,
+    "hanzi": "于",
+    "pinyin": "yú",
+    "english": "in; at; to; than",
+    "traditional": "於",
+    "courseLesson": 5
+  },
+  {
+    "id": "hsk5-c29",
+    "hskLevel": 5,
+    "number": 1329,
+    "hanzi": "石灰岩",
+    "pinyin": "shíhuīyán",
+    "english": "limestone",
+    "courseLesson": 5
+  },
+  {
+    "id": "hsk5-c30",
+    "hskLevel": 5,
+    "number": 1330,
+    "hanzi": "火成岩",
+    "pinyin": "huǒchéngyán",
+    "english": "igneous rock",
+    "courseLesson": 5
+  },
+  {
+    "id": "hsk5-c31",
+    "hskLevel": 5,
+    "number": 1331,
+    "hanzi": "由来",
+    "pinyin": "yóulái",
+    "english": "origin",
+    "traditional": "由來",
+    "courseLesson": 6
+  },
+  {
+    "id": "hsk5-c32",
+    "hskLevel": 5,
+    "number": 1332,
+    "hanzi": "守岁",
+    "pinyin": "shǒusuì",
+    "english": "to stay up on New Year's Eve",
+    "traditional": "守歲",
+    "courseLesson": 6
+  },
+  {
+    "id": "hsk5-c33",
+    "hskLevel": 5,
+    "number": 1333,
+    "hanzi": "怪物",
+    "pinyin": "guàiwu",
+    "english": "monster",
+    "courseLesson": 6
+  },
+  {
+    "id": "hsk5-c34",
+    "hskLevel": 5,
+    "number": 1334,
+    "hanzi": "盆子",
+    "pinyin": "pénzi",
+    "english": "basin; tub",
+    "courseLesson": 6
+  },
+  {
+    "id": "hsk5-c35",
+    "hskLevel": 5,
+    "number": 1335,
+    "hanzi": "箭",
+    "pinyin": "jiàn",
+    "english": "arrow",
+    "courseLesson": 6
+  },
+  {
+    "id": "hsk5-c36",
+    "hskLevel": 5,
+    "number": 1336,
+    "hanzi": "盲人",
+    "pinyin": "mángrén",
+    "english": "blind person",
+    "courseLesson": 7
+  },
+  {
+    "id": "hsk5-c37",
+    "hskLevel": 5,
+    "number": 1337,
+    "hanzi": "精诚所至，金石为开",
+    "pinyin": "jīngchéng suǒ zhì, jīnshí wéi kāi",
+    "english": "complete sincerity can move even metal and stone",
+    "traditional": "精誠所至，金石為開",
+    "courseLesson": 7
+  },
+  {
+    "id": "hsk5-c38",
+    "hskLevel": 5,
+    "number": 1338,
+    "hanzi": "全神贯注",
+    "pinyin": "quánshénguànzhù",
+    "english": "with full concentration",
+    "traditional": "全神貫注",
+    "courseLesson": 7
+  },
+  {
+    "id": "hsk5-c39",
+    "hskLevel": 5,
+    "number": 1339,
+    "hanzi": "杆",
+    "pinyin": "gān",
+    "english": "pole; (measure word for long thin things)",
+    "courseLesson": 7
+  },
+  {
+    "id": "hsk5-c40",
+    "hskLevel": 5,
+    "number": 1340,
+    "hanzi": "朝三暮四",
+    "pinyin": "zhāosānmùsì",
+    "english": "to keep changing one's mind (lit. three in the morning, four in the evening)",
+    "courseLesson": 8
+  },
+  {
+    "id": "hsk5-c41",
+    "hskLevel": 5,
+    "number": 1341,
+    "hanzi": "哲学家",
+    "pinyin": "zhéxuéjiā",
+    "english": "philosopher",
+    "traditional": "哲學家",
+    "courseLesson": 8
+  },
+  {
+    "id": "hsk5-c42",
+    "hskLevel": 5,
+    "number": 1342,
+    "hanzi": "喂养",
+    "pinyin": "wèiyǎng",
+    "english": "to feed; to raise",
+    "traditional": "餵養",
+    "courseLesson": 8
+  },
+  {
+    "id": "hsk5-c43",
+    "hskLevel": 5,
+    "number": 1343,
+    "hanzi": "橡子",
+    "pinyin": "xiàngzi",
+    "english": "acorn",
+    "courseLesson": 8
+  },
+  {
+    "id": "hsk5-c44",
+    "hskLevel": 5,
+    "number": 1344,
+    "hanzi": "文学家",
+    "pinyin": "wénxuéjiā",
+    "english": "writer; man of letters",
+    "traditional": "文學家",
+    "courseLesson": 9
+  },
+  {
+    "id": "hsk5-c45",
+    "hskLevel": 5,
+    "number": 1345,
+    "hanzi": "算",
+    "pinyin": "suàn",
+    "english": "to count as; to calculate",
+    "courseLesson": 9
+  },
+  {
+    "id": "hsk5-c46",
+    "hskLevel": 5,
+    "number": 1346,
+    "hanzi": "行家",
+    "pinyin": "hángjiā",
+    "english": "expert; connoisseur",
+    "courseLesson": 9
+  },
+  {
+    "id": "hsk5-c47",
+    "hskLevel": 5,
+    "number": 1347,
+    "hanzi": "呼朋唤友",
+    "pinyin": "hūpénghuànyǒu",
+    "english": "to call one's friends together",
+    "traditional": "呼朋喚友",
+    "courseLesson": 9
+  },
+  {
+    "id": "hsk5-c48",
+    "hskLevel": 5,
+    "number": 1348,
+    "hanzi": "朦胧",
+    "pinyin": "ménglóng",
+    "english": "hazy; dim",
+    "traditional": "朦朧",
+    "courseLesson": 9
+  },
+  {
+    "id": "hsk5-c49",
+    "hskLevel": 5,
+    "number": 1349,
+    "hanzi": "悠悠",
+    "pinyin": "yōuyōu",
+    "english": "leisurely; long and drawn out",
+    "courseLesson": 9
+  },
+  {
+    "id": "hsk5-c50",
+    "hskLevel": 5,
+    "number": 1350,
+    "hanzi": "奔跑",
+    "pinyin": "bēnpǎo",
+    "english": "to run fast",
+    "courseLesson": 10
+  },
+  {
+    "id": "hsk5-c51",
+    "hskLevel": 5,
+    "number": 1351,
+    "hanzi": "蹄子",
+    "pinyin": "tízi",
+    "english": "hoof",
+    "courseLesson": 10
+  },
+  {
+    "id": "hsk5-c52",
+    "hskLevel": 5,
+    "number": 1352,
+    "hanzi": "青蛙",
+    "pinyin": "qīngwā",
+    "english": "frog",
+    "courseLesson": 10
+  },
+  {
+    "id": "hsk5-c53",
+    "hskLevel": 5,
+    "number": 1353,
+    "hanzi": "摄影师",
+    "pinyin": "shèyǐngshī",
+    "english": "photographer",
+    "traditional": "攝影師",
+    "courseLesson": 10
+  },
+  {
+    "id": "hsk5-c54",
+    "hskLevel": 5,
+    "number": 1354,
+    "hanzi": "棍",
+    "pinyin": "gùn",
+    "english": "stick; rod",
+    "courseLesson": 10
+  },
+  {
+    "id": "hsk5-c55",
+    "hskLevel": 5,
+    "number": 1355,
+    "hanzi": "领带",
+    "pinyin": "lǐngdài",
+    "english": "necktie",
+    "traditional": "領帶",
+    "courseLesson": 10
+  },
+  {
+    "id": "hsk5-c56",
+    "hskLevel": 5,
+    "number": 1356,
+    "hanzi": "机制",
+    "pinyin": "jīzhì",
+    "english": "mechanism",
+    "traditional": "機制",
+    "courseLesson": 11
+  },
+  {
+    "id": "hsk5-c57",
+    "hskLevel": 5,
+    "number": 1357,
+    "hanzi": "光线",
+    "pinyin": "guāngxiàn",
+    "english": "light; ray of light",
+    "traditional": "光線",
+    "courseLesson": 11
+  },
+  {
+    "id": "hsk5-c58",
+    "hskLevel": 5,
+    "number": 1358,
+    "hanzi": "低落",
+    "pinyin": "dīluò",
+    "english": "low (in spirits)",
+    "courseLesson": 11
+  },
+  {
+    "id": "hsk5-c59",
+    "hskLevel": 5,
+    "number": 1359,
+    "hanzi": "采用",
+    "pinyin": "cǎiyòng",
+    "english": "to adopt; to use",
+    "traditional": "採用",
+    "courseLesson": 11
+  },
+  {
+    "id": "hsk5-c60",
+    "hskLevel": 5,
+    "number": 1360,
+    "hanzi": "颠球",
+    "pinyin": "diānqiú",
+    "english": "to juggle a ball (keep it up)",
+    "traditional": "顛球",
+    "courseLesson": 12
+  },
+  {
+    "id": "hsk5-c61",
+    "hskLevel": 5,
+    "number": 1361,
+    "hanzi": "手笔",
+    "pinyin": "shǒubǐ",
+    "english": "a bold move; lavish spending; (someone's) own hand",
+    "traditional": "手筆",
+    "courseLesson": 12
+  },
+  {
+    "id": "hsk5-c62",
+    "hskLevel": 5,
+    "number": 1362,
+    "hanzi": "通信",
+    "pinyin": "tōngxìn",
+    "english": "to communicate; communications",
+    "courseLesson": 12
+  },
+  {
+    "id": "hsk5-c63",
+    "hskLevel": 5,
+    "number": 1363,
+    "hanzi": "称霸",
+    "pinyin": "chēngbà",
+    "english": "to dominate",
+    "traditional": "稱霸",
+    "courseLesson": 12
+  },
+  {
+    "id": "hsk5-c64",
+    "hskLevel": 5,
+    "number": 1364,
+    "hanzi": "代言",
+    "pinyin": "dàiyán",
+    "english": "to endorse; to be a spokesperson for",
+    "courseLesson": 12
+  },
+  {
+    "id": "hsk5-c65",
+    "hskLevel": 5,
+    "number": 1365,
+    "hanzi": "锯子",
+    "pinyin": "jùzi",
+    "english": "saw",
+    "traditional": "鋸子",
+    "courseLesson": 13
+  },
+  {
+    "id": "hsk5-c66",
+    "hskLevel": 5,
+    "number": 1366,
+    "hanzi": "栏杆",
+    "pinyin": "lángān",
+    "english": "railing",
+    "traditional": "欄杆",
+    "courseLesson": 13
+  },
+  {
+    "id": "hsk5-c67",
+    "hskLevel": 5,
+    "number": 1367,
+    "hanzi": "投篮",
+    "pinyin": "tóulán",
+    "english": "to shoot (a basketball)",
+    "traditional": "投籃",
+    "courseLesson": 13
+  },
+  {
+    "id": "hsk5-c68",
+    "hskLevel": 5,
+    "number": 1368,
+    "hanzi": "断断续续",
+    "pinyin": "duànduànxùxù",
+    "english": "on and off",
+    "traditional": "斷斷續續",
+    "courseLesson": 13
+  },
+  {
+    "id": "hsk5-c69",
+    "hskLevel": 5,
+    "number": 1369,
+    "hanzi": "顺畅",
+    "pinyin": "shùnchàng",
+    "english": "smooth; unhindered",
+    "traditional": "順暢",
+    "courseLesson": 13
+  },
+  {
+    "id": "hsk5-c70",
+    "hskLevel": 5,
+    "number": 1370,
+    "hanzi": "困扰",
+    "pinyin": "kùnrǎo",
+    "english": "to trouble; to bother",
+    "traditional": "困擾",
+    "courseLesson": 13
+  },
+  {
+    "id": "hsk5-c71",
+    "hskLevel": 5,
+    "number": 1371,
+    "hanzi": "四合院",
+    "pinyin": "sìhéyuàn",
+    "english": "courtyard house",
+    "courseLesson": 14
+  },
+  {
+    "id": "hsk5-c72",
+    "hskLevel": 5,
+    "number": 1372,
+    "hanzi": "民居",
+    "pinyin": "mínjū",
+    "english": "traditional home; folk dwelling",
+    "courseLesson": 14
+  },
+  {
+    "id": "hsk5-c73",
+    "hskLevel": 5,
+    "number": 1373,
+    "hanzi": "所谓",
+    "pinyin": "suǒwèi",
+    "english": "so-called; what is called",
+    "traditional": "所謂",
+    "courseLesson": 14
+  },
+  {
+    "id": "hsk5-c74",
+    "hskLevel": 5,
+    "number": 1374,
+    "hanzi": "起居",
+    "pinyin": "qǐjū",
+    "english": "daily life",
+    "courseLesson": 14
+  },
+  {
+    "id": "hsk5-c75",
+    "hskLevel": 5,
+    "number": 1375,
+    "hanzi": "厢房",
+    "pinyin": "xiāngfáng",
+    "english": "side room (of a courtyard house)",
+    "traditional": "廂房",
+    "courseLesson": 14
+  },
+  {
+    "id": "hsk5-c76",
+    "hskLevel": 5,
+    "number": 1376,
+    "hanzi": "金鱼",
+    "pinyin": "jīnyú",
+    "english": "goldfish",
+    "traditional": "金魚",
+    "courseLesson": 14
+  },
+  {
+    "id": "hsk5-c77",
+    "hskLevel": 5,
+    "number": 1377,
+    "hanzi": "情趣",
+    "pinyin": "qíngqù",
+    "english": "charm; delight",
+    "courseLesson": 14
+  },
+  {
+    "id": "hsk5-c78",
+    "hskLevel": 5,
+    "number": 1378,
+    "hanzi": "令",
+    "pinyin": "lìng",
+    "english": "to make; to cause",
+    "courseLesson": 14
+  },
+  {
+    "id": "hsk5-c79",
+    "hskLevel": 5,
+    "number": 1379,
+    "hanzi": "人民",
+    "pinyin": "rénmín",
+    "english": "the people",
+    "courseLesson": 14
+  },
+  {
+    "id": "hsk5-c80",
+    "hskLevel": 5,
+    "number": 1380,
+    "hanzi": "纸上谈兵",
+    "pinyin": "zhǐshàngtánbīng",
+    "english": "armchair strategy (lit. to discuss war on paper)",
+    "traditional": "紙上談兵",
+    "courseLesson": 15
+  },
+  {
+    "id": "hsk5-c81",
+    "hskLevel": 5,
+    "number": 1381,
+    "hanzi": "作战",
+    "pinyin": "zuòzhàn",
+    "english": "to fight; to do battle",
+    "traditional": "作戰",
+    "courseLesson": 15
+  },
+  {
+    "id": "hsk5-c82",
+    "hskLevel": 5,
+    "number": 1382,
+    "hanzi": "守",
+    "pinyin": "shǒu",
+    "english": "to guard; to defend",
+    "courseLesson": 15
+  },
+  {
+    "id": "hsk5-c83",
+    "hskLevel": 5,
+    "number": 1383,
+    "hanzi": "节食",
+    "pinyin": "jiéshí",
+    "english": "to diet",
+    "traditional": "節食",
+    "courseLesson": 16
+  },
+  {
+    "id": "hsk5-c84",
+    "hskLevel": 5,
+    "number": 1384,
+    "hanzi": "摄入",
+    "pinyin": "shèrù",
+    "english": "to take in; intake",
+    "traditional": "攝入",
+    "courseLesson": 16
+  },
+  {
+    "id": "hsk5-c85",
+    "hskLevel": 5,
+    "number": 1385,
+    "hanzi": "波动",
+    "pinyin": "bōdòng",
+    "english": "to fluctuate",
+    "traditional": "波動",
+    "courseLesson": 16
+  },
+  {
+    "id": "hsk5-c86",
+    "hskLevel": 5,
+    "number": 1386,
+    "hanzi": "纳入",
+    "pinyin": "nàrù",
+    "english": "to bring into; to include in",
+    "traditional": "納入",
+    "courseLesson": 16
+  },
+  {
+    "id": "hsk5-c87",
+    "hskLevel": 5,
+    "number": 1387,
+    "hanzi": "即",
+    "pinyin": "jí",
+    "english": "namely; that is",
+    "courseLesson": 16
+  },
+  {
+    "id": "hsk5-c88",
+    "hskLevel": 5,
+    "number": 1388,
+    "hanzi": "差异",
+    "pinyin": "chāyì",
+    "english": "difference",
+    "traditional": "差異",
+    "courseLesson": 16
+  },
+  {
+    "id": "hsk5-c89",
+    "hskLevel": 5,
+    "number": 1389,
+    "hanzi": "就餐",
+    "pinyin": "jiùcān",
+    "english": "to have a meal; to dine",
+    "courseLesson": 16
+  },
+  {
+    "id": "hsk5-c90",
+    "hskLevel": 5,
+    "number": 1390,
+    "hanzi": "放纵",
+    "pinyin": "fàngzòng",
+    "english": "to indulge",
+    "traditional": "放縱",
+    "courseLesson": 16
+  },
+  {
+    "id": "hsk5-c91",
+    "hskLevel": 5,
+    "number": 1391,
+    "hanzi": "医务",
+    "pinyin": "yīwù",
+    "english": "medical work",
+    "traditional": "醫務",
+    "courseLesson": 16
+  },
+  {
+    "id": "hsk5-c92",
+    "hskLevel": 5,
+    "number": 1392,
+    "hanzi": "道具",
+    "pinyin": "dàojù",
+    "english": "prop (stage)",
+    "courseLesson": 17
+  },
+  {
+    "id": "hsk5-c93",
+    "hskLevel": 5,
+    "number": 1393,
+    "hanzi": "淋漓尽致",
+    "pinyin": "línlíjìnzhì",
+    "english": "vividly and thoroughly",
+    "traditional": "淋漓盡致",
+    "courseLesson": 17
+  },
+  {
+    "id": "hsk5-c94",
+    "hskLevel": 5,
+    "number": 1394,
+    "hanzi": "丑陋",
+    "pinyin": "chǒulòu",
+    "english": "ugly",
+    "traditional": "醜陋",
+    "courseLesson": 18
+  },
+  {
+    "id": "hsk5-c95",
+    "hskLevel": 5,
+    "number": 1395,
+    "hanzi": "出自",
+    "pinyin": "chūzì",
+    "english": "to come from",
+    "courseLesson": 18
+  },
+  {
+    "id": "hsk5-c96",
+    "hskLevel": 5,
+    "number": 1396,
+    "hanzi": "猩猩",
+    "pinyin": "xīngxing",
+    "english": "orangutan; ape",
+    "courseLesson": 18
+  },
+  {
+    "id": "hsk5-c97",
+    "hskLevel": 5,
+    "number": 1397,
+    "hanzi": "涂鸦",
+    "pinyin": "túyā",
+    "english": "graffiti; to scribble",
+    "traditional": "塗鴉",
+    "courseLesson": 18
+  },
+  {
+    "id": "hsk5-c98",
+    "hskLevel": 5,
+    "number": 1398,
+    "hanzi": "含意",
+    "pinyin": "hányì",
+    "english": "meaning; implication",
+    "courseLesson": 18
+  },
+  {
+    "id": "hsk5-c99",
+    "hskLevel": 5,
+    "number": 1399,
+    "hanzi": "萝卜",
+    "pinyin": "luóbo",
+    "english": "radish",
+    "traditional": "蘿蔔",
+    "courseLesson": 19
+  },
+  {
+    "id": "hsk5-c100",
+    "hskLevel": 5,
+    "number": 1400,
+    "hanzi": "赏心悦目",
+    "pinyin": "shǎngxīn-yuèmù",
+    "english": "pleasing to the eye and the heart",
+    "traditional": "賞心悅目",
+    "courseLesson": 19
+  },
+  {
+    "id": "hsk5-c101",
+    "hskLevel": 5,
+    "number": 1401,
+    "hanzi": "般",
+    "pinyin": "bān",
+    "english": "like; sort",
+    "courseLesson": 19
+  },
+  {
+    "id": "hsk5-c102",
+    "hskLevel": 5,
+    "number": 1402,
+    "hanzi": "橘子",
+    "pinyin": "júzi",
+    "english": "tangerine",
+    "courseLesson": 19
+  },
+  {
+    "id": "hsk5-c103",
+    "hskLevel": 5,
+    "number": 1403,
+    "hanzi": "丝",
+    "pinyin": "sī",
+    "english": "shred; silk",
+    "traditional": "絲",
+    "courseLesson": 19
+  },
+  {
+    "id": "hsk5-c104",
+    "hskLevel": 5,
+    "number": 1404,
+    "hanzi": "擀",
+    "pinyin": "gǎn",
+    "english": "to roll out (dough)",
+    "courseLesson": 19
+  },
+  {
+    "id": "hsk5-c105",
+    "hskLevel": 5,
+    "number": 1405,
+    "hanzi": "折叠",
+    "pinyin": "zhédié",
+    "english": "to fold",
+    "traditional": "摺疊",
+    "courseLesson": 19
+  },
+  {
+    "id": "hsk5-c106",
+    "hskLevel": 5,
+    "number": 1406,
+    "hanzi": "糊",
+    "pinyin": "hú",
+    "english": "burnt; scorched (of food)",
+    "courseLesson": 19
+  },
+  {
+    "id": "hsk5-c107",
+    "hskLevel": 5,
+    "number": 1407,
+    "hanzi": "文火",
+    "pinyin": "wénhuǒ",
+    "english": "low heat",
+    "courseLesson": 19
+  },
+  {
+    "id": "hsk5-c108",
+    "hskLevel": 5,
+    "number": 1408,
+    "hanzi": "少许",
+    "pinyin": "shǎoxǔ",
+    "english": "a little",
+    "traditional": "少許",
+    "courseLesson": 19
+  },
+  {
+    "id": "hsk5-c109",
+    "hskLevel": 5,
+    "number": 1409,
+    "hanzi": "焦",
+    "pinyin": "jiāo",
+    "english": "burnt; scorched",
+    "courseLesson": 19
+  },
+  {
+    "id": "hsk5-c110",
+    "hskLevel": 5,
+    "number": 1410,
+    "hanzi": "痰",
+    "pinyin": "tán",
+    "english": "phlegm",
+    "courseLesson": 19
+  },
+  {
+    "id": "hsk5-c111",
+    "hskLevel": 5,
+    "number": 1411,
+    "hanzi": "连环画",
+    "pinyin": "liánhuánhuà",
+    "english": "picture-story book",
+    "traditional": "連環畫",
+    "courseLesson": 20
+  },
+  {
+    "id": "hsk5-c112",
+    "hskLevel": 5,
+    "number": 1412,
+    "hanzi": "棚子",
+    "pinyin": "péngzi",
+    "english": "shed",
+    "courseLesson": 20
+  },
+  {
+    "id": "hsk5-c113",
+    "hskLevel": 5,
+    "number": 1413,
+    "hanzi": "转头",
+    "pinyin": "zhuǎntóu",
+    "english": "to turn one's head",
+    "traditional": "轉頭",
+    "courseLesson": 20
+  },
+  {
+    "id": "hsk5-c114",
+    "hskLevel": 5,
+    "number": 1414,
+    "hanzi": "情缘",
+    "pinyin": "qíngyuán",
+    "english": "bond of affection",
+    "traditional": "情緣",
+    "courseLesson": 21
+  },
+  {
+    "id": "hsk5-c115",
+    "hskLevel": 5,
+    "number": 1415,
+    "hanzi": "死记硬背",
+    "pinyin": "sǐjìyìngbèi",
+    "english": "to learn by rote",
+    "traditional": "死記硬背",
+    "courseLesson": 21
+  },
+  {
+    "id": "hsk5-c116",
+    "hskLevel": 5,
+    "number": 1416,
+    "hanzi": "库",
+    "pinyin": "kù",
+    "english": "database; storehouse",
+    "traditional": "庫",
+    "courseLesson": 21
+  },
+  {
+    "id": "hsk5-c117",
+    "hskLevel": 5,
+    "number": 1417,
+    "hanzi": "创办",
+    "pinyin": "chuàngbàn",
+    "english": "to found; to set up",
+    "traditional": "創辦",
+    "courseLesson": 21
+  },
+  {
+    "id": "hsk5-c118",
+    "hskLevel": 5,
+    "number": 1418,
+    "hanzi": "微博",
+    "pinyin": "wēibó",
+    "english": "Weibo; microblog",
+    "courseLesson": 21
+  },
+  {
+    "id": "hsk5-c119",
+    "hskLevel": 5,
+    "number": 1419,
+    "hanzi": "收集",
+    "pinyin": "shōují",
+    "english": "to collect",
+    "courseLesson": 21
+  },
+  {
+    "id": "hsk5-c120",
+    "hskLevel": 5,
+    "number": 1420,
+    "hanzi": "查询",
+    "pinyin": "cháxún",
+    "english": "to look up; to query",
+    "traditional": "查詢",
+    "courseLesson": 21
+  },
+  {
+    "id": "hsk5-c121",
+    "hskLevel": 5,
+    "number": 1421,
+    "hanzi": "插件",
+    "pinyin": "chājiàn",
+    "english": "plug-in",
+    "courseLesson": 21
+  },
+  {
+    "id": "hsk5-c122",
+    "hskLevel": 5,
+    "number": 1422,
+    "hanzi": "王宫",
+    "pinyin": "wánggōng",
+    "english": "royal palace",
+    "traditional": "王宮",
+    "courseLesson": 22
+  },
+  {
+    "id": "hsk5-c123",
+    "hskLevel": 5,
+    "number": 1423,
+    "hanzi": "知感",
+    "pinyin": "zhīgǎn",
+    "english": "to be aware and grateful",
+    "courseLesson": 22
+  },
+  {
+    "id": "hsk5-c124",
+    "hskLevel": 5,
+    "number": 1424,
+    "hanzi": "支教",
+    "pinyin": "zhījiào",
+    "english": "to teach in a poor rural area",
+    "courseLesson": 24
+  },
+  {
+    "id": "hsk5-c125",
+    "hskLevel": 5,
+    "number": 1425,
+    "hanzi": "家访",
+    "pinyin": "jiāfǎng",
+    "english": "home visit (by a teacher)",
+    "traditional": "家訪",
+    "courseLesson": 24
+  },
+  {
+    "id": "hsk5-c126",
+    "hskLevel": 5,
+    "number": 1426,
+    "hanzi": "青壮年",
+    "pinyin": "qīngzhuàngnián",
+    "english": "young and middle-aged adults",
+    "traditional": "青壯年",
+    "courseLesson": 24
+  },
+  {
+    "id": "hsk5-c127",
+    "hskLevel": 5,
+    "number": 1427,
+    "hanzi": "留守",
+    "pinyin": "liúshǒu",
+    "english": "to stay behind",
+    "courseLesson": 24
+  },
+  {
+    "id": "hsk5-c128",
+    "hskLevel": 5,
+    "number": 1428,
+    "hanzi": "返航",
+    "pinyin": "fǎnháng",
+    "english": "to sail or fly back",
+    "courseLesson": 25
+  },
+  {
+    "id": "hsk5-c129",
+    "hskLevel": 5,
+    "number": 1429,
+    "hanzi": "风浪",
+    "pinyin": "fēnglàng",
+    "english": "wind and waves",
+    "traditional": "風浪",
+    "courseLesson": 25
+  },
+  {
+    "id": "hsk5-c130",
+    "hskLevel": 5,
+    "number": 1430,
+    "hanzi": "沉",
+    "pinyin": "chén",
+    "english": "to sink; heavy",
+    "courseLesson": 25
+  },
+  {
+    "id": "hsk5-c131",
+    "hskLevel": 5,
+    "number": 1431,
+    "hanzi": "狂",
+    "pinyin": "kuáng",
+    "english": "wild; violent",
+    "courseLesson": 25
+  },
+  {
+    "id": "hsk5-c132",
+    "hskLevel": 5,
+    "number": 1432,
+    "hanzi": "根基",
+    "pinyin": "gēnjī",
+    "english": "foundation",
+    "courseLesson": 25
+  },
+  {
+    "id": "hsk5-c133",
+    "hskLevel": 5,
+    "number": 1433,
+    "hanzi": "万丈",
+    "pinyin": "wànzhàng",
+    "english": "immensely high or deep",
+    "traditional": "萬丈",
+    "courseLesson": 25
+  },
+  {
+    "id": "hsk5-c134",
+    "hskLevel": 5,
+    "number": 1434,
+    "hanzi": "深渊",
+    "pinyin": "shēnyuān",
+    "english": "abyss",
+    "traditional": "深淵",
+    "courseLesson": 25
+  },
+  {
+    "id": "hsk5-c135",
+    "hskLevel": 5,
+    "number": 1435,
+    "hanzi": "负重",
+    "pinyin": "fùzhòng",
+    "english": "to carry a heavy load",
+    "traditional": "負重",
+    "courseLesson": 25
+  },
+  {
+    "id": "hsk5-c136",
+    "hskLevel": 5,
+    "number": 1436,
+    "hanzi": "起",
+    "pinyin": "qǐ",
+    "english": "case; (measure word for incidents)",
+    "courseLesson": 25
+  },
+  {
+    "id": "hsk5-c137",
+    "hskLevel": 5,
+    "number": 1437,
+    "hanzi": "效应",
+    "pinyin": "xiàoyìng",
+    "english": "effect",
+    "traditional": "效應",
+    "courseLesson": 25
+  },
+  {
+    "id": "hsk5-c138",
+    "hskLevel": 5,
+    "number": 1438,
+    "hanzi": "和尚",
+    "pinyin": "héshang",
+    "english": "Buddhist monk",
+    "courseLesson": 25
+  },
+  {
+    "id": "hsk5-c139",
+    "hskLevel": 5,
+    "number": 1439,
+    "hanzi": "钟",
+    "pinyin": "zhōng",
+    "english": "bell; clock",
+    "traditional": "鍾",
+    "courseLesson": 25
+  },
+  {
+    "id": "hsk5-c140",
+    "hskLevel": 5,
+    "number": 1440,
+    "hanzi": "反省",
+    "pinyin": "fǎnxǐng",
+    "english": "to reflect on oneself",
+    "courseLesson": 26
+  },
+  {
+    "id": "hsk5-c141",
+    "hskLevel": 5,
+    "number": 1441,
+    "hanzi": "丛林",
+    "pinyin": "cónglín",
+    "english": "jungle",
+    "traditional": "叢林",
+    "courseLesson": 26
+  },
+  {
+    "id": "hsk5-c142",
+    "hskLevel": 5,
+    "number": 1442,
+    "hanzi": "雇",
+    "pinyin": "gù",
+    "english": "to hire",
+    "traditional": "僱",
+    "courseLesson": 26
+  },
+  {
+    "id": "hsk5-c143",
+    "hskLevel": 5,
+    "number": 1443,
+    "hanzi": "健步如飞",
+    "pinyin": "jiànbùrúfēi",
+    "english": "to walk as if flying",
+    "traditional": "健步如飛",
+    "courseLesson": 26
+  },
+  {
+    "id": "hsk5-c144",
+    "hskLevel": 5,
+    "number": 1444,
+    "hanzi": "一连",
+    "pinyin": "yīlián",
+    "english": "in a row; running",
+    "traditional": "一連",
+    "courseLesson": 26
+  },
+  {
+    "id": "hsk5-c145",
+    "hskLevel": 5,
+    "number": 1445,
+    "hanzi": "哲理",
+    "pinyin": "zhélǐ",
+    "english": "philosophical truth",
+    "courseLesson": 26
+  },
+  {
+    "id": "hsk5-c146",
+    "hskLevel": 5,
+    "number": 1446,
+    "hanzi": "闭关",
+    "pinyin": "bìguān",
+    "english": "to go into seclusion",
+    "traditional": "閉關",
+    "courseLesson": 26
+  },
+  {
+    "id": "hsk5-c147",
+    "hskLevel": 5,
+    "number": 1447,
+    "hanzi": "眼睁睁",
+    "pinyin": "yǎnzhēngzhēng",
+    "english": "(to watch) helplessly",
+    "traditional": "眼睜睜",
+    "courseLesson": 27
+  },
+  {
+    "id": "hsk5-c148",
+    "hskLevel": 5,
+    "number": 1448,
+    "hanzi": "局",
+    "pinyin": "jú",
+    "english": "game; round",
+    "courseLesson": 27
+  },
+  {
+    "id": "hsk5-c149",
+    "hskLevel": 5,
+    "number": 1449,
+    "hanzi": "不假思索",
+    "pinyin": "bùjiǎsīsuǒ",
+    "english": "without thinking",
+    "courseLesson": 27
+  },
+  {
+    "id": "hsk5-c150",
+    "hskLevel": 5,
+    "number": 1450,
+    "hanzi": "犯",
+    "pinyin": "fàn",
+    "english": "to commit (a mistake or crime)",
+    "courseLesson": 27
+  },
+  {
+    "id": "hsk5-c151",
+    "hskLevel": 5,
+    "number": 1451,
+    "hanzi": "屡",
+    "pinyin": "lǚ",
+    "english": "repeatedly",
+    "traditional": "屢",
+    "courseLesson": 27
+  },
+  {
+    "id": "hsk5-c152",
+    "hskLevel": 5,
+    "number": 1452,
+    "hanzi": "初级中学",
+    "pinyin": "chūjí zhōngxué",
+    "english": "junior secondary school",
+    "traditional": "初級中學",
+    "courseLesson": 28
+  },
+  {
+    "id": "hsk5-c153",
+    "hskLevel": 5,
+    "number": 1453,
+    "hanzi": "才艺",
+    "pinyin": "cáiyì",
+    "english": "talent and skill",
+    "traditional": "才藝",
+    "courseLesson": 28
+  },
+  {
+    "id": "hsk5-c154",
+    "hskLevel": 5,
+    "number": 1454,
+    "hanzi": "情侣",
+    "pinyin": "qínglǚ",
+    "english": "couple; sweethearts",
+    "traditional": "情侶",
+    "courseLesson": 28
+  },
+  {
+    "id": "hsk5-c155",
+    "hskLevel": 5,
+    "number": 1455,
+    "hanzi": "制订",
+    "pinyin": "zhìdìng",
+    "english": "to draw up; to work out",
+    "traditional": "制訂",
+    "courseLesson": 28
+  },
+  {
+    "id": "hsk5-c156",
+    "hskLevel": 5,
+    "number": 1456,
+    "hanzi": "专注",
+    "pinyin": "zhuānzhù",
+    "english": "focused; absorbed",
+    "traditional": "專注",
+    "courseLesson": 28
+  },
+  {
+    "id": "hsk5-c157",
+    "hskLevel": 5,
+    "number": 1457,
+    "hanzi": "诚信",
+    "pinyin": "chéngxìn",
+    "english": "honesty; good faith",
+    "traditional": "誠信",
+    "courseLesson": 29
+  },
+  {
+    "id": "hsk5-c158",
+    "hskLevel": 5,
+    "number": 1458,
+    "hanzi": "额",
+    "pinyin": "é",
+    "english": "amount; quota",
+    "traditional": "額",
+    "courseLesson": 29
+  },
+  {
+    "id": "hsk5-c159",
+    "hskLevel": 5,
+    "number": 1459,
+    "hanzi": "挤",
+    "pinyin": "jǐ",
+    "english": "to squeeze; crowded",
+    "traditional": "擠",
+    "courseLesson": 29
+  },
+  {
+    "id": "hsk5-c160",
+    "hskLevel": 5,
+    "number": 1460,
+    "hanzi": "垮",
+    "pinyin": "kuǎ",
+    "english": "to collapse",
+    "courseLesson": 29
+  },
+  {
+    "id": "hsk5-c161",
+    "hskLevel": 5,
+    "number": 1461,
+    "hanzi": "适当",
+    "pinyin": "shìdàng",
+    "english": "suitable; proper",
+    "traditional": "適當",
+    "courseLesson": 29
+  },
+  {
+    "id": "hsk5-c162",
+    "hskLevel": 5,
+    "number": 1462,
+    "hanzi": "沙丁鱼",
+    "pinyin": "shādīngyú",
+    "english": "sardine",
+    "traditional": "沙丁魚",
+    "courseLesson": 30
+  },
+  {
+    "id": "hsk5-c163",
+    "hskLevel": 5,
+    "number": 1463,
+    "hanzi": "存活",
+    "pinyin": "cúnhuó",
+    "english": "to survive",
+    "courseLesson": 30
+  },
+  {
+    "id": "hsk5-c164",
+    "hskLevel": 5,
+    "number": 1464,
+    "hanzi": "无意",
+    "pinyin": "wúyì",
+    "english": "to have no wish to; unintentionally",
+    "traditional": "無意",
+    "courseLesson": 30
+  },
+  {
+    "id": "hsk5-c165",
+    "hskLevel": 5,
+    "number": 1465,
+    "hanzi": "天敌",
+    "pinyin": "tiāndí",
+    "english": "natural enemy",
+    "traditional": "天敵",
+    "courseLesson": 30
+  },
+  {
+    "id": "hsk5-c166",
+    "hskLevel": 5,
+    "number": 1466,
+    "hanzi": "鲇鱼",
+    "pinyin": "niányú",
+    "english": "catfish",
+    "traditional": "鯰魚",
+    "courseLesson": 30
+  },
+  {
+    "id": "hsk5-c167",
+    "hskLevel": 5,
+    "number": 1467,
+    "hanzi": "旺盛",
+    "pinyin": "wàngshèng",
+    "english": "vigorous",
+    "courseLesson": 30
+  },
+  {
+    "id": "hsk5-c168",
+    "hskLevel": 5,
+    "number": 1468,
+    "hanzi": "佳",
+    "pinyin": "jiā",
+    "english": "good; fine",
+    "courseLesson": 30
+  },
+  {
+    "id": "hsk5-c169",
+    "hskLevel": 5,
+    "number": 1469,
+    "hanzi": "门槛",
+    "pinyin": "ménkǎn",
+    "english": "threshold",
+    "traditional": "門檻",
+    "courseLesson": 31
+  },
+  {
+    "id": "hsk5-c170",
+    "hskLevel": 5,
+    "number": 1470,
+    "hanzi": "请愿书",
+    "pinyin": "qǐngyuànshū",
+    "english": "petition",
+    "traditional": "請願書",
+    "courseLesson": 31
+  },
+  {
+    "id": "hsk5-c171",
+    "hskLevel": 5,
+    "number": 1471,
+    "hanzi": "八成儿",
+    "pinyin": "bāchéngr",
+    "english": "most likely",
+    "traditional": "八成兒",
+    "courseLesson": 31
+  },
+  {
+    "id": "hsk5-c172",
+    "hskLevel": 5,
+    "number": 1472,
+    "hanzi": "身段",
+    "pinyin": "shēnduàn",
+    "english": "posture; figure",
+    "courseLesson": 31
+  },
+  {
+    "id": "hsk5-c173",
+    "hskLevel": 5,
+    "number": 1473,
+    "hanzi": "车祸",
+    "pinyin": "chēhuò",
+    "english": "car accident",
+    "traditional": "車禍",
+    "courseLesson": 32
+  },
+  {
+    "id": "hsk5-c174",
+    "hskLevel": 5,
+    "number": 1474,
+    "hanzi": "废",
+    "pinyin": "fèi",
+    "english": "waste; to scrap",
+    "traditional": "廢",
+    "courseLesson": 32
+  },
+  {
+    "id": "hsk5-c175",
+    "hskLevel": 5,
+    "number": 1475,
+    "hanzi": "尾气",
+    "pinyin": "wěiqì",
+    "english": "exhaust fumes",
+    "traditional": "尾氣",
+    "courseLesson": 32
+  },
+  {
+    "id": "hsk5-c176",
+    "hskLevel": 5,
+    "number": 1476,
+    "hanzi": "招儿",
+    "pinyin": "zhāor",
+    "english": "trick; move",
+    "traditional": "招兒",
+    "courseLesson": 33
+  },
+  {
+    "id": "hsk5-c177",
+    "hskLevel": 5,
+    "number": 1477,
+    "hanzi": "根治",
+    "pinyin": "gēnzhì",
+    "english": "to cure once and for all",
+    "courseLesson": 33
+  },
+  {
+    "id": "hsk5-c178",
+    "hskLevel": 5,
+    "number": 1478,
+    "hanzi": "图",
+    "pinyin": "tú",
+    "english": "to seek; to be after; picture",
+    "traditional": "圖",
+    "courseLesson": 33
+  },
+  {
+    "id": "hsk5-c179",
+    "hskLevel": 5,
+    "number": 1479,
+    "hanzi": "啄",
+    "pinyin": "zhuó",
+    "english": "to peck",
+    "courseLesson": 34
+  },
+  {
+    "id": "hsk5-c180",
+    "hskLevel": 5,
+    "number": 1480,
+    "hanzi": "寄生",
+    "pinyin": "jìshēng",
+    "english": "to live as a parasite",
+    "courseLesson": 34
+  },
+  {
+    "id": "hsk5-c181",
+    "hskLevel": 5,
+    "number": 1481,
+    "hanzi": "知更鸟",
+    "pinyin": "zhīgēngniǎo",
+    "english": "robin",
+    "traditional": "知更鳥",
+    "courseLesson": 34
+  },
+  {
+    "id": "hsk5-c182",
+    "hskLevel": 5,
+    "number": 1482,
+    "hanzi": "老鹰",
+    "pinyin": "lǎoyīng",
+    "english": "eagle; hawk",
+    "traditional": "老鷹",
+    "courseLesson": 34
+  },
+  {
+    "id": "hsk5-c183",
+    "hskLevel": 5,
+    "number": 1483,
+    "hanzi": "洗礼",
+    "pinyin": "xǐlǐ",
+    "english": "baptism; severe test",
+    "traditional": "洗禮",
+    "courseLesson": 34
+  },
+  {
+    "id": "hsk5-c184",
+    "hskLevel": 5,
+    "number": 1484,
+    "hanzi": "沙子",
+    "pinyin": "shāzi",
+    "english": "sand",
+    "courseLesson": 34
+  },
+  {
+    "id": "hsk5-c185",
+    "hskLevel": 5,
+    "number": 1485,
+    "hanzi": "荫凉",
+    "pinyin": "yìnliáng",
+    "english": "shady and cool",
+    "traditional": "蔭涼",
+    "courseLesson": 35
+  },
+  {
+    "id": "hsk5-c186",
+    "hskLevel": 5,
+    "number": 1486,
+    "hanzi": "汗腺",
+    "pinyin": "hànxiàn",
+    "english": "sweat gland",
+    "courseLesson": 35
+  },
+  {
+    "id": "hsk5-c187",
+    "hskLevel": 5,
+    "number": 1487,
+    "hanzi": "毛孔",
+    "pinyin": "máokǒng",
+    "english": "pore",
+    "courseLesson": 35
+  },
+  {
+    "id": "hsk5-c188",
+    "hskLevel": 5,
+    "number": 1488,
+    "hanzi": "冒",
+    "pinyin": "mào",
+    "english": "to give off; to emit",
+    "courseLesson": 35
+  },
+  {
+    "id": "hsk5-c189",
+    "hskLevel": 5,
+    "number": 1489,
+    "hanzi": "枝干",
+    "pinyin": "zhīgàn",
+    "english": "branches and trunk",
+    "traditional": "枝幹",
+    "courseLesson": 35
+  },
+  {
+    "id": "hsk5-c190",
+    "hskLevel": 5,
+    "number": 1490,
+    "hanzi": "抽",
+    "pinyin": "chōu",
+    "english": "to draw out; to pump",
+    "courseLesson": 35
+  },
+  {
+    "id": "hsk5-c191",
+    "hskLevel": 5,
+    "number": 1491,
+    "hanzi": "蒸腾",
+    "pinyin": "zhēngténg",
+    "english": "transpiration; (of steam) to rise",
+    "traditional": "蒸騰",
+    "courseLesson": 35
+  },
+  {
+    "id": "hsk5-c192",
+    "hskLevel": 5,
+    "number": 1492,
+    "hanzi": "养",
+    "pinyin": "yǎng",
+    "english": "to grow; to raise; to keep",
+    "traditional": "養",
+    "courseLesson": 36
+  },
+  {
+    "id": "hsk5-c193",
+    "hskLevel": 5,
+    "number": 1493,
+    "hanzi": "暴雨",
+    "pinyin": "bàoyǔ",
+    "english": "rainstorm",
+    "courseLesson": 36
+  },
+  {
+    "id": "hsk5-c194",
+    "hskLevel": 5,
+    "number": 1494,
+    "hanzi": "施肥",
+    "pinyin": "shīféi",
+    "english": "to apply fertiliser",
+    "courseLesson": 36
+  },
+  {
+    "id": "hsk5-c195",
+    "hskLevel": 5,
+    "number": 1495,
+    "hanzi": "分享",
+    "pinyin": "fēnxiǎng",
+    "english": "to share",
+    "courseLesson": 36
+  },
+  {
+    "id": "hsk5-c196",
+    "hskLevel": 5,
+    "number": 1496,
+    "hanzi": "昙花",
+    "pinyin": "tánhuā",
+    "english": "night-blooming cereus",
+    "traditional": "曇花",
+    "courseLesson": 36
+  },
+  {
+    "id": "hsk5-c197",
+    "hskLevel": 5,
+    "number": 1497,
+    "hanzi": "菊花",
+    "pinyin": "júhuā",
+    "english": "chrysanthemum",
+    "courseLesson": 36
+  },
+  {
+    "id": "hsk5-c198",
+    "hskLevel": 5,
+    "number": 1498,
+    "hanzi": "悲伤",
+    "pinyin": "bēishāng",
+    "english": "sad; sorrowful",
+    "traditional": "悲傷",
+    "courseLesson": 36
+  },
+  {
+    "id": "hsk6-c01",
+    "hskLevel": 6,
+    "number": 2501,
+    "hanzi": "老公",
+    "pinyin": "lǎogong",
+    "english": "husband (informal)",
+    "courseLesson": 1
+  },
+  {
+    "id": "hsk6-c02",
+    "hskLevel": 6,
+    "number": 2502,
+    "hanzi": "任",
+    "pinyin": "rèn",
+    "english": "to let; no matter",
+    "courseLesson": 1
+  },
+  {
+    "id": "hsk6-c03",
+    "hskLevel": 6,
+    "number": 2503,
+    "hanzi": "哭鼻子",
+    "pinyin": "kūbízi",
+    "english": "to snivel; to cry",
+    "courseLesson": 2
+  },
+  {
+    "id": "hsk6-c04",
+    "hskLevel": 6,
+    "number": 2504,
+    "hanzi": "月饼",
+    "pinyin": "yuèbǐng",
+    "english": "mooncake",
+    "traditional": "月餅",
+    "courseLesson": 3
+  },
+  {
+    "id": "hsk6-c05",
+    "hskLevel": 6,
+    "number": 2505,
+    "hanzi": "厌倦",
+    "pinyin": "yànjuàn",
+    "english": "to be tired of",
+    "traditional": "厭倦",
+    "courseLesson": 4
+  },
+  {
+    "id": "hsk6-c06",
+    "hskLevel": 6,
+    "number": 2506,
+    "hanzi": "知音",
+    "pinyin": "zhīyīn",
+    "english": "someone who truly understands you",
+    "courseLesson": 5
+  },
+  {
+    "id": "hsk6-c07",
+    "hskLevel": 6,
+    "number": 2507,
+    "hanzi": "祥和",
+    "pinyin": "xiánghé",
+    "english": "peaceful and happy",
+    "courseLesson": 5
+  },
+  {
+    "id": "hsk6-c08",
+    "hskLevel": 6,
+    "number": 2508,
+    "hanzi": "复仇",
+    "pinyin": "fùchóu",
+    "english": "to take revenge",
+    "traditional": "復仇",
+    "courseLesson": 5
+  },
+  {
+    "id": "hsk6-c09",
+    "hskLevel": 6,
+    "number": 2509,
+    "hanzi": "沏",
+    "pinyin": "qī",
+    "english": "to brew (tea)",
+    "courseLesson": 6
+  },
+  {
+    "id": "hsk6-c10",
+    "hskLevel": 6,
+    "number": 2510,
+    "hanzi": "翻天覆地",
+    "pinyin": "fāntiānfùdì",
+    "english": "earth-shaking",
+    "courseLesson": 8
+  },
+  {
+    "id": "hsk6-c11",
+    "hskLevel": 6,
+    "number": 2511,
+    "hanzi": "酒窝",
+    "pinyin": "jiǔwō",
+    "english": "dimple",
+    "traditional": "酒窩",
+    "courseLesson": 8
+  },
+  {
+    "id": "hsk6-c12",
+    "hskLevel": 6,
+    "number": 2512,
+    "hanzi": "大脑",
+    "pinyin": "dànǎo",
+    "english": "brain",
+    "traditional": "大腦",
+    "courseLesson": 8
+  },
+  {
+    "id": "hsk6-c13",
+    "hskLevel": 6,
+    "number": 2513,
+    "hanzi": "移植",
+    "pinyin": "yízhí",
+    "english": "to transplant",
+    "courseLesson": 8
+  },
+  {
+    "id": "hsk6-c14",
+    "hskLevel": 6,
+    "number": 2514,
+    "hanzi": "即时",
+    "pinyin": "jíshí",
+    "english": "immediate; instant",
+    "traditional": "即時",
+    "courseLesson": 11
+  },
+  {
+    "id": "hsk6-c15",
+    "hskLevel": 6,
+    "number": 2515,
+    "hanzi": "白噪音",
+    "pinyin": "báizàoyīn",
+    "english": "white noise",
+    "courseLesson": 12
+  },
+  {
+    "id": "hsk6-c16",
+    "hskLevel": 6,
+    "number": 2516,
+    "hanzi": "头脑",
+    "pinyin": "tóunǎo",
+    "english": "mind; brains",
+    "traditional": "頭腦",
+    "courseLesson": 14
+  },
+  {
+    "id": "hsk6-c17",
+    "hskLevel": 6,
+    "number": 2517,
+    "hanzi": "梯田",
+    "pinyin": "tītián",
+    "english": "terraced fields",
+    "courseLesson": 15
+  },
+  {
+    "id": "hsk6-c18",
+    "hskLevel": 6,
+    "number": 2518,
+    "hanzi": "野生",
+    "pinyin": "yěshēng",
+    "english": "wild (of animals or plants)",
+    "courseLesson": 16
+  },
+  {
+    "id": "hsk6-c19",
+    "hskLevel": 6,
+    "number": 2519,
+    "hanzi": "丝瓜",
+    "pinyin": "sīguā",
+    "english": "loofah; sponge gourd",
+    "traditional": "絲瓜",
+    "courseLesson": 18
+  },
+  {
+    "id": "hsk6-c20",
+    "hskLevel": 6,
+    "number": 2520,
+    "hanzi": "柱",
+    "pinyin": "zhù",
+    "english": "pillar; post",
+    "courseLesson": 20
+  },
+  {
+    "id": "hsk6-c21",
+    "hskLevel": 6,
+    "number": 2521,
+    "hanzi": "病",
+    "pinyin": "bìng",
+    "english": "illness; to be ill",
+    "courseLesson": 20
+  },
+  {
+    "id": "hsk6-c22",
+    "hskLevel": 6,
+    "number": 2522,
+    "hanzi": "虚拟",
+    "pinyin": "xūnǐ",
+    "english": "virtual",
+    "traditional": "虛擬",
+    "courseLesson": 21
+  },
+  {
+    "id": "hsk6-c23",
+    "hskLevel": 6,
+    "number": 2523,
+    "hanzi": "中意",
+    "pinyin": "zhòngyì",
+    "english": "to take a liking to",
+    "courseLesson": 21
+  },
+  {
+    "id": "hsk6-c24",
+    "hskLevel": 6,
+    "number": 2524,
+    "hanzi": "涮",
+    "pinyin": "shuàn",
+    "english": "to rinse; to dip-boil",
+    "courseLesson": 21
+  },
+  {
+    "id": "hsk6-c25",
+    "hskLevel": 6,
+    "number": 2525,
+    "hanzi": "勾画",
+    "pinyin": "gōuhuà",
+    "english": "to sketch; to outline",
+    "traditional": "勾畫",
+    "courseLesson": 22
+  },
+  {
+    "id": "hsk6-c26",
+    "hskLevel": 6,
+    "number": 2526,
+    "hanzi": "融合",
+    "pinyin": "rónghé",
+    "english": "to merge; to blend",
+    "courseLesson": 22
+  },
+  {
+    "id": "hsk6-c27",
+    "hskLevel": 6,
+    "number": 2527,
+    "hanzi": "随和",
+    "pinyin": "suíhé",
+    "english": "easy-going",
+    "traditional": "隨和",
+    "courseLesson": 22
+  },
+  {
+    "id": "hsk6-c28",
+    "hskLevel": 6,
+    "number": 2528,
+    "hanzi": "简洁",
+    "pinyin": "jiǎnjié",
+    "english": "concise; clean and simple",
+    "traditional": "簡潔",
+    "courseLesson": 22
+  },
+  {
+    "id": "hsk6-c29",
+    "hskLevel": 6,
+    "number": 2529,
+    "hanzi": "愚笨",
+    "pinyin": "yúbèn",
+    "english": "slow-witted; clumsy",
+    "courseLesson": 22
+  },
+  {
+    "id": "hsk6-c30",
+    "hskLevel": 6,
+    "number": 2530,
+    "hanzi": "枯瘦",
+    "pinyin": "kūshòu",
+    "english": "skinny; withered",
+    "courseLesson": 22
+  },
+  {
+    "id": "hsk6-c31",
+    "hskLevel": 6,
+    "number": 2531,
+    "hanzi": "预测",
+    "pinyin": "yùcè",
+    "english": "to predict",
+    "traditional": "預測",
+    "courseLesson": 23
+  },
+  {
+    "id": "hsk6-c32",
+    "hskLevel": 6,
+    "number": 2532,
+    "hanzi": "离奇",
+    "pinyin": "líqí",
+    "english": "bizarre",
+    "traditional": "離奇",
+    "courseLesson": 24
+  },
+  {
+    "id": "hsk6-c33",
+    "hskLevel": 6,
+    "number": 2533,
+    "hanzi": "乐极生悲",
+    "pinyin": "lèjíshēngbēi",
+    "english": "extreme joy turns to sorrow",
+    "traditional": "樂極生悲",
+    "courseLesson": 24
+  },
+  {
+    "id": "hsk6-c34",
+    "hskLevel": 6,
+    "number": 2534,
+    "hanzi": "电钻",
+    "pinyin": "diànzuàn",
+    "english": "electric drill",
+    "traditional": "電鑽",
+    "courseLesson": 24
+  },
+  {
+    "id": "hsk6-c35",
+    "hskLevel": 6,
+    "number": 2535,
+    "hanzi": "探听",
+    "pinyin": "tàntīng",
+    "english": "to make inquiries; to sound out",
+    "traditional": "探聽",
+    "courseLesson": 25
+  },
+  {
+    "id": "hsk6-c36",
+    "hskLevel": 6,
+    "number": 2536,
+    "hanzi": "一齐",
+    "pinyin": "yīqí",
+    "english": "all at once; together",
+    "traditional": "一齊",
+    "courseLesson": 25
+  },
+  {
+    "id": "hsk6-c37",
+    "hskLevel": 6,
+    "number": 2537,
+    "hanzi": "辈",
+    "pinyin": "bèi",
+    "english": "generation; lifetime",
+    "traditional": "輩",
+    "courseLesson": 27
+  },
+  {
+    "id": "hsk6-c38",
+    "hskLevel": 6,
+    "number": 2538,
+    "hanzi": "指数",
+    "pinyin": "zhǐshù",
+    "english": "index",
+    "traditional": "指數",
+    "courseLesson": 30
+  },
+  {
+    "id": "hsk6-c39",
+    "hskLevel": 6,
+    "number": 2539,
+    "hanzi": "品行",
+    "pinyin": "pǐnxíng",
+    "english": "conduct; moral character",
+    "courseLesson": 31
+  },
+  {
+    "id": "hsk6-c40",
+    "hskLevel": 6,
+    "number": 2540,
+    "hanzi": "紫外线",
+    "pinyin": "zǐwàixiàn",
+    "english": "ultraviolet rays",
+    "traditional": "紫外線",
+    "courseLesson": 31
+  },
+  {
+    "id": "hsk6-c41",
+    "hskLevel": 6,
+    "number": 2541,
+    "hanzi": "激素",
+    "pinyin": "jīsù",
+    "english": "hormone",
+    "courseLesson": 32
+  },
+  {
+    "id": "hsk6-c42",
+    "hskLevel": 6,
+    "number": 2542,
+    "hanzi": "宣泄",
+    "pinyin": "xuānxiè",
+    "english": "to vent (feelings)",
+    "traditional": "宣洩",
+    "courseLesson": 32
+  },
+  {
+    "id": "hsk6-c43",
+    "hskLevel": 6,
+    "number": 2543,
+    "hanzi": "久违",
+    "pinyin": "jiǔwéi",
+    "english": "long-missed; not seen for ages",
+    "traditional": "久違",
+    "courseLesson": 33
+  },
+  {
+    "id": "hsk6-c44",
+    "hskLevel": 6,
+    "number": 2544,
+    "hanzi": "无拘无束",
+    "pinyin": "wújūwúshù",
+    "english": "free and unrestrained",
+    "traditional": "無拘無束",
+    "courseLesson": 33
+  },
+  {
+    "id": "hsk6-c45",
+    "hskLevel": 6,
+    "number": 2545,
+    "hanzi": "不屑",
+    "pinyin": "bùxiè",
+    "english": "to disdain; not worth doing",
+    "courseLesson": 38
+  },
+  {
+    "id": "hsk6-c46",
+    "hskLevel": 6,
+    "number": 2546,
+    "hanzi": "猝死",
+    "pinyin": "cùsǐ",
+    "english": "sudden death",
+    "courseLesson": 40
   }
 ]
