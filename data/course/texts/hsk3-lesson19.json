@@ -1,0 +1,234 @@
+{
+  "level": 3,
+  "lesson": 19,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "你没看出来吗",
+      "titleEn": "Couldn't you tell?",
+      "names": [
+        "唐芳",
+        "周明"
+      ],
+      "lines": [
+        {
+          "speaker": "唐芳",
+          "zh": "周明，你看我今天有什么不一样？",
+          "en": "Zhou Ming, notice anything different about me today?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "嗯，新衬衫？",
+          "en": "Um... new shirt?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "蓝色很好看。",
+          "en": "Blue suits you."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "这件我穿了三年了。",
+          "en": "I've had this one for three years."
+        },
+        {
+          "speaker": "周明",
+          "zh": "那你瘦了？",
+          "en": "Then... you've lost weight?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "谢谢，但是不对。",
+          "en": "Thank you, but no."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "再看看我的头发！",
+          "en": "Look at my hair!"
+        },
+        {
+          "speaker": "周明",
+          "zh": "啊，短了！",
+          "en": "Oh, it's shorter!"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "短了这么多，耳朵都出来了，你没看出来吗？",
+          "en": "This much shorter. You can see my ears now! You really couldn't tell?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "看出来了，就是想不起来你以前的头发有多长。",
+          "en": "I could tell. I just can't remember how long it was before."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "你这个人啊，真让人生气！",
+          "en": "Honestly, you're infuriating!"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "黄河上的船",
+      "titleEn": "A boat on the Yellow River",
+      "names": [
+        "宋佳",
+        "佳佳",
+        "黄河"
+      ],
+      "lines": [
+        {
+          "speaker": "宋佳",
+          "zh": "妈，你怎么一上船就不说话了？",
+          "en": "Mum, you haven't said a word since we got on the boat."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "我在看黄河呢。",
+          "en": "I'm looking at the Yellow River."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "小时候在书上读过，今天终于看见了。",
+          "en": "I read about it in books as a child. Today I'm finally seeing it."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "秋天来真不错，不冷也不热。",
+          "en": "Autumn's a lovely time to come. Not cold, not hot."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "佳佳你看，那边飞过来几只鸟！",
+          "en": "Look, Jiajia, some birds are flying over!"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "等一下船会经过一个小城市，我们可以下去走走。",
+          "en": "The boat stops by a little town in a while. We could get off and walk around."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "不下去了，我就想坐在这儿看。",
+          "en": "I'm not getting off. I just want to sit here and look."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "你都看了一个小时了。",
+          "en": "You've been looking for an hour already."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "这条河我等了五十年，再看一个小时怎么了？",
+          "en": "I've waited fifty years for this river. What's wrong with another hour?"
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "豆豆的画",
+      "titleEn": "Doudou's drawing",
+      "names": [
+        "杜海",
+        "豆豆"
+      ],
+      "lines": [
+        {
+          "speaker": "杜海",
+          "zh": "豆豆，这张画上画的是什么？",
+          "en": "Doudou, what's this a picture of?"
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "你看不出来吗？",
+          "en": "Can't you tell?"
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "是马！",
+          "en": "It's a horse!"
+        },
+        {
+          "speaker": "杜海",
+          "zh": "马的耳朵有这么长吗？",
+          "en": "Do horses have ears that long?"
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "我的马有。",
+          "en": "Mine does."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "那旁边这位是谁，脸这么大？",
+          "en": "And who's this gentleman next to it, with the enormous face?"
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "是你啊，爸爸。",
+          "en": "That's you, Daddy."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "我？",
+          "en": "Me?"
+        },
+        {
+          "speaker": "杜海",
+          "zh": "我为什么在哭？",
+          "en": "Why am I crying?"
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "因为马不让你骑。",
+          "en": "Because the horse won't let you ride it."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "画得真像。",
+          "en": "...It's a very good likeness."
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "passage",
+      "title": "那张脸",
+      "titleEn": "That face",
+      "lines": [
+        {
+          "zh": "上大学的第一天，我在火车站遇到一位老人。",
+          "en": "On my first day of university, I met an old man at the railway station."
+        },
+        {
+          "zh": "他头发很短，穿着一件蓝衬衫，脸上总是笑着。",
+          "en": "He had short hair and a blue shirt, and his face was always smiling."
+        },
+        {
+          "zh": "他看我拿着两个大行李箱，什么也没问，就帮我拿了一个。",
+          "en": "He saw me with two big suitcases and, without asking a thing, took one of them for me."
+        },
+        {
+          "zh": "我们一起走过了三条街，他一直把我送到学校门口。",
+          "en": "We walked three streets together, and he saw me all the way to the school gate."
+        },
+        {
+          "zh": "我想请他喝杯茶，他笑起来，说他女儿也在别的城市上学。",
+          "en": "I offered to buy him a cup of tea. He broke into a smile and said his daughter was away studying in another city too."
+        },
+        {
+          "zh": "他的话使我突然很想家。",
+          "en": "His words made me suddenly homesick."
+        },
+        {
+          "zh": "很多年过去了，我没问过他的名字，但是那张脸我一直记得。",
+          "en": "Many years have passed. I never asked his name, but I've always remembered that face."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "level": 3,
+  "lesson": 4,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "三年级的照片",
+      "titleEn": "A photo from Year 3",
+      "names": [
+        "郑伟",
+        "周明"
+      ],
+      "lines": [
+        {
+          "speaker": "郑伟",
+          "zh": "周明，这张照片上的小孩儿是你吗？",
+          "en": "Zhou Ming, is this kid in the photo you?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "是我，那是小学三年级的时候。",
+          "en": "That's me. Year 3 of primary school."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "站在你旁边、笑着看你的女孩儿是谁？",
+          "en": "And who's the girl standing next to you, smiling at you?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "我同学，她又聪明又漂亮。",
+          "en": "A classmate. She was clever and pretty."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "哦，你喜欢她吧？",
+          "en": "Ooh. You liked her, didn't you?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "那时候我九岁！",
+          "en": "I was nine!"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "九岁也可以喜欢啊。",
+          "en": "Nine-year-olds can have crushes."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "你现在还想她吗？",
+          "en": "Do you still think about her?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "你的问题太多了，我不回答。",
+          "en": "You ask too many questions. No comment."
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "跑步比赛",
+      "titleEn": "The race",
+      "names": [
+        "豆豆",
+        "唐芳"
+      ],
+      "lines": [
+        {
+          "speaker": "豆豆",
+          "zh": "妈妈，今天的跑步比赛，我是第一！",
+          "en": "Mum, I came first in the race today!"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "真的啊？",
+          "en": "Really?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "你怎么跑得那么快？",
+          "en": "How did you run so fast?"
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "因为我饿了，想快点儿跑完去吃饭。",
+          "en": "I was hungry. I wanted to finish quick and go and eat."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "哈哈，那妈妈带你去超市买蛋糕吧。",
+          "en": "Ha! Then let's go to the supermarket and get you a cake."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "我要又大又甜的！",
+          "en": "I want a big one, and a sweet one!"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "好，买最大的。",
+          "en": "All right. The biggest one they have."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "那我明天还跑第一。",
+          "en": "Then I'll come first again tomorrow."
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "还不下班",
+      "titleEn": "Still at the office",
+      "names": [
+        "唐芳",
+        "周明",
+        "小周"
+      ],
+      "lines": [
+        {
+          "speaker": "唐芳",
+          "zh": "小周，都七点了，你怎么还不下班？",
+          "en": "Xiao Zhou, it's seven already. Why haven't you gone home?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "今天经理问我的问题，我没回答好。",
+          "en": "The manager asked me a question today and I didn't answer it well."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "所以你就一直坐在这儿想？",
+          "en": "So you've just been sitting here thinking about it ever since?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "我想明天再回答他一次。",
+          "en": "I want to give him a better answer tomorrow."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "你工作真认真。",
+          "en": "You really take your work seriously."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "我年轻的时候没有你这么努力。",
+          "en": "I never worked this hard when I was young."
+        },
+        {
+          "speaker": "周明",
+          "zh": "你现在也很年轻啊。",
+          "en": "You're still young."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "哎呀，你真会说话，明天我请你吃蛋糕！",
+          "en": "Oh, you smooth talker. I'm buying you cake tomorrow!"
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "dialogue",
+      "title": "笑着说话",
+      "titleEn": "Service with a smile",
+      "names": [
+        "方晴",
+        "宋佳"
+      ],
+      "lines": [
+        {
+          "speaker": "方晴",
+          "zh": "宋佳，为什么客人都喜欢找你？",
+          "en": "Song Jia, why do the clients always ask for you?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "因为我总是笑着跟他们说话啊。",
+          "en": "Because I always smile when I talk to them."
+        },
+        {
+          "speaker": "方晴",
+          "zh": "我也很热情啊！",
+          "en": "I'm friendly too!"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "你是很热情。",
+          "en": "You are friendly."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "但是昨天客人问你问题，你是看着手机回答的。",
+          "en": "But yesterday a client asked you a question and you answered while staring at your phone."
+        },
+        {
+          "speaker": "方晴",
+          "zh": "我在帮他找地图呢！",
+          "en": "I was finding him a map!"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "那你也要看着客人，笑一笑。",
+          "en": "Even so, look at the client and give them a smile."
+        },
+        {
+          "speaker": "方晴",
+          "zh": "好，你看我这样笑可以吗？",
+          "en": "OK. How's this for a smile?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "你还是别笑了。",
+          "en": "On second thoughts, don't."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "level": 3,
+  "lesson": 13,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "终于到了",
+      "titleEn": "Here at last",
+      "names": [
+        "周明"
+      ],
+      "lines": [
+        {
+          "speaker": "奶奶",
+          "zh": "周明，我们终于到了！",
+          "en": "Zhou Ming, we made it at last!"
+        },
+        {
+          "speaker": "周明",
+          "zh": "奶奶！",
+          "en": "Grandma!"
+        },
+        {
+          "speaker": "周明",
+          "zh": "你们怎么自己上来了，我应该下去接你们的。",
+          "en": "Why did you come up on your own? I should have come down to get you."
+        },
+        {
+          "speaker": "奶奶",
+          "zh": "没事，电梯坏了，我们是走上来的。",
+          "en": "Never mind. The lift is broken, so we walked up."
+        },
+        {
+          "speaker": "周明",
+          "zh": "走上来的？",
+          "en": "You walked up?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "这儿是六层啊，爷爷呢？",
+          "en": "This is the sixth floor! Where's Grandpa?"
+        },
+        {
+          "speaker": "奶奶",
+          "zh": "在后面呢，他一边走一边休息。",
+          "en": "Behind me somewhere. He's walking a bit, resting a bit."
+        },
+        {
+          "speaker": "奶奶",
+          "zh": "来，把这个拿进去，是给你的礼物。",
+          "en": "Here, take this inside. It's a present for you."
+        },
+        {
+          "speaker": "周明",
+          "zh": "这么重，是什么啊？",
+          "en": "It weighs a ton. What is it?"
+        },
+        {
+          "speaker": "奶奶",
+          "zh": "先别看礼物了，快下去把你爷爷接上来吧！",
+          "en": "Never mind the present. Go down and fetch your grandpa!"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "我是走回来的",
+      "titleEn": "I walked home",
+      "names": [
+        "周明",
+        "郑伟"
+      ],
+      "lines": [
+        {
+          "speaker": "周明",
+          "zh": "你怎么这么晚才回来？",
+          "en": "What time do you call this?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "别说了，我是走回来的。",
+          "en": "Don't ask. I walked home."
+        },
+        {
+          "speaker": "周明",
+          "zh": "走回来的？",
+          "en": "Walked?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "你的自行车呢？",
+          "en": "Where's your bike?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "坏了。",
+          "en": "Broken."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "我一边走一边找出租车，一辆都没遇到。",
+          "en": "I kept walking and looking for a taxi. Didn't come across a single one."
+        },
+        {
+          "speaker": "周明",
+          "zh": "你应该给我打电话啊，我可以骑车过去接你。",
+          "en": "You should have called me. I could have ridden over to pick you up."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "骑你那辆旧自行车？",
+          "en": "On that old bike of yours?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "那我还是走回来吧。",
+          "en": "I'd still rather walk."
+        },
+        {
+          "speaker": "周明",
+          "zh": "哈哈，走了多长时间？",
+          "en": "Ha! How long did it take?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "一个半小时，我终于知道公司离家有多远了。",
+          "en": "An hour and a half. Now I finally know how far the office is from home."
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "五点就起来了",
+      "titleEn": "Up at five",
+      "names": [
+        "唐芳",
+        "周明"
+      ],
+      "lines": [
+        {
+          "speaker": "唐芳",
+          "zh": "听说你爷爷奶奶来了，周末过得怎么样？",
+          "en": "I hear your grandparents are visiting. How was the weekend?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "累坏了。",
+          "en": "I'm wrecked."
+        },
+        {
+          "speaker": "周明",
+          "zh": "他们早上五点就起来了，奶奶一边做早饭一边叫我起床。",
+          "en": "They were up at five. Grandma made breakfast and shouted at me to get up, both at once."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "哈哈，老人一般都起得早。",
+          "en": "Ha, old people are usually early risers."
+        },
+        {
+          "speaker": "周明",
+          "zh": "爷爷还问我愿意不愿意跟他去公园锻炼。",
+          "en": "Then Grandpa asked if I'd like to go and exercise in the park with him."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "你去了吗？",
+          "en": "Did you go?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "去了，他走得比我快多了。",
+          "en": "I did. He walks a lot faster than me."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "看来你应该经常跟他去。",
+          "en": "Sounds like you should go with him more often."
+        },
+        {
+          "speaker": "周明",
+          "zh": "下次吧，我今天腿还疼呢。",
+          "en": "Next time. My legs still hurt today."
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "passage",
+      "title": "校长好",
+      "titleEn": "Hello, Headmaster",
+      "lines": [
+        {
+          "zh": "爷爷过去是一个小学的校长，每天都很忙。",
+          "en": "My grandpa used to be the headmaster of a primary school, and he was busy every single day."
+        },
+        {
+          "zh": "现在他不上班了，生活慢了下来。",
+          "en": "Now that he no longer works, life has slowed down."
+        },
+        {
+          "zh": "每天早上，他和奶奶一边喝茶一边看报纸。",
+          "en": "Every morning, he and Grandma read the paper over tea."
+        },
+        {
+          "zh": "下午他们一般去公园走走。",
+          "en": "In the afternoon they usually go for a stroll in the park."
+        },
+        {
+          "zh": "在公园里，爷爷经常遇到以前的学生。",
+          "en": "There, Grandpa often runs into his old pupils."
+        },
+        {
+          "zh": "他们都四五十岁了，看见他还是会马上站起来说“校长好”。",
+          "en": "They're in their forties and fifties now, but when they see him they still jump to their feet and say \"Hello, Headmaster\"."
+        },
+        {
+          "zh": "奶奶说，过去他眼睛里都是学生，现在终于愿意看看她了。",
+          "en": "Grandma says he used to have eyes only for his pupils, and now he's finally willing to look at her."
+        }
+      ]
+    }
+  ]
+}

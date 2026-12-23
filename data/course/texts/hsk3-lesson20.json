@@ -1,0 +1,224 @@
+{
+  "level": 3,
+  "lesson": 20,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "新照相机",
+      "titleEn": "The new camera",
+      "names": [
+        "唐芳",
+        "周明",
+        "郑伟"
+      ],
+      "lines": [
+        {
+          "speaker": "唐芳",
+          "zh": "周明，听说你买了个新照相机？",
+          "en": "Zhou Ming, I hear you bought a new camera?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "嗯，上个星期用信用卡买的，花了我一个月的钱。",
+          "en": "Yeah, last week, on my credit card. It cost me a month's pay."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "这么贵！",
+          "en": "That much!"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "拿来让我看看。",
+          "en": "Bring it in and let me see."
+        },
+        {
+          "speaker": "周明",
+          "zh": "看不了，昨天被郑伟借走了。",
+          "en": "Can't. Zheng Wei borrowed it yesterday."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "你自己还没用呢，就被别人借走了？",
+          "en": "You haven't even used it yourself and someone's already walked off with it?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "别说了，我正难过呢。",
+          "en": "Don't. I'm upset enough as it is."
+        },
+        {
+          "speaker": "周明",
+          "zh": "他说只有好照相机才能把他照得好看一点儿。",
+          "en": "He says only a good camera can make him look a bit better."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "哈哈，那他需要的不是照相机。",
+          "en": "Ha! Then a camera isn't what he needs."
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "你必须去",
+      "titleEn": "You have to come",
+      "names": [
+        "郑伟",
+        "周明",
+        "杰克"
+      ],
+      "lines": [
+        {
+          "speaker": "郑伟",
+          "zh": "周明，快换衣服，今天晚上杰克过生日！",
+          "en": "Zhou Ming, get changed. It's Jack's birthday party tonight!"
+        },
+        {
+          "speaker": "周明",
+          "zh": "我不去了，他的朋友我一个都不认识。",
+          "en": "I'll pass. I don't know a single one of his friends."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "去了就认识了。",
+          "en": "You will once you're there."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "他汉语考试考了九十二分，成绩这么好，我们必须去。",
+          "en": "He got ninety-two on his Chinese exam. With a score like that, we have to go."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "对了，带上你的照相机。",
+          "en": "Oh, and bring your camera."
+        },
+        {
+          "speaker": "周明",
+          "zh": "所以你是叫我去给你们照相的？",
+          "en": "So you want me there to take your photos?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "被你发现了。",
+          "en": "You caught me."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "说真的，你总是一个人在家，我看着都难过。",
+          "en": "But seriously, you're always home on your own. It makes me sad just watching."
+        },
+        {
+          "speaker": "周明",
+          "zh": "好好好，我去。",
+          "en": "All right, all right. I'll come."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "这就对了，今天你一定会认识新朋友的。",
+          "en": "That's more like it. You're bound to meet someone new tonight."
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "带几个碗来",
+      "titleEn": "Bring some bowls",
+      "names": [
+        "杰克",
+        "宋佳"
+      ],
+      "lines": [
+        {
+          "speaker": "杰克",
+          "zh": "宋佳，你出门了吗？",
+          "en": "Song Jia, have you left yet?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "还没呢，我试了三条裙子，不知道穿哪条。",
+          "en": "Not yet. I've tried on three skirts and can't decide."
+        },
+        {
+          "speaker": "杰克",
+          "zh": "穿什么都可以，快来吧。",
+          "en": "Anything's fine. Just come."
+        },
+        {
+          "speaker": "杰克",
+          "zh": "对了，你能带几个碗来吗？",
+          "en": "Oh, and could you bring a few bowls?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "过生日让客人自己带碗？",
+          "en": "It's your birthday and the guests bring their own bowls?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "我做了十个菜，家里只有四个碗。",
+          "en": "I made ten dishes and I only own four bowls."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "好吧，你家在学校东边那个楼，对吧？",
+          "en": "Fine. You're in that building east of the university, right?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "对，今天来的人很多，有些你不认识。",
+          "en": "Yes. There are lots of people coming. Some you won't know."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "没关系，我话多，一个晚上就都认识了。",
+          "en": "No problem. I talk a lot. Give me one evening and I'll know them all."
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "passage",
+      "title": "真正的朋友",
+      "titleEn": "A real friend",
+      "lines": [
+        {
+          "zh": "什么是真正的朋友？",
+          "en": "What is a real friend?"
+        },
+        {
+          "zh": "上大学的时候，我觉得每天一起吃饭、一起玩的人就是朋友。",
+          "en": "At university, I thought friends were the people you ate and hung out with every day."
+        },
+        {
+          "zh": "工作以后才发现，不是这样的。",
+          "en": "It was only after I started working that I found out otherwise."
+        },
+        {
+          "zh": "去年我生病住了一个月医院，心里很难过，谁都不想见。",
+          "en": "Last year I was ill and spent a month in hospital. I felt miserable and didn't want to see anyone."
+        },
+        {
+          "zh": "只有一个老同学每天下班来看我，什么也不问，就坐在旁边给我洗水果。",
+          "en": "Just one old classmate came to see me every day after work. She never asked anything. She just sat beside me and washed fruit for me."
+        },
+        {
+          "zh": "她解决不了我的问题，但是被人关心是多么快乐的事啊！",
+          "en": "She couldn't solve my problems, but what a joy it is to have someone care about you!"
+        },
+        {
+          "zh": "只有在你最难的时候还愿意来的人，才是真正的朋友。",
+          "en": "Only someone still willing to show up at your hardest moment is a real friend."
+        },
+        {
+          "zh": "现在她在别的城市，我们很少见面，但是我知道，只要我打电话，她就会来。",
+          "en": "She lives in another city now and we rarely meet, but I know that if I call, she'll come."
+        }
+      ]
+    }
+  ]
+}

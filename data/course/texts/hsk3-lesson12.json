@@ -1,0 +1,201 @@
+{
+  "level": 3,
+  "lesson": 12,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "护照呢",
+      "titleEn": "Where's my passport?",
+      "names": [
+        "宋佳"
+      ],
+      "lines": [
+        {
+          "speaker": "司机",
+          "zh": "小姐，我帮您把行李箱放到后面吧。",
+          "en": "Let me put your suitcase in the back for you, miss."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "谢谢，这个包我自己拿。",
+          "en": "Thanks. I'll hold on to this bag myself."
+        },
+        {
+          "speaker": "司机",
+          "zh": "您几点的飞机？",
+          "en": "What time's your flight?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "十点起飞，现在才七点，不用着急。",
+          "en": "It takes off at ten, and it's only seven. No rush."
+        },
+        {
+          "speaker": "司机",
+          "zh": "那好，四十分钟就到机场了。",
+          "en": "Good. We'll be at the airport in forty minutes."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "哎呀，我的护照呢？",
+          "en": "Oh no, where's my passport?"
+        },
+        {
+          "speaker": "司机",
+          "zh": "别着急，您先看看包里。",
+          "en": "Don't panic. Check your bag first."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "找到了，在包的最下面。",
+          "en": "Found it. Right at the bottom."
+        },
+        {
+          "speaker": "司机",
+          "zh": "我太太也这样，每次去机场都要找三次护照。",
+          "en": "My wife's the same. Every trip to the airport, she hunts for her passport three times."
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "门上的太阳",
+      "titleEn": "The sun on the door",
+      "names": [
+        "唐芳",
+        "豆豆"
+      ],
+      "lines": [
+        {
+          "speaker": "唐芳",
+          "zh": "豆豆，你怎么把太阳画在门上了？",
+          "en": "Doudou, why did you draw a sun on the door?"
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "老师今天教我们画太阳，我回家就想再画一个。",
+          "en": "Teacher taught us to draw the sun today, and I wanted to do another one when I got home."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "老师是在黑板上画的，不是在门上！",
+          "en": "Your teacher drew it on the blackboard, not on a door!"
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "但是我们家没有黑板。",
+          "en": "But we don't have a blackboard."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "你爸爸回来看见了，一定会生气的。",
+          "en": "When your dad comes home and sees this, he's going to be cross."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "妈妈别生气，我把你也画上去了，你看，在太阳旁边。",
+          "en": "Don't be cross, Mummy. I drew you too. Look, next to the sun."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "这个胖胖的人是我？",
+          "en": "This chubby person is me?"
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "嗯，画得跟你一样！",
+          "en": "Yep. Looks just like you!"
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "太阳从西边出来了",
+      "titleEn": "Pigs must be flying",
+      "names": [
+        "周明",
+        "郑伟"
+      ],
+      "lines": [
+        {
+          "speaker": "周明",
+          "zh": "才六点你就起床了，太阳从西边出来了？",
+          "en": "Up at six? Did the sun rise in the west today?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "今天公司有重要的会，我需要早点儿到。",
+          "en": "There's a big meeting at work today. I need to get in early."
+        },
+        {
+          "speaker": "周明",
+          "zh": "你不是每天九点才出门吗？",
+          "en": "Don't you usually leave at nine?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "昨天公共汽车的司机开得特别慢，我又迟到了，经理很生气。",
+          "en": "The bus driver was crawling yesterday, so I was late again, and my manager was furious."
+        },
+        {
+          "speaker": "周明",
+          "zh": "你迟到了一年，他昨天才发现啊？",
+          "en": "You've been late for a year and he only noticed yesterday?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "别笑了，你看见我的白衬衫了吗？",
+          "en": "Stop laughing. Have you seen my white shirt?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "你自己找吧，我要再睡一会儿。",
+          "en": "Find it yourself. I'm going back to sleep."
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "passage",
+      "title": "一个面包",
+      "titleEn": "A bread roll",
+      "lines": [
+        {
+          "zh": "上个星期，同事说要去银行，我就把自行车借给了他。",
+          "en": "Last week a colleague said he had to go to the bank, so I lent him my bike."
+        },
+        {
+          "zh": "他说一个小时就还，但是第二天晚上才把车骑回来。",
+          "en": "He said he'd have it back in an hour, but he didn't ride it back until the next evening."
+        },
+        {
+          "zh": "那天我是走路回家的，走了五十分钟，所以很生气。",
+          "en": "I'd had to walk home that day, fifty minutes of it, so I was pretty angry."
+        },
+        {
+          "zh": "他来还车的时候，我没怎么跟他说话。",
+          "en": "When he brought the bike back, I barely spoke to him."
+        },
+        {
+          "zh": "他还车后的第二天早上，我发现车上放着一个小包。",
+          "en": "The morning after he returned it, I found a little bag on the bike."
+        },
+        {
+          "zh": "包里有一个面包和一张纸，纸上写着“对不起，还晚了，请你吃面包”。",
+          "en": "Inside were a bread roll and a note: \"Sorry it's late. Have some bread on me.\""
+        },
+        {
+          "zh": "面包很甜。",
+          "en": "The bread was sweet."
+        },
+        {
+          "zh": "吃完面包，我就不生气了。",
+          "en": "By the time I'd finished it, I wasn't angry any more."
+        }
+      ]
+    }
+  ]
+}

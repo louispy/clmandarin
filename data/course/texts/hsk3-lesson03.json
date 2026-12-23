@@ -1,0 +1,220 @@
+{
+  "level": 3,
+  "lesson": 3,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "买裤子",
+      "titleEn": "Buying trousers",
+      "names": [
+        "宋佳",
+        "店员"
+      ],
+      "lines": [
+        {
+          "speaker": "店员",
+          "zh": "小姐，这条裤子您穿着真漂亮！",
+          "en": "That pair looks lovely on you, miss!"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "是很舒服，多少钱？",
+          "en": "They are comfortable. How much?"
+        },
+        {
+          "speaker": "店员",
+          "zh": "三百元。",
+          "en": "Three hundred yuan."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "太贵了，我只想买一条上班穿的裤子。",
+          "en": "Too expensive. I only want a pair of trousers for work."
+        },
+        {
+          "speaker": "店员",
+          "zh": "那您看看这条黑的，或者那条绿的，都是一百元。",
+          "en": "Then have a look at this black pair, or that green pair. They're both a hundred."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "上班穿绿裤子？",
+          "en": "Green trousers at work?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "我们经理会不高兴的。",
+          "en": "My manager would not be pleased."
+        },
+        {
+          "speaker": "店员",
+          "zh": "那就买黑的吧，再买一件白衬衫，两件一百八，怎么样？",
+          "en": "Then take the black ones, and add a white shirt. A hundred and eighty for both. How about it?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "你真会卖东西！",
+          "en": "You really know how to sell!"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "下雨也去爬山",
+      "titleEn": "Hiking, rain or shine",
+      "names": [
+        "郑伟",
+        "周明"
+      ],
+      "lines": [
+        {
+          "speaker": "郑伟",
+          "zh": "周明，明天我们是去爬山，还是在家玩儿游戏？",
+          "en": "Zhou Ming, are we going hiking tomorrow, or staying in to play games?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "爬山吧，我已经一个月没运动了。",
+          "en": "Hiking. I haven't exercised in a month."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "但是明天会下雨。",
+          "en": "But it's going to rain tomorrow."
+        },
+        {
+          "speaker": "周明",
+          "zh": "下雨也去，记得带伞。",
+          "en": "We're going anyway. Remember to bring an umbrella."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "下雨的时候山路不好走，你要小心。",
+          "en": "The mountain path gets tricky in the rain. You'd better be careful."
+        },
+        {
+          "speaker": "周明",
+          "zh": "我？",
+          "en": "Me?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "上次爬山，是谁一直说腿疼？",
+          "en": "Who was it who kept moaning about his legs last time?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "我不记得了。",
+          "en": "I have no memory of that."
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "桌子上的饮料",
+      "titleEn": "The drinks on the table",
+      "names": [
+        "杜海",
+        "唐芳",
+        "豆豆"
+      ],
+      "lines": [
+        {
+          "speaker": "杜海",
+          "zh": "桌子上怎么放着这么多饮料？",
+          "en": "Why are there so many drinks on the table?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "晚上我们公司的人来家里吃饭，我跟你说过的。",
+          "en": "People from my office are coming for dinner tonight. I did tell you."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "哦，对。",
+          "en": "Oh, right."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "这些花也是你买的？",
+          "en": "Did you buy these flowers too?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "是啊，还有西瓜，很新鲜，也很甜。",
+          "en": "Yep, and a watermelon. It's really fresh, and sweet too."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "那我先喝一杯饮料，可以吗？",
+          "en": "So can I have a drink now?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "不可以，他们还没来呢。",
+          "en": "No, you can't. They're not here yet."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "那豆豆怎么已经喝了两杯了？",
+          "en": "Then how come Doudou's already had two?"
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "dialogue",
+      "title": "妈妈来电话",
+      "titleEn": "Mum calls",
+      "names": [
+        "宋佳",
+        "佳佳"
+      ],
+      "lines": [
+        {
+          "speaker": "妈妈",
+          "zh": "佳佳，新家住得舒服吗？",
+          "en": "Jiajia, is the new flat comfortable?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "很舒服，走路十分钟就到公司了。",
+          "en": "Very. It's only a ten-minute walk to the office."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "你一个人住，晚上回家要小心。",
+          "en": "You're living on your own. Be careful going home at night."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "知道了，妈。",
+          "en": "I know, Mum."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "记得每天吃水果，要买新鲜的。",
+          "en": "And remember to eat fruit every day. Buy it fresh."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "知道了，知道了。",
+          "en": "I know, I know."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "周末你回来，或者我去看你，都可以。",
+          "en": "You could come home this weekend, or I could come to you. Either's fine."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "妈，还是我回去吧，你来了会一直说到星期一的。",
+          "en": "I'd better come to you, Mum. If you come here, you'll keep this up till Monday."
+        }
+      ]
+    }
+  ]
+}

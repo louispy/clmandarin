@@ -1,0 +1,212 @@
+{
+  "level": 3,
+  "lesson": 11,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "老师的词典",
+      "titleEn": "The teacher's dictionary",
+      "names": [
+        "陈老师",
+        "杰克"
+      ],
+      "lines": [
+        {
+          "speaker": "陈老师",
+          "zh": "杰克，我的词典你什么时候还我？",
+          "en": "Jack, when am I getting my dictionary back?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "哎呀，是上个月借的那本吧？",
+          "en": "Oh no, the one I borrowed last month?"
+        },
+        {
+          "speaker": "陈老师",
+          "zh": "对，你说看一个星期左右就还。",
+          "en": "Yes. You said you'd return it in a week or so."
+        },
+        {
+          "speaker": "杰克",
+          "zh": "对不起，老师，我明天一定把它带来。",
+          "en": "Sorry, Ms Chen. I'll bring it tomorrow for sure."
+        },
+        {
+          "speaker": "陈老师",
+          "zh": "你上个星期也说“明天”。",
+          "en": "You said \"tomorrow\" last week too."
+        },
+        {
+          "speaker": "杰克",
+          "zh": "这次是真的，我已经把它放在门口了。",
+          "en": "This time I mean it. I've already put it by the door."
+        },
+        {
+          "speaker": "陈老师",
+          "zh": "其实图书馆也有这本词典，你可以去那儿借。",
+          "en": "You know, the library has this dictionary too. You could borrow it there."
+        },
+        {
+          "speaker": "杰克",
+          "zh": "图书馆的一个月就要还，您的不用啊。",
+          "en": "The library wants theirs back in a month. You don't."
+        },
+        {
+          "speaker": "陈老师",
+          "zh": "明天，杰克，明天！",
+          "en": "Tomorrow, Jack. Tomorrow!"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "会议结束以后",
+      "titleEn": "After the meeting",
+      "names": [
+        "唐芳",
+        "周明"
+      ],
+      "lines": [
+        {
+          "speaker": "唐芳",
+          "zh": "会议都结束半个小时了，你怎么还不走？",
+          "en": "The meeting ended half an hour ago. Why are you still here?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "我的笔记本电脑还开着呢，有一个电子邮件没写完。",
+          "en": "My laptop's still on. I've got an email to finish."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "那你走的时候，别忘了把灯和空调关了。",
+          "en": "Then don't forget to turn off the lights and the air con when you go."
+        },
+        {
+          "speaker": "周明",
+          "zh": "放心吧，我不会忘记的。",
+          "en": "Don't worry, I won't forget."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "上次你也这么说，但是空调开了一个晚上。",
+          "en": "That's what you said last time, and the air con ran all night."
+        },
+        {
+          "speaker": "周明",
+          "zh": "那次是经理最后走的！",
+          "en": "The manager was the last one out that time!"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "经理说是你。",
+          "en": "The manager says it was you."
+        },
+        {
+          "speaker": "周明",
+          "zh": "好吧好吧，电子邮件我回家再写，现在就关空调。",
+          "en": "Fine, fine. I'll finish the email at home. Air con's going off right now."
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "一双筷子",
+      "titleEn": "One pair of chopsticks",
+      "names": [
+        "郑伟",
+        "周明"
+      ],
+      "lines": [
+        {
+          "speaker": "郑伟",
+          "zh": "你回来了，快来吃，我买了很多菜。",
+          "en": "You're back. Come and eat, I bought loads of food."
+        },
+        {
+          "speaker": "周明",
+          "zh": "今天地铁上人太多了，我站了四十分钟左右。",
+          "en": "The subway was packed today. I stood for about forty minutes."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "累了吧，先喝口啤酒。",
+          "en": "You must be worn out. Have a swig of beer first."
+        },
+        {
+          "speaker": "周明",
+          "zh": "怎么就一双筷子？",
+          "en": "Why is there only one pair of chopsticks?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "哎呀，我忘记多要一双了。",
+          "en": "Oops, I forgot to ask for another pair."
+        },
+        {
+          "speaker": "周明",
+          "zh": "杯子呢？",
+          "en": "And the glasses?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "杯子都没洗，你就用瓶子喝吧。",
+          "en": "None of them are washed. Just drink from the bottle."
+        },
+        {
+          "speaker": "周明",
+          "zh": "我们家有洗过的东西吗？",
+          "en": "Is there anything washed in this flat?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "有啊，我的手刚洗过。",
+          "en": "Sure. I just washed my hands."
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "passage",
+      "title": "爸爸的习惯",
+      "titleEn": "Dad's habit",
+      "lines": [
+        {
+          "zh": "我爸爸有一个习惯。",
+          "en": "My dad has a habit."
+        },
+        {
+          "zh": "每天晚上睡觉以前，他都要把家里的灯一个一个关了，再看看门关好了没有。",
+          "en": "Every night before bed, he turns off every light in the house one by one, then checks that the door is shut."
+        },
+        {
+          "zh": "小时候我在房间里看书，他也会进来把灯关了，说“十点了，睡觉”。",
+          "en": "When I was little and reading in my room, he'd come in and switch my light off too: \"It's ten. Bed.\""
+        },
+        {
+          "zh": "那时候我觉得这个习惯真没意思。",
+          "en": "Back then I thought it was a really boring habit."
+        },
+        {
+          "zh": "现在我一个人住在北京。",
+          "en": "Now I live on my own in Beijing."
+        },
+        {
+          "zh": "每天晚上十一点左右，我也会把灯一个一个关了，再去看看门。",
+          "en": "Around eleven every night, I turn the lights off one by one too, then go and check the door."
+        },
+        {
+          "zh": "昨天爸爸打电话问我睡了没有。",
+          "en": "Yesterday Dad rang to ask if I was in bed yet."
+        },
+        {
+          "zh": "我说，灯都关了，您放心吧。",
+          "en": "I said: the lights are all off, don't you worry."
+        }
+      ]
+    }
+  ]
+}

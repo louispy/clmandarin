@@ -1,0 +1,219 @@
+{
+  "level": 3,
+  "lesson": 9,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "跟中国人一样",
+      "titleEn": "Just like a local",
+      "names": [
+        "郑伟",
+        "杰克"
+      ],
+      "lines": [
+        {
+          "speaker": "郑伟",
+          "zh": "杰克，一年没见，你的中文怎么说得跟中国人一样好了？",
+          "en": "Jack, it's been a year. How come your Chinese is as good as a local's now?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "哈哈，我回美国以后，每天都跟中国同学聊天儿。",
+          "en": "Ha, after I went back to the States I chatted with my Chinese classmates every day."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "以前你说话，我一半都听不懂。",
+          "en": "I used to miss half of what you said."
+        },
+        {
+          "speaker": "杰克",
+          "zh": "那时候我不太努力。",
+          "en": "I didn't try very hard back then."
+        },
+        {
+          "speaker": "杰克",
+          "zh": "现在我越学越觉得中文有意思。",
+          "en": "Now the more I learn, the more fun Chinese gets."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "那周末来跟我们踢足球吧，大家都想见见你。",
+          "en": "Then come and play football with us this weekend. Everyone wants to see you."
+        },
+        {
+          "speaker": "杰克",
+          "zh": "好啊，但是我踢得跟以前一样差。",
+          "en": "Sure, but I'm as bad at it as I ever was."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "放心，我们没有一个踢得好的。",
+          "en": "Relax. Not one of us is any good."
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "陈老师的中文班",
+      "titleEn": "Ms Chen's Chinese class",
+      "names": [
+        "陈老师",
+        "杰克"
+      ],
+      "lines": [
+        {
+          "speaker": "杰克",
+          "zh": "陈老师，好久不见！",
+          "en": "Ms Chen, long time no see!"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "听说您晚上有一个中文班，我想参加。",
+          "en": "I hear you teach a Chinese class in the evenings. I'd like to join."
+        },
+        {
+          "speaker": "陈老师",
+          "zh": "你的中文已经很不错了，为什么还要来？",
+          "en": "Your Chinese is already pretty good. Why come back?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "我说得还可以，但是汉字写得跟小孩子一样。",
+          "en": "My speaking's all right, but my handwriting looks like a little kid's."
+        },
+        {
+          "speaker": "陈老师",
+          "zh": "这个班比较难，每天都有作业。",
+          "en": "This class is fairly hard. There's homework every day."
+        },
+        {
+          "speaker": "杰克",
+          "zh": "没问题，我一定做。",
+          "en": "No problem. I'll do it, I promise."
+        },
+        {
+          "speaker": "陈老师",
+          "zh": "你上大学的时候也是这么说的。",
+          "en": "That's what you said at university."
+        },
+        {
+          "speaker": "杰克",
+          "zh": "老师，我跟以前不一样了！",
+          "en": "I'm not who I used to be, Ms Chen!"
+        },
+        {
+          "speaker": "陈老师",
+          "zh": "好，那你先来上一次课，我们再看。",
+          "en": "All right. Come to one class first, and then we'll see."
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "妈妈不放心",
+      "titleEn": "Mum can't stop worrying",
+      "names": [
+        "宋佳",
+        "佳佳"
+      ],
+      "lines": [
+        {
+          "speaker": "妈妈",
+          "zh": "佳佳，我看了你的新照片，你怎么越来越瘦了？",
+          "en": "Jiajia, I saw your new photo. Why are you getting thinner and thinner?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "妈，我跟以前一样，没瘦。",
+          "en": "Mum, I'm the same as ever. I haven't lost weight."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "是不是工作太忙，影响吃饭了？",
+          "en": "Is work so busy that you're skipping meals?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "最近是比较忙，但是我每天都吃得很好。",
+          "en": "It has been pretty busy lately, but I eat well every day."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "你一个人在北京，我和你爸爸都很担心。",
+          "en": "You're all alone in Beijing. Your dad and I worry."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "放心吧，我已经不是小孩子了。",
+          "en": "Don't. I'm not a little kid any more."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "你越这么说，我越不放心。",
+          "en": "The more you say that, the more I worry."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "妈！",
+          "en": "Mum!"
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "dialogue",
+      "title": "经理的问题",
+      "titleEn": "The manager's questions",
+      "names": [
+        "唐芳",
+        "周明"
+      ],
+      "lines": [
+        {
+          "speaker": "唐芳",
+          "zh": "周明，明天给经理讲的东西，你准备得怎么样了？",
+          "en": "Zhou Ming, how's your talk for the manager tomorrow coming along?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "准备好了，但是我有点儿担心，经理的问题一定很多。",
+          "en": "It's ready, but I'm a bit worried. He's bound to have a lot of questions."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "放心，我了解他。",
+          "en": "Relax, I know him."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "他先听你讲，中间不说话，最后问一两个问题。",
+          "en": "He hears you out first, doesn't say a word in the middle, and asks one or two questions at the end."
+        },
+        {
+          "speaker": "周明",
+          "zh": "我回答不出来怎么办？",
+          "en": "What if I can't answer them?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "那你就笑，他最喜欢爱笑的人。",
+          "en": "Then smile. He loves people who smile."
+        },
+        {
+          "speaker": "周明",
+          "zh": "真的吗？",
+          "en": "Really?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "不知道，但是我每次都这么做。",
+          "en": "No idea. But that's what I do every time."
+        }
+      ]
+    }
+  ]
+}

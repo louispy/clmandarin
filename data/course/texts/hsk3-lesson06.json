@@ -1,0 +1,213 @@
+{
+  "level": 3,
+  "lesson": 6,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "我的眼镜呢",
+      "titleEn": "Where are my glasses?",
+      "names": [
+        "周明",
+        "郑伟"
+      ],
+      "lines": [
+        {
+          "speaker": "周明",
+          "zh": "郑伟，我的眼镜呢？",
+          "en": "Zheng Wei, where are my glasses?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "我没看见，你刚才放哪儿了？",
+          "en": "Haven't seen them. Where did you put them just now?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "刚才还在桌子上，怎么突然找不到了？",
+          "en": "They were on the table a minute ago. Why can't I find them all of a sudden?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "快来帮忙，没有眼镜我什么都看不清楚。",
+          "en": "Come and help. I can't see a thing without them."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "好好好，我帮你找。",
+          "en": "OK, OK, I'll help you look."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "等等，你手里拿着的是什么？",
+          "en": "Hang on. What's that in your hand?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "哎呀，我今天是怎么了？",
+          "en": "Oh no. What is wrong with me today?"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "去公园锻炼",
+      "titleEn": "Exercise in the park",
+      "names": [
+        "宋佳"
+      ],
+      "lines": [
+        {
+          "speaker": "宋佳",
+          "zh": "妈，我刚才给你打电话，你怎么不在家？",
+          "en": "Mum, I rang just now. Why weren't you home?"
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "我刚从公园回来，我现在每天早上都去锻炼。",
+          "en": "I've just got back from the park. I go and exercise there every morning now."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "真的啊？",
+          "en": "Seriously?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "你不是最不喜欢运动吗？",
+          "en": "Aren't you the one who hates sport?"
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "公园里有音乐，大家跟着音乐跳舞，特别有意思。",
+          "en": "They play music in the park and everyone dances along. It's great fun."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "跳完了呢？",
+          "en": "And after the dancing?"
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "跳完了就坐着聊天儿，聊到中午。",
+          "en": "We sit and chat. Till noon."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "那你们是去锻炼，还是去聊天儿啊？",
+          "en": "So do you go there to exercise or to chat?"
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "聊天儿也是锻炼嘛！",
+          "en": "Chatting is exercise too!"
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "我更不明白了",
+      "titleEn": "Now I'm even more lost",
+      "names": [
+        "周明",
+        "唐芳"
+      ],
+      "lines": [
+        {
+          "speaker": "周明",
+          "zh": "唐芳，帮个忙，好吗？",
+          "en": "Tang Fang, could you do me a favour?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "刚才经理讲新电脑怎么用，我没听明白。",
+          "en": "The manager was explaining how to use the new computers just now, and I didn't follow."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "他讲得那么清楚，你怎么会听不懂？",
+          "en": "He was so clear. How could you not get it?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "他讲得太快了。",
+          "en": "He went too fast."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "好吧，我再给你讲一次。",
+          "en": "Fine, I'll go through it once more for you."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "你看，先这样，再这样，就可以了。",
+          "en": "Look: first this, then this, and you're done."
+        },
+        {
+          "speaker": "周明",
+          "zh": "你讲得比经理还快，我更不明白了。",
+          "en": "You're even faster than he was. Now I'm even more lost."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "哈哈，那我慢一点儿，你看着我的手。",
+          "en": "Ha! Then I'll slow down. Watch my hands."
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "dialogue",
+      "title": "谁睡着了",
+      "titleEn": "Who fell asleep?",
+      "names": [
+        "唐芳",
+        "豆豆"
+      ],
+      "lines": [
+        {
+          "speaker": "唐芳",
+          "zh": "豆豆，你怎么出来了？",
+          "en": "Doudou, what are you doing out of bed?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "爸爸呢？",
+          "en": "Where's Daddy?"
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "在我房间里，睡着了。",
+          "en": "In my room. He's fallen asleep."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "他不是在给你读书吗？",
+          "en": "Wasn't he reading to you?"
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "是啊，他读着读着，突然就不说话了。",
+          "en": "He was. He was reading and reading, and then he suddenly stopped talking."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "那你怎么还不睡？",
+          "en": "Then why aren't you asleep?"
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "我睡不着，爸爸睡着了还一直说话，特别好笑。",
+          "en": "I can't sleep. Daddy keeps talking in his sleep. It's so funny."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "哈哈，那我们离开这儿，今天你跟妈妈睡。",
+          "en": "Ha! Then let's get out of here. You're sleeping with Mummy tonight."
+        }
+      ]
+    }
+  ]
+}

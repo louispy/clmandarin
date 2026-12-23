@@ -1,0 +1,213 @@
+{
+  "level": 3,
+  "lesson": 16,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "忙完这个月",
+      "titleEn": "After this month",
+      "names": [
+        "郑伟",
+        "周明"
+      ],
+      "lines": [
+        {
+          "speaker": "郑伟",
+          "zh": "周明，周末去踢足球吧？",
+          "en": "Zhou Ming, football this weekend?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "不去了，我这几天累得饭都不想吃。",
+          "en": "I'll pass. These days I'm too tired even to eat."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "你看你，头发长长的，眼睛红红的。",
+          "en": "Look at you. Hair all long, eyes all red."
+        },
+        {
+          "speaker": "周明",
+          "zh": "经理要我检查的东西太多了。",
+          "en": "The manager has me checking far too much stuff."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "如果你一直这样，身体就会出问题的。",
+          "en": "If you keep this up, you'll make yourself ill."
+        },
+        {
+          "speaker": "周明",
+          "zh": "没关系，忙完这个月就好了。",
+          "en": "It's fine. Once this month is over, I'll be OK."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "你上个月也是这么说的。",
+          "en": "That's what you said last month."
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "豆豆不刷牙",
+      "titleEn": "Doudou won't brush his teeth",
+      "names": [
+        "杜海",
+        "豆豆"
+      ],
+      "lines": [
+        {
+          "speaker": "杜海",
+          "zh": "豆豆，刷牙了吗？",
+          "en": "Doudou, have you brushed your teeth?"
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "刷了。",
+          "en": "Yes."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "真的？",
+          "en": "Really?"
+        },
+        {
+          "speaker": "杜海",
+          "zh": "过来，让爸爸检查检查。",
+          "en": "Come here. Let Daddy check."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "不用检查，我的牙白白的！",
+          "en": "You don't need to check. My teeth are all white!"
+        },
+        {
+          "speaker": "杜海",
+          "zh": "如果你不刷牙，牙就会坏，疼得你睡不着觉。",
+          "en": "If you don't brush them, they'll go bad and hurt so much you can't sleep."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "那鼻子呢？",
+          "en": "What about my nose?"
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "我没刷过鼻子，鼻子也没坏啊。",
+          "en": "I've never brushed my nose, and my nose hasn't gone bad."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "哎呀，你这个孩子，快去！",
+          "en": "Oh, you little... Go on, off you go!"
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "豆豆长高了",
+      "titleEn": "Doudou has grown",
+      "names": [
+        "唐芳",
+        "周明",
+        "豆豆"
+      ],
+      "lines": [
+        {
+          "speaker": "唐芳",
+          "zh": "周明，你看这张照片，豆豆穿着他爸爸的皮鞋，还拿了我的帽子。",
+          "en": "Zhou Ming, look at this photo. Doudou's wearing his dad's leather shoes, and he's got my hat."
+        },
+        {
+          "speaker": "周明",
+          "zh": "哈哈，真可爱！",
+          "en": "Ha, so cute!"
+        },
+        {
+          "speaker": "周明",
+          "zh": "眼睛大大的，像你。",
+          "en": "Big eyes, just like you."
+        },
+        {
+          "speaker": "周明",
+          "zh": "他是不是长高了？",
+          "en": "Has he got taller?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "长了不少，上个星期检查身体，一米一了，二十公斤。",
+          "en": "Quite a bit. At his check-up last week he was one metre ten, and twenty kilos."
+        },
+        {
+          "speaker": "周明",
+          "zh": "长得真快。",
+          "en": "He's shooting up."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "他说如果每天多吃一点儿，明年就比爸爸高了。",
+          "en": "He says if he eats a bit more every day, he'll be taller than his dad by next year."
+        },
+        {
+          "speaker": "周明",
+          "zh": "他爸爸多高？",
+          "en": "How tall is his dad?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "一米八。",
+          "en": "One metre eighty."
+        },
+        {
+          "speaker": "周明",
+          "zh": "那他要吃很多很多饭了。",
+          "en": "Then he's got an awful lot of eating to do."
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "passage",
+      "title": "快",
+      "titleEn": "Fast",
+      "lines": [
+        {
+          "zh": "很多人认为，大城市的生活好极了。",
+          "en": "Lots of people think life in a big city is wonderful."
+        },
+        {
+          "zh": "我刚来这个城市的时候也这么想。",
+          "en": "I thought so too when I first came to this one."
+        },
+        {
+          "zh": "这里的楼高高的，路长长的，商店里什么都有。",
+          "en": "The buildings are tall, the roads are long, and the shops have everything."
+        },
+        {
+          "zh": "但是住久了，我发现大家都忙得没时间说话。",
+          "en": "But after living here a while, I found everyone is too busy to talk."
+        },
+        {
+          "zh": "我跟旁边那家人的关系，就是在电梯里说一句“你好”。",
+          "en": "My whole relationship with the people next door is saying \"hello\" in the lift."
+        },
+        {
+          "zh": "如果用一个词语来说这个城市，我会用“快”。",
+          "en": "If I had to describe this city in one word, I'd say \"fast\"."
+        },
+        {
+          "zh": "走路快，吃饭快，别人还没看清楚你，你已经走远了。",
+          "en": "People walk fast and eat fast. Before anyone gets a proper look at you, you're already gone."
+        },
+        {
+          "zh": "有时候我想，如果大家都慢一点儿，这个城市会不会更可爱？",
+          "en": "Sometimes I wonder: if everyone slowed down a little, wouldn't this city be easier to love?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "level": 3,
+  "lesson": 17,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "又想请假",
+      "titleEn": "Another day off",
+      "names": [
+        "郑伟",
+        "周明"
+      ],
+      "lines": [
+        {
+          "speaker": "郑伟",
+          "zh": "我明天想请假。",
+          "en": "I want to take tomorrow off."
+        },
+        {
+          "speaker": "周明",
+          "zh": "又请假？",
+          "en": "Again?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "你这个月一共请了几次了？",
+          "en": "How many days have you taken this month, in total?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "才两次。",
+          "en": "Only two."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "我头疼，哪儿都不舒服。",
+          "en": "I've got a headache. I ache all over."
+        },
+        {
+          "speaker": "周明",
+          "zh": "你昨天玩游戏玩到两点，谁都会头疼。",
+          "en": "You were gaming till two last night. Anyone would have a headache."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "所以我必须在家休息休息啊。",
+          "en": "Which is exactly why I need to stay home and rest."
+        },
+        {
+          "speaker": "周明",
+          "zh": "你打算怎么跟经理说？",
+          "en": "And what are you going to tell your manager?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "我有办法，就说我发烧了。",
+          "en": "I've got a plan. I'll say I have a fever."
+        },
+        {
+          "speaker": "周明",
+          "zh": "上次你也是这么说的。",
+          "en": "That's what you said last time."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "那这次说腿疼？",
+          "en": "Then this time... a sore leg?"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "楼上的邻居",
+      "titleEn": "The neighbour upstairs",
+      "names": [
+        "宋佳",
+        "佳佳"
+      ],
+      "lines": [
+        {
+          "speaker": "妈妈",
+          "zh": "佳佳，新家的邻居怎么样？",
+          "en": "Jiajia, what are the neighbours like at the new place?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "楼上住着一个老爷爷，爱好是唱歌，每天早上六点就开始唱。",
+          "en": "There's an old man upstairs whose hobby is singing. He starts at six every morning."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "六点？",
+          "en": "Six?"
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "那你怎么睡觉啊？",
+          "en": "How do you get any sleep?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "一开始我很生气，后来发现他唱得还不错。",
+          "en": "I was furious at first. Then I noticed he's actually not bad."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "你还是去跟他说说吧，让他晚点儿唱。",
+          "en": "You should still have a word with him. Ask him to start a bit later."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "不用了，昨天他做了鱼，叫我去吃，我吃得特别饱。",
+          "en": "No need. He cooked fish yesterday and invited me up. I ate till I was stuffed."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "吃了邻居的鱼，你就什么都不说了？",
+          "en": "So one fish dinner and you've got nothing to say?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "妈！",
+          "en": "Mum!"
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "听谁的",
+      "titleEn": "Whose advice?",
+      "names": [
+        "唐芳",
+        "周明",
+        "郑伟"
+      ],
+      "lines": [
+        {
+          "speaker": "唐芳",
+          "zh": "周明，你一个下午喝了五杯水了，怎么了？",
+          "en": "Zhou Ming, that's your fifth glass of water this afternoon. What's going on?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "等一下，我先喝口水。",
+          "en": "Hang on, let me have a sip first."
+        },
+        {
+          "speaker": "周明",
+          "zh": "最近我总是很渴，喝多少水都没用。",
+          "en": "I'm thirsty all the time lately. No amount of water helps."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "你应该多吃水果，少喝咖啡。",
+          "en": "You should eat more fruit and drink less coffee."
+        },
+        {
+          "speaker": "周明",
+          "zh": "郑伟让我多运动运动，邻居阿姨让我喝绿茶，现在你让我吃水果。",
+          "en": "Zheng Wei says get some exercise. The lady next door says drink green tea. Now you say fruit."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "那你选择听谁的？",
+          "en": "So whose advice are you going with?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "谁的都不听，明天我去医院检查检查。",
+          "en": "Nobody's. I'm going to the hospital tomorrow for a check-up."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "这就对了！",
+          "en": "Now you're talking!"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "但是水果还是要吃的。",
+          "en": "But you still have to eat the fruit."
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "passage",
+      "title": "去年冬天的决定",
+      "titleEn": "Last winter's decision",
+      "names": [
+        "北京"
+      ],
+      "lines": [
+        {
+          "zh": "去年冬天，公司问我愿意不愿意去南方工作。",
+          "en": "Last winter, my company asked whether I'd be willing to go and work in the south."
+        },
+        {
+          "zh": "我一共想了三天。",
+          "en": "I thought about it for three days in all."
+        },
+        {
+          "zh": "妈妈说，你必须根据自己的情况做选择，别人帮不了你。",
+          "en": "Mum said, \"You have to choose based on your own situation. Nobody else can do it for you.\""
+        },
+        {
+          "zh": "为了了解那个城市，我一个人坐火车去看了看。",
+          "en": "To get a feel for the city, I took the train down on my own to have a look."
+        },
+        {
+          "zh": "那里的冬天不冷，街道两边都是花。",
+          "en": "Winter there isn't cold, and there were flowers along both sides of the streets."
+        },
+        {
+          "zh": "在回来的火车上，我做了决定。",
+          "en": "On the train back, I made up my mind."
+        },
+        {
+          "zh": "现在我已经在南方住了半年，每天都过得很高兴。",
+          "en": "I've been living in the south for half a year now, and I'm happy every day."
+        },
+        {
+          "zh": "只是到了冬天，我会想北京的雪。",
+          "en": "It's just that when winter comes, I miss the snow in Beijing."
+        }
+      ]
+    }
+  ]
+}

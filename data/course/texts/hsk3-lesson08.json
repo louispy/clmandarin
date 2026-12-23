@@ -1,0 +1,227 @@
+{
+  "level": 3,
+  "lesson": 8,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "电梯又出问题了",
+      "titleEn": "The lift is stuck again",
+      "names": [
+        "周明",
+        "唐芳"
+      ],
+      "lines": [
+        {
+          "speaker": "唐芳",
+          "zh": "电梯怎么突然不动了？",
+          "en": "Why has the lift suddenly stopped?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "它上个星期也这样，也是在六层。",
+          "en": "It did this last week too. On the sixth floor again."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "那怎么办？",
+          "en": "What do we do?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "我有点儿害怕。",
+          "en": "I'm a bit scared."
+        },
+        {
+          "speaker": "周明",
+          "zh": "别害怕，我刚才打电话了，他们说马上就来。",
+          "en": "Don't be. I just called, and they say they'll be right here."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "“马上”是多久？",
+          "en": "How long is \"right here\"?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "上次我等了一会儿，也就四十分钟吧。",
+          "en": "Last time I waited a little while. Only forty minutes or so."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "四十分钟？",
+          "en": "Forty minutes?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "明天我再也不坐电梯了，我走上来！",
+          "en": "I'm never taking the lift again. Tomorrow I'm walking up!"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "看熊猫",
+      "titleEn": "Watching the panda",
+      "names": [
+        "豆豆",
+        "杜海"
+      ],
+      "lines": [
+        {
+          "speaker": "豆豆",
+          "zh": "爸爸，熊猫怎么一直在睡觉？",
+          "en": "Daddy, why is the panda still sleeping?"
+        },
+        {
+          "speaker": "杜海",
+          "zh": "它累了，我们安静点儿，等一会儿吧。",
+          "en": "It's tired. Let's be quiet and wait a little."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "我不想等，我想喝可乐。",
+          "en": "I don't want to wait. I want a cola."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "你刚才已经喝了一杯了。",
+          "en": "You've already had one."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "那我想去洗手间。",
+          "en": "Then I need the toilet."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "又去？",
+          "en": "Again?"
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "等等，爸爸你看，熊猫开始吃东西了！",
+          "en": "Wait, Daddy, look! The panda's started eating!"
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "它想吃什么就吃什么，想睡就睡，真好。",
+          "en": "It eats whatever it wants and sleeps whenever it wants. Lucky thing."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "你不也是这样吗？",
+          "en": "And how is that different from you?"
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "变化真大",
+      "titleEn": "How it's changed",
+      "names": [
+        "宋佳"
+      ],
+      "lines": [
+        {
+          "speaker": "宋佳",
+          "zh": "妈，这儿以前不是一家小书店吗？",
+          "en": "Mum, didn't this use to be a little bookshop?"
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "早就没有了，现在是咖啡店。",
+          "en": "Long gone. It's a coffee shop now."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "我离开家一年，变化这么大，我几乎不认识了。",
+          "en": "I've been away one year and it's changed so much I hardly recognise it."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "是啊，老房子越来越少，新楼越来越多。",
+          "en": "True. Fewer and fewer old houses, more and more new buildings."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "以前我跟同学几乎每天都在这儿见面。",
+          "en": "My classmates and I used to meet here almost every day."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "今天你想去哪儿，我就跟你去哪儿。",
+          "en": "Today I'll go wherever you want to go."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "那去学校旁边吃面条吧，那家老店还在吗？",
+          "en": "Then let's get noodles next to the school. Is that old place still there?"
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "在，面条还是那么好吃。",
+          "en": "It is. And the noodles are as good as ever."
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "dialogue",
+      "title": "爸爸的电话",
+      "titleEn": "A call from Dad",
+      "names": [
+        "周明"
+      ],
+      "lines": [
+        {
+          "speaker": "爸爸",
+          "zh": "周明，新工作怎么样，满意吗？",
+          "en": "Zhou Ming, how's the new job? Are you happy with it?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "很满意，同事都很热情，就是有点儿忙。",
+          "en": "Very. My colleagues are all really friendly. It's just a bit busy."
+        },
+        {
+          "speaker": "爸爸",
+          "zh": "忙也要好好吃饭，钱不重要，健康最重要。",
+          "en": "Busy or not, eat properly. Money doesn't matter. Health comes first."
+        },
+        {
+          "speaker": "周明",
+          "zh": "我知道，爸。",
+          "en": "I know, Dad."
+        },
+        {
+          "speaker": "周明",
+          "zh": "你和妈身体好吗？",
+          "en": "How are you and Mum?"
+        },
+        {
+          "speaker": "爸爸",
+          "zh": "都好，你妈现在每天早上六点就出去跑步。",
+          "en": "Both fine. Your mum goes out running at six every morning now."
+        },
+        {
+          "speaker": "周明",
+          "zh": "那你呢？",
+          "en": "And you?"
+        },
+        {
+          "speaker": "爸爸",
+          "zh": "她出去了，家里很安静，我再睡一会儿。",
+          "en": "Once she's out, the house is nice and quiet, so I sleep a little longer."
+        },
+        {
+          "speaker": "周明",
+          "zh": "哈哈，你不是说健康最重要吗？",
+          "en": "Ha! Weren't you just saying health comes first?"
+        }
+      ]
+    }
+  ]
+}

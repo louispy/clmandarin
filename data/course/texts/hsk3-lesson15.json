@@ -1,0 +1,221 @@
+{
+  "level": 3,
+  "lesson": 15,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "句子太长了",
+      "titleEn": "Your sentences are too long",
+      "names": [
+        "郑伟",
+        "杰克"
+      ],
+      "lines": [
+        {
+          "speaker": "郑伟",
+          "zh": "杰克，我昨天发给你的电子邮件，你怎么不回？",
+          "en": "Jack, why haven't you answered the email I sent you yesterday?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "我看了，有几个句子没看懂。",
+          "en": "I read it. There were a few sentences I couldn't follow."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "不会吧？",
+          "en": "You're kidding."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "你在北京留过学，中文水平那么高。",
+          "en": "You studied in Beijing. Your Chinese is so good."
+        },
+        {
+          "speaker": "杰克",
+          "zh": "中文新闻我都看得懂，除了你以外，谁写的我都看得懂。",
+          "en": "I can read the news in Chinese. I can read anything by anyone, except you."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "哈哈，那是我的问题？",
+          "en": "Ha, so it's my fault?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "你一个句子就有一百多个字！",
+          "en": "One of your sentences had over a hundred characters in it!"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "好吧，我注意，下次少写一点儿。",
+          "en": "Fine. I'll watch it and write less next time."
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "经理的要求",
+      "titleEn": "The manager's standards",
+      "names": [
+        "许文"
+      ],
+      "lines": [
+        {
+          "speaker": "经理",
+          "zh": "许文，上个星期给你的工作完成了吗？",
+          "en": "Xu Wen, have you finished the work I gave you last week?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "快了，经理，今天下班以前一定发给您。",
+          "en": "Nearly, sir. You'll definitely have it before the end of the day."
+        },
+        {
+          "speaker": "经理",
+          "zh": "前面的我看了，除了两个地方不太清楚以外，其他都没什么问题。",
+          "en": "I've read the first part. Apart from two places that aren't very clear, the rest is fine."
+        },
+        {
+          "speaker": "许文",
+          "zh": "谢谢经理，我花了一个星期呢。",
+          "en": "Thank you. It took me a whole week."
+        },
+        {
+          "speaker": "经理",
+          "zh": "我知道。",
+          "en": "I know."
+        },
+        {
+          "speaker": "经理",
+          "zh": "我的要求比较高，你别生气。",
+          "en": "My standards are rather high. Don't take it badly."
+        },
+        {
+          "speaker": "许文",
+          "zh": "不会不会，这样我的水平才能提高。",
+          "en": "Not at all. That's how I get better."
+        },
+        {
+          "speaker": "经理",
+          "zh": "好，那明天还有一个新的给你。",
+          "en": "Good. Then I've got a new one for you tomorrow."
+        },
+        {
+          "speaker": "许文",
+          "zh": "啊？",
+          "en": "What?"
+        },
+        {
+          "speaker": "经理",
+          "zh": "你不是想提高吗？",
+          "en": "You did say you wanted to get better."
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "用英语开会",
+      "titleEn": "A meeting in English",
+      "names": [
+        "唐芳",
+        "周明"
+      ],
+      "lines": [
+        {
+          "speaker": "唐芳",
+          "zh": "周明，中午一起吃饭吧？",
+          "en": "Zhou Ming, lunch together?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "不去了，我要练习英语。",
+          "en": "Not today. I need to practise my English."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "练习英语？",
+          "en": "Practise your English?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "你要去留学啊？",
+          "en": "Are you off to study abroad?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "不是，经理要求我们下个月用英语开会。",
+          "en": "No. The manager wants us to hold next month's meeting in English."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "啊，我怎么不知道？",
+          "en": "What? How come I didn't know?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "他昨天发了电子邮件，你没看吧？",
+          "en": "He sent an email yesterday. You didn't read it, did you?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "哎呀，我什么都没准备！",
+          "en": "Oh no, I haven't prepared a thing!"
+        },
+        {
+          "speaker": "周明",
+          "zh": "别着急，我上网找了很多练习，一会儿发给你。",
+          "en": "Don't panic. I found lots of exercises online. I'll send them over in a bit."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "好极了，中午饭我请！",
+          "en": "Brilliant. Lunch is on me!"
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "passage",
+      "title": "街道上的节日",
+      "titleEn": "A festival in the street",
+      "lines": [
+        {
+          "zh": "我家附近有一条很老的街道。",
+          "en": "There's a very old street near where I live."
+        },
+        {
+          "zh": "每年五月，这里都会举行一个节日，叫“世界文化日”。",
+          "en": "Every May a festival is held there, called \"World Culture Day\"."
+        },
+        {
+          "zh": "那一天，街道两边都是世界各国的菜和音乐。",
+          "en": "That day, both sides of the street are lined with food and music from countries all over the world."
+        },
+        {
+          "zh": "你想吃什么都有，想听什么也都有。",
+          "en": "Whatever you want to eat, it's there. Whatever you want to hear, that's there too."
+        },
+        {
+          "zh": "除了吃的喝的以外，还有人教大家跳舞。",
+          "en": "Besides the food and drink, there are people teaching everyone to dance."
+        },
+        {
+          "zh": "去年我花了二十块钱，买了一个很小的蛋糕，好吃极了。",
+          "en": "Last year I spent twenty kuai on a very small cake, and it was absolutely delicious."
+        },
+        {
+          "zh": "卖蛋糕的阿姨说，这是她奶奶教她做的。",
+          "en": "The woman selling them said her grandmother had taught her to make it."
+        },
+        {
+          "zh": "我一边吃一边想，世界这么大，但是哪儿的奶奶都一样。",
+          "en": "I thought as I ate: the world is so big, but grandmothers are the same everywhere."
+        }
+      ]
+    }
+  ]
+}

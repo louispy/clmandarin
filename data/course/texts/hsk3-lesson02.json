@@ -1,0 +1,228 @@
+{
+  "level": 3,
+  "lesson": 2,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "新来的小周",
+      "titleEn": "The new guy",
+      "names": [
+        "唐芳",
+        "周明",
+        "小周"
+      ],
+      "lines": [
+        {
+          "speaker": "唐芳",
+          "zh": "你就是新来的周明吧？",
+          "en": "You must be the new guy, Zhou Ming?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "是的，我来找经理，他在办公室吗？",
+          "en": "That's me. I'm here to see the manager. Is he in his office?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "经理出去了，他的秘书也不在。",
+          "en": "He's gone out, and his secretary isn't here either."
+        },
+        {
+          "speaker": "周明",
+          "zh": "他什么时候回来？",
+          "en": "When is he coming back?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "吃了午饭就回来。",
+          "en": "Right after lunch."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "小周，你进来坐吧，我叫唐芳。",
+          "en": "Come in and sit down, Xiao Zhou. I'm Tang Fang."
+        },
+        {
+          "speaker": "周明",
+          "zh": "谢谢，那我在这儿等他。",
+          "en": "Thanks. I'll wait for him here, then."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "小周，你有女朋友吗？",
+          "en": "So, Xiao Zhou, do you have a girlfriend?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "啊？",
+          "en": "Sorry, what?"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "十二楼",
+      "titleEn": "The twelfth floor",
+      "names": [
+        "唐芳",
+        "周明",
+        "小周"
+      ],
+      "lines": [
+        {
+          "speaker": "唐芳",
+          "zh": "小周，你今天怎么来得这么晚？",
+          "en": "Xiao Zhou, why are you so late today?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "今天楼里没电，我是从一楼走上来的。",
+          "en": "The power's out in the building today. I walked up from the ground floor."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "我们在十二楼啊！",
+          "en": "We're on the twelfth floor!"
+        },
+        {
+          "speaker": "周明",
+          "zh": "是啊，我的腿和脚都很疼。",
+          "en": "I know. My legs and feet are killing me."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "其实我也是走上来的，一点儿也不累。",
+          "en": "Actually, I walked up too, and I'm not tired at all."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "我每天下了班就去跑步，上楼很容易。",
+          "en": "I go running every day straight after work, so stairs are easy."
+        },
+        {
+          "speaker": "周明",
+          "zh": "我觉得太难了，下班的时候我还要走下去呢。",
+          "en": "Well, I found it really hard. And I still have to walk down after work."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "下去容易，明天早上你还要上来呢！",
+          "en": "Down is the easy part. You've got to come back up tomorrow morning!"
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "谁的伞",
+      "titleEn": "Whose umbrella?",
+      "names": [
+        "唐芳",
+        "周明",
+        "小周",
+        "豆豆"
+      ],
+      "lines": [
+        {
+          "speaker": "唐芳",
+          "zh": "小周，你拿的是我的伞吧？",
+          "en": "Xiao Zhou, isn't that my umbrella you've got?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "这把黑色的不是我的吗？",
+          "en": "Isn't this black one mine?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "你看，上面有我儿子的名字。",
+          "en": "Look, it's got my son's name on it."
+        },
+        {
+          "speaker": "周明",
+          "zh": "“豆豆”，对不起，我拿错了。",
+          "en": "\"Doudou\". Sorry, I picked up the wrong one."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "没关系，你的伞呢？",
+          "en": "No problem. So where's yours?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "哎呀，我今天没带伞来。",
+          "en": "Oh no. I didn't bring one today."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "雨下得这么大，没有伞你能走回去吗？",
+          "en": "It's pouring. You can't walk home without an umbrella, can you?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "我们一起走吧，我送你去车站。",
+          "en": "Come on, we'll go together. I'll walk you to the station."
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "dialogue",
+      "title": "经理的太太",
+      "titleEn": "The manager's wife",
+      "names": [
+        "唐芳",
+        "周明"
+      ],
+      "lines": [
+        {
+          "speaker": "周明",
+          "zh": "唐芳，楼下那辆车旁边的人是谁？",
+          "en": "Tang Fang, who's that down there next to the car?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "哪个？",
+          "en": "Which one?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "树下面那个瘦瘦的吗？",
+          "en": "The slim one under the tree?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "对，她已经等了一个小时了。",
+          "en": "Yes. She's been waiting for an hour."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "那是经理的太太，她来给经理送午饭。",
+          "en": "That's the manager's wife. She's brought him his lunch."
+        },
+        {
+          "speaker": "周明",
+          "zh": "经理那么胖，他太太那么瘦！",
+          "en": "He's so big, and she's so slim!"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "十年前经理也很瘦，是他太太做的菜太好吃了。",
+          "en": "Ten years ago he was slim too. Her cooking is just too good."
+        },
+        {
+          "speaker": "周明",
+          "zh": "我也想找一个会做菜的太太。",
+          "en": "I'd like a wife who can cook, too."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "你先找一个女朋友吧！",
+          "en": "Try finding a girlfriend first!"
+        }
+      ]
+    }
+  ]
+}

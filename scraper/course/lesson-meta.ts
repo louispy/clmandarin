@@ -526,6 +526,7 @@ export const EXTRA_GLOSSES: Record<string, string> = {
 // casing. Keyed by the deck's hanzi.
 export const PINYIN_FIXES: Record<string, string> = {
   会员卡: 'huìyuánkǎ',
+  打喷嚏: 'dǎ pēntì',
   银子: 'yínzi',
   盆子: 'pénzi',
   橡子: 'xiàngzi',

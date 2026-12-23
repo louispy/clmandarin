@@ -1,0 +1,219 @@
+{
+  "level": 3,
+  "lesson": 1,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "周末的打算",
+      "titleEn": "Weekend plans",
+      "names": [
+        "郑伟",
+        "周明"
+      ],
+      "lines": [
+        {
+          "speaker": "郑伟",
+          "zh": "周明，周末你有什么打算？",
+          "en": "Zhou Ming, got any plans for the weekend?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "没什么打算，在家工作。",
+          "en": "Not really. I'll be working at home."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "周末还工作啊？",
+          "en": "Working on a weekend?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "我是新来的，公司的事情我一点儿也不懂。",
+          "en": "I'm the new guy. I don't understand a thing about how the company works."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "那星期六跟我玩儿一天游戏，星期天再工作。",
+          "en": "Then play games with me all Saturday and work on Sunday."
+        },
+        {
+          "speaker": "周明",
+          "zh": "上个周末你也是这么说的。",
+          "en": "That's what you said last weekend."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "所以上个周末你很快乐啊！",
+          "en": "And that's why you had such a good weekend!"
+        },
+        {
+          "speaker": "周明",
+          "zh": "星期一我一点儿也不快乐。",
+          "en": "I didn't have a good Monday at all."
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "搬家",
+      "titleEn": "Moving day",
+      "names": [
+        "宋佳",
+        "方晴"
+      ],
+      "lines": [
+        {
+          "speaker": "宋佳",
+          "zh": "方晴，这个周末你忙不忙？",
+          "en": "Fang Qing, are you busy this weekend?"
+        },
+        {
+          "speaker": "方晴",
+          "zh": "不忙啊，你想请我吃饭？",
+          "en": "Nope. Are you taking me out to dinner?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "是啊，星期六我搬家，搬好了就请你吃饭。",
+          "en": "I am! I'm moving on Saturday, and once we're done, dinner's on me."
+        },
+        {
+          "speaker": "方晴",
+          "zh": "我就知道！",
+          "en": "I knew it!"
+        },
+        {
+          "speaker": "方晴",
+          "zh": "你的东西多吗？",
+          "en": "Do you have a lot of stuff?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "不多，一点儿也不多。",
+          "en": "No. Hardly anything."
+        },
+        {
+          "speaker": "方晴",
+          "zh": "上次你也说“不多”，我帮你搬了一天书！",
+          "en": "You said \"hardly anything\" last time too, and I spent a whole day carrying your books!"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "所以这次我请你吃两个菜。",
+          "en": "Which is why this time you get two dishes."
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "去南方",
+      "titleEn": "Heading south",
+      "names": [
+        "宋佳",
+        "许文"
+      ],
+      "lines": [
+        {
+          "speaker": "宋佳",
+          "zh": "许文，你去南方的东西都准备好了吗？",
+          "en": "Xu Wen, are you all packed for the south?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "都准备好了，明天早上的火车。",
+          "en": "All packed. My train's tomorrow morning."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "这是我给你买的面包，你带着在火车上吃。",
+          "en": "I got you some bread. Take it to eat on the train."
+        },
+        {
+          "speaker": "许文",
+          "zh": "谢谢！",
+          "en": "Thanks!"
+        },
+        {
+          "speaker": "许文",
+          "zh": "你怎么还买了一张地图？",
+          "en": "Wait, why did you buy a map too?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "你是北方人，南方一次也没去过，找不到公司，你问谁？",
+          "en": "You're a northerner and you've never once been down south. If you can't find your office, who are you going to ask?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "我有手机啊！",
+          "en": "I have a phone!"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "手机没电了呢？",
+          "en": "And when the battery dies?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "好好好，我带着，你比我妈妈想得还多。",
+          "en": "Fine, fine, I'll take it. You worry even more than my mum."
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "dialogue",
+      "title": "周末也是老师",
+      "titleEn": "A teacher at weekends too",
+      "names": [
+        "陈老师",
+        "乐乐"
+      ],
+      "lines": [
+        {
+          "speaker": "陈老师",
+          "zh": "乐乐，作业做好了吗？",
+          "en": "Lele, have you finished your homework?"
+        },
+        {
+          "speaker": "乐乐",
+          "zh": "妈妈，今天是星期六，你别着急。",
+          "en": "Mum, it's Saturday. Relax."
+        },
+        {
+          "speaker": "陈老师",
+          "zh": "你一直在看电视，我怎么能不着急？",
+          "en": "You've been watching TV non-stop. How can I relax?"
+        },
+        {
+          "speaker": "乐乐",
+          "zh": "作业不多，明天晚上再做。",
+          "en": "There isn't much. I'll do it tomorrow evening."
+        },
+        {
+          "speaker": "陈老师",
+          "zh": "那星期一的考试呢，你复习了吗？",
+          "en": "And what about Monday's test? Have you revised?"
+        },
+        {
+          "speaker": "乐乐",
+          "zh": "一个字也没看。",
+          "en": "Haven't looked at a single word."
+        },
+        {
+          "speaker": "陈老师",
+          "zh": "那你现在就去复习，电视明天再看。",
+          "en": "Then go and revise right now. The TV can wait till tomorrow."
+        },
+        {
+          "speaker": "乐乐",
+          "zh": "妈妈，你周末也是老师啊？",
+          "en": "Mum, are you a teacher at weekends too?"
+        }
+      ]
+    }
+  ]
+}

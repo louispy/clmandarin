@@ -1,0 +1,227 @@
+{
+  "level": 3,
+  "lesson": 14,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "我妈要来了",
+      "titleEn": "Mum's coming",
+      "names": [
+        "郑伟",
+        "周明"
+      ],
+      "lines": [
+        {
+          "speaker": "郑伟",
+          "zh": "快，我妈一个小时以后就到了！",
+          "en": "Quick, my mum will be here in an hour!"
+        },
+        {
+          "speaker": "周明",
+          "zh": "着什么急，房间不是很干净吗？",
+          "en": "What's the rush? The place is clean enough, isn't it?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "干净？",
+          "en": "Clean?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "你看看桌子上的盘子！",
+          "en": "Look at the plates on the table!"
+        },
+        {
+          "speaker": "周明",
+          "zh": "好好好，先洗盘子，再打扫房间，然后把啤酒瓶子拿出去。",
+          "en": "All right, all right. Plates first, then tidy the rooms, then take the beer bottles out."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "冰箱里的香蕉呢，都黑了。",
+          "en": "What about the bananas in the fridge? They've gone black."
+        },
+        {
+          "speaker": "周明",
+          "zh": "那是你上个月买的。",
+          "en": "You bought those last month."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "哦，那把它们也拿出去吧。",
+          "en": "Oh. Then take those out too."
+        },
+        {
+          "speaker": "周明",
+          "zh": "我？",
+          "en": "Me?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "那你做什么？",
+          "en": "And what are you going to do?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "我去洗澡，我也要干净一点儿啊。",
+          "en": "Have a shower. I need to be clean too, you know."
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "月亮像香蕉",
+      "titleEn": "The moon is a banana",
+      "names": [
+        "豆豆",
+        "唐芳"
+      ],
+      "lines": [
+        {
+          "speaker": "豆豆",
+          "zh": "妈妈，你听，外面是什么声音？",
+          "en": "Mummy, listen. What's that noise outside?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "刮风了，没事，快睡吧。",
+          "en": "It's just the wind. It's fine. Go to sleep."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "我害怕，你把灯打开吧。",
+          "en": "I'm scared. Turn the light on."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "不用开灯，你看，今天的月亮多亮啊。",
+          "en": "We don't need the light. Look how bright the moon is tonight."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "月亮像一个香蕉！",
+          "en": "The moon looks like a banana!"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "哈哈，过几天它就像一个盘子了。",
+          "en": "Ha! In a few days it'll look like a plate."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "为什么？",
+          "en": "Why?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "这是一个很长的故事，明天再讲。",
+          "en": "That's a long story. I'll tell you tomorrow."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "现在讲，我不睡了！",
+          "en": "Tell me now! I'm not sleeping!"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "哎呀，我不应该说的。",
+          "en": "Oh dear. I shouldn't have said anything."
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "又是面条",
+      "titleEn": "Noodles again",
+      "names": [
+        "宋佳",
+        "佳佳"
+      ],
+      "lines": [
+        {
+          "speaker": "妈妈",
+          "zh": "佳佳，晚饭吃了吗？",
+          "en": "Jiajia, have you had dinner?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "吃了，下了班自己做的面条。",
+          "en": "Yes. I made myself noodles after work."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "又是面条？",
+          "en": "Noodles again?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "妈，我的菜单上就两个菜，面条和鸡蛋，简单啊。",
+          "en": "Mum, my menu has two things on it: noodles and eggs. It's simple."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "周末回家来，我教你做几个菜。",
+          "en": "Come home this weekend and I'll teach you a few dishes."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "好好好。",
+          "en": "OK, OK."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "我先去洗澡，再洗衣服，然后还有我爱看的节目呢。",
+          "en": "I'm going to shower, then do the laundry, and then my favourite show is on."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "你看，做饭没时间，看电视有时间！",
+          "en": "There you go. No time to cook, but plenty of time for TV!"
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "passage",
+      "title": "叔叔的故事",
+      "titleEn": "Uncle's stories",
+      "lines": [
+        {
+          "zh": "小时候，爸妈工作忙，周末经常把我送到他们的朋友家。",
+          "en": "When I was little, my parents were busy with work and often dropped me at their friends' place for the weekend."
+        },
+        {
+          "zh": "我叫他们叔叔和阿姨。",
+          "en": "I called them Uncle and Auntie."
+        },
+        {
+          "zh": "吃完晚饭，阿姨先洗盘子，再把桌子打扫干净。",
+          "en": "After dinner, Auntie would wash the plates and then clear the table."
+        },
+        {
+          "zh": "叔叔什么都不做，坐在旁边给我讲故事。",
+          "en": "Uncle did nothing at all. He sat beside me and told stories."
+        },
+        {
+          "zh": "他的声音很大，讲到刮风下雨的时候，还会站起来又跑又跳。",
+          "en": "He had a big voice, and when the story got to wind and rain he would jump up and run about."
+        },
+        {
+          "zh": "阿姨一边洗一边笑，说他的故事没有一个是真的。",
+          "en": "Auntie laughed over the washing-up and said not one of his stories was true."
+        },
+        {
+          "zh": "然后我们三个人坐在外面看月亮。",
+          "en": "Then the three of us would sit outside and look at the moon."
+        },
+        {
+          "zh": "现在我离他们很远，但是看见月亮，还是会想起叔叔的声音。",
+          "en": "I live far from them now, but when I see the moon I still hear Uncle's voice."
+        }
+      ]
+    }
+  ]
+}

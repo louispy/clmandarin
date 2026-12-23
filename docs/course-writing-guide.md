@@ -114,6 +114,13 @@ Hard rules:
 
 Extra cast for the early levels: 杰克 (American student, cheerful, a bit lazy, his mum loves cooking Chinese food), 陈老师 (his Chinese teacher, dry sense of humour, has a small daughter 乐乐). Unnamed roles: 店员, 服务员, 医生, 司机, 王小姐, 张先生.
 
+Added while writing HSK 3 and 5:
+- 方晴: 宋佳's colleague and friend at her first job (HSK 3).
+- 天天: 豆豆's older cousin, in primary school (HSK 3 lesson 10).
+- 周明's 爸爸 phones in HSK 3 lesson 8. 宋佳 moves flat in lesson 1; her upstairs neighbour sings at 6 a.m. (lesson 17). 周明's office is on the 12th floor.
+- 杜海 is an engineer (HSK 5 lesson 13). 朵朵 is the neighbours' small daughter. 罗阿姨 runs the shop under 周明 and 宋佳's flat (HSK 5 lesson 29). 郑伟's 叔叔 quit his job to sail the "彩虹号" (HSK 5 lesson 3).
+- 豆豆 is about 7 in HSK 5.
+
 ## HSK 3 story plan
 
 One line per lesson. Bend it to fit the words.

@@ -1,0 +1,221 @@
+{
+  "level": 3,
+  "lesson": 7,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "以前的同事",
+      "titleEn": "Former colleagues",
+      "names": [
+        "周明",
+        "唐芳"
+      ],
+      "lines": [
+        {
+          "speaker": "周明",
+          "zh": "唐芳，你跟你先生是怎么认识的？",
+          "en": "Tang Fang, how did you and your husband meet?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "我们以前是同事，都在银行工作。",
+          "en": "We used to be colleagues. We both worked at a bank."
+        },
+        {
+          "speaker": "周明",
+          "zh": "你以前在银行工作？",
+          "en": "You used to work at a bank?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "我怎么不知道！",
+          "en": "How did I not know that!"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "我在那儿工作了三年呢。",
+          "en": "I was there for three years."
+        },
+        {
+          "speaker": "周明",
+          "zh": "那你们认识很久了吧？",
+          "en": "So you've known each other a long time?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "都认识十年了，结婚也七年了。",
+          "en": "Ten years now. And married for seven."
+        },
+        {
+          "speaker": "周明",
+          "zh": "十年了，你们还有话说吗？",
+          "en": "After ten years, do you still have things to talk about?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "当然有，他每天都问我晚上吃什么。",
+          "en": "Of course. Every day he asks me what's for dinner."
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "谁要结婚了",
+      "titleEn": "Who's getting married?",
+      "names": [
+        "宋佳",
+        "佳佳",
+        "赵阿姨"
+      ],
+      "lines": [
+        {
+          "speaker": "妈妈",
+          "zh": "佳佳，赵阿姨的女儿下个月结婚，你能回来吗？",
+          "en": "Jiajia, Auntie Zhao's daughter is getting married next month. Can you come home?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "她不是刚工作吗，这么快就结婚了？",
+          "en": "Hasn't she only just started working? She's getting married already?"
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "她跟她男朋友都认识五年了，不早了。",
+          "en": "She and her boyfriend have known each other five years. It's not early."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "好，我回去，你来火车站接我吧。",
+          "en": "OK, I'll come. Pick me up at the station."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "没问题。",
+          "en": "No problem."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "赵阿姨说，欢迎你带男朋友一起来。",
+          "en": "Auntie Zhao says you're welcome to bring your boyfriend."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "妈，我哪儿有男朋友啊？",
+          "en": "Mum, what boyfriend?"
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "所以我着急啊！",
+          "en": "Exactly why I'm worried!"
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "又迟到了",
+      "titleEn": "Late again",
+      "names": [
+        "周明",
+        "郑伟"
+      ],
+      "lines": [
+        {
+          "speaker": "周明",
+          "zh": "你怎么又迟到了？",
+          "en": "How are you late again?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "电影七点半开始，现在都七点三刻了。",
+          "en": "The film started at half past seven. It's a quarter to eight now."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "对不起，我六点一刻就出门了，路上车太多。",
+          "en": "Sorry. I left at a quarter past six, but the traffic was awful."
+        },
+        {
+          "speaker": "周明",
+          "zh": "我在这儿站了半个小时。",
+          "en": "I've been standing here for half an hour."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "我知道，我知道。",
+          "en": "I know, I know."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "下次我差一刻七点就到，不会再迟到了！",
+          "en": "Next time I'll be here at a quarter to seven. I won't be late again!"
+        },
+        {
+          "speaker": "周明",
+          "zh": "你上次也是这么说的。",
+          "en": "That's what you said last time."
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "dialogue",
+      "title": "豆豆对什么感兴趣",
+      "titleEn": "What is Doudou into?",
+      "names": [
+        "唐芳",
+        "杜海",
+        "豆豆"
+      ],
+      "lines": [
+        {
+          "speaker": "唐芳",
+          "zh": "我们儿子豆豆对学习一点儿也不感兴趣，怎么办？",
+          "en": "Our Doudou has zero interest in learning anything. What do we do?"
+        },
+        {
+          "speaker": "杜海",
+          "zh": "谁说的？",
+          "en": "Says who?"
+        },
+        {
+          "speaker": "杜海",
+          "zh": "他上个月不是学游泳了吗？",
+          "en": "Didn't he take up swimming last month?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "你知道他学了多久吗？",
+          "en": "Do you know how long he kept that up?"
+        },
+        {
+          "speaker": "杜海",
+          "zh": "一个月？",
+          "en": "A month?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "半个小时！",
+          "en": "Half an hour!"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "他说水太冷，就再也不去了。",
+          "en": "He said the water was too cold and never went back."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "其实他也有感兴趣的事情。",
+          "en": "Actually, there is something he's interested in."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "吃蛋糕，他能吃很久。",
+          "en": "Eating cake. He can keep that up for ages."
+        }
+      ]
+    }
+  ]
+}

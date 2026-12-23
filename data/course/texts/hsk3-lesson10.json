@@ -1,0 +1,224 @@
+{
+  "level": 3,
+  "lesson": 10,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "哥哥的个子",
+      "titleEn": "How tall he is",
+      "names": [
+        "豆豆",
+        "天天"
+      ],
+      "lines": [
+        {
+          "speaker": "豆豆",
+          "zh": "天天哥哥，你的个子怎么这么高？",
+          "en": "Tiantian, how come you're so tall?"
+        },
+        {
+          "speaker": "天天",
+          "zh": "高吗？",
+          "en": "Am I?"
+        },
+        {
+          "speaker": "天天",
+          "zh": "我是我们班最矮的。",
+          "en": "I'm the shortest in my class."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "那你的同学比我爸爸还高吗？",
+          "en": "So are your classmates taller than my daddy?"
+        },
+        {
+          "speaker": "天天",
+          "zh": "哈哈，没有，他们就比我高一点儿。",
+          "en": "Ha, no. They're just a little taller than me."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "上学好玩儿吗？",
+          "en": "Is school fun?"
+        },
+        {
+          "speaker": "天天",
+          "zh": "体育课好玩儿，历史也不错，但是数学比历史难多了。",
+          "en": "PE is fun, and history's not bad. But maths is way harder than history."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "数学我会，一二三四五六七八九十！",
+          "en": "I can do maths. One two three four five six seven eight nine ten!"
+        },
+        {
+          "speaker": "天天",
+          "zh": "你比我聪明多了。",
+          "en": "You're much smarter than me."
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "一辆旧自行车",
+      "titleEn": "An old bike",
+      "names": [
+        "郑伟",
+        "周明"
+      ],
+      "lines": [
+        {
+          "speaker": "郑伟",
+          "zh": "你怎么买了一辆这么旧的自行车？",
+          "en": "Why on earth did you buy such an old bike?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "一百多块，比新的便宜多了。",
+          "en": "It was only a hundred and something. Way cheaper than a new one."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "你不是每天坐公共汽车上班吗？",
+          "en": "Don't you take the bus to work every day?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "公司离家不远，骑车二十多分钟就到了，比坐车方便。",
+          "en": "The office isn't far. It's twenty-odd minutes by bike, easier than the bus."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "这辆车比你还老吧？",
+          "en": "This thing must be older than you are."
+        },
+        {
+          "speaker": "周明",
+          "zh": "旧一点儿没关系，能骑就可以。",
+          "en": "I don't mind it being a bit old, as long as it goes."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "那让我骑一下。",
+          "en": "Then let me have a go."
+        },
+        {
+          "speaker": "周明",
+          "zh": "你？",
+          "en": "You?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "这辆车会害怕的。",
+          "en": "You'd scare the bike."
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "又要换地方",
+      "titleEn": "Moving again",
+      "names": [
+        "宋佳",
+        "佳佳"
+      ],
+      "lines": [
+        {
+          "speaker": "妈妈",
+          "zh": "佳佳，你怎么又要换地方住？",
+          "en": "Jiajia, why are you moving again?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "现在的房子离公司太远了，每天路上要两个多小时。",
+          "en": "My place now is too far from the office. I'm on the road more than two hours a day."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "公司附近的房子一定很贵吧？",
+          "en": "Flats near the office must be expensive."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "我问了中介，比现在的贵一点儿，一个月多四五百块。",
+          "en": "I asked an agent. A bit more than now, four or five hundred extra a month."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "四五百！",
+          "en": "Four or five hundred!"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "但是上班方便得多，我每天能多睡一个小时。",
+          "en": "But getting to work is so much easier. I'd get an extra hour of sleep every day."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "那你少买几件衣服吧。",
+          "en": "Then buy fewer clothes."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "睡得好，穿旧衣服也漂亮。",
+          "en": "If I sleep well, I'll look good in old ones too."
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "dialogue",
+      "title": "安静的地方",
+      "titleEn": "A quiet place",
+      "names": [
+        "宋佳",
+        "宋小姐"
+      ],
+      "lines": [
+        {
+          "speaker": "中介",
+          "zh": "宋小姐，这个地方怎么样？",
+          "en": "Miss Song, how do you like the place?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "房间比我现在住的大一些，但是有点儿旧。",
+          "en": "The rooms are a bit bigger than where I live now, but it's rather old."
+        },
+        {
+          "speaker": "中介",
+          "zh": "房子是旧了一点儿，但是环境好，附近有公园，还有两三个超市。",
+          "en": "It's a little old, yes, but it's a nice area. There's a park nearby and two or three supermarkets."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "我主要是想找一个安静的地方。",
+          "en": "Mainly I'm looking for somewhere quiet."
+        },
+        {
+          "speaker": "中介",
+          "zh": "放心，这儿特别安静。",
+          "en": "Don't worry. It's very quiet here."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "那楼上现在在做什么？",
+          "en": "Then what's going on upstairs right now?"
+        },
+        {
+          "speaker": "中介",
+          "zh": "哦，楼上的孩子在学跳舞，八点就不跳了。",
+          "en": "Oh, the kid upstairs is learning to dance. She stops at eight."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "每天都跳到八点吗？",
+          "en": "Until eight, every day?"
+        }
+      ]
+    }
+  ]
+}

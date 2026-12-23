@@ -1,0 +1,221 @@
+{
+  "level": 3,
+  "lesson": 18,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "关于会议的想法",
+      "titleEn": "An idea about meetings",
+      "names": [
+        "宋佳",
+        "方晴"
+      ],
+      "lines": [
+        {
+          "speaker": "宋佳",
+          "zh": "方晴，我想向经理说一个想法，是关于会议的。",
+          "en": "Fang Qing, I want to put an idea to the manager. It's about meetings."
+        },
+        {
+          "speaker": "方晴",
+          "zh": "会议怎么了？",
+          "en": "What about them?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "我们每个星期开五次会，太多了。",
+          "en": "We have five meetings a week. That's too many."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "我觉得只要把问题写清楚，发电子邮件就可以了。",
+          "en": "I think as long as we write the issue out clearly, an email would do."
+        },
+        {
+          "speaker": "方晴",
+          "zh": "你才来了半年，就要去跟经理说这个？",
+          "en": "You've been here half a year and you're going to tell the manager that?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "这是个好机会啊，我相信经理会同意的。",
+          "en": "It's a good opportunity! I'm sure the manager will agree."
+        },
+        {
+          "speaker": "方晴",
+          "zh": "你知道每个星期开五次会是谁决定的吗？",
+          "en": "Do you know who decided on five meetings a week?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "是经理？",
+          "en": "...The manager?"
+        },
+        {
+          "speaker": "方晴",
+          "zh": "对，你去吧，我相信你。",
+          "en": "Yep. Off you go. I believe in you."
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "豆豆的问题",
+      "titleEn": "Doudou's questions",
+      "names": [
+        "豆豆",
+        "唐芳"
+      ],
+      "lines": [
+        {
+          "speaker": "豆豆",
+          "zh": "妈妈，鱼睡觉吗？",
+          "en": "Mummy, do fish sleep?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "睡啊，动物都要睡觉。",
+          "en": "Of course. All animals need sleep."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "那它们睡觉的时候，眼睛为什么开着？",
+          "en": "Then why are their eyes open when they sleep?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "嗯，这是鱼的特点吧。",
+          "en": "Hmm... I suppose that's just how fish are."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "我们家那只小猫的嘴为什么总是在动？",
+          "en": "Why is our kitten's mouth always moving?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "因为它想吃鱼。",
+          "en": "Because it wants to eat the fish."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "那熊猫为什么是黑色和白色的？",
+          "en": "Then why are pandas only black and white?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "这个你去问爸爸。",
+          "en": "Go and ask Daddy that one."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "爸爸说，只要是关于动物的问题，就来问你。",
+          "en": "Daddy said anything about animals, I should ask you."
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "有名的面条",
+      "titleEn": "The famous noodles",
+      "names": [
+        "杰克",
+        "郑伟"
+      ],
+      "lines": [
+        {
+          "speaker": "杰克",
+          "zh": "郑伟，你说的那家有名的饭馆在哪儿啊？",
+          "en": "Zheng Wei, where is this famous restaurant of yours?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "向前走一段路就到了。",
+          "en": "Just a little way further on."
+        },
+        {
+          "speaker": "杰克",
+          "zh": "你二十分钟以前也是这么说的。",
+          "en": "That's what you said twenty minutes ago."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "相信我，那儿的面条不但好吃，而且便宜。",
+          "en": "Trust me. The noodles there aren't just good, they're cheap too."
+        },
+        {
+          "speaker": "杰克",
+          "zh": "我们已经走了一万米了吧！",
+          "en": "We must have walked ten thousand metres by now!"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "哪儿有一万米？",
+          "en": "Ten thousand? Hardly."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "你慢慢地走，别着急。",
+          "en": "Take it slowly. No rush."
+        },
+        {
+          "speaker": "杰克",
+          "zh": "我饿得走不动了。",
+          "en": "I'm too hungry to walk any further."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "哎，到了！",
+          "en": "Hey, here we are!"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "奇怪，今天怎么关门了？",
+          "en": "That's odd. Why is it closed today?"
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "passage",
+      "title": "奇怪的熊猫",
+      "titleEn": "The peculiar panda",
+      "names": [
+        "中国"
+      ],
+      "lines": [
+        {
+          "zh": "熊猫是一种很奇怪的动物。",
+          "en": "The panda is a very odd kind of animal."
+        },
+        {
+          "zh": "世界上有那么多国家，熊猫的家只在中国。",
+          "en": "Of all the countries in the world, pandas are at home only in China."
+        },
+        {
+          "zh": "它最大的特点是身上就两种颜色，黑的和白的，眼睛总像没睡好觉一样。",
+          "en": "Its most striking feature is that it comes in just two colours, black and white, and its eyes always look like it hasn't slept."
+        },
+        {
+          "zh": "它长得很胖，每天吃十几公斤东西，除了吃就是睡。",
+          "en": "It's fat, eats a dozen or more kilos a day, and when it isn't eating, it's sleeping."
+        },
+        {
+          "zh": "我第一次在动物园看到熊猫的时候，一只熊猫正坐在地上安静地吃东西，谁叫它，它都不看。",
+          "en": "The first time I saw pandas at the zoo, one was sitting on the ground quietly eating. Whoever called out to it, it didn't look up."
+        },
+        {
+          "zh": "我站在那儿看了半个小时。",
+          "en": "I stood there watching for half an hour."
+        },
+        {
+          "zh": "说真的，我有点儿想过它那样的生活。",
+          "en": "Honestly, I rather fancy that life myself."
+        }
+      ]
+    }
+  ]
+}

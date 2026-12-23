@@ -1,0 +1,225 @@
+{
+  "level": 3,
+  "lesson": 5,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "裤子小了",
+      "titleEn": "The trousers shrank",
+      "names": [
+        "周明",
+        "郑伟"
+      ],
+      "lines": [
+        {
+          "speaker": "郑伟",
+          "zh": "周明，你看，这条裤子去年穿还很舒服，现在小了。",
+          "en": "Zhou Ming, look. These trousers fitted fine last year, and now they're too small."
+        },
+        {
+          "speaker": "周明",
+          "zh": "不是裤子小了，是你胖了。",
+          "en": "The trousers didn't shrink. You grew."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "好吧，我最近是越来越胖了。",
+          "en": "All right, I have been getting fatter lately."
+        },
+        {
+          "speaker": "周明",
+          "zh": "你每天晚上坐着玩游戏，还吃那么多面包，当然会胖。",
+          "en": "You sit and play games every night and eat all that bread. Of course you have."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "那怎么办？",
+          "en": "So what do I do?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "明天早上跟我去跑步吧。",
+          "en": "Come running with me tomorrow morning."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "明天早上可能下雨…",
+          "en": "It might rain tomorrow morning..."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "我还是去买条新裤子吧。",
+          "en": "I think I'll just go and buy new trousers."
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "发烧了还上班",
+      "titleEn": "At work with a fever",
+      "names": [
+        "周明",
+        "唐芳",
+        "郑伟"
+      ],
+      "lines": [
+        {
+          "speaker": "唐芳",
+          "zh": "周明，你今天怎么了，一直不说话？",
+          "en": "Zhou Ming, what's up with you today? You haven't said a word."
+        },
+        {
+          "speaker": "周明",
+          "zh": "我感冒了，昨天晚上还发烧了。",
+          "en": "I've got a cold. I had a fever last night too."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "发烧了还来上班？",
+          "en": "And you still came to work with a fever?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "快回家休息吧。",
+          "en": "Go home and rest."
+        },
+        {
+          "speaker": "周明",
+          "zh": "不用，我吃药了，现在好多了。",
+          "en": "No need. I took some medicine and I'm much better now."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "你家里有人照顾你吗？",
+          "en": "Is there anyone at home to look after you?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "有，跟我一起住的郑伟。",
+          "en": "Yes, Zheng Wei, my flatmate."
+        },
+        {
+          "speaker": "周明",
+          "zh": "但是他只会说“多喝热水”。",
+          "en": "But all he ever says is \"drink more hot water\"."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "哈哈，他说得也对，我去给你拿杯热水。",
+          "en": "Ha! Well, he's not wrong. I'll go and get you a cup of hot water."
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "春天来了",
+      "titleEn": "Spring is here",
+      "names": [
+        "唐芳",
+        "杜海"
+      ],
+      "lines": [
+        {
+          "speaker": "唐芳",
+          "zh": "你看，楼下的草都绿了，春天来了。",
+          "en": "Look, the grass downstairs has all turned green. Spring is here."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "是啊，天气越来越好了。",
+          "en": "Yeah, the weather keeps getting nicer."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "我最喜欢这个季节，不冷也不热。",
+          "en": "This is my favourite season. Not cold, not hot."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "我知道你还想说什么：春天来了，要买新裙子了。",
+          "en": "And I know what you're about to say: spring is here, time to buy a new skirt."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "你怎么知道？",
+          "en": "How did you know?"
+        },
+        {
+          "speaker": "杜海",
+          "zh": "你每年春天都这么说。",
+          "en": "You say it every spring."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "到了夏天，你说天热了，要买新裙子了。",
+          "en": "Then summer comes and you say it's got hot, time to buy a new skirt."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "当然，一个季节有一个季节的裙子嘛！",
+          "en": "Of course. Every season has its own skirts!"
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "dialogue",
+      "title": "一张照片",
+      "titleEn": "One photo",
+      "names": [
+        "宋佳",
+        "佳佳"
+      ],
+      "lines": [
+        {
+          "speaker": "妈妈",
+          "zh": "佳佳，你昨天给我的那张照片，我看了。",
+          "en": "Jiajia, I looked at that photo you sent me yesterday."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "你怎么越来越瘦了？",
+          "en": "Why are you getting thinner and thinner?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "妈，我没瘦，是那条裙子的问题。",
+          "en": "Mum, I'm not thinner. It's that skirt."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "最近工作忙不忙？",
+          "en": "Has work been busy lately?"
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "你一个人在北京，没有人照顾你。",
+          "en": "You're in Beijing all by yourself, with nobody to look after you."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "不用为我着急，我每天都吃得很好。",
+          "en": "Don't fret over me. I eat well every day."
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "真的吗？",
+          "en": "Really?"
+        },
+        {
+          "speaker": "妈妈",
+          "zh": "那你再给我一张照片，要你吃饭的！",
+          "en": "Then send me another photo. One of you eating!"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "好好好，我现在就去吃。",
+          "en": "All right, all right. I'll go and eat right now."
+        }
+      ]
+    }
+  ]
+}
