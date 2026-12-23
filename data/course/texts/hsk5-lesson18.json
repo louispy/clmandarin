@@ -1,0 +1,113 @@
+{
+  "level": 5,
+  "lesson": 18,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "passage",
+      "title": "我选了猩猩",
+      "titleEn": "I picked the ape",
+      "names": [
+        "周明"
+      ],
+      "lines": [
+        {
+          "zh": "周末，周明和我去美术馆看了一个抽象画展。",
+          "en": "At the weekend, Zhou Ming and I went to an abstract art show at the gallery."
+        },
+        {
+          "zh": "古典派的画我还能欣赏：一个人、一棵树，画得像不像，一眼就看得出来。",
+          "en": "Classical painting I can appreciate: a person, a tree, and you can tell at a glance whether it looks like one."
+        },
+        {
+          "zh": "可是抽象派的作品好像没有任何规则：一块大大的布上，颜色洒得到处都是，像是谁不小心弄脏的。",
+          "en": "But abstract works don't seem to follow any rules at all: a great big canvas with colour splashed all over it, as if somebody had made a mess by accident."
+        },
+        {
+          "zh": "有一幅画极其神秘，周明看了半天，小声说，这不就是小孩子的涂鸦吗。",
+          "en": "One painting was extremely mysterious. Zhou Ming stared at it for ages and whispered, \"Isn't this just a little kid's scribble?\""
+        },
+        {
+          "zh": "说真的，有几幅我觉得不但不美，还有点儿丑陋。",
+          "en": "To be honest, a few of them struck me as not just unlovely but a bit ugly."
+        },
+        {
+          "zh": "回家以后，我们正好在一个艺术频道上看到一个节目，话题就是抽象艺术到底美不美。",
+          "en": "When we got home, we happened to catch a programme on an arts channel on that very subject: is abstract art actually beautiful?"
+        },
+        {
+          "zh": "节目组设计了一个小游戏。",
+          "en": "The programme's team had set up a little game."
+        },
+        {
+          "zh": "记者拿着麦克风站在街上，身边放着一组画，一共六幅。",
+          "en": "A reporter stood in the street with a microphone, and next to her was a set of six paintings."
+        },
+        {
+          "zh": "其中一幅出自一位有名的抽象派画家，其余五幅，有的是业余爱好者画的，有的是一岁的婴儿随手画的，还有一幅是动物园里的一只猩猩挥着画笔画出来的。",
+          "en": "One of them was by a well-known abstract painter. Of the other five, some were by amateurs, some had been dashed off by a one-year-old baby, and one had been painted by an ape at the zoo waving a brush about."
+        },
+        {
+          "zh": "六幅画上都没有签名，谁也不知道作者的身份。",
+          "en": "None of the six was signed, so nobody knew who had made which."
+        },
+        {
+          "zh": "记者请路过的人分辨，哪一幅才是画家的作品。",
+          "en": "The reporter asked passers-by to work out which one was the real painter's."
+        },
+        {
+          "zh": "电视下面的字幕写着每个人的选择。",
+          "en": "The subtitles at the bottom of the screen showed what each person chose."
+        },
+        {
+          "zh": "我和周明也坐在沙发上猜了起来，他选了第二幅，我选了第五幅。",
+          "en": "Zhou Ming and I started guessing from the sofa too. He went for number two, and I went for number five."
+        },
+        {
+          "zh": "最后，节目组一幅一幅地确认了作者。",
+          "en": "At the end, the team went through the paintings one by one and confirmed who had made each."
+        },
+        {
+          "zh": "结果让人吃惊：大部分人都选对了，周明也对了，只有我选了猩猩。",
+          "en": "The result was a surprise: most people had got it right, and so had Zhou Ming. I was the one who'd picked the ape."
+        },
+        {
+          "zh": "可见，画家的作品和随手的涂鸦，哪怕看起来差不多，人们还是感觉得出不同。",
+          "en": "Which goes to show that even when a painter's work and a random scribble look much the same, people can still feel the difference."
+        },
+        {
+          "zh": "节目的最后放了一段画家自己的录音。",
+          "en": "The programme closed with a recording of the painter himself."
+        },
+        {
+          "zh": "他说，画里的每一个元素都不是自由乱放的。",
+          "en": "Not one element in a painting, he said, is just put wherever he likes."
+        },
+        {
+          "zh": "哪个区域颜色活跃，哪个区域安静，他常常要调整很多次位置，才能把整幅画的布局决定下来。",
+          "en": "Which area is lively with colour and which is quiet: he often shifts things around many times before he settles the layout of the whole picture."
+        },
+        {
+          "zh": "他还说，抽象画就像只有乐器、没有歌词的音乐，你不用问它有什么含意，只要问自己听了有什么感觉。",
+          "en": "He also said an abstract painting is like music that is all instruments and no words: you don't need to ask what it means, only what you feel when you hear it."
+        },
+        {
+          "zh": "一个电视节目当然不是什么科学证据，目前也没有人说得清美到底有没有标准。",
+          "en": "One TV programme is hardly scientific evidence, of course, and for now nobody can really say whether beauty has a standard."
+        },
+        {
+          "zh": "但事实是，现在再想起美术馆里那幅像涂鸦的画，我已经不敢随便笑了。",
+          "en": "But the fact is, when I think back now to that scribble of a painting in the gallery, I don't dare laugh so easily."
+        },
+        {
+          "zh": "周明说，下个周末我们再去看一次吧。",
+          "en": "Zhou Ming said we should go and see the show again next weekend."
+        },
+        {
+          "zh": "我说行，不过这次你先别说话，让我自己看。",
+          "en": "Fine, I said, but this time keep quiet and let me look for myself."
+        }
+      ]
+    }
+  ]
+}

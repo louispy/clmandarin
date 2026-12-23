@@ -1,0 +1,130 @@
+{
+  "level": 5,
+  "lesson": 8,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "passage",
+      "title": "猴子的三和四",
+      "titleEn": "The monkeys' three and four",
+      "names": [
+        "庄子",
+        "郑伟"
+      ],
+      "lines": [
+        {
+          "zh": "成语是汉语词汇里很特别的一部分。",
+          "en": "Idioms are a very special part of the Chinese vocabulary."
+        },
+        {
+          "zh": "它的结构是固定的，四个字是一个整体，不能随便换，也不能随便加。",
+          "en": "Their structure is fixed. The four characters form a whole: you can't swap one out as you please, or add one."
+        },
+        {
+          "zh": "它的意思也常常不能只看字面，得综合后面那个完整的故事来理解。",
+          "en": "Often you can't get the meaning from the characters alone, either. You have to take the whole story behind it into account."
+        },
+        {
+          "zh": "“朝三暮四”就是一个好例子。",
+          "en": "\"Three at dawn, four at dusk\" is a good example."
+        },
+        {
+          "zh": "两千多年前，有一位哲学家叫庄子，他讲过这样一则寓言。",
+          "en": "More than two thousand years ago, the philosopher Zhuangzi told this fable."
+        },
+        {
+          "zh": "有位老人喂养了一大群猴子。",
+          "en": "There was an old man who kept a large troop of monkeys."
+        },
+        {
+          "zh": "别人养宠物是为了玩儿，他却把猴子当成家人。",
+          "en": "Other people keep pets for fun, but he treated his monkeys as family."
+        },
+        {
+          "zh": "相处的时间长了，人和猴子互相都很了解。",
+          "en": "After so long together, man and monkeys understood each other well."
+        },
+        {
+          "zh": "老人一看猴子的表情和行为，就知道它们想要什么，他说的话，对方似乎也都听得懂。",
+          "en": "One look at the monkeys' faces and behaviour told the old man what they wanted, and they in turn seemed to understand everything he said."
+        },
+        {
+          "zh": "可是猴子不像猪，给什么吃什么。",
+          "en": "But monkeys aren't like pigs, which eat whatever they're given."
+        },
+        {
+          "zh": "它们又调皮又淘气，吃得还特别多。",
+          "en": "They were naughty and full of mischief, and they ate an awful lot too."
+        },
+        {
+          "zh": "老人的家庭并不富，没有多少财产。",
+          "en": "The old man's household was not a rich one, and he had little property."
+        },
+        {
+          "zh": "为了猴子，他一直节省自己的消费，每天只吃两个馒头，把蔬菜和粮食都留给它们。",
+          "en": "For the monkeys' sake he cut his own spending year after year, living on two steamed buns a day and leaving the vegetables and grain for them."
+        },
+        {
+          "zh": "即使这样，有一年粮食还是不足了，老人不得不限制猴子每天吃的东西。",
+          "en": "Even so, one year there still wasn't enough grain, and the old man had to limit what the monkeys ate each day."
+        },
+        {
+          "zh": "猴子最爱吃橡子，那是一种树的果实。",
+          "en": "What the monkeys loved best were acorns, the fruit of a kind of tree."
+        },
+        {
+          "zh": "老人跟猴子们商量：以后每天早上给你们三颗橡子，晚上给四颗，好不好？",
+          "en": "The old man put it to the monkeys: from now on I'll give you three acorns every morning and four every evening. How about that?"
+        },
+        {
+          "zh": "猴子们一听，觉得自己吃亏了，气得跳来跳去，叫个不停。",
+          "en": "The moment they heard it, the monkeys felt cheated. They leapt about in a rage, shrieking without end."
+        },
+        {
+          "zh": "老人想来想去，换了一种方式安慰它们：要不这样，早上四颗，晚上三颗，怎么样？",
+          "en": "The old man thought it over and over, then tried soothing them another way: or how about this, four in the morning and three in the evening?"
+        },
+        {
+          "zh": "猴子们听说早上多了一颗，一个个显得格外高兴，马上安静了下来。",
+          "en": "Hearing there was one more in the morning, the monkeys all looked extremely pleased and quietened down at once."
+        },
+        {
+          "zh": "橡子一颗也没多，猴子倒满意了。",
+          "en": "Not one acorn had been added, and yet the monkeys were satisfied."
+        },
+        {
+          "zh": "庄子讲这个故事，本来是想说，很多人就像那群猴子，只看得见眼前，为了一件其实没有变的事情生气或者高兴。",
+          "en": "Zhuangzi's original point was that many people are like those monkeys: they see only what's in front of them, and get angry or happy over something that hasn't actually changed."
+        },
+        {
+          "zh": "可是后来，人们慢慢忘了故事里的情景，只记住了“三”和“四”换来换去。",
+          "en": "But over time people gradually forgot the scene in the story and remembered only the \"three\" and \"four\" swapping back and forth."
+        },
+        {
+          "zh": "于是在今天的汉语里，“朝三暮四”说的是一个人常常改变主意，尤其是在感情上，今天喜欢这个，明天喜欢那个。",
+          "en": "So in today's Chinese the phrase describes someone who keeps changing their mind, especially in love: keen on one person today, another tomorrow."
+        },
+        {
+          "zh": "我的朋友郑伟倒不是这种人，可是他点菜的时候就是这样。",
+          "en": "My friend Zheng Wei isn't that kind of person, but that's exactly how he orders food."
+        },
+        {
+          "zh": "上星期我们一起吃晚饭，他先要了豆腐，又说想吃加辣椒的土豆，过了一分钟，把土豆换成了玉米，最后还加了香肠和花生。",
+          "en": "Last week we had dinner together. First he ordered tofu, then said he fancied potatoes with chillies; a minute later he swapped the potatoes for sweetcorn, and finally added sausage and peanuts."
+        },
+        {
+          "zh": "服务员改来改去，笑着说，哈，您这才叫朝三暮四呢。",
+          "en": "The waiter, crossing out and rewriting, laughed: \"Ha, now that's what I call three at dawn, four at dusk.\""
+        },
+        {
+          "zh": "我们俩认识很多年了，彼此说话从来不客气，我就告诉他，他跟那群猴子没什么不同。",
+          "en": "The two of us have known each other for years and never bother being polite, so I told him he was no different from those monkeys."
+        },
+        {
+          "zh": "郑伟一点儿也不脸红，说他就是猴子，多一颗是一颗。",
+          "en": "Zheng Wei didn't even blush. Fine, he said, he was a monkey, and one more acorn is one more acorn."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "level": 5,
+  "lesson": 9,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "passage",
+      "title": "课本外面的鲁迅",
+      "titleEn": "Lu Xun, outside the textbook",
+      "names": [
+        "鲁迅",
+        "北京",
+        "绍兴"
+      ],
+      "extraWords": [
+        {
+          "hanzi": "博物馆",
+          "pinyin": "bówùguǎn",
+          "en": "museum"
+        }
+      ],
+      "lines": [
+        {
+          "zh": "上中学的时候，学校集体带我们参观过北京的鲁迅博物馆。",
+          "en": "When I was in secondary school, the whole school was taken on a trip to the Lu Xun Museum in Beijing."
+        },
+        {
+          "zh": "那时候我对鲁迅的印象全部来自课本：他是中国近代以来最重要的文学家之一，写作上的表现非常突出。",
+          "en": "Back then, everything I knew about Lu Xun came from the textbook: one of the most important Chinese writers of modern times, with an outstanding body of work."
+        },
+        {
+          "zh": "老师说，在那个人口四亿多的国家里，他批评旧制度，为普通人的权利说话，从来不怕有权力的人。",
+          "en": "Our teacher said that in a country of more than four hundred million people, he attacked the old system, spoke up for ordinary people's rights and was never afraid of those in power."
+        },
+        {
+          "zh": "课本照片上的他从来不笑，如果让我形容，我只能想到一个“冷”字。",
+          "en": "In the textbook photos he never smiles. If you'd asked me to describe him, the only word I had was \"cold\"."
+        },
+        {
+          "zh": "这样的形象当然让人尊重，可是说真的，也让人觉得离自己很远。",
+          "en": "You can't help respecting a figure like that. But honestly, he also felt a very long way away."
+        },
+        {
+          "zh": "今年秋天，我自己又去了一次。",
+          "en": "This autumn I went back on my own."
+        },
+        {
+          "zh": "博物馆位于北京西边的一条胡同里，旁边的小院子是鲁迅曾经住过的地方，房子是他亲自画图改建的。",
+          "en": "The museum sits in a hutong in the west of Beijing. The little courtyard next door is where Lu Xun once lived, in a house rebuilt to plans he drew himself."
+        },
+        {
+          "zh": "那天参观的人不多，平均一个房间里只有两三个人，我可以慢慢地看。",
+          "en": "There weren't many visitors that day, two or three to a room on average, so I could take my time."
+        },
+        {
+          "zh": "博物馆里保存着他的日记和很多别的资料。",
+          "en": "The museum keeps his diaries and a great many other papers."
+        },
+        {
+          "zh": "让我吃惊的是，日记里很少谈学问，记的常常是今天买了什么书、谁来了、去哪儿吃了饭。",
+          "en": "What surprised me was how little the diaries say about scholarship. Mostly they note which books he bought that day, who dropped by and where he went to eat."
+        },
+        {
+          "zh": "我原来以为他不爱交际，其实他又好客又大方，常常呼朋唤友，在家里或者饭馆里招待客人。",
+          "en": "I'd assumed he wasn't the sociable type. In fact he was a warm and generous host, forever rounding up friends and treating them at home or at a restaurant."
+        },
+        {
+          "zh": "他去的不都是豪华的高档饭店，胡同里的小饭馆他也常常光临。",
+          "en": "And it wasn't all grand, expensive places. He was just as much a regular at the little hutong restaurants."
+        },
+        {
+          "zh": "作为绍兴人，他喜欢地道的绍兴菜，对吃很讲究，算得上是个行家。",
+          "en": "As a Shaoxing man he loved proper Shaoxing cooking. He was particular about food, and you could fairly call him a connoisseur."
+        },
+        {
+          "zh": "他最爱的是甜点心。",
+          "en": "What he loved most were sweet pastries."
+        },
+        {
+          "zh": "听说他的胃一直不好，明明知道吃多了胃会难受，可是胃口一来就管不住自己。",
+          "en": "His stomach was said to be bad all his life. He knew perfectly well that too many would make it hurt, but once his appetite kicked in he couldn't stop himself."
+        },
+        {
+          "zh": "医生让他戒烟，他也一直没戒掉。",
+          "en": "His doctors urged him to give up smoking, and he never managed that either."
+        },
+        {
+          "zh": "更让我想不到的是，他还是个很时尚的人。",
+          "en": "What I expected even less: he was a man of fashion."
+        },
+        {
+          "zh": "他爱看电影，对画有自己的见解，连自己的书印成什么样子，也常常亲自决定。",
+          "en": "He loved the cinema, had his own views on art, and often decided for himself how his own books should look in print."
+        },
+        {
+          "zh": "看到这里，我一下子笑了。",
+          "en": "At that point I couldn't help smiling."
+        },
+        {
+          "zh": "课本里那个从来不笑的文学家，原来也会为了一块点心高兴，也会不听医生的话。",
+          "en": "So the unsmiling writer in the textbook could be made happy by a pastry, and could ignore his doctor like anyone else."
+        },
+        {
+          "zh": "这并没有让我觉得他变小了，反而让我第一次想好好读读他的书。",
+          "en": "It didn't make him smaller in my eyes. If anything, for the first time I actually wanted to sit down and read him."
+        },
+        {
+          "zh": "走出博物馆的时候，天快黑了。",
+          "en": "By the time I came out of the museum it was getting dark."
+        },
+        {
+          "zh": "胡同里的灯光有些朦胧，不知道谁家在放一首老歌，声音悠悠的。",
+          "en": "The lamplight in the hutong was hazy, and from some house or other an old song drifted out, slow and long."
+        },
+        {
+          "zh": "我忽然觉得，如果这时候鲁迅从旁边的院子里走出来，手里也许正拿着一包刚买的点心。",
+          "en": "And it struck me that if Lu Xun walked out of the courtyard next door just then, he might well be carrying a bag of pastries he'd just bought."
+        }
+      ]
+    }
+  ]
+}

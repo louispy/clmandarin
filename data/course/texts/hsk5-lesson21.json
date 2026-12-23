@@ -1,0 +1,145 @@
+{
+  "level": 5,
+  "lesson": 21,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "passage",
+      "title": "汉字叔叔",
+      "titleEn": "Uncle Hanzi",
+      "names": [
+        "豆豆"
+      ],
+      "lines": [
+        {
+          "zh": "元旦放假那天，儿子豆豆又为写汉字的事哭了。",
+          "en": "On New Year's Day, with school off, my son Doudou was in tears over his characters again."
+        },
+        {
+          "zh": "老师让他把“心”字写二十遍，他一边写一边问我，为什么“心”是这个样子。",
+          "en": "His teacher had told him to write 心, \"heart\", twenty times, and as he wrote he asked me why it looks the way it does."
+        },
+        {
+          "zh": "我回答不出来，只好说，别问了，硬记吧。",
+          "en": "I had no answer, so all I could say was: stop asking and just force it into your head."
+        },
+        {
+          "zh": "说完我自己也觉得遗憾：我小时候就是这样死记硬背过来的，现在又让孩子再痛苦一次。",
+          "en": "I regretted it as soon as I'd said it. Rote learning is how I got through as a child, and here I was putting my own kid through the same misery."
+        },
+        {
+          "zh": "我上学的时候，物理、化学、政治，哪一门不是这样背下来的？",
+          "en": "Physics, chemistry, politics: was there a single subject at school I didn't learn that way?"
+        },
+        {
+          "zh": "那天晚上，我偶然在微博上看到有人称赞一个网站，说在那里输入任何一个汉字，就能查询到它几千年来的演变。",
+          "en": "That evening I happened to see someone on Weibo praising a website where you type in any character and look up how it has evolved over thousands of years."
+        },
+        {
+          "zh": "我输入了一个“心”字。",
+          "en": "I typed in 心."
+        },
+        {
+          "zh": "最初的“心”，画的原来就是一颗心脏。",
+          "en": "The earliest 心, it turns out, was simply a drawing of a heart."
+        },
+        {
+          "zh": "豆豆看得眼睛都不动了，又让我搜索“马”“鱼”和“山”。",
+          "en": "Doudou couldn't take his eyes off it, and made me search for \"horse\", \"fish\" and \"mountain\" too."
+        },
+        {
+          "zh": "创办这个网站的是一个美国人，中国网友都称呼他“汉字叔叔”。",
+          "en": "The man who set the site up is an American. Chinese internet users all call him \"Uncle Hanzi\"."
+        },
+        {
+          "zh": "他大学学的是物理，二十多岁才开始学中文。",
+          "en": "He studied physics at university and only started learning Chinese in his twenties."
+        },
+        {
+          "zh": "对一个习惯了讲逻辑的人来说，汉字太难了：几千个字，好像互相之间没有任何关系，除了死记硬背没有别的办法。",
+          "en": "For someone used to things being logical, characters were brutal: thousands of them, seemingly unrelated to one another, with no way in except rote memorisation."
+        },
+        {
+          "zh": "他不愿意这样学，总在思考，每个字为什么要这样写。",
+          "en": "He refused to learn like that, and kept wondering why each character is written the way it is."
+        },
+        {
+          "zh": "一个美国人和汉字的情缘，就是从这个问题开始的。",
+          "en": "An American's lifelong bond with Chinese characters began with that question."
+        },
+        {
+          "zh": "后来他发现，只要找到一个字最古老的样子，弄清楚它是怎么一步一步演变过来的，这个字就有了道理，也就不容易忘了。",
+          "en": "Then he found that once you track down a character's oldest form and work out how it changed step by step, the character makes sense, and it sticks."
+        },
+        {
+          "zh": "可是，当时并没有哪一本书能把这些内容都包含进去，他只能一本一本地翻。",
+          "en": "But back then no single book had all of that in it, so he had to go through one book after another."
+        },
+        {
+          "zh": "于是他有了一个梦想：把经典古书里的古汉字都收集起来，做成一个电脑字库，让所有人都能查。",
+          "en": "So he had a dream: gather the ancient characters from the classic old books into a computer database that anyone could search."
+        },
+        {
+          "zh": "这件事他想了很多年，却一直没有真正开始做。",
+          "en": "He thought about it for years without ever really getting started."
+        },
+        {
+          "zh": "四十多岁的时候，他得了一场严重的心脏疾病，差点儿丢了命。",
+          "en": "In his forties, a serious heart condition nearly killed him."
+        },
+        {
+          "zh": "他这才明白，时间不等人，想做的事得抓紧，必须尽快开始。",
+          "en": "Only then did it hit him that time waits for nobody: if there was something he wanted to do, he had to get on with it, and start as soon as he could."
+        },
+        {
+          "zh": "从那以后，他把古字一个一个地输入电脑，一做就是许多年。",
+          "en": "From then on he fed the old characters into the computer one at a time, and kept at it for years."
+        },
+        {
+          "zh": "网站是公开的，对所有人开放，不收一分钱。",
+          "en": "The site is public, open to everyone, and doesn't cost a cent."
+        },
+        {
+          "zh": "它能识别繁体字和简体字，有的字还写着方言里的读法。",
+          "en": "It recognises both traditional and simplified characters, and some entries even give the pronunciation in dialects."
+        },
+        {
+          "zh": "这么大的字库，一个人做，当然不可能没有错误，所以这些年他一直在不停地改，让它一天比一天完善。",
+          "en": "A database that size, built by one man, was never going to be free of mistakes, so all these years he has kept on fixing it, making it a little more complete every day."
+        },
+        {
+          "zh": "后来他在微博上出了名，人们才知道真相：为了这个网站，他几乎花光了自己的钱，日子过得并不轻松。",
+          "en": "Later, when Weibo made him famous, people learned the truth: he had spent almost all his money on the site, and life had not been easy for him."
+        },
+        {
+          "zh": "这些困难他都一个一个克服了。",
+          "en": "He got over those difficulties one by one."
+        },
+        {
+          "zh": "我最佩服的是，他早就到了该退休的年龄，日程却还是排得满满的，仍然在追求年轻时的那个梦想。",
+          "en": "What I admire most is that he's long past retirement age, yet his schedule is still packed, and he's still chasing the dream he had as a young man."
+        },
+        {
+          "zh": "第二天到了单位，我把网站介绍给同事，有个同事还教我下载了一个小插件，浏览网页时遇到不认识的字，点一下就能查。",
+          "en": "At work the next day I told my colleagues about the site, and one of them showed me how to install a little plug-in: when you hit a character you don't know while browsing, one click looks it up."
+        },
+        {
+          "zh": "我这才发现，一个字里有古人的生活，也有古人的哲学。",
+          "en": "That's when I realised that a single character holds the lives of the people who made it, and their philosophy too."
+        },
+        {
+          "zh": "豆豆把他喜欢的古字一个一个复制下来，粘贴到电脑里，谁也不许删除。",
+          "en": "Doudou copies the ancient characters he likes one by one and pastes them into a collection on the computer, which nobody is allowed to delete."
+        },
+        {
+          "zh": "现在豆豆写字偶尔还会叫苦，但他不再问我为什么，而是自己去查。",
+          "en": "He still grumbles now and then when he writes his characters, but he no longer asks me why. He looks it up himself."
+        },
+        {
+          "zh": "上个星期他跑来告诉我，“休”字就是一个人站在树旁边，累了，不想走了。",
+          "en": "Last week he ran up to tell me that 休, \"rest\", is just a person standing next to a tree: tired, and not going any further."
+        }
+      ]
+    }
+  ]
+}

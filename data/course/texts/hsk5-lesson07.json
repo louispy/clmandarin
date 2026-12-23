@@ -1,0 +1,142 @@
+{
+  "level": 5,
+  "lesson": 7,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "passage",
+      "title": "盲人摸象",
+      "titleEn": "The blind men and the elephant",
+      "names": [],
+      "lines": [
+        {
+          "zh": "成语大多只有四个字，省略了很多内容，所以差不多每个成语后面都有一则故事。",
+          "en": "Most idioms are only four characters long and leave a great deal out, which is why nearly every one has a story behind it."
+        },
+        {
+          "zh": "刚学中文的时候，我以为记住拼音的字母和声调就够了，后来才发现，不知道故事，成语是看不懂的。",
+          "en": "When I first started Chinese, I thought knowing the letters and tones of pinyin would be enough. I later found that without the story, you can't make sense of an idiom."
+        },
+        {
+          "zh": "“盲人摸象”就是这样。",
+          "en": "\"Blind men feeling an elephant\" is a case in point."
+        },
+        {
+          "zh": "传说从前有一位很有智慧的国王，他让士兵在城里寻找了几位盲人，又带来一头大象，请盲人们分别摸一摸，再说说大象是什么样子。",
+          "en": "The story goes that there was once a very wise king. He had his soldiers search the city for several blind men and bring in an elephant, then asked each of the men to feel it and say what an elephant was like."
+        },
+        {
+          "zh": "摸到牙齿的人说，大象又长又光，像一根很大的香蕉。",
+          "en": "The one who felt a tusk said an elephant was long and smooth, like an enormous banana."
+        },
+        {
+          "zh": "摸到耳朵的人说他胡说，大象明明是一把大扇子。",
+          "en": "The one who felt an ear said that was nonsense: an elephant was plainly a big fan."
+        },
+        {
+          "zh": "摸到身体的人觉得它又平又高，应该是一面墙。",
+          "en": "The one who felt its body found it flat and tall. It had to be a wall."
+        },
+        {
+          "zh": "摸到尾巴的人最着急，他用十分肯定的语气否定了所有的人，说大象不过是一根绳子。",
+          "en": "The one who felt the tail was the most worked up. In a tone of complete certainty he contradicted them all: an elephant was nothing more than a rope."
+        },
+        {
+          "zh": "几个人谁也不听谁的，吵了半天。",
+          "en": "None of them would listen to the others, and they argued for ages."
+        },
+        {
+          "zh": "国王笑了，说你们谁也没瞎说，可是每个人只摸到了大象的一部分，这样得出的结论当然是片面的。",
+          "en": "The king laughed. None of you is making it up, he said, but each of you has felt only one part of the elephant, so of course your conclusions are one-sided."
+        },
+        {
+          "zh": "现在每次觉得自己完全弄明白了一件事，我都会想起那头大象。",
+          "en": "Nowadays, whenever I feel I've got something completely figured out, I think of that elephant."
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "passage",
+      "title": "射进石头的箭",
+      "titleEn": "The arrow in the stone",
+      "names": [
+        "李广"
+      ],
+      "lines": [
+        {
+          "zh": "两千多年前，有一位将军叫李广，他特别善于射箭，被人们称为“飞将军”。",
+          "en": "More than two thousand years ago there was a general named Li Guang. He was an exceptional archer, and people called him the Flying General."
+        },
+        {
+          "zh": "一天，天快黑的时候，李广带着几个士兵打猎回来。",
+          "en": "One day, as it was getting dark, Li Guang was on his way back from hunting with a few soldiers."
+        },
+        {
+          "zh": "走到山下，路边的草忽然摇了起来。",
+          "en": "At the foot of a hill, the grass by the path suddenly began to shake."
+        },
+        {
+          "zh": "李广一看，草里好像蹲着一只老虎，正对着他们。",
+          "en": "Li Guang looked: there seemed to be a tiger crouching in the grass, facing straight at them."
+        },
+        {
+          "zh": "士兵们吓得不敢动，李广却说不要紧，让大家站在原地别出声。",
+          "en": "The soldiers were too frightened to move, but Li Guang said it was all right and told everyone to stay where they were and keep quiet."
+        },
+        {
+          "zh": "老虎出现得太突然，他没有时间多想。",
+          "en": "The tiger had appeared too suddenly for him to think twice."
+        },
+        {
+          "zh": "他抽出一支箭，摆好姿势，全神贯注地看着那个黑影，尽力一拉，箭飞了出去。",
+          "en": "He drew an arrow, took up his stance, fixed his whole attention on the dark shape, pulled with all his strength, and the arrow flew."
+        },
+        {
+          "zh": "奇怪的是，“老虎”一点儿反应也没有。",
+          "en": "Strangely, the \"tiger\" did not react at all."
+        },
+        {
+          "zh": "天已经黑了，谁也不能确定它死了没有，他们便先回去了。",
+          "en": "It was dark by now and nobody could be sure whether it was dead, so they went back for the night."
+        },
+        {
+          "zh": "第二天一早，大家回到那里一看，都说不出话来。",
+          "en": "First thing next morning they returned to the spot, looked, and were lost for words."
+        },
+        {
+          "zh": "那不是老虎，而是一块大石头，李广的箭深深地射进了石头里，连金属的箭头都看不见了，只有箭杆还留在外面。",
+          "en": "It wasn't a tiger but a big rock. Li Guang's arrow had gone deep into the stone; the metal head was out of sight, and only the shaft was left sticking out."
+        },
+        {
+          "zh": "李广自己也不敢相信，他走回昨天站的地方，又连续射了好几支箭。",
+          "en": "Li Guang could hardly believe it himself. He walked back to where he had stood the day before and shot several more arrows, one after another."
+        },
+        {
+          "zh": "可是这一次，石头太硬了，箭一碰到它就掉在地上，有一根箭杆还碎成了两半。",
+          "en": "But this time the stone was too hard. The arrows dropped to the ground the instant they hit it, and one shaft even broke in two."
+        },
+        {
+          "zh": "旁边的士兵小声说，唉，昨天那一箭，将军今天怎么就射不出来了呢？",
+          "en": "A soldier nearby murmured: ah, why can't the general shoot yesterday's arrow today?"
+        },
+        {
+          "zh": "后来人们解释说，昨天他以为面前是老虎，心里只有一件事，全身的力气都用在了那一箭上。",
+          "en": "People later explained it this way: the day before, he believed he was facing a tiger. There was only one thing on his mind, and every bit of his strength went into that one arrow."
+        },
+        {
+          "zh": "今天他知道那是石头，心里先有了怀疑，力气便少了一半。",
+          "en": "Today he knew it was a stone. Doubt came first, and half his strength went with it."
+        },
+        {
+          "zh": "成语“精诚所至，金石为开”说的就是这样的事：一个人真心真意、用尽全力的时候，连金属和石头也会为他打开。",
+          "en": "That is what the idiom \"where sincerity is complete, metal and stone give way\" is about: when someone acts with a whole heart and all their strength, even metal and stone will open for them."
+        },
+        {
+          "zh": "我们手里没有李广的箭，可是那样的石头，每个人面前都有一块。",
+          "en": "We don't have Li Guang's arrows in our hands, but every one of us has a stone like that in front of us."
+        }
+      ]
+    }
+  ]
+}

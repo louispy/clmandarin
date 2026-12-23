@@ -1,0 +1,117 @@
+{
+  "level": 5,
+  "lesson": 35,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "passage",
+      "title": "大树也出汗",
+      "titleEn": "Trees sweat too",
+      "names": [
+        "豆豆"
+      ],
+      "lines": [
+        {
+          "zh": "七月的一个下午，天气炎热，太阳特别大，我带着儿子豆豆从公园走回家。",
+          "en": "One afternoon in July, in sweltering heat under a fierce sun, I was walking my son Doudou home from the park."
+        },
+        {
+          "zh": "走到一半，豆豆满头大汗，说什么也不肯走了。",
+          "en": "Halfway there, Doudou was dripping with sweat and flatly refused to go any further."
+        },
+        {
+          "zh": "我们只好在路边一棵大树的荫凉里歇一会儿，我给他买了个冰激凌，自己喝带来的凉开水。",
+          "en": "So we stopped for a rest in the cool shade of a big tree by the road. I bought him an ice cream and drank the cooled boiled water I'd brought along."
+        },
+        {
+          "zh": "豆豆一边吃一边问我，人为什么会出汗。",
+          "en": "Between licks, Doudou asked me why people sweat."
+        },
+        {
+          "zh": "这是常识，我还答得上来。",
+          "en": "That's common knowledge, so I could still manage an answer."
+        },
+        {
+          "zh": "天热或者运动的时候，肌肉会发出很多热，脑子就指挥全身的汗腺赶快工作，让汗水从毛孔里冒出来。",
+          "en": "When it's hot or we're exercising, our muscles give off a lot of heat, so the brain orders the sweat glands all over the body to get to work at once and push sweat out through the pores."
+        },
+        {
+          "zh": "汗水变干的时候把热带走，体温就得到了控制。",
+          "en": "As the sweat dries it carries the heat away, and that keeps our body temperature under control."
+        },
+        {
+          "zh": "出了汗要赶快补充水分，再歇一歇，身体才能恢复过来。",
+          "en": "After sweating you need to top up your water quickly and rest a bit before your body recovers."
+        },
+        {
+          "zh": "豆豆点点头，又抬头看了看树，问我大树一直站在太阳下面，它热不热，会不会出汗。",
+          "en": "Doudou nodded, then looked up at the tree and asked me whether it got hot, standing in the sun all day, and whether it sweated."
+        },
+        {
+          "zh": "这下我根本答不上来了。",
+          "en": "That one I couldn't answer at all."
+        },
+        {
+          "zh": "回家以后，我们一起查了书，才知道植物真的会“出汗”，只是它们出汗的方式比较特殊。",
+          "en": "Back home we looked it up together and found that plants really do \"sweat\", only in a rather special way of their own."
+        },
+        {
+          "zh": "植物的根从湿润的土里吸收水分，水在枝干内部一条条很细的管子里往上走，一直送到树梢的每一片叶子。",
+          "en": "A plant's roots absorb water from the moist soil, and the water travels up through very fine tubes inside the trunk and branches, all the way to every leaf at the treetop."
+        },
+        {
+          "zh": "叶子上有很多眼睛看不见的小孔，跟人的毛孔差不多，水就从这里变成气，释放到空气中。",
+          "en": "A leaf has lots of tiny holes too small to see, much like our pores. There the water turns to vapour and is released into the air."
+        },
+        {
+          "zh": "这个过程叫作蒸腾。",
+          "en": "This process is called transpiration."
+        },
+        {
+          "zh": "可是树没有心脏，是谁把水从地下抽到那么高的地方去的呢？",
+          "en": "But a tree has no heart, so what pumps the water from under the ground up to such a height?"
+        },
+        {
+          "zh": "答案还是蒸腾：叶子每放走一点儿水，就像有人在管子上面吸了一口，下面的水就自动被抽了上来。",
+          "en": "The answer is transpiration again: each time a leaf lets a little water go, it's as if someone had sucked at the top of the tube, and the water below is drawn up automatically."
+        },
+        {
+          "zh": "根管吸水，管子管运水，叶子管放水，整个系统很有秩序，不需要谁来指挥。",
+          "en": "Roots take the water in, tubes carry it, leaves let it out. The whole system runs in good order, with nobody needing to direct it."
+        },
+        {
+          "zh": "叶子上的小孔还会根据水分的状况自动开关：水够的时候开大一些，土太干的时候就关小一些。",
+          "en": "The little holes in the leaves even open and close by themselves depending on the water situation: wider when there's plenty, narrower when the soil is too dry."
+        },
+        {
+          "zh": "植物的“汗”和人的汗成分也不一样，人的汗里有盐，植物放出来的差不多只有水。",
+          "en": "The make-up of a plant's \"sweat\" is different from ours as well. Ours has salt in it, while what a plant gives off is almost nothing but water."
+        },
+        {
+          "zh": "书上还说，夏天一大片小麦一天放出的水，够一家人用好几个月，难怪夏天的树林里总是特别凉快。",
+          "en": "The book also said that on a summer day a big field of wheat gives off enough water to last a family several months. No wonder it's always so cool in the woods in summer."
+        },
+        {
+          "zh": "豆豆不太相信，我们就做了一个小测验：把阳台上的一小盆花放进一个干的大玻璃瓶里，把瓶口盖好。",
+          "en": "Doudou wasn't convinced, so we ran a little test: we put a small potted plant from the balcony inside a big dry glass jar and covered the top."
+        },
+        {
+          "zh": "两个小时以后，玻璃上果然冒出了一层小水点。",
+          "en": "Two hours later, sure enough, a film of tiny droplets had appeared on the glass."
+        },
+        {
+          "zh": "那天晚上豆豆不肯睡觉，把他认识的动物都问了一遍。",
+          "en": "That night Doudou wouldn't go to sleep, and quizzed me about every animal he knew."
+        },
+        {
+          "zh": "我一边查一边回答：狮子白天躺在树下不动，晚上才出来活动；蛇和老鼠躲在地下；兔子靠两只长耳朵把热放出去；蜜蜂热了，就一起扇翅膀，让家里凉快下来。",
+          "en": "I looked things up as I answered: lions lie still under trees all day and only get moving at night; snakes and mice hide underground; rabbits let the heat out through their two long ears; and when bees get hot, they all fan their wings together to cool the whole household down."
+        },
+        {
+          "zh": "第二天路过那棵大树，豆豆拍了拍它，很认真地说了一声“辛苦了”。",
+          "en": "The next day, as we passed the big tree, Doudou gave it a pat and said, in all seriousness, \"Thanks for your hard work\"."
+        }
+      ]
+    }
+  ]
+}

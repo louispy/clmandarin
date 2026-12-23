@@ -1,0 +1,130 @@
+{
+  "level": 5,
+  "lesson": 15,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "passage",
+      "title": "纸上谈兵",
+      "titleEn": "War on paper",
+      "names": [
+        "赵国",
+        "秦国",
+        "赵括",
+        "赵奢",
+        "廉颇",
+        "蔺相如",
+        "赵王",
+        "长平",
+        "赵军",
+        "秦军"
+      ],
+      "lines": [
+        {
+          "zh": "两千多年前，赵国有一位有名的将军，叫赵奢。",
+          "en": "More than two thousand years ago, the state of Zhao had a famous general named Zhao She."
+        },
+        {
+          "zh": "他的儿子赵括从小爱读军事书，谈起作战的理论来，连父亲也说不过他。",
+          "en": "His son Zhao Kuo loved military books from boyhood, and when it came to the theory of warfare, even his father couldn't out-argue him."
+        },
+        {
+          "zh": "赵括因而十分骄傲，觉得全国没有人比得过自己。",
+          "en": "So Zhao Kuo grew very proud, sure that no one in the land was his match."
+        },
+        {
+          "zh": "赵奢却一点儿也高兴不起来。",
+          "en": "Zhao She, however, was anything but pleased."
+        },
+        {
+          "zh": "他对妻子说，作战是关系到生死的大事，儿子却说得那么容易，这是个大毛病。",
+          "en": "War is a matter of life and death, he told his wife, yet the boy talks as if it were easy. That is a serious fault."
+        },
+        {
+          "zh": "将来赵国不用他还好，要是让他带军队，他迟早会害了赵国。",
+          "en": "If Zhao never uses him, fine; but put him in charge of the army and sooner or later he will ruin the country."
+        },
+        {
+          "zh": "公元前260年，秦国派军队进攻赵国，两国的军队在长平相遇。",
+          "en": "In 260 BC, Qin sent its army to attack Zhao, and the two forces met at Changping."
+        },
+        {
+          "zh": "赵国的老将军廉颇把形势看得很清楚：秦军强，赵军弱，主动进攻绝对没有好处。",
+          "en": "Zhao's veteran general Lian Po read the situation clearly: Qin was strong, Zhao was weak, and going on the attack could do absolutely no good."
+        },
+        {
+          "zh": "于是他命令军队守住阵地，不管敌人怎么挑战，怎么骂赵军是胆小鬼，都不许出去。",
+          "en": "So he ordered the army to hold its positions. However the enemy taunted them, however often they called the Zhao men cowards, no one was to go out."
+        },
+        {
+          "zh": "就这样守了三年，秦军离家很远，吃的东西越来越少，却一直得不到胜利。",
+          "en": "They held like this for three years. The Qin army was far from home and running short of food, and still victory wouldn't come."
+        },
+        {
+          "zh": "秦国想出了一个办法：派人到赵国散布谣言，说秦军不怕廉颇，只怕赵括。",
+          "en": "Qin came up with a plan: it sent men into Zhao to spread a rumour that the Qin army had no fear of Lian Po, only of Zhao Kuo."
+        },
+        {
+          "zh": "赵王本来就对廉颇只守不攻很不满，一听这话就上当了，决定让赵括去长平代替廉颇。",
+          "en": "The King of Zhao was already unhappy that Lian Po only defended and never attacked. He fell for it at once and decided to send Zhao Kuo to Changping in Lian Po's place."
+        },
+        {
+          "zh": "蔺相如再三阻止，说赵括只会读父亲留下的书，不懂得灵活使用。",
+          "en": "The minister Lin Xiangru tried again and again to stop him, saying Zhao Kuo could only recite the books his father left and had no idea how to apply them flexibly."
+        },
+        {
+          "zh": "赵括的母亲也给赵王写信，说儿子还没有资格独立带兵。",
+          "en": "Zhao Kuo's mother wrote to the king too, saying her son was not yet fit to command troops on his own."
+        },
+        {
+          "zh": "糊涂的赵王谁的话也不听，还是任命赵括为将军。",
+          "en": "The muddle-headed king listened to no one and appointed Zhao Kuo general all the same."
+        },
+        {
+          "zh": "赵括一到长平，就把廉颇的方案全改了。",
+          "en": "The moment Zhao Kuo reached Changping, he threw out Lian Po's whole plan."
+        },
+        {
+          "zh": "他轻视敌人，盲目地照着书上的道理，调动全部军队离开阵地，向秦军进攻。",
+          "en": "Underestimating the enemy and blindly following what the books said, he moved the entire army out of its positions and attacked."
+        },
+        {
+          "zh": "秦军先是做出打不过的样子，把赵军引到很远的地方，然后切断了他们的后路和吃的。",
+          "en": "The Qin army first pretended to be losing, drawing the Zhao troops far out, then cut off both their retreat and their food."
+        },
+        {
+          "zh": "四十多天以后，赵括死在了长平，赵国四十多万军队再也没能回家。",
+          "en": "Some forty days later Zhao Kuo lay dead at Changping, and Zhao's army of over four hundred thousand never came home."
+        },
+        {
+          "zh": "后来，人们就用“纸上谈兵”来讽刺那些只会讲理论、不会解决实际问题的人。",
+          "en": "Ever since, people have used \"discussing war on paper\" to mock those who can only talk theory and can't solve real problems."
+        },
+        {
+          "zh": "其实，赵括读的书并没有错，那些都是前人用生命换来的宝贵经验。",
+          "en": "In truth, there was nothing wrong with the books Zhao Kuo read; they held precious experience that earlier men had paid for with their lives."
+        },
+        {
+          "zh": "他错在以为读过就是会了，纸上的成功就是阵地上的胜利。",
+          "en": "His mistake was to think that having read it meant being able to do it, that success on paper equalled victory in the field."
+        },
+        {
+          "zh": "今天的军队早已用枪代替了刀，可是这个道理一点儿也没变。",
+          "en": "Armies today have long since swapped swords for guns, but that truth hasn't changed a bit."
+        },
+        {
+          "zh": "我第一次读这个故事，是在学游泳的那年夏天。",
+          "en": "I first read this story the summer I was learning to swim."
+        },
+        {
+          "zh": "那时候我把书上的每个动作都背得很熟，在床上练得也很标准，一下水却连喝了好几口水。",
+          "en": "I had every stroke in the book memorised and could do them perfectly on my bed, but the moment I got in the water I swallowed several mouthfuls."
+        },
+        {
+          "zh": "站在水里咳嗽的时候，我忽然觉得，自己离赵括其实并不远。",
+          "en": "Standing in the water coughing, it suddenly struck me that I wasn't so very far from Zhao Kuo."
+        }
+      ]
+    }
+  ]
+}

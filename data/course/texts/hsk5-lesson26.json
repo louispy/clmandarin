@@ -1,0 +1,131 @@
+{
+  "level": 5,
+  "lesson": 26,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "passage",
+      "title": "三种忙",
+      "titleEn": "Three kinds of busy",
+      "names": [
+        "郑伟",
+        "宋佳",
+        "何经理"
+      ],
+      "lines": [
+        {
+          "zh": "现在朋友见面，问一句“最近怎么样”，回答一律是“忙”。",
+          "en": "These days when friends meet and ask \"How have you been?\", the answer is always the same: \"Busy.\""
+        },
+        {
+          "zh": "可是我看了看身边的人，发现忙碌和忙碌并不一样。",
+          "en": "But looking at the people around me, I've found that not all busyness is alike."
+        },
+        {
+          "zh": "第一种是被动的忙，我的朋友郑伟就是这样。",
+          "en": "The first kind is passive busyness, and my friend Zheng Wei is a case in point."
+        },
+        {
+          "zh": "经理半夜发来一条信息，他一分钟也不敢耽误，因为怕得罪人。",
+          "en": "If his manager messages him in the middle of the night, he doesn't dare wait a minute, for fear of offending someone."
+        },
+        {
+          "zh": "他每个星期要参加两三次宴会，跟不认识的人交换名片，对谁都笑。",
+          "en": "Two or three times a week he goes to some banquet, swaps business cards with strangers and smiles at everyone."
+        },
+        {
+          "zh": "他自己也说，那样的笑很虚伪，可是没办法。",
+          "en": "He admits the smile is fake, but what can he do?"
+        },
+        {
+          "zh": "用他的话说，他简直成了手机的奴隶。",
+          "en": "In his own words, he's become a slave to his phone."
+        },
+        {
+          "zh": "第二种是主动的忙，比如宋佳公司的何经理。",
+          "en": "The second kind is busyness you choose. Take Manager He at Song Jia's company."
+        },
+        {
+          "zh": "何经理五十来岁，走起路来健步如飞，公司新雇的那批年轻人都跟不上她。",
+          "en": "Manager He is fifty or so and walks at a flying pace. The batch of young people the company just hired can't keep up with her."
+        },
+        {
+          "zh": "她是这一行里出色的人物，常常被请去当嘉宾做演讲，有时候一连出差三个星期。",
+          "en": "She's an outstanding figure in her field, often invited to speak as a guest, and sometimes away on business for three weeks running."
+        },
+        {
+          "zh": "她也忙得出过问题：有一次到了机场，才发现证件还在办公室的桌子上。",
+          "en": "Being that busy has caught her out too. Once she got to the airport and realised her ID was still on her office desk."
+        },
+        {
+          "zh": "不过她做事有步骤，效率很高，从来不乱。",
+          "en": "Still, she works step by step, gets a great deal done and never loses her head."
+        },
+        {
+          "zh": "她说，这样的忙是对自己的投资，所以再疲劳也愿意。",
+          "en": "She says this kind of busy is an investment in herself, so she's willing however tired she gets."
+        },
+        {
+          "zh": "至于我自己，恐怕属于第三种：搞不清楚自己在忙什么。",
+          "en": "As for me, I'm afraid I belong to a third kind: I can't work out what I'm busy with."
+        },
+        {
+          "zh": "小时候我想做一个有个性的人，去丛林里冒险，去看看古老的文明。",
+          "en": "As a boy I wanted to be a man with a mind of his own, to go adventuring in the jungle and see ancient civilisations."
+        },
+        {
+          "zh": "现在我最大的冒险，是周末一整天不看工作信息。",
+          "en": "Now my greatest adventure is going a whole weekend day without checking work messages."
+        },
+        {
+          "zh": "这一年，大学同学里有人娶了妻子，有人嫁到了外地，有人分手了，还有人怀孕了。",
+          "en": "This year, among my university classmates, one took a wife, one married and moved away, one couple broke up and someone else is expecting."
+        },
+        {
+          "zh": "这些事我都是从手机上知道的，一次面也没见过。",
+          "en": "I learned all of it from my phone. I didn't see any of them even once."
+        },
+        {
+          "zh": "上个月，一个做了半年的工作总算完成了，我回到家，却高兴不起来。",
+          "en": "Last month a job I'd been on for half a year was finished at long last. I came home and couldn't feel glad."
+        },
+        {
+          "zh": "身体坐在沙发上，灵魂好像还留在办公室里。",
+          "en": "My body was on the sofa, and my soul seemed to have stayed at the office."
+        },
+        {
+          "zh": "脑子里装满了别人的要求，却没有一点儿自己的思想。",
+          "en": "My head was stuffed with other people's demands, without a single thought of my own in it."
+        },
+        {
+          "zh": "宋佳看了我一会儿，说过年以前把屋子打扫一遍是老习俗，人的心也需要打扫。",
+          "en": "Song Jia looked at me for a while, then said that cleaning the house before New Year is an old custom, and a person's heart needs cleaning out too."
+        },
+        {
+          "zh": "她提倡每个月“闭关”一天：关掉手机，谁的信息一律不回。",
+          "en": "She's all for a \"retreat\" one day a month: phone off, no replies to anyone, no exceptions."
+        },
+        {
+          "zh": "据说这是她从一本讲生活哲理的书上看来的。",
+          "en": "Apparently she got the idea from a book of wisdom about everyday life."
+        },
+        {
+          "zh": "第一次闭关，我寂寞得不知道手该放在哪儿。",
+          "en": "On my first retreat I was so lonely I didn't know what to do with my hands."
+        },
+        {
+          "zh": "后来我找了个本子，把想到的事情一条一条记录下来，也反省这个月到底忙了些什么。",
+          "en": "Then I found a notebook, wrote down whatever came to mind, one item at a time, and took a hard look at what exactly I'd been busy with all month."
+        },
+        {
+          "zh": "写着写着，我终于明白了：忙并不可怕，可怕的是不知道为什么忙。",
+          "en": "As I wrote, it finally came to me: being busy isn't the frightening part. Not knowing why you're busy is."
+        },
+        {
+          "zh": "我把这句话读给宋佳听，她笑着说，这不就是她上星期说过的话吗。",
+          "en": "I read that line out to Song Jia. She laughed and said, wasn't that exactly what she'd told me last week?"
+        }
+      ]
+    }
+  ]
+}

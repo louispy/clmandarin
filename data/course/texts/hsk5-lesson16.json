@@ -1,0 +1,121 @@
+{
+  "level": 5,
+  "lesson": 16,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "passage",
+      "title": "我节食的那九天",
+      "titleEn": "The nine days I dieted",
+      "names": [
+        "杜海"
+      ],
+      "lines": [
+        {
+          "zh": "上个月，为了在夏天以前变得苗条一点儿，我开始节食：早饭一个苹果，午饭一盘菜，晚饭不吃。",
+          "en": "Last month, to get a bit slimmer before summer, I went on a diet: an apple for breakfast, a plate of vegetables for lunch, no dinner."
+        },
+        {
+          "zh": "丈夫杜海叫我别这样，我说他这是在给自己的啤酒找借口。",
+          "en": "My husband Du Hai told me not to, and I told him he was just finding an excuse for his own beer."
+        },
+        {
+          "zh": "第九天晚上，我忽然觉得很难受，想吐，身上还一阵一阵地发痒。",
+          "en": "On the ninth evening I suddenly felt awful: I wanted to throw up, and I kept itching all over."
+        },
+        {
+          "zh": "杜海要叫救护车，我说何必呢，打车去就行了。",
+          "en": "Du Hai wanted to call an ambulance. I said there was no need, a taxi would do."
+        },
+        {
+          "zh": "到了医院，他去急诊挂号，医务人员立即把我送到了内科。",
+          "en": "At the hospital he registered me at A&E, and the medical staff sent me straight to internal medicine."
+        },
+        {
+          "zh": "我以为自己是着凉了，或者对什么东西过敏，因为那几天我老打喷嚏。",
+          "en": "I assumed I'd caught a chill, or was allergic to something, because I'd been sneezing constantly those few days."
+        },
+        {
+          "zh": "大夫问清了情况，说这些都不是主要原因，问题在于我的营养摄入太少，消化也乱了。",
+          "en": "Once the doctor had the full picture, she said none of that was the main cause. The problem was that I was taking in too little nutrition, and my digestion was out of order as well."
+        },
+        {
+          "zh": "她没有批评我，只是给了我一篇报道，让我回家好好看看。",
+          "en": "She didn't tell me off. She just handed me an article and told me to read it properly at home."
+        },
+        {
+          "zh": "报道称，一所大学和一家医院联合做了一项研究，跟踪志愿者每天的体重变化。",
+          "en": "The article said a university and a hospital had jointly run a study tracking volunteers' weight day by day."
+        },
+        {
+          "zh": "参与研究的志愿者总共有八十位，研究人员按照体重的变化把他们分成三种类型，即减轻的、增加的和相对不变的。",
+          "en": "Eighty volunteers took part in all, and the researchers sorted them into three types by how their weight changed: namely those who lost, those who gained, and those who stayed relatively stable."
+        },
+        {
+          "zh": "个别志愿者提供的数字不够可靠，没有纳入分析。",
+          "en": "A few volunteers' figures weren't reliable enough and were left out of the analysis."
+        },
+        {
+          "zh": "研究成果相当清晰：几乎所有人的体重都在一个星期里上下波动。",
+          "en": "The findings were quite clear: almost everyone's weight went up and down over the course of a week."
+        },
+        {
+          "zh": "周末体重开始往上升，到星期天晚上或者星期一早上达到最高，然后再慢慢降下来。",
+          "en": "It began to rise at the weekend, peaked on Sunday night or Monday morning, then slowly came back down."
+        },
+        {
+          "zh": "令人意外的是，这种模式在三种类型的人身上都存在。",
+          "en": "The surprise was that this pattern showed up in all three types."
+        },
+        {
+          "zh": "明显的差异只有一个。",
+          "en": "There was only one obvious difference."
+        },
+        {
+          "zh": "体重减轻的人周末就餐的时候也会放纵自己，可是一到星期一就立即采取措施，把多吃的补偿回来，下降的趋势一直继续到星期五。",
+          "en": "Those who lost weight also let themselves go at weekend meals, but come Monday they acted at once to make up for the extra, and the downward trend held right through to Friday."
+        },
+        {
+          "zh": "体重增加的人则没有这样清楚的变化。",
+          "en": "Those who gained weight showed no such clear rhythm."
+        },
+        {
+          "zh": "这表明，周末临时多吃一点儿是正常现象，用不着害怕，真正起作用的是长期的习惯。",
+          "en": "What this shows is that eating a bit more for a weekend is perfectly normal and nothing to be afraid of; what really counts is long-term habit."
+        },
+        {
+          "zh": "报道的最后一句话是：想要健康地瘦下来，非有耐心不可。",
+          "en": "The article's last line read: if you want to lose weight healthily, patience is a must."
+        },
+        {
+          "zh": "看完以后，我想起了自己那九天。",
+          "en": "When I finished, I thought back over my nine days."
+        },
+        {
+          "zh": "我连一个星期都没有耐心等，就想把十年吃出来的体重一下子饿掉。",
+          "en": "I hadn't had the patience to wait even a week, and I'd wanted to starve off in one go the weight it had taken ten years to eat on."
+        },
+        {
+          "zh": "“晚饭不吃”的计划，我决定暂时放下。",
+          "en": "I decided to shelve the no-dinner plan for the time being."
+        },
+        {
+          "zh": "现在我每天吃三顿饭，晚饭后跟杜海下楼走半个小时。",
+          "en": "Now I eat three meals a day, and after dinner Du Hai and I walk downstairs for half an hour."
+        },
+        {
+          "zh": "星期六我们还是会去吃火锅，他喝他的啤酒，我也不再说什么。",
+          "en": "On Saturdays we still go out for hotpot. He drinks his beer, and I've stopped commenting."
+        },
+        {
+          "zh": "星期一早上称体重，数字比上个星期五高了一点儿。",
+          "en": "On Monday morning I weighed myself, and the number was a little higher than the Friday before."
+        },
+        {
+          "zh": "我看了一眼，放心地去吃早饭了，因为我知道，到了星期五它自己会回来的。",
+          "en": "I took one look and went off to breakfast with an easy mind, because I knew that by Friday it would come back down on its own."
+        }
+      ]
+    }
+  ]
+}

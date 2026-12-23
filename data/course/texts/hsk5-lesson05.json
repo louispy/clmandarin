@@ -1,0 +1,162 @@
+{
+  "level": 5,
+  "lesson": 5,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "passage",
+      "title": "泉城济南",
+      "titleEn": "Jinan, city of springs",
+      "names": [
+        "济南",
+        "趵突泉",
+        "鲍全",
+        "龙王",
+        "大明湖",
+        "珍珠泉"
+      ],
+      "lines": [
+        {
+          "zh": "济南是一座历史悠久的城市，可是说起它来，人们最先想到的总是泉水。",
+          "en": "Jinan is a city with a long history, but mention it and the first thing people think of is always its springs."
+        },
+        {
+          "zh": "早在两千多年前，就有文字记载过这里的泉。",
+          "en": "Written records of the springs here go back more than two thousand years."
+        },
+        {
+          "zh": "后来，许多人写诗、写文章，描写泉水的形状和声音，赞美它的美丽。",
+          "en": "Later, many people wrote poems and essays describing the shape and sound of the springs and praising their beauty."
+        },
+        {
+          "zh": "济南也因此有了另一个名字：泉城。",
+          "en": "That is how Jinan got its other name: the City of Springs."
+        },
+        {
+          "zh": "去年秋天，我第一次去济南，在趵突泉边坐了一个下午。",
+          "en": "Last autumn I went to Jinan for the first time and spent an afternoon sitting beside Baotu Spring."
+        },
+        {
+          "zh": "水从地下不停地冲上来，水面看起来就像一壶刚烧开的水。",
+          "en": "The water kept surging up from underground, and the surface looked just like a pot that had come to the boil."
+        },
+        {
+          "zh": "旁边一位老人看出我是外地人，就给我讲起了泉水的传说。",
+          "en": "An old man next to me could tell I wasn't local, and he started telling me the legend of the spring."
+        },
+        {
+          "zh": "很久以前，济南常常几个月不下雨，老百姓没有水喝，生病的人很多。",
+          "en": "Long ago, Jinan often went months without rain. Ordinary people had no water to drink, and many fell ill."
+        },
+        {
+          "zh": "有个善良的年轻人叫鲍全，他学会了看病，治疗穷人从来不收钱。",
+          "en": "There was a kind young man called Bao Quan who had learned medicine and never took money for treating the poor."
+        },
+        {
+          "zh": "有一天，他在路边救了一位晕倒的老人。",
+          "en": "One day he saved an old man who had fainted by the roadside."
+        },
+        {
+          "zh": "没想到，这位老人是龙王的亲人。",
+          "en": "As it turned out, the old man was a relative of the Dragon King."
+        },
+        {
+          "zh": "龙王心里充满感激，送给鲍全一把白玉做的壶。",
+          "en": "Filled with gratitude, the Dragon King gave Bao Quan a pot made of white jade."
+        },
+        {
+          "zh": "壶里的水怎么倒也倒不完，病人喝了，病就好了。",
+          "en": "However much you poured, the pot never ran dry, and the sick got well as soon as they drank from it."
+        },
+        {
+          "zh": "一个有钱人听说了这件事，带着人来抢玉壶。",
+          "en": "A rich man heard about it and came with his men to seize the jade pot."
+        },
+        {
+          "zh": "鲍全只好把壶埋在院子里，自己到山里躲藏起来。",
+          "en": "Bao Quan had no choice but to bury the pot in his yard and go into hiding in the hills."
+        },
+        {
+          "zh": "那些人找到了埋壶的地方，可是手刚碰到壶，水就从地下冲了出来，把他们全冲走了。",
+          "en": "The men found the spot where it was buried, but the moment their hands touched the pot, water burst out of the ground and swept them all away."
+        },
+        {
+          "zh": "从那以后，这里的水再也没有停过。",
+          "en": "The water here has never stopped since."
+        },
+        {
+          "zh": "老人讲得十分生动，好像这一切都是他亲眼看见的。",
+          "en": "The old man told it so vividly, you'd think he had seen it all with his own eyes."
+        },
+        {
+          "zh": "这当然只是神话，却反映了老百姓对泉水的感情。",
+          "en": "It is only a myth, of course, but it reflects how ordinary people feel about the springs."
+        },
+        {
+          "zh": "那么，泉水到底是怎么产生的呢？",
+          "en": "So where does the spring water really come from?"
+        },
+        {
+          "zh": "说起来并不复杂，答案就在这个地区独特的地势里。",
+          "en": "It isn't complicated, really. The answer lies in the unusual lie of the land in this region."
+        },
+        {
+          "zh": "济南的南边是一片广大的山区，北边地势比较低。",
+          "en": "South of Jinan is a vast stretch of hills, while the land to the north is lower."
+        },
+        {
+          "zh": "山上的岩石是石灰岩，形成于四亿多年以前。",
+          "en": "The rock in those hills is limestone, formed more than four hundred million years ago."
+        },
+        {
+          "zh": "这种岩石里有很多空的地方，雨水落在岩石表面，很快就进到里面去了。",
+          "en": "This kind of rock is full of hollows, so rain that falls on its surface quickly seeps inside."
+        },
+        {
+          "zh": "岩石以一定的角度向北斜，地下的水也就顺着它向北流。",
+          "en": "The rock tilts northwards at an angle, so the water underground flows north along it."
+        },
+        {
+          "zh": "流到城区下面，水碰上了另一种岩石：火成岩。",
+          "en": "Beneath the city, the water meets another kind of rock: igneous rock."
+        },
+        {
+          "zh": "火成岩里没有空的地方，水过不去，被挡住了。",
+          "en": "Igneous rock has no hollows. The water can't get through, and it is blocked."
+        },
+        {
+          "zh": "前面被挡，后面的水还在不停地流过来，它只好在地势低的地方冲出地面，从而形成了泉。",
+          "en": "Blocked in front, with more water still arriving behind, it can only force its way out of the ground where the land is low, and so a spring is formed."
+        },
+        {
+          "zh": "如今，济南城里分布着七百多处天然泉水，其中有名的就有七十二处，人们以趵突泉为第一。",
+          "en": "Today there are more than seven hundred natural springs scattered across the city. Seventy-two of them are famous, and Baotu Spring is counted first among them."
+        },
+        {
+          "zh": "每一处泉都有自己的风格。",
+          "en": "Every spring has a style of its own."
+        },
+        {
+          "zh": "珍珠泉的水从水底冒上来，一个接一个，又小又圆，真的像珍珠一样。",
+          "en": "At Pearl Spring the water rises from the bottom in bubbles, one after another, small and round, exactly like pearls."
+        },
+        {
+          "zh": "泉水最后都流进大明湖，那里水清树绿，环境十分优美。",
+          "en": "In the end all the spring water flows into Daming Lake, a lovely place of clear water and green trees."
+        },
+        {
+          "zh": "离开济南的时候，我看见几个老人提着壶在泉边打水，说是用泉水烧的茶特别香。",
+          "en": "As I was leaving Jinan, I saw a few old people at a spring filling their pots. Tea made with spring water tastes so much better, they said."
+        },
+        {
+          "zh": "我也用瓶子装了一点儿，尝起来有点儿甜。",
+          "en": "I filled a bottle too. It tasted slightly sweet."
+        },
+        {
+          "zh": "我说不清那是石灰岩的味道，还是那把玉壶的味道。",
+          "en": "Whether that was the taste of the limestone or of that jade pot, I couldn't tell you."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "level": 5,
+  "lesson": 31,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "passage",
+      "title": "先帮一个小忙",
+      "titleEn": "Just a small favour first",
+      "names": [
+        "小孟"
+      ],
+      "lines": [
+        {
+          "zh": "我在一家报社当编辑，每天处理别人的文章，一直以为自己不会轻易被人说服。",
+          "en": "I'm an editor at a newspaper. I deal with other people's writing all day, and I'd always assumed I wasn't easily talked into things."
+        },
+        {
+          "zh": "上个月的一个晚上，有人敲我家的门。",
+          "en": "One evening last month, someone knocked on my door."
+        },
+        {
+          "zh": "门外站着一个年轻人，他先出示了社区的工作证，问候了一句“打扰了”，然后拿出一份请愿书。",
+          "en": "A young man stood outside. He showed me his community staff card, greeted me with a \"sorry to bother you\", and then took out a petition."
+        },
+        {
+          "zh": "原来，小区门口那条路上车开得太快，社区想申请在那儿装一个红绿灯，问我赞成不赞成。",
+          "en": "It turned out cars were going too fast on the road by our front gate. The community office wanted to apply for a set of traffic lights there, and was I in favour?"
+        },
+        {
+          "zh": "我当然赞成，一点儿没犹豫就签了名。",
+          "en": "Of course I was. I signed without a moment's hesitation."
+        },
+        {
+          "zh": "他又拿出一个圆圆的小标志，上面写着“当心孩子”，问我能不能贴在车窗上。",
+          "en": "Then he produced a little round sticker that said \"Watch out for children\" and asked if I'd put it on my car window."
+        },
+        {
+          "zh": "贴就贴吧，无所谓，我连想都没想。",
+          "en": "Fine, stick it on, whatever. I didn't give it a thought."
+        },
+        {
+          "zh": "两个星期以后，这个叫小孟的年轻人又来了。",
+          "en": "Two weeks later the young man, whose name was Xiao Meng, came back."
+        },
+        {
+          "zh": "他一进门就跟我握手，说恭喜恭喜，请愿书报告上去以后，红绿灯下个月就装。",
+          "en": "He shook my hand the moment he came in. Congratulations, he said: the petition had gone up to the authorities and the lights would be installed next month."
+        },
+        {
+          "zh": "接着他宣布了第二个消息：装好以前，社区需要有人每个周六早上去路口值班一个小时，劝司机开慢一点儿。",
+          "en": "Then he announced his second piece of news. Until they were in, the community needed people to stand duty at the junction for an hour every Saturday morning and urge drivers to slow down."
+        },
+        {
+          "zh": "要是他第一次敲门就提这件事，我八成儿会冷淡地推辞，说自己周末要加班。",
+          "en": "If he'd brought that up the first time he knocked, I'd most likely have turned him down coolly and said I had to work weekends."
+        },
+        {
+          "zh": "可是现在呢？",
+          "en": "But now?"
+        },
+        {
+          "zh": "嗯，我签过名，车上还贴着那个标志，在邻居眼里，在我自己眼里，我已经是一个“关心社区的人”了。",
+          "en": "Well. I'd signed, and the sticker was still on my car. In my neighbours' eyes, and in my own, I was already \"someone who cares about the community\"."
+        },
+        {
+          "zh": "这样的人怎么好意思说不去？",
+          "en": "How could someone like that say no?"
+        },
+        {
+          "zh": "我答应了，他又请我转告楼上的邻居，我也答应了。",
+          "en": "I said yes. He asked me to pass the message on to my upstairs neighbours as well, and I said yes to that too."
+        },
+        {
+          "zh": "关上门我才反应过来：这不就是我编辑过的一篇文章里写的“登门槛效应”吗？",
+          "en": "Only after I'd shut the door did it dawn on me: wasn't this the \"foot-in-the-door effect\" from an article I had once edited?"
+        },
+        {
+          "zh": "意思是说，一个人只要先答应了一个小要求，再遇到大一点儿的要求，就很容易点头。",
+          "en": "The idea is that once a person has agreed to a small request, they find it very easy to nod to a bigger one."
+        },
+        {
+          "zh": "这就像有人先把一只脚放进了你家的门槛，门就很难再关上了。",
+          "en": "It's like someone getting one foot over your threshold: after that the door is very hard to close."
+        },
+        {
+          "zh": "原因并不模糊：人都愿意相信自己前后是一样的，说过“好”的人，很难马上改口说“不”。",
+          "en": "The reason is not hard to make out. People like to believe they're consistent, and someone who has said \"yes\" finds it hard to turn round and say \"no\"."
+        },
+        {
+          "zh": "在实践中，这个办法到处都有人用。",
+          "en": "In practice, people use the method everywhere."
+        },
+        {
+          "zh": "谈恋爱的人心里再迫切，也不会第一次见面就说结婚，而是先借一本书，再约一杯咖啡。",
+          "en": "However impatient someone in love may be, they don't bring up marriage at the first meeting. They borrow a book first, then suggest a coffee."
+        },
+        {
+          "zh": "聪明的父母不说“把房间收拾干净”，只说“先把袜子拿起来吧”。",
+          "en": "Clever parents don't say \"tidy your room\". They say \"just pick up your socks first\"."
+        },
+        {
+          "zh": "有人议论说，这样做太狡猾了。",
+          "en": "Some people say this is all rather sly."
+        },
+        {
+          "zh": "我倒觉得要看用在哪儿：骗人签合同是狡猾，让人一步一步地做好事，就没什么不好。",
+          "en": "I think it depends what it's used for. Tricking someone into signing a contract is sly. Leading people step by step into doing something good is no bad thing."
+        },
+        {
+          "zh": "而且真正了不起的不是这个办法，是小孟这个人。",
+          "en": "Besides, what's really remarkable isn't the method. It's Xiao Meng."
+        },
+        {
+          "zh": "他肯放下身段，一家一家地敲门，谦虚地从最小的事说起，从来不会看不起那些只肯签个名的人。",
+          "en": "He's willing to come down off his high horse and knock on one door after another, starting modestly with the smallest thing, and he never looks down on people who'll do no more than sign their name."
+        },
+        {
+          "zh": "他平时还常去看望社区里几位一个人住的老人，过年的时候给每家发一条祝福的短信。",
+          "en": "He also drops in regularly on several old people in the community who live alone, and at New Year he texts every household his good wishes."
+        },
+        {
+          "zh": "一点儿一点儿地，他缩短了自己和邻居们的距离，得到了大家的信任，所以他一开口，人人都愿意配合。",
+          "en": "Little by little he has closed the distance between himself and the neighbours and won everyone's trust, so when he asks, people are glad to go along."
+        },
+        {
+          "zh": "上周六早上七点，我举着一块写着“慢”字的牌子，站在路口。",
+          "en": "At seven last Saturday morning I was standing at the junction holding a sign that said \"SLOW\"."
+        },
+        {
+          "zh": "一辆车慢慢停下来，司机打开车窗冲我笑，是小孟，他说：“我就知道你会来”。",
+          "en": "A car pulled up slowly and the driver wound down the window and grinned at me. It was Xiao Meng. \"I knew you'd come,\" he said."
+        }
+      ]
+    }
+  ]
+}

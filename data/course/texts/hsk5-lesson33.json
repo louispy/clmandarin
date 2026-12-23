@@ -1,0 +1,129 @@
+{
+  "level": 5,
+  "lesson": 33,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "passage",
+      "title": "路越宽，车越堵",
+      "titleEn": "The wider the road, the worse the jam",
+      "names": [
+        "老马"
+      ],
+      "lines": [
+        {
+          "zh": "我上班的商务大厦在市中心最繁荣的地方，楼下的那条路也是全市最拥挤的。",
+          "en": "The office tower where I work is in the busiest, most prosperous part of the city centre, and the road below it is the most crowded in town."
+        },
+        {
+          "zh": "每天早上，小汽车、卡车、摩托车挤在一起，堵车早就成了家常便饭。",
+          "en": "Every morning, cars, lorries and motorbikes are packed in together. Traffic jams have long been part of the daily routine."
+        },
+        {
+          "zh": "从我家到公司只有八公里，开车却常常要一个小时，难怪同事们都说，与其开车，不如走路。",
+          "en": "It's only eight kilometres from my home to the office, yet the drive often takes an hour. No wonder my colleagues all say you'd be better off walking."
+        },
+        {
+          "zh": "路堵了怎么办？",
+          "en": "So what do you do about a jammed road?"
+        },
+        {
+          "zh": "很多人主观上觉得答案很明确：把路修宽，扩大道路的面积。",
+          "en": "Many people feel instinctively that the answer is clear: widen the road and give traffic more space."
+        },
+        {
+          "zh": "可是不少城市试过以后发现，路越宽，愿意开车的人越多，过不了几年，新修的路照常堵。",
+          "en": "But plenty of cities have tried that and found that the wider the road, the more people choose to drive. Within a few years the new road is jammed as usual."
+        },
+        {
+          "zh": "修路只能暂时缓解拥挤，却根治不了堵车。",
+          "en": "Building roads only eases the crowding for a while. It never cures the jams for good."
+        },
+        {
+          "zh": "那么，我们不妨换一个方向想：既然路好走了车会变多，那路难走了，车会不会变少呢？",
+          "en": "So we might as well turn the question round: if easier roads mean more cars, would harder roads mean fewer?"
+        },
+        {
+          "zh": "去年，我们市的政府就这个问题展开了调查，虚心向市民咨询意见，又请专家把收到的几千条意见归纳成一份计划。",
+          "en": "Last year our city government launched a survey on exactly this, humbly asked residents for their views, and had experts boil down the thousands of comments it received into a plan."
+        },
+        {
+          "zh": "今年三月中旬，计划得到批准，一场交通改革开始了。",
+          "en": "In mid-March this year the plan was approved, and a traffic reform began."
+        },
+        {
+          "zh": "改革的招儿听起来有点儿奇怪：不是让车走得更快，而是让开车变得更麻烦。",
+          "en": "The reform's tricks sound a bit odd: instead of making cars move faster, they make driving more of a hassle."
+        },
+        {
+          "zh": "广场周围的两条路不再让汽车进入，全部留给行人和自行车。",
+          "en": "The two roads around the square are now closed to cars and given over entirely to pedestrians and bicycles."
+        },
+        {
+          "zh": "我们大厦的地下车库取消了一半停车的位子，停车的价格还高了一倍。",
+          "en": "The underground car park in our building lost half its spaces, and the price of parking doubled."
+        },
+        {
+          "zh": "很多路口不许汽车拐弯，想去马路对面，得绕一大圈。",
+          "en": "At many junctions cars aren't allowed to turn, so getting to the other side of the road means going the long way round."
+        },
+        {
+          "zh": "乱停车的，罚款两百元。",
+          "en": "Park where you shouldn't, and it's a two-hundred-yuan fine."
+        },
+        {
+          "zh": "刚开始，骂的人不少，我也是其中一个。",
+          "en": "At first plenty of people cursed it, and I was one of them."
+        },
+        {
+          "zh": "可是地铁和公共汽车照常开，而且车比以前多了，坐地铁到公司只要二十五分钟。",
+          "en": "But the metro and the buses ran as usual, and more often than before. By metro, the office was only twenty-five minutes away."
+        },
+        {
+          "zh": "我算了算：不开车，汽油钱、停车的钱都省了，也不用担心路上出了什么事，还得找保险公司谈赔偿。",
+          "en": "I did the sums: without the car I'd save on petrol and parking, and I wouldn't have to worry about something happening on the road and having to argue with the insurance company over compensation."
+        },
+        {
+          "zh": "于是，我自愿把车留在了家里。",
+          "en": "So I left the car at home, of my own free will."
+        },
+        {
+          "zh": "现在我每天坐地铁上班，列车三分钟一趟，车厢里虽然人多，但是再也不用担心迟到。",
+          "en": "Now I take the metro to work every day. There's a train every three minutes, and though the carriages are full, I never have to worry about being late."
+        },
+        {
+          "zh": "下了车还要走十分钟，就当是健身了。",
+          "en": "After I get off there's a ten-minute walk, which I count as my workout."
+        },
+        {
+          "zh": "我不图别的，只图每天能准时坐到办公桌前。",
+          "en": "I'm not after anything else. All I want is to be at my desk on time every day."
+        },
+        {
+          "zh": "同事老马以前骑摩托车上班，去年摔了一次，受伤以后在家躺了一个月，现在也改坐地铁了。",
+          "en": "My colleague Lao Ma used to ride a motorbike to work. He came off it last year, spent a month laid up at home with his injuries, and now he takes the metro too."
+        },
+        {
+          "zh": "半年过去了，市民们的表现比政府期待的还要好：市中心的车少了三分之一，广场上散步的人多了，路边小店的生意也比以前好。",
+          "en": "Six months on, residents have done better than the government hoped: there are a third fewer cars in the centre, more people strolling in the square, and the little shops along the road are doing better business than before."
+        },
+        {
+          "zh": "有人说，这是把人从汽车里解放了出来。",
+          "en": "Some say it has set people free from their cars."
+        },
+        {
+          "zh": "我觉得，这场改革体现了一个简单的道理：路是给人走的，不只是给车走的。",
+          "en": "To me, the reform reflects a simple truth: roads are for people, not only for cars."
+        },
+        {
+          "zh": "昨天下班，我看见几个孩子在广场旁边那条以前只能走车的路上踢足球。",
+          "en": "After work yesterday I saw a few children playing football on the road beside the square, the one that used to be for cars only."
+        },
+        {
+          "zh": "我站在那儿看了很久，忽然不那么想念我的车了。",
+          "en": "I stood there watching for a long time, and suddenly I didn't miss my car quite so much."
+        }
+      ]
+    }
+  ]
+}

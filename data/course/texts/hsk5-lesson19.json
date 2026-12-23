@@ -1,0 +1,117 @@
+{
+  "level": 5,
+  "lesson": 19,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "passage",
+      "title": "奶奶的萝卜饼",
+      "titleEn": "Grandma's radish cakes",
+      "extraWords": [
+        {
+          "hanzi": "煎",
+          "pinyin": "jiān",
+          "en": "to pan-fry"
+        }
+      ],
+      "lines": [
+        {
+          "zh": "我的家乡在北方的一个小城，那里的冬天又长又冷，菜市场里最多的就是萝卜。",
+          "en": "My hometown is a small city in the north. The winters there are long and cold, and what the market has most of is radishes."
+        },
+        {
+          "zh": "白的、青的、紫的，还有红皮的，满满地放在一起，色彩赏心悦目，连旁边的橘子和梨都没什么人看了。",
+          "en": "White ones, green ones, purple ones, red-skinned ones, piled up side by side: the colours are a joy to look at, and nobody so much as glances at the tangerines and pears next to them."
+        },
+        {
+          "zh": "小时候我并不喜欢萝卜，总觉得它生的时候辣，煮熟了又有点儿臭，哪里比得上油炸的零食。",
+          "en": "As a child I didn't like radish at all. Raw, it was hot; boiled, it smelled a bit off. How could it compete with deep-fried snacks?"
+        },
+        {
+          "zh": "奶奶却说，冬天多吃萝卜，咳嗽少，痰也少，还能预防感冒，保一家人平安。",
+          "en": "But Grandma said that eating plenty of radish in winter means less coughing and less phlegm, keeps colds away, and keeps the whole family safe and well."
+        },
+        {
+          "zh": "为了让我多吃一点儿，她想了很多办法：炒着吃，煮着吃，做成汤，我都只吃两口。",
+          "en": "She tried all sorts of ways to get more of it into me: stir-fried, boiled, made into soup. I'd take two mouthfuls of each."
+        },
+        {
+          "zh": "只有一样东西我从来不拒绝，那就是她做的萝卜饼。",
+          "en": "There was only one thing I never said no to: her radish cakes."
+        },
+        {
+          "zh": "做萝卜饼的原料很简单，只有面、萝卜和一点儿肉，可是每一步都不能马虎。",
+          "en": "What goes into them is simple, just flour, radish and a little meat, but you can't be careless with a single step."
+        },
+        {
+          "zh": "奶奶先把萝卜切成细细的丝，放少许盐，再加上肉，搅拌均匀。",
+          "en": "First Grandma cut the radish into fine shreds, added a pinch of salt, then the meat, and stirred it all evenly together."
+        },
+        {
+          "zh": "然后她把和好的面擀成一张一张的皮，又薄又软，薄得几乎透明，雪一般白。",
+          "en": "Then she rolled the dough out into wrappers, one after another, thin and soft, so thin they were almost see-through and as white as snow."
+        },
+        {
+          "zh": "她在皮上放好萝卜丝，把皮折叠起来，再轻轻地压成一个圆圆的饼。",
+          "en": "She laid the radish on a wrapper, folded it over, and pressed it gently into a little round cake."
+        },
+        {
+          "zh": "锅热了以后，她在锅边淋一圈油，把饼放进去，盖上盖子，用文火慢慢地煎。",
+          "en": "When the pan was hot, she drizzled a ring of oil round the edge, put the cakes in, put the lid on, and fried them slowly over a low flame."
+        },
+        {
+          "zh": "她说火一大饼就会糊，所以一步也不离开厨房。",
+          "en": "Too high a flame and they scorch, she said, so she never took a step out of the kitchen."
+        },
+        {
+          "zh": "没过几分钟，我在院子里就闻到了香味，马上跑回来站在锅边等。",
+          "en": "Within minutes I could smell them from the yard, and I'd come running back to stand and wait by the stove."
+        },
+        {
+          "zh": "饼的两面焦黄，里面的萝卜丝却又嫩又甜。",
+          "en": "Both sides came out golden-brown, while the radish inside was tender and sweet."
+        },
+        {
+          "zh": "奶奶总是一边往我碗里放一边喊，趁热吃，小心烫。",
+          "en": "Grandma would shout as she put them in my bowl: \"Eat them while they're hot, and mind you don't burn yourself!\""
+        },
+        {
+          "zh": "我在饼上倒一点儿酱油和醋，咬一口，外面香，里面软，清淡可口。",
+          "en": "I'd pour on a little soy sauce and vinegar and take a bite: fragrant outside, soft inside, light and delicious."
+        },
+        {
+          "zh": "邻居们都夸奶奶的萝卜饼是我们那条街的特色。",
+          "en": "The neighbours all said Grandma's radish cakes were the pride of our street."
+        },
+        {
+          "zh": "后来我到南方工作，口味慢慢变了，菜吃得越来越淡。",
+          "en": "Later I went to work in the south. My tastes slowly changed, and I ate my food blander and blander."
+        },
+        {
+          "zh": "这里的超市也卖萝卜饼，样子很漂亮，可是味道总不对。",
+          "en": "The supermarkets here sell radish cakes too. They look lovely, but they never taste right."
+        },
+        {
+          "zh": "有一次我买回来忘了吃，发现的时候已经过期了。",
+          "en": "Once I bought some and forgot about them, and by the time I found them they were past their date."
+        },
+        {
+          "zh": "我想念奶奶，也怀念那个站在锅边等饼的自己。",
+          "en": "I miss Grandma, and I miss the child who used to stand by the stove waiting for cakes."
+        },
+        {
+          "zh": "今年春节回家，奶奶说她已经擀不动面了。",
+          "en": "When I went home this Spring Festival, Grandma said she couldn't manage the rolling pin any more."
+        },
+        {
+          "zh": "我只好照着小时候看到的样子，自己做了一锅，有两个还是糊了。",
+          "en": "So I made a panful myself, the way I remembered watching her do it. Two of them scorched all the same."
+        },
+        {
+          "zh": "奶奶拿起一个糊了的，咬了一口，说，嗯，比我做的香。",
+          "en": "Grandma picked up one of the burnt ones, took a bite and said, \"Mm. Better than mine.\""
+        }
+      ]
+    }
+  ]
+}

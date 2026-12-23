@@ -1,0 +1,125 @@
+{
+  "level": 5,
+  "lesson": 3,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "passage",
+      "title": "叔叔的“彩虹号”",
+      "titleEn": "My uncle's Rainbow",
+      "names": [
+        "彩虹号"
+      ],
+      "lines": [
+        {
+          "zh": "我叔叔当了二十五年工人，在一家汽车公司负责维修。",
+          "en": "My uncle was a worker for twenty-five years, doing repairs at a car company."
+        },
+        {
+          "zh": "他工作稳定，待遇不错，从来不用为钱发愁。",
+          "en": "The job was steady, the pay and benefits were decent, and he never had to worry about money."
+        },
+        {
+          "zh": "在我们全家人看来，他的人生就像没有风的海面一样平静。",
+          "en": "As far as the family could see, his life was as calm as the sea on a windless day."
+        },
+        {
+          "zh": "所以三年前，当他说要买一艘帆船去航行的时候，包括我爸在内，所有人都觉得他疯了。",
+          "en": "So three years ago, when he announced he was going to buy a sailing boat and go to sea, everyone thought he'd lost his mind, my dad included."
+        },
+        {
+          "zh": "叔叔说，学生时代他就盼望着去看海，可是后来上班、结婚、养孩子，一年一年就这么过去了。",
+          "en": "He'd longed to see the ocean ever since his student days, my uncle said, but then came work, marriage, raising a child, and the years just slipped by."
+        },
+        {
+          "zh": "他说，未来谁也说不好，他不想等到老了再后悔。",
+          "en": "Nobody can count on the future, he said, and he didn't want to wait until he was old and then regret it."
+        },
+        {
+          "zh": "他辞职了，拿出全部积蓄，买了一艘二手帆船，取名“彩虹号”。",
+          "en": "He quit his job, took out all his savings and bought a second-hand sailing boat, which he named the Rainbow."
+        },
+        {
+          "zh": "船很旧，很多零件已经买不到了，他就自己手工做。",
+          "en": "The boat was old and many of its parts could no longer be bought, so he made them himself by hand."
+        },
+        {
+          "zh": "他笑着说，修了半辈子东西，这次终于是给自己干活儿了。",
+          "en": "After half a lifetime of fixing things, he said with a grin, he was finally working for himself."
+        },
+        {
+          "zh": "他太太一开始坚决反对，后来看他那么认真，居然也跟着学起了驾驶。",
+          "en": "His wife was dead against it at first. Then, seeing how serious he was, she actually started learning to sail alongside him."
+        },
+        {
+          "zh": "第二年春天，两个人出发了。",
+          "en": "The following spring, the two of them set off."
+        },
+        {
+          "zh": "我以为船上的生活一定很浪漫，叔叔却说，海上最重要的是规定。",
+          "en": "I assumed life on board must be terribly romantic. My uncle says what matters most at sea is rules."
+        },
+        {
+          "zh": "他们轮流驾驶，各自负责一半的时间，一个人睡觉时，另一个人必须时刻看着海面。",
+          "en": "They take turns at the helm, each responsible for half the hours, and while one sleeps the other must watch the water at every moment."
+        },
+        {
+          "zh": "驾驶的地方挂着他写的一张纸，上面是“驾驶时请勿聊天”。",
+          "en": "By the helm hangs a notice in his own handwriting: \"No chatting while steering.\""
+        },
+        {
+          "zh": "天气好的时候，他们钓鱼，傍晚就在船上吃一顿自己钓来的海鲜。",
+          "en": "When the weather is fine they fish, and in the early evening they sit down on deck to a seafood dinner they caught themselves."
+        },
+        {
+          "zh": "可是海上的天气随时会变，天气预报也不一定准。",
+          "en": "But the weather at sea can turn at any time, and the forecast isn't always right."
+        },
+        {
+          "zh": "有一次早上起了大雾，他们差一点儿撞上一艘大船。",
+          "en": "One morning a thick fog came up and they very nearly ran into a big ship."
+        },
+        {
+          "zh": "还有一夜，又打雷又闪电，闪电击中了离船不远的海面，船里也开始漏水。",
+          "en": "Another night brought thunder and lightning. A bolt struck the water not far from the boat, and the cabin began to leak."
+        },
+        {
+          "zh": "他太太最怕船着火，一夜没敢睡。",
+          "en": "His wife, whose worst fear was the boat catching fire, didn't dare sleep all night."
+        },
+        {
+          "zh": "叔叔说，那是他这辈子最害怕的时刻。",
+          "en": "It was the most frightening moment of his life, my uncle says."
+        },
+        {
+          "zh": "第二天早上风停了，海面重新平静下来，天上出现了一道彩虹。",
+          "en": "By morning the wind had dropped, the sea was calm again, and a rainbow had appeared in the sky."
+        },
+        {
+          "zh": "两个人在船上拥抱在一起，笑得像孩子一样。",
+          "en": "The two of them hugged each other on the deck, laughing like children."
+        },
+        {
+          "zh": "叔叔说，船上睡得并不舒服，床比火车上的还小。",
+          "en": "You don't sleep well on a boat, my uncle admits. The bunk is smaller than the ones on a train."
+        },
+        {
+          "zh": "可是跟以前那种舒适却没有变化的生活相比，他更喜欢现在。",
+          "en": "But compared with the old life, comfortable and always the same, he likes this one better."
+        },
+        {
+          "zh": "上个月，他们航行了三千多海里以后，回到了陆地上。",
+          "en": "Last month, after sailing more than three thousand nautical miles, they came back to dry land."
+        },
+        {
+          "zh": "我去接他们，叔叔又黑又瘦，站在海边的台阶上对我喊：“下一次，带你一起去”。",
+          "en": "I went to meet them. My uncle, tanned and thin, stood on the steps by the water and shouted to me, \"Next time, you're coming with us!\""
+        },
+        {
+          "zh": "我笑着说好，没敢告诉他，我到现在连游泳都不会。",
+          "en": "I laughed and said yes. I didn't dare tell him that I still can't even swim."
+        }
+      ]
+    }
+  ]
+}
