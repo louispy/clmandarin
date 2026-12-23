@@ -1,0 +1,102 @@
+{
+  "level": 1,
+  "lesson": 6,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "谁会做中国菜",
+      "titleEn": "Who can cook Chinese food?",
+      "names": [
+        "宋佳",
+        "杰克"
+      ],
+      "lines": [
+        {
+          "speaker": "宋佳",
+          "zh": "杰克，你会做中国菜吗？",
+          "en": "Jack, can you cook Chinese food?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "不会，我妈妈会做。",
+          "en": "No, but my mum can."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "你妈妈会做中国菜？",
+          "en": "Your mum cooks Chinese food?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "会，她做的菜很好吃。",
+          "en": "She does, and it's really good."
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "你会写名字吗",
+      "titleEn": "Can you write your name?",
+      "names": [
+        "许文",
+        "杰克"
+      ],
+      "lines": [
+        {
+          "speaker": "许文",
+          "zh": "杰克，你的汉语很好！",
+          "en": "Jack, your Chinese is really good!"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "谢谢，我会说，不会写。",
+          "en": "Thanks. I can speak it, but I can't write it."
+        },
+        {
+          "speaker": "许文",
+          "zh": "你会写你的名字吗？",
+          "en": "Can you write your name?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "会，我会写“杰克”。",
+          "en": "Sure, I can write \"Jack\"."
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "会读不会写",
+      "titleEn": "I can read it, but I can't write it",
+      "names": [
+        "杰克",
+        "陈老师"
+      ],
+      "lines": [
+        {
+          "speaker": "杰克",
+          "zh": "陈老师，“汉”字怎么写？",
+          "en": "Ms Chen, how do you write the character \"han\"?"
+        },
+        {
+          "speaker": "陈老师",
+          "zh": "你不会写吗？",
+          "en": "You can't write it?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "我会读，不会写。",
+          "en": "I can read it, but I can't write it."
+        },
+        {
+          "speaker": "陈老师",
+          "zh": "没关系，我写，你读。",
+          "en": "No problem. I'll write, you read."
+        }
+      ]
+    }
+  ]
+}

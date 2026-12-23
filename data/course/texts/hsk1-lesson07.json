@@ -1,0 +1,107 @@
+{
+  "level": 1,
+  "lesson": 7,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "今天几号",
+      "titleEn": "What's the date today?",
+      "names": [
+        "杰克",
+        "宋佳"
+      ],
+      "lines": [
+        {
+          "speaker": "杰克",
+          "zh": "请问，今天几号？",
+          "en": "Excuse me, what's the date today?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "今天九月一号。",
+          "en": "It's the first of September."
+        },
+        {
+          "speaker": "杰克",
+          "zh": "星期几？",
+          "en": "What day is it?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "星期三，你不是学生吗？",
+          "en": "Wednesday. Aren't you supposed to be a student?"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "星期六去学校",
+      "titleEn": "Going to school on a Saturday",
+      "names": [
+        "许文",
+        "杰克"
+      ],
+      "lines": [
+        {
+          "speaker": "许文",
+          "zh": "明天星期六，你去学校吗？",
+          "en": "It's Saturday tomorrow. Are you going in to school?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "去，我去学校看书。",
+          "en": "Yes, I'm going in to read."
+        },
+        {
+          "speaker": "许文",
+          "zh": "星期六去学校看书？",
+          "en": "Going to school to read on a Saturday?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "你是好学生！",
+          "en": "What a model student!"
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "昨天是星期几",
+      "titleEn": "What day was yesterday?",
+      "names": [
+        "陈老师",
+        "杰克"
+      ],
+      "lines": [
+        {
+          "speaker": "陈老师",
+          "zh": "杰克，昨天你去学校了吗？",
+          "en": "Jack, did you go to school yesterday?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "昨天？",
+          "en": "Yesterday?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "昨天是星期几？",
+          "en": "What day was yesterday?"
+        },
+        {
+          "speaker": "陈老师",
+          "zh": "星期一。",
+          "en": "Monday."
+        },
+        {
+          "speaker": "杰克",
+          "zh": "对不起，老师，我明天去！",
+          "en": "Sorry, Ms Chen. I'll be there tomorrow!"
+        }
+      ]
+    }
+  ]
+}

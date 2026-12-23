@@ -1,0 +1,107 @@
+{
+  "level": 1,
+  "lesson": 8,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "吃什么，喝什么",
+      "titleEn": "What to eat, what to drink",
+      "names": [
+        "宋佳",
+        "杰克"
+      ],
+      "lines": [
+        {
+          "speaker": "宋佳",
+          "zh": "你想喝什么？",
+          "en": "What would you like to drink?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "我想喝茶。",
+          "en": "I'd like some tea."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "吃什么呢？",
+          "en": "And to eat?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "我想吃米饭，很多米饭！",
+          "en": "Rice. Lots of rice!"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "下午去商店",
+      "titleEn": "To the shop this afternoon",
+      "names": [
+        "许文",
+        "宋佳"
+      ],
+      "lines": [
+        {
+          "speaker": "许文",
+          "zh": "下午你想做什么？",
+          "en": "What do you want to do this afternoon?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "我想去商店。",
+          "en": "I want to go to the shop."
+        },
+        {
+          "speaker": "许文",
+          "zh": "买什么？",
+          "en": "To buy what?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "买一个杯子，我的杯子不好看。",
+          "en": "A cup. Mine's ugly."
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "这个杯子多少钱",
+      "titleEn": "How much is this cup?",
+      "names": [
+        "宋佳",
+        "店员"
+      ],
+      "lines": [
+        {
+          "speaker": "宋佳",
+          "zh": "你好，这个杯子多少钱？",
+          "en": "Hi, how much is this cup?"
+        },
+        {
+          "speaker": "店员",
+          "zh": "二十八块。",
+          "en": "Twenty-eight kuai."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "那个呢？",
+          "en": "And that one?"
+        },
+        {
+          "speaker": "店员",
+          "zh": "那个十八块。",
+          "en": "That one's eighteen."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "我买那个！",
+          "en": "I'll take that one!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,18 +1,22 @@
 # Course writing guide
 
-How to write the lesson texts in `data/course/texts/` (and later the grammar examples and exercises). HSK 4 lesson 1 (`hsk4-lesson01.json`) is the reference for tone. These rules were agreed 2026-12-22.
+How to write the lesson texts in `data/course/texts/` (and later the grammar examples and exercises). HSK 4 lesson 1 (`hsk4-lesson01.json`) is the reference for tone. These rules were agreed 2026-12-22 and extended to all levels on 2026-12-23.
 
 ## Ground rules
 
 - **Original writing only.** Each lesson follows the book's *structure*: its theme, its new words, its grammar points and its number and kind of texts (`data/course/hsk{L}.json`). The book's texts, plots and characters are never copied or closely paraphrased.
-- **Use every new word** of the lesson at least once across its texts, and use each of its **5 grammar points** naturally at least once.
+- **The book is the source of truth for structure.** Same lessons, same number of texts, same kind of text (dialogue or passage), same new words, including words outside the official HSK lists. See "Layout by level" below. Don't invent a different split.
+- **Use every new word** of the lesson at least once across its texts, and use each of its **grammar points** naturally at least once. The book's own character names (王方, 大卫, 小丽 …) are already removed from the word lists and are never used.
 - **No untaught vocab.** For HSK L, lesson N, a text may use only:
   - HSK 1 … L-1
   - HSK L lessons 1 … N
   - names
   - the interjections listed below
+  - up to **2 listed extra words** per text (see below)
   
   `npm run course:check` enforces this.
+- **Extra words.** When a sentence would be unnatural without an untaught word, a text may use it and list it in its `extraWords` (hanzi, pinyin, English). At most 2 per text. This is a ceiling, not a target: most texts should have none. The app shows them under the text as "Extra".
+- **Coherence comes first.** Each line follows from the one before: a reply answers what was said, and a passage sentence builds on the last. No line exists only to use a word. If a word won't fit naturally, change the situation rather than force the sentence.
 - **English for every sentence**, written together with the Chinese.
 
 ## Tone and mood
@@ -71,6 +75,79 @@ Running threads in HSK 4:
 
 Add new characters as lessons need them, and list them here. **Don't use the book's cast** (小林, 王静, 马克, 小夏, 小雨, 小李, 小张, 孙月, 王经理, 马经理, 高老师, 李老师…). If a vocab word is itself a name, such as 安娜 in HSK 4 lesson 17, use it, but give the character our own story.
 
+## Layout by level
+
+From each volume's own notes, cross-checked lesson by lesson. `data/course/hsk{L}.json` has the exact `textSlots` per lesson, and the checker enforces them.
+
+| Level | Texts per lesson | Length of one text (hanzi) |
+|---|---|---|
+| HSK 1 | 3 dialogues | Lessons 1–2: one exchange (4–8). Lesson 3: 10–20. Lessons 4–15: 20–45, about 4 lines |
+| HSK 2 | 4 dialogues | 25–60, about 4–6 lines |
+| HSK 3 | Lessons 1–10: 4 dialogues. Lessons 11–20: 3 dialogues, then 1 short passage | Dialogues 55–115, 5–8 lines; passage 85–130 |
+| HSK 4 | 3 dialogues, then 2 passages | 110–300 |
+| HSK 5 | 1 passage (lesson 7: 2 short passages) | 550–750, rising slightly through the book |
+| HSK 6 | 1 passage (lesson 31: an interview, written as a dialogue) | Lessons 1–10: 650–900. 11–20: 750–900. 21–30: 850–1,100. 31–40: 1,100–1,450 |
+
+- Aim for the book's length. A text may run up to about half as long again when that's what it takes to use every word naturally. Don't go shorter.
+- The book labels HSK 1–2 speakers A and B. We use our cast's names instead.
+- A dialogue has exactly 2 speakers.
+- At HSK 5–6 a lesson is one long passage carrying 35–75 new words. Plan the passage around the words first: group them by theme, give each group a paragraph, then write. Dense is fine; a list of unrelated sentences is not.
+
+## The cast across levels
+
+The levels follow the same people over about eight years. Keep the timeline straight:
+
+| Level | When | What's going on |
+|---|---|---|
+| HSK 1 | University, first year | 宋佳 and 许文 are classmates. 杰克, a new American student, is learning Chinese with 陈老师. 唐芳 and 杜海 are at home with 豆豆, who is about 3. |
+| HSK 2 | University, final year | Classes, exams, sport, part-time work, birthdays, and the run-up to graduation. 周明 and 郑伟 appear in their own scenes (flatmates, first jobs). They never meet 宋佳. |
+| HSK 3 | First jobs | 宋佳 works in Beijing. 许文 takes a job in the south, and the two drift out of touch. 周明 joins the company where 唐芳 works. 郑伟 is his flatmate. 杰克 comes back to Beijing to work and plays football with 郑伟. The last lesson ends with 郑伟 dragging 周明 to 杰克's birthday party, and 宋佳 getting ready for the same party. They don't meet on the page. |
+| HSK 4 | Three months later | 周明 and 宋佳 are together ("一个朋友过生日，她也去了"). See the HSK 4 plan. |
+| HSK 5 | The year after | They've moved into the new flat. Passages may be told by one of the cast, or have no cast at all. |
+| HSK 6 | Some years on | Parenthood, ageing grandparents, careers. Mostly essays, reportage and stories without the cast. |
+
+Hard rules:
+- **周明 and 宋佳 do not meet, talk or hear of each other before HSK 4.**
+- **宋佳 and 许文 lose touch after graduation** (HSK 3) and only catch up again in HSK 4 lesson 2. 许文 is not yet 郑伟's girlfriend in HSK 3; they may meet late in the level.
+- 安娜 does not appear before HSK 4 lesson 17.
+- 豆豆 is about 3 in HSK 1, 5 in HSK 3 and 6 in HSK 4.
+
+Extra cast for the early levels: 杰克 (American student, cheerful, a bit lazy, his mum loves cooking Chinese food), 陈老师 (his Chinese teacher, dry sense of humour, has a small daughter 乐乐). Unnamed roles: 店员, 服务员, 医生, 司机, 王小姐, 张先生.
+
+## HSK 3 story plan
+
+One line per lesson. Bend it to fit the words.
+
+- **1 周末你有什么打算:** 郑伟 wants a weekend of 游戏; 周明 has work to finish. 宋佳 is about to 搬 to a new flat and ropes a friend in. A trip south: 地图 and 面包.
+- **2 他什么时候回来:** 周明's first week at the company: 经理, 秘书, 办公室, which 楼. 唐芳 shows him round. 腿疼 after the stairs; someone took the wrong 伞.
+- **3 桌子上放着很多饮料:** 宋佳 shops for 裤子 and a 衬衫. 爬山 plans. A table set for visitors: 饮料 and 新鲜 fruit.
+- **4 她总是笑着跟客人说话:** Old 照片 from school. A 比赛. 唐芳 buys a 蛋糕 at the 超市. A new colleague who is always smiling.
+- **5 我最近越来越胖了:** 郑伟 is getting fat. 周明 has a cold and a fever. 唐芳 on the 季节 and what to wear.
+- **6 怎么突然找不到了:** Lost 眼镜. 锻炼 in the 公园 to 音乐. Someone explains something until it's 清楚.
+- **7 我跟她都认识五年了:** Colleagues at the 银行. A wedding invitation. 郑伟 is 迟到 again. What people are 感兴趣 in.
+- **8 你去哪儿我就去哪儿:** Stuck in the 电梯. 豆豆 and the 熊猫 at the zoo. How the city has changed.
+- **9 她的汉语说得跟中国人一样好:** 杰克 is back in Beijing, and his 中文 has got much better. A 班 he wants to 参加. Parents who 担心.
+- **10 数学比历史难多了:** 豆豆's cousin and school subjects. 周明 buys a 旧 bike. 宋佳 and the 中介: a flat with a good 环境.
+- **11 别忘了把空调关了:** 图书馆 and a borrowed 词典. After the 会议: lights and 空调. Beer and 筷子 with 郑伟. Passage: a habit.
+- **12 把重要的东西放在我这儿吧:** Off to the airport: 行李箱, 护照, the 司机. 豆豆 learns to 画. Passage: a small thing that made someone 生气.
+- **13 我是走回来的:** 周明's 爷爷 and 奶奶 visit with a 礼物. Walking home. Passage: the grandparents' 生活.
+- **14 你把水果拿过来:** Cleaning the flat before guests. 月亮 and a windy night. Passage: an evening with 叔叔 and 阿姨.
+- **15 其他都没什么问题:** 杰克's 中文 水平. 许文 writes from the south about work. Passage: a 节日 on the 街道.
+- **16 我现在累得下了班就想睡觉:** 周明 is worn out. 豆豆 won't 刷牙. Passage: life in a big 城市.
+- **17 谁都有办法看好你的“病”:** 郑伟 wants to 请假. The 邻居 and their 爱好. Passage: a 决定.
+- **18 我相信他们会同意的:** 宋佳 has an idea at work. 豆豆's questions about 动物. Passage: a 国家 or animal with an odd 特点.
+- **19 你没看出来吗:** A haircut nobody notices. A trip on the 黄河 by 船. Passage: a face you remember.
+- **20 我被他影响了:** 周明's 照相机. A good 成绩. 郑伟 drags 周明 to 杰克's birthday party; 宋佳 gets ready for it too. Passage: what a real friend is. The level ends there.
+
+## HSK 5 and HSK 6
+
+- Each lesson is one passage on the book's lesson topic, which its title and word list make plain. **Write from your own knowledge and ideas. Never look up, recall or imitate the book's text.**
+- **Traditional tales** (子路背米, 纸上谈兵, 朝三暮四, 草船借箭, 完璧归赵, 高山流水 …) are retold from the tale as it is commonly known, in our own words and structure.
+- **Real people and places** (鲁迅, 老舍, 济南 …): keep to well-known facts. Don't invent quotes or details about real people.
+- **Everything else:** an essay, story or piece of reportage of our own. A cast member may be the narrator or subject when the topic is personal (parents, work, moving, food from home).
+- Give each passage a point of view and a concrete centre: a person, a scene, an example. End on a thought or image, not a slogan.
+- English stays natural and in register. For idioms, give the sense first.
+
 ## HSK 4 story plan
 
 The lessons stand alone, but the cast carries a light thread through the book. 周明 and 宋佳's relationship grows from lesson 1 to lesson 20, 宋佳 changes jobs in lesson 3, and 郑伟 tries a business in lesson 4, which goes wrong in lesson 9. Below are the starting situations. Bend them to fit each lesson's words, and remember that passages don't need the cast.
@@ -107,6 +184,7 @@ The lessons stand alone, but the cast carries a light thread through the book. �
 
 Fix flagged words by **rewriting the sentence**. The checker allows only these exceptions, all in `scripts/check-vocab.ts`:
 - **Names:** from each text's `names` list and its speaker labels.
+- **Extra words:** the text's `extraWords`, at most 2, each with pinyin and English.
 - **Interjections:** `INTERJECTIONS` (哎, 哎呀, 哇, 嗯, 哦, 哈哈, 呀, 嘛).
 - **Known characters** (agreed 2026-12-22): once a character has appeared in *any* taught word, it counts as known on its own, and so do everyday combinations of known characters that aren't HSK words. For example, 床 is known from 起床, 信 from 相信, 美 from 美国, and 饭 from 米饭.
 - **Basic words:** `BASIC_WORDS` holds everyday words the HSK 2.0 lists leave out entirely and whose characters never appear early. Today that's only 英语. Keep it tiny.
@@ -124,4 +202,4 @@ Any other widening of the rules needs the user's OK.
 1. Read the lesson entry in `data/course/hsk{L}.json`: title, theme, grammar points, `textSlots`, words.
 2. Draft all texts, then run `npm run course:check -- --verbose`. Fix untaught words by rewriting, and re-run until there are 0 issues.
 3. Re-read it as dialogue: would two people actually say this? Cut any line that exists only for a vocab word.
-4. Show the user each lesson (Chinese and English) for review. Write in batches of 2–3 lessons.
+4. Re-read each text cold, as someone who sees only that text: who is speaking, where, what happened, and does any line come from nowhere? Rewrite what fails. No user review gate: the user asked for all levels to be written straight through (2026-12-23).

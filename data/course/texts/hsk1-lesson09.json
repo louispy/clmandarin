@@ -1,0 +1,102 @@
+{
+  "level": 1,
+  "lesson": 9,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "小狗在哪儿",
+      "titleEn": "Where's the puppy?",
+      "names": [
+        "豆豆",
+        "唐芳"
+      ],
+      "lines": [
+        {
+          "speaker": "豆豆",
+          "zh": "妈妈，我的小狗在哪儿？",
+          "en": "Mummy, where's my puppy?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "在那儿，在爸爸的椅子下面。",
+          "en": "Over there, under Daddy's chair."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "爸爸呢？",
+          "en": "Where's Daddy?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "爸爸去商店了，不在家。",
+          "en": "Daddy's gone to the shop. He's not home."
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "杰克的爸爸妈妈",
+      "titleEn": "Jack's mum and dad",
+      "names": [
+        "陈老师",
+        "杰克"
+      ],
+      "lines": [
+        {
+          "speaker": "陈老师",
+          "zh": "你爸爸在哪儿工作？",
+          "en": "Where does your dad work?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "他在医院工作，他是医生。",
+          "en": "At a hospital. He's a doctor."
+        },
+        {
+          "speaker": "陈老师",
+          "zh": "你妈妈呢？",
+          "en": "And your mum?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "她不工作，她在家做中国菜！",
+          "en": "She doesn't work. She stays home and cooks Chinese food!"
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "儿子在哪儿",
+      "titleEn": "Where's our boy?",
+      "names": [
+        "杜海",
+        "唐芳"
+      ],
+      "lines": [
+        {
+          "speaker": "杜海",
+          "zh": "儿子在哪儿？",
+          "en": "Where's our boy?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "在那儿，他在椅子那儿看小猫。",
+          "en": "Over there by the chair, watching the kitten."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "小猫呢？",
+          "en": "And the kitten?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "小猫在椅子下面看他！",
+          "en": "It's under the chair, watching him!"
+        }
+      ]
+    }
+  ]
+}

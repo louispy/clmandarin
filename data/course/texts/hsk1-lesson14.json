@@ -1,0 +1,119 @@
+{
+  "level": 1,
+  "lesson": 14,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "买东西",
+      "titleEn": "Shopping",
+      "names": [
+        "许文",
+        "宋佳"
+      ],
+      "lines": [
+        {
+          "speaker": "许文",
+          "zh": "你去哪儿了？",
+          "en": "Where have you been?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "我去商店买东西了。",
+          "en": "I went shopping."
+        },
+        {
+          "speaker": "许文",
+          "zh": "买了什么？",
+          "en": "What did you get?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "买了一点儿苹果，也买了很多衣服。",
+          "en": "A few apples, and a lot of clothes."
+        },
+        {
+          "speaker": "许文",
+          "zh": "这些都是你的？",
+          "en": "These are all yours?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "太漂亮了！",
+          "en": "They're gorgeous!"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "都是我的，我的钱少了很多啊！",
+          "en": "All mine. And I've got a lot less money now!"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "张先生不在",
+      "titleEn": "Mr Zhang is out",
+      "names": [
+        "杰克",
+        "王小姐",
+        "张先生"
+      ],
+      "lines": [
+        {
+          "speaker": "杰克",
+          "zh": "请问，张先生在吗？",
+          "en": "Excuse me, is Mr Zhang in?"
+        },
+        {
+          "speaker": "王小姐",
+          "zh": "他不在，他开车去医院了。",
+          "en": "He's out. He's driven to the hospital."
+        },
+        {
+          "speaker": "杰克",
+          "zh": "他什么时候回来？",
+          "en": "When will he be back?"
+        },
+        {
+          "speaker": "王小姐",
+          "zh": "四十分钟后回来。",
+          "en": "In forty minutes."
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "你看见豆豆了吗",
+      "titleEn": "Have you seen Doudou?",
+      "names": [
+        "唐芳",
+        "杜海",
+        "豆豆"
+      ],
+      "lines": [
+        {
+          "speaker": "唐芳",
+          "zh": "你看见豆豆了吗？",
+          "en": "Have you seen Doudou?"
+        },
+        {
+          "speaker": "杜海",
+          "zh": "没看见，他不是在看电视吗？",
+          "en": "No. Isn't he watching TV?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "没有啊，电视没开。",
+          "en": "No, the TV's not even on."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "你看，他在我的车里睡觉呢！",
+          "en": "Look, he's asleep in my car!"
+        }
+      ]
+    }
+  ]
+}

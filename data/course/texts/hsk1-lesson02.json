@@ -1,0 +1,72 @@
+{
+  "level": 1,
+  "lesson": 2,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "谢谢你",
+      "titleEn": "Thank you",
+      "names": [
+        "杰克",
+        "宋佳"
+      ],
+      "lines": [
+        {
+          "speaker": "杰克",
+          "zh": "谢谢你！",
+          "en": "Thank you!"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "不客气！",
+          "en": "You're welcome!"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "谢谢您",
+      "titleEn": "Thank you, ma'am",
+      "names": [
+        "许文",
+        "陈老师"
+      ],
+      "lines": [
+        {
+          "speaker": "许文",
+          "zh": "谢谢您！",
+          "en": "Thank you!"
+        },
+        {
+          "speaker": "陈老师",
+          "zh": "不谢！",
+          "en": "Not at all!"
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "再见",
+      "titleEn": "Goodbye",
+      "names": [
+        "杰克",
+        "许文"
+      ],
+      "lines": [
+        {
+          "speaker": "杰克",
+          "zh": "对不起，再见！",
+          "en": "Sorry, I have to go. Bye!"
+        },
+        {
+          "speaker": "许文",
+          "zh": "没关系，再见！",
+          "en": "That's fine. Bye!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "level": 1,
+  "lesson": 4,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "她是谁",
+      "titleEn": "Who is she?",
+      "names": [
+        "许文",
+        "杰克",
+        "陈老师"
+      ],
+      "lines": [
+        {
+          "speaker": "许文",
+          "zh": "她是谁？",
+          "en": "Who is she?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "她是陈老师，我的汉语老师。",
+          "en": "That's Ms Chen, my Chinese teacher."
+        },
+        {
+          "speaker": "许文",
+          "zh": "她是哪国人？",
+          "en": "Where is she from?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "中国人，她是好老师。",
+          "en": "China. She's a good teacher."
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "他是哪国人",
+      "titleEn": "Where is he from?",
+      "names": [
+        "宋佳",
+        "许文",
+        "杰克"
+      ],
+      "lines": [
+        {
+          "speaker": "宋佳",
+          "zh": "他是谁？",
+          "en": "Who's he?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "他叫杰克，是我同学。",
+          "en": "That's Jack. He's in my class."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "他是哪国人？",
+          "en": "Where's he from?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "美国人。",
+          "en": "America."
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "我呢",
+      "titleEn": "What about me?",
+      "names": [
+        "杰克",
+        "许文",
+        "宋佳"
+      ],
+      "lines": [
+        {
+          "speaker": "杰克",
+          "zh": "她是你朋友吗？",
+          "en": "Is she a friend of yours?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "是，她叫宋佳，是我的好朋友。",
+          "en": "Yes, that's Song Jia. She's a good friend of mine."
+        },
+        {
+          "speaker": "杰克",
+          "zh": "我呢？",
+          "en": "What about me?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "你？",
+          "en": "You?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "你是我同学！",
+          "en": "You're my classmate!"
+        }
+      ]
+    }
+  ]
+}

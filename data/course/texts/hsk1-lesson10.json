@@ -1,0 +1,107 @@
+{
+  "level": 1,
+  "lesson": 10,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "我的书呢",
+      "titleEn": "Where's my book?",
+      "names": [
+        "杰克",
+        "宋佳"
+      ],
+      "lines": [
+        {
+          "speaker": "杰克",
+          "zh": "我的书呢？",
+          "en": "Where's my book?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "哪本书？",
+          "en": "Which book?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "汉语书，桌子上有电脑和杯子，没有书。",
+          "en": "My Chinese book. There's a computer and a cup on the desk, but no book."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "你看，在你后面的椅子上！",
+          "en": "Look, it's on the chair behind you!"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "我能坐这儿吗",
+      "titleEn": "May I sit here?",
+      "names": [
+        "杰克",
+        "许文"
+      ],
+      "lines": [
+        {
+          "speaker": "杰克",
+          "zh": "请问，我能坐这儿吗？",
+          "en": "Excuse me, may I sit here?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "对不起，这儿有人。",
+          "en": "Sorry, this seat's taken."
+        },
+        {
+          "speaker": "杰克",
+          "zh": "前面呢？",
+          "en": "What about the one in front?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "前面没有人，请坐。",
+          "en": "That one's free. Go ahead."
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "杯子里有什么",
+      "titleEn": "What's in the cup?",
+      "names": [
+        "豆豆",
+        "唐芳"
+      ],
+      "lines": [
+        {
+          "speaker": "豆豆",
+          "zh": "妈妈，杯子里有什么？",
+          "en": "Mummy, what's in the cup?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "有茶。",
+          "en": "Tea."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "我能喝吗？",
+          "en": "Can I have some?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "不能，这是爸爸的茶。",
+          "en": "No, that's Daddy's tea."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "爸爸不在家！",
+          "en": "Daddy's not home!"
+        }
+      ]
+    }
+  ]
+}

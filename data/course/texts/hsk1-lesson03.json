@@ -1,0 +1,82 @@
+{
+  "level": 1,
+  "lesson": 3,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "你叫什么名字",
+      "titleEn": "What's your name?",
+      "names": [
+        "陈老师",
+        "杰克"
+      ],
+      "lines": [
+        {
+          "speaker": "陈老师",
+          "zh": "你好，你叫什么名字？",
+          "en": "Hello, what's your name?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "您好，我叫杰克。",
+          "en": "Hello, my name is Jack."
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "你是老师吗",
+      "titleEn": "Are you a teacher?",
+      "names": [
+        "杰克",
+        "宋佳"
+      ],
+      "lines": [
+        {
+          "speaker": "杰克",
+          "zh": "您好，您是老师吗？",
+          "en": "Hello, are you a teacher?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "我不是老师，我是学生！",
+          "en": "I'm not a teacher, I'm a student!"
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "你是美国人吗",
+      "titleEn": "Are you American?",
+      "names": [
+        "许文",
+        "杰克"
+      ],
+      "lines": [
+        {
+          "speaker": "许文",
+          "zh": "你是美国人吗？",
+          "en": "Are you American?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "是，我是美国人。",
+          "en": "Yes, I'm American."
+        },
+        {
+          "speaker": "杰克",
+          "zh": "你是中国人吗？",
+          "en": "Are you Chinese?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "是，我是中国人。",
+          "en": "Yes, I am."
+        }
+      ]
+    }
+  ]
+}

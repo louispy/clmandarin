@@ -1,0 +1,72 @@
+{
+  "level": 1,
+  "lesson": 1,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "你好",
+      "titleEn": "Hello",
+      "names": [
+        "宋佳",
+        "杰克"
+      ],
+      "lines": [
+        {
+          "speaker": "宋佳",
+          "zh": "你好！",
+          "en": "Hello!"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "你好！",
+          "en": "Hello!"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "你们好",
+      "titleEn": "Hello, everyone",
+      "names": [
+        "宋佳",
+        "陈老师"
+      ],
+      "lines": [
+        {
+          "speaker": "陈老师",
+          "zh": "你们好！",
+          "en": "Hello, everyone!"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "您好！",
+          "en": "Hello!"
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "对不起",
+      "titleEn": "Sorry",
+      "names": [
+        "杰克",
+        "许文"
+      ],
+      "lines": [
+        {
+          "speaker": "杰克",
+          "zh": "对不起！",
+          "en": "Sorry!"
+        },
+        {
+          "speaker": "许文",
+          "zh": "没关系！",
+          "en": "That's all right!"
+        }
+      ]
+    }
+  ]
+}

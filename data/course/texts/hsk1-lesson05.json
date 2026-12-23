@@ -1,0 +1,113 @@
+{
+  "level": 1,
+  "lesson": 5,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "你家有几口人",
+      "titleEn": "How many people are in your family?",
+      "names": [
+        "杰克",
+        "宋佳"
+      ],
+      "lines": [
+        {
+          "speaker": "杰克",
+          "zh": "你家有几口人？",
+          "en": "How many people are there in your family?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "我家有三口人，你家呢？",
+          "en": "Three. What about yours?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "我家有六口人。",
+          "en": "Six."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "六口人？",
+          "en": "Six?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "你家人多！",
+          "en": "That's a big family!"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "陈老师的女儿",
+      "titleEn": "Ms Chen's daughter",
+      "names": [
+        "杰克",
+        "陈老师",
+        "乐乐"
+      ],
+      "lines": [
+        {
+          "speaker": "杰克",
+          "zh": "陈老师，您有女儿吗？",
+          "en": "Ms Chen, do you have a daughter?"
+        },
+        {
+          "speaker": "陈老师",
+          "zh": "有，她今年四岁了。",
+          "en": "I do. She's four this year."
+        },
+        {
+          "speaker": "杰克",
+          "zh": "她叫什么名字？",
+          "en": "What's her name?"
+        },
+        {
+          "speaker": "陈老师",
+          "zh": "她叫乐乐。",
+          "en": "Her name's Lele."
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "你多大了",
+      "titleEn": "How old are you?",
+      "names": [
+        "陈老师",
+        "杰克"
+      ],
+      "lines": [
+        {
+          "speaker": "陈老师",
+          "zh": "杰克，你今年多大了？",
+          "en": "Jack, how old are you this year?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "我今年二十岁了。",
+          "en": "I'm twenty."
+        },
+        {
+          "speaker": "杰克",
+          "zh": "老师，您呢？",
+          "en": "And you, Ms Chen?"
+        },
+        {
+          "speaker": "陈老师",
+          "zh": "我？",
+          "en": "Me?"
+        },
+        {
+          "speaker": "陈老师",
+          "zh": "我今年十八岁！",
+          "en": "I'm eighteen this year!"
+        }
+      ]
+    }
+  ]
+}

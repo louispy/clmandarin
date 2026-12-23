@@ -1,0 +1,109 @@
+{
+  "level": 1,
+  "lesson": 15,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "怎么认识的",
+      "titleEn": "How we met",
+      "names": [
+        "陈老师",
+        "杰克",
+        "宋佳"
+      ],
+      "lines": [
+        {
+          "speaker": "陈老师",
+          "zh": "杰克，你是什么时候来北京的？",
+          "en": "Jack, when did you come to Beijing?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "我是今年八月二十号坐飞机来的。",
+          "en": "I flew in on the twentieth of August this year."
+        },
+        {
+          "speaker": "陈老师",
+          "zh": "你和宋佳是怎么认识的？",
+          "en": "How did you and Song Jia meet?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "我们是在大学认识的，她是我的好朋友。",
+          "en": "We met at university. She's a good friend of mine."
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "一起去饭店",
+      "titleEn": "Out to a restaurant together",
+      "names": [
+        "宋佳",
+        "许文",
+        "杰克"
+      ],
+      "lines": [
+        {
+          "speaker": "宋佳",
+          "zh": "明天我们一起去饭店吃饭，好吗？",
+          "en": "Shall we all go out for a meal tomorrow?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "好啊，怎么去？",
+          "en": "Sure. How are we getting there?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "坐出租车去，十分钟。",
+          "en": "By taxi. It's ten minutes."
+        },
+        {
+          "speaker": "许文",
+          "zh": "好，我给杰克打电话。",
+          "en": "OK, I'll call Jack."
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "认识你很高兴",
+      "titleEn": "Glad I met you",
+      "names": [
+        "宋佳",
+        "杰克"
+      ],
+      "lines": [
+        {
+          "speaker": "宋佳",
+          "zh": "杰克，认识你很高兴！",
+          "en": "Jack, I'm so glad I met you!"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "我也很高兴！",
+          "en": "Me too!"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "你听，我的汉语怎么样？",
+          "en": "Listen, how's my Chinese?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "很好，你是哪年学的？",
+          "en": "Great. What year did you start?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "今年，都是在这儿学的！",
+          "en": "This year. I learned it all right here!"
+        }
+      ]
+    }
+  ]
+}

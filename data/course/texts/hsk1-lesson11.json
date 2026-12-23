@@ -1,0 +1,102 @@
+{
+  "level": 1,
+  "lesson": 11,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "中午去哪儿吃饭",
+      "titleEn": "Where shall we have lunch?",
+      "names": [
+        "杰克",
+        "宋佳"
+      ],
+      "lines": [
+        {
+          "speaker": "杰克",
+          "zh": "现在几点？",
+          "en": "What time is it?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "十一点五十分。",
+          "en": "Eleven fifty."
+        },
+        {
+          "speaker": "杰克",
+          "zh": "我们中午去哪儿吃饭？",
+          "en": "Where shall we go for lunch?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "去我家，我妈妈做了很多菜！",
+          "en": "My place. My mum's made loads of food!"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "你什么时候回美国",
+      "titleEn": "When are you going back to America?",
+      "names": [
+        "许文",
+        "杰克"
+      ],
+      "lines": [
+        {
+          "speaker": "许文",
+          "zh": "杰克，你什么时候回美国？",
+          "en": "Jack, when are you going back to America?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "我不回，我想住在北京。",
+          "en": "I'm not. I want to live in Beijing."
+        },
+        {
+          "speaker": "许文",
+          "zh": "你爸爸妈妈呢？",
+          "en": "What about your mum and dad?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "我妈妈想住在北京，学做中国菜！",
+          "en": "Mum wants to live in Beijing too, and learn to cook Chinese food!"
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "四点看电影",
+      "titleEn": "A film at four",
+      "names": [
+        "宋佳",
+        "许文"
+      ],
+      "lines": [
+        {
+          "speaker": "宋佳",
+          "zh": "明天我们去看电影，好吗？",
+          "en": "Shall we go and see a film tomorrow?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "好，几点？",
+          "en": "Sure. What time?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "下午四点，四点前我在学校看书。",
+          "en": "Four in the afternoon. I'll be reading at school before that."
+        },
+        {
+          "speaker": "许文",
+          "zh": "好，我三点五十去学校。",
+          "en": "OK, I'll come to the school at ten to four."
+        }
+      ]
+    }
+  ]
+}

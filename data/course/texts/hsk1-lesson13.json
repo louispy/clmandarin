@@ -1,0 +1,104 @@
+{
+  "level": 1,
+  "lesson": 13,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "你在做什么呢",
+      "titleEn": "What are you up to?",
+      "names": [
+        "宋佳",
+        "杰克"
+      ],
+      "lines": [
+        {
+          "speaker": "宋佳",
+          "zh": "喂，杰克，你在做什么呢？",
+          "en": "Hello, Jack? What are you up to?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "我在看电视呢。",
+          "en": "Watching TV."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "上午你也在看电视！",
+          "en": "You were watching TV this morning too!"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "我在学习汉语，电视里的人说汉语！",
+          "en": "I'm studying Chinese. The people on TV speak Chinese!"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "豆豆和小猫",
+      "titleEn": "Doudou and the kitten",
+      "names": [
+        "唐芳",
+        "杜海",
+        "豆豆"
+      ],
+      "lines": [
+        {
+          "speaker": "唐芳",
+          "zh": "喂，豆豆在做什么呢？",
+          "en": "Hello? What's Doudou doing?"
+        },
+        {
+          "speaker": "杜海",
+          "zh": "他在睡觉呢。",
+          "en": "He's asleep."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "小猫呢？",
+          "en": "And the kitten?"
+        },
+        {
+          "speaker": "杜海",
+          "zh": "也在睡觉呢，小猫喜欢和豆豆睡。",
+          "en": "Asleep too. It likes sleeping next to Doudou."
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "给陈老师打电话",
+      "titleEn": "Calling Ms Chen",
+      "names": [
+        "杰克",
+        "许文",
+        "陈老师"
+      ],
+      "lines": [
+        {
+          "speaker": "杰克",
+          "zh": "陈老师的电话是多少？",
+          "en": "What's Ms Chen's number?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "八二三五六七九一。",
+          "en": "8235 6791."
+        },
+        {
+          "speaker": "杰克",
+          "zh": "我现在给她打电话，好吗？",
+          "en": "Shall I call her now?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "现在是中午，她在睡觉，下午打吧。",
+          "en": "It's midday. She'll be having a nap. Call this afternoon."
+        }
+      ]
+    }
+  ]
+}

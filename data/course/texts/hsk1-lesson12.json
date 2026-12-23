@@ -1,0 +1,108 @@
+{
+  "level": 1,
+  "lesson": 12,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "明天下雨",
+      "titleEn": "Rain tomorrow",
+      "names": [
+        "杰克",
+        "宋佳"
+      ],
+      "lines": [
+        {
+          "speaker": "杰克",
+          "zh": "明天天气怎么样？",
+          "en": "What's the weather like tomorrow?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "明天会下雨，很冷。",
+          "en": "It's going to rain, and it'll be cold."
+        },
+        {
+          "speaker": "杰克",
+          "zh": "太好了！",
+          "en": "Brilliant!"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "你爱下雨？",
+          "en": "You love rain?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "下雨不去学校，在家看电影！",
+          "en": "If it rains, no school. I'll stay in and watch films!"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "今天太热了",
+      "titleEn": "Too hot today",
+      "names": [
+        "店员",
+        "宋佳"
+      ],
+      "lines": [
+        {
+          "speaker": "店员",
+          "zh": "小姐，您想喝什么？",
+          "en": "What would you like to drink, miss?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "今天太热了，我想喝水。",
+          "en": "It's so hot today. I'd like some water."
+        },
+        {
+          "speaker": "店员",
+          "zh": "冷的吗？",
+          "en": "Cold?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "不，热水，谢谢！",
+          "en": "No, hot water, thanks!"
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "杰克怎么没来",
+      "titleEn": "Why isn't Jack here?",
+      "names": [
+        "许文",
+        "宋佳",
+        "杰克"
+      ],
+      "lines": [
+        {
+          "speaker": "许文",
+          "zh": "杰克今天怎么没来？",
+          "en": "Why isn't Jack here today?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "昨天下雨，太冷了，他身体不太好。",
+          "en": "It rained yesterday and it was freezing. He's not feeling too well."
+        },
+        {
+          "speaker": "许文",
+          "zh": "我们去看他，买些水果，怎么样？",
+          "en": "Shall we go and see him, and take some fruit?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "好，他爱吃水果！",
+          "en": "Good idea. He loves fruit!"
+        }
+      ]
+    }
+  ]
+}
