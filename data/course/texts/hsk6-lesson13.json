@@ -1,0 +1,127 @@
+{
+  "level": 6,
+  "lesson": 13,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "passage",
+      "title": "书架上的旅游指南",
+      "titleEn": "The travel guides on my shelf",
+      "names": [],
+      "lines": [
+        {
+          "zh": "我家书架上有一排特别的书籍，全是旅游指南，最老的一本比我父亲的年纪还大。",
+          "en": "One row of my bookshelf holds a special set of books: nothing but travel guides, the oldest of them older than my father."
+        },
+        {
+          "zh": "我一向觉得，想了解一个时代，看它的旅游指南比看历史书更有趣味。",
+          "en": "I've always thought that if you want to understand an era, its travel guides are more fun than its history books."
+        },
+        {
+          "zh": "起初，人类出门并不是为了玩。",
+          "en": "In the beginning, people didn't leave home for pleasure."
+        },
+        {
+          "zh": "那时候的人和迁徙的动物差不多，离开居住的地方，纯粹是为了生存：找水，找草，躲开侵犯自己的敌人。",
+          "en": "People then were much like migrating animals. They left the place they lived purely to survive: to find water, to find grass, to get away from enemies who attacked them."
+        },
+        {
+          "zh": "后来有了指南针，有了能在海上航行若干个月的大船，商人的脚步才遍布世界。",
+          "en": "Only later, with the compass and with ships that could sail for months on end, did merchants' footsteps reach every corner of the world."
+        },
+        {
+          "zh": "他们千方百计把路上看到的、听到的都记下来，这大概就是最早的“指南”。",
+          "en": "They did whatever they could to write down what they saw and heard on the road, and that was probably the first \"guide\"."
+        },
+        {
+          "zh": "我手里最老的那本是上个世纪三十年代问世的，用繁体字印刷，小得可以放进口袋，便于携带。",
+          "en": "My oldest one came out in the 1930s. It's printed in traditional characters and small enough to slip into a pocket, so it's easy to carry."
+        },
+        {
+          "zh": "序言只有简要的几行，说这本书是写给坐轮船来的外国商人的。",
+          "en": "The preface is just a few brief lines, saying the book was written for foreign merchants arriving by steamer."
+        },
+        {
+          "zh": "书里介绍的是一座繁华的沿海城市：哪个码头便于上下货，哪家饭店能换钱，当地有什么习俗，一句也不多说。",
+          "en": "It describes a bustling coastal city: which dock is handy for loading and unloading, which hotel will change money, what the local customs are, and not a word more."
+        },
+        {
+          "zh": "据说它一度很轰动，几年里出了好几个版本，还发行到了国外。",
+          "en": "It's said to have caused quite a stir for a while. Several editions appeared within a few years, and it was even sold abroad."
+        },
+        {
+          "zh": "第二本是八十年代的，已经改用简体字了。",
+          "en": "The second is from the 1980s, and by then it's in simplified characters."
+        },
+        {
+          "zh": "那时旅游还算不上一个产业，书是写给出差的各界人士看的，宗旨是让人少走弯路。",
+          "en": "Tourism wasn't really an industry yet. The book was written for people from all walks of life travelling on business, and its aim was to save them from going the long way round."
+        },
+        {
+          "zh": "我父亲当年是水利工程师，他就是带着这本书，去偏僻的山区看灌溉工程的。",
+          "en": "My father was a water engineer in those days, and this was the book he took with him to inspect irrigation works in remote mountain districts."
+        },
+        {
+          "zh": "书页边上还留着他的笔记：这个县的化肥厂有地方住，那个畜牧站的师傅可以当向导。",
+          "en": "His notes are still in the margins: the fertiliser factory in this county has beds, and the man at that livestock station can act as a guide."
+        },
+        {
+          "zh": "他还记了一句：当地人种的是新的杂交玉米，比老玉米长得高多了。",
+          "en": "He jotted down one more thing: the locals were growing a new hybrid corn, and it stood far taller than the old kind."
+        },
+        {
+          "zh": "到了九十年代，指南突然厚了起来。",
+          "en": "By the 1990s, the guides had suddenly grown thick."
+        },
+        {
+          "zh": "铁路延伸到了山里，隧道一条接一条，城里修起了立交桥，旅游成了各地振兴经济的希望。",
+          "en": "Railways reached into the mountains, tunnel after tunnel. Flyovers went up in the cities, and every region pinned its hopes of economic revival on tourism."
+        },
+        {
+          "zh": "书里开始有了栏目，比如“风土人情”“宗教建筑”“考古发现”，还有专门的一页教你怎么托运行李、怎么做预算。",
+          "en": "The books began to have sections, such as \"Local Life and Customs\", \"Religious Buildings\" and \"Archaeological Finds\", plus a whole page on how to check in luggage and how to draw up a budget."
+        },
+        {
+          "zh": "我上大学时，全靠这样一本书给我当参谋，用很少的经费走了半个中国。",
+          "en": "As a student I relied entirely on a book like that for advice, and crossed half of China on next to no money."
+        },
+        {
+          "zh": "和这些老指南相比，现在的指南犹如另一种东西。",
+          "en": "Compared with those old guides, today's are like a different thing altogether."
+        },
+        {
+          "zh": "卫星导航代替了地图和向导，在手机上点几下，就能租赁一顶帐篷、一辆车。",
+          "en": "Satellite navigation has replaced the map and the guide. A few taps on your phone and you've rented a tent or a car."
+        },
+        {
+          "zh": "自由行成了主流，人们要去的不再是繁华的大城市，而是地图上找不到名字的地方。",
+          "en": "Travelling independently has become the norm, and people no longer head for the big, busy cities but for places with no name on the map."
+        },
+        {
+          "zh": "最新的一本甚至有一章讲航天，说也许不用太久，普通人也能飞到天上去，回头看一看地球。",
+          "en": "The newest one even has a chapter on space flight. Before too long, it says, ordinary people may be able to fly up there and look back at the Earth."
+        },
+        {
+          "zh": "当然，每一本也都写着那个时代的害怕：老指南提醒你轮船可能失事，新指南提醒你别让手机没电。",
+          "en": "Of course, each one also records what its era was afraid of. The old guides warn you that your ship might go down; the new ones warn you not to let your phone die."
+        },
+        {
+          "zh": "把这几本书放在一起，世事的变迁一页一页都在里面。",
+          "en": "Put these few books side by side and the changing of the world is all there, page by page."
+        },
+        {
+          "zh": "路变了，工具变了，把旅游当作事业的人也越来越多。",
+          "en": "The roads have changed, the tools have changed, and more and more people make travel their life's work."
+        },
+        {
+          "zh": "可是有一样东西从来没变，那就是人性里的那点好奇：山的那边到底有什么？",
+          "en": "But one thing has never changed, and that's the bit of curiosity in human nature: what is actually on the other side of that mountain?"
+        },
+        {
+          "zh": "每次合上书，我都想马上出门。",
+          "en": "Every time I close one of those books, I want to walk straight out of the door."
+        }
+      ]
+    }
+  ]
+}

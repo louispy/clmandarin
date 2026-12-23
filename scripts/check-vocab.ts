@@ -243,11 +243,16 @@ function checkLesson(path: string): number {
       tokens.forEach((token, i) => {
         if (!token || allowed.has(token) || NUMBER.test(token)) return;
         const later = token.length > 1 && !isSegmentArtifact(tokens, i) ? firstTaught.get(token) : undefined;
-        // A taught word the segmenter cut in two (初级中学 → 初级 | 中学) is not a
-        // later word, even when one half happens to be one.
-        const prev = tokens[i - 1] ?? '';
-        const next = tokens[i + 1] ?? '';
-        const insideTaught = [prev + token, token + next, prev + token + next].some((w) => w !== token && allowed.has(w));
+        // A taught word the segmenter cut up (初级中学 → 初级 | 中学, 不屑一顾 →
+        // 不屑 | 一 | 顾) is not a later word, even when one piece happens to be one.
+        let insideTaught = false;
+        for (let from = Math.max(0, i - 3); from <= i && !insideTaught; from++) {
+          for (let to = i; to <= Math.min(tokens.length - 1, i + 3); to++) {
+            if (from === to) continue;
+            const joined = tokens.slice(from, to + 1).join('');
+            if (tokens.slice(from, to + 1).every(Boolean) && allowed.has(joined)) insideTaught = true;
+          }
+        }
         if (later && !insideTaught) {
           issues.push(`${where}: "${token}" is taught later (${later.label})`);
           return;

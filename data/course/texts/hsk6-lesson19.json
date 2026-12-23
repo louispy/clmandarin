@@ -1,0 +1,177 @@
+{
+  "level": 6,
+  "lesson": 19,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "passage",
+      "title": "没有太阳的地方",
+      "titleEn": "Where the sun never reaches",
+      "names": [
+        "太平洋"
+      ],
+      "lines": [
+        {
+          "zh": "俗话说，万物生长靠太阳。",
+          "en": "As the saying goes, everything that grows depends on the sun."
+        },
+        {
+          "zh": "凡是母语是汉语的人，差不多从小就会背这句话。",
+          "en": "Just about anyone whose mother tongue is Chinese has known that line by heart since childhood."
+        },
+        {
+          "zh": "众所周知，植物靠阳光合成营养，动物吃植物，或者吃那些吃植物的动物。",
+          "en": "As everyone knows, plants use sunlight to make their food, and animals eat plants, or eat the animals that eat plants."
+        },
+        {
+          "zh": "历来，人们都把这当作真理，甚至认定它是生命的一条准则：阳光照不到的地方，生命就无法维持。",
+          "en": "People have always taken this as the truth, and even settled on it as a rule of life: where sunlight can't reach, life can't keep going."
+        },
+        {
+          "zh": "海面两百米以下，阳光已经很弱了，一千米以下完全是黑的。",
+          "en": "Two hundred metres below the surface of the sea the sunlight is already faint, and below a thousand metres it is completely dark."
+        },
+        {
+          "zh": "那里又冷又黑，压力大得难以忍受，科学家从来没想过那里会有多少生命。",
+          "en": "It is cold and black down there, the pressure is all but unbearable, and scientists had never imagined there could be much life in it."
+        },
+        {
+          "zh": "偏偏就在那里，人们看到了完全相反的场面。",
+          "en": "And yet that is exactly where people saw the very opposite."
+        },
+        {
+          "zh": "一九七七年，几位科学家坐着一条小小的潜水船，下到太平洋两千五百米深的海底，去寻找海底的热水口。",
+          "en": "In 1977 a few scientists rode a tiny submersible down to the floor of the Pacific, 2,500 metres deep, to look for hot springs on the seabed."
+        },
+        {
+          "zh": "他们本来是研究石头的，队里连一个研究生物的人也没有。",
+          "en": "They were there to study rocks. There wasn't a single biologist on the team."
+        },
+        {
+          "zh": "灯一打开，所有人都十分诧异：热水口周围挤满了古怪的动物。",
+          "en": "The moment the lights came on, everyone was astonished: the water around the vent was crowded with bizarre animals."
+        },
+        {
+          "zh": "有的贝壳像盘子那么大，还有一丛一丛两米来高的管状虫子，白色的管子，顶上一片鲜红，造型华丽，像海底开出的花。",
+          "en": "There were shells the size of dinner plates, and clump after clump of tube-shaped worms some two metres tall, white tubes tipped with brilliant red, as showy as flowers blooming on the seabed."
+        },
+        {
+          "zh": "阵容这么庞大的一群动物，在没有一点儿阳光的地方，靠什么活着呢？",
+          "en": "What was such a huge cast of animals living on, in a place without a single ray of sunlight?"
+        },
+        {
+          "zh": "这简直是大海出的一个谜语。",
+          "en": "It was nothing less than a riddle set by the sea."
+        },
+        {
+          "zh": "答案就在他们带回来的海水样品里。",
+          "en": "The answer was in the samples of seawater they brought back up."
+        },
+        {
+          "zh": "瓶子一打开，气味十分刺鼻，像坏了的鸡蛋。",
+          "en": "When they opened the bottles the smell stung the nose, like eggs gone bad."
+        },
+        {
+          "zh": "研究人员恍然大悟。",
+          "en": "Suddenly it all made sense to the researchers."
+        },
+        {
+          "zh": "原来，海水沿着海底分裂的地方渗透下去，被地下的岩石加热，带着各种化学物质再冲出来。",
+          "en": "Seawater, it turned out, seeps down where the seabed has split apart, is heated by the rock below and comes rushing back out loaded with all kinds of chemicals."
+        },
+        {
+          "zh": "海水成了媒介，把地球内部的能量带到了海底。",
+          "en": "The seawater acts as a carrier, bringing energy from inside the Earth up to the ocean floor."
+        },
+        {
+          "zh": "有一类细菌，体积小得看不见，却能利用这些物质里的能量合成营养，进而养活了周围所有的动物。",
+          "en": "There is a kind of bacteria, too small to see, that can use the energy in those chemicals to make food, and so in turn feeds every animal around it."
+        },
+        {
+          "zh": "贝壳类的动物把水里的细菌过滤出来吃掉。",
+          "en": "The shellfish filter the bacteria out of the water and eat them."
+        },
+        {
+          "zh": "那些管状的虫子更奇妙：它们没有嘴，也没有胃，干脆让细菌住在自己的身体里，自己负责运送原料，细菌负责生产。",
+          "en": "The tube worms are stranger still: they have no mouth and no stomach, so they simply let the bacteria live inside their bodies. The worm delivers the raw materials and the bacteria do the manufacturing."
+        },
+        {
+          "zh": "用人的话来说，这差不多算是一种“勾结”，只不过对双方都有好处。",
+          "en": "In human terms it more or less counts as \"collusion\", except that both parties come out ahead."
+        },
+        {
+          "zh": "就这样，生命得以在没有阳光的地方生长、繁殖，它的能量来源第一次从阳光中解放了出来。",
+          "en": "And so life is able to grow and breed where there is no sunlight, its source of energy set free from the sun for the first time."
+        },
+        {
+          "zh": "据悉，有的热水口水温高达三百多摄氏度。",
+          "en": "Some vents are reported to reach temperatures of more than 300 degrees Celsius."
+        },
+        {
+          "zh": "黑色的热水遇到冰冷的海水，迅速冷却，里面的物质一层层堆起来，形成十几米高的石堆，表面全是大大小小的疙瘩。",
+          "en": "When the black, scalding water meets the icy sea it cools at once, and what it carries piles up layer on layer into mounds of stone more than ten metres tall, their surfaces covered in lumps of every size."
+        },
+        {
+          "zh": "石堆周围几米之内，就是这些动物生活和繁殖的场所。",
+          "en": "The few metres around each mound are where these animals live and breed."
+        },
+        {
+          "zh": "再远一点儿，海底又是一片广阔的沙漠。",
+          "en": "A little further off, the seabed is one vast desert again."
+        },
+        {
+          "zh": "有些动物长期生活在黑暗里，眼睛已经丧失了看东西的能力。",
+          "en": "Some of the animals have lived in the dark so long that their eyes have lost the ability to see."
+        },
+        {
+          "zh": "可它们一点儿也不乱，各占各的位置，有条不紊，仿佛排练过很多遍。",
+          "en": "Yet there is nothing chaotic about them. Each keeps to its own spot, all in good order, as if they had rehearsed it many times."
+        },
+        {
+          "zh": "从那以后，各国在探索深海的路上都迈出了更大的步子。",
+          "en": "Since then, every country has taken bigger strides in exploring the deep sea."
+        },
+        {
+          "zh": "如今下到海底的多半不再是人，而是机械。",
+          "en": "Nowadays it is mostly machines, not people, that go down to the seabed."
+        },
+        {
+          "zh": "某大学附属的海洋研究所在海上建了基地，机器人从那里出发，替人下到更深的地方，用机械手取回样品。",
+          "en": "A marine institute attached to one university has built a base out at sea. Robots set off from it, go deeper than people can and bring back samples with their mechanical hands."
+        },
+        {
+          "zh": "方法变了，科学家贯彻的却始终是同一条原则：先看，再下结论。",
+          "en": "The methods have changed, but scientists still follow one principle through and through: look first, conclude afterwards."
+        },
+        {
+          "zh": "对我来说，一九七七年的那次发现像一根杠杆，推动了整个生命科学。",
+          "en": "To me, that discovery in 1977 was like a lever that shifted the whole of the life sciences."
+        },
+        {
+          "zh": "从此，人们不得不重新给“适合生命的环境”下定义。",
+          "en": "From then on, people had no choice but to redefine \"an environment fit for life\"."
+        },
+        {
+          "zh": "过去，我们被自己的经验迷惑了，把“人离不开阳光”和“生命离不开阳光”混淆在了一起。",
+          "en": "We had been misled by our own experience, and had mixed up \"people can't do without sunlight\" with \"life can't do without sunlight\"."
+        },
+        {
+          "zh": "真相是，生命的能力远远超越了我们的想象。",
+          "en": "The truth is that life can do far more than we had imagined."
+        },
+        {
+          "zh": "深海向我们展现的，不只是一群古怪的动物，更是我们自己想法的边界。",
+          "en": "What the deep sea shows us is not just a crowd of bizarre animals but the limits of our own thinking."
+        },
+        {
+          "zh": "我常常想到那个画面：两千五百米深的黑暗里，灯光照过去的一刻，一丛鲜红的“花”在热水中轻轻晃动。",
+          "en": "I often picture that moment: 2,500 metres down in the dark, the instant the lights sweep across, a clump of bright red \"flowers\" swaying gently in the hot water."
+        },
+        {
+          "zh": "它们在那儿已经很久很久了，只是一直没有人来看。",
+          "en": "They had been there for a very, very long time. It was only that nobody had ever come to look."
+        }
+      ]
+    }
+  ]
+}

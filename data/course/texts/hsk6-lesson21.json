@@ -1,0 +1,151 @@
+{
+  "level": 6,
+  "lesson": 21,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "passage",
+      "title": "奶奶逛未来商店",
+      "titleEn": "Grandma visits the shop of the future",
+      "names": [],
+      "lines": [
+        {
+          "zh": "河边堤坝下面原来有一个旧仓库，去年被改成了一家没有售货员的“未来商店”。",
+          "en": "There used to be an old warehouse below the embankment by the river. Last year it was turned into a \"shop of the future\" with no shop assistants."
+        },
+        {
+          "zh": "开业那天，门口的人川流不息，我也带着奶奶去看热闹。",
+          "en": "On opening day people streamed through the door without a break, and I took Grandma along to see what the fuss was about."
+        },
+        {
+          "zh": "奶奶在老街上开了三十年杂货店，小到一枚纽扣儿、一个插座、一个水龙头，大到收音机和做饭的炉灶，店里什么都卖。",
+          "en": "Grandma ran a general store on the old street for thirty years. From a single button, a socket or a tap up to radios and kitchen stoves, the shop sold everything."
+        },
+        {
+          "zh": "门后还常年放着一根棍棒，她说是用来吓小偷的，其实一次也没用过。",
+          "en": "Behind the door she kept a wooden club all year round. It was for scaring off thieves, she said, though she never once used it."
+        },
+        {
+          "zh": "这几年网上购物越来越便利，老街上的顾客急剧减少，奶奶只好把店关了。",
+          "en": "Over the last few years online shopping got easier and easier, customers on the old street dropped off sharply, and Grandma had no choice but to close up."
+        },
+        {
+          "zh": "所以听说商店里可以一个人都没有，她不免有些怀疑：没有人工把关，东西丢了、坏了怎么办？",
+          "en": "So when she heard a shop could run without a single person in it, she couldn't help being sceptical: with no human keeping watch, what happens when things go missing or go off?"
+        },
+        {
+          "zh": "进门的方式就很新颖。",
+          "en": "Even the way you get in is novel."
+        },
+        {
+          "zh": "顾客先用手机登录，再让门口的仪器看一下脸，门就自动开了。",
+          "en": "You log in on your phone, let the device at the entrance take a look at your face, and the door opens by itself."
+        },
+        {
+          "zh": "购物车的把手上有一块小屏幕，车里还装着秤，放进去一样东西，屏幕上就出现相应的价格，并且自动运算出总和。",
+          "en": "The trolley has a small screen on its handle and a scale built in. Put something in and the matching price appears on the screen, with the total worked out automatically."
+        },
+        {
+          "zh": "走的时候不用排队等候，推着车出门，钱就结算好了。",
+          "en": "When you leave there's no queue to wait in. You push the trolley out the door and the bill is already settled."
+        },
+        {
+          "zh": "奶奶嫌屏幕上的字太小，我就教她直接对着车下指令。",
+          "en": "Grandma complained that the writing on the screen was too small, so I showed her how to just give the trolley orders out loud."
+        },
+        {
+          "zh": "她说了一声“羊肉”，车上的小喇叭马上回答，涮着吃的羊肉片在第三排，今天打八折。",
+          "en": "She said \"lamb\", and the trolley's little speaker answered at once: sliced lamb for dipping in hotpot is in aisle three, twenty per cent off today."
+        },
+        {
+          "zh": "奶奶吓了一跳，笑着说，这车比她以前店里的小伙子还聪明。",
+          "en": "Grandma jumped, then laughed and said the trolley was sharper than the lad who used to work in her shop."
+        },
+        {
+          "zh": "卖鱼的地方更让她满意。",
+          "en": "The fish counter pleased her even more."
+        },
+        {
+          "zh": "她一向嫌鱼腥，不愿意自己动手，这里的鱼却早已清理干净，包得整整齐齐。",
+          "en": "She has always hated the smell of raw fish and won't handle it herself, but here the fish was already cleaned and neatly wrapped."
+        },
+        {
+          "zh": "卖衣服的地方有一面“虚拟试衣镜”。",
+          "en": "In the clothes section there was a \"virtual fitting mirror\"."
+        },
+        {
+          "zh": "奶奶中意一件旗袍，往镜子前一站，屏幕里的她已经穿上了，背后还是一座江南园林。",
+          "en": "Grandma took a fancy to a qipao. She stood in front of the mirror and there she was on the screen, already wearing it, with a classical southern garden behind her."
+        },
+        {
+          "zh": "我选了一件羽绒服，背景立刻换成了雪中的城堡。",
+          "en": "I picked a down jacket, and the background switched straight to a castle in the snow."
+        },
+        {
+          "zh": "镜子旁边还能投票，下个月进哪种款式，由顾客说了算。",
+          "en": "Next to the mirror you can vote, too: which styles come in next month is up to the customers."
+        },
+        {
+          "zh": "商店的最后面是仓库，隔着玻璃能看到机器人在装卸货物。",
+          "en": "At the very back of the shop is the stockroom, where you can watch robots loading and unloading goods through the glass."
+        },
+        {
+          "zh": "墙上的介绍说，系统会根据每天卖出的数量决定储备多少货，以免新鲜的东西放坏了。",
+          "en": "A notice on the wall explains that the system decides how much stock to hold from each day's sales, so that fresh food doesn't sit there and spoil."
+        },
+        {
+          "zh": "买好的东西如果暂时不想带走，可以交给商店保管，晚上再送到家里。",
+          "en": "If you don't want to carry your shopping yet, the shop will look after it and deliver it to your home in the evening."
+        },
+        {
+          "zh": "不过，介绍里着重说的并不是机器的性能，而是一个道理：过去是商店卖什么，顾客就买什么，现在是顾客的需求主导商店。",
+          "en": "What the notice stresses, though, isn't how well the machines perform. It's an idea: shops used to sell what they had and customers bought it, and now what customers want is what drives the shop."
+        },
+        {
+          "zh": "顾客的每一次选择、每一条反馈，对商家来说都像埋在地下的矿产，他们要做的就是不停地勘探。",
+          "en": "To the retailer, every choice a customer makes and every piece of feedback is like ore buried underground, and their job is to keep prospecting."
+        },
+        {
+          "zh": "有人预言，这种模式是一场革命，传统的商店很快就会消失。",
+          "en": "Some people predict that this model is a revolution and that traditional shops will soon disappear."
+        },
+        {
+          "zh": "我觉得这话未免说得太早了。",
+          "en": "I think that's rather premature."
+        },
+        {
+          "zh": "人们买东西的习惯根深蒂固，何况机器再聪明，也只是对老办法的改良。",
+          "en": "People's shopping habits run deep, and besides, however clever the machines are, they're only an improvement on the old ways."
+        },
+        {
+          "zh": "那天奶奶听着音响里的轻音乐逛了一个小时，出门的时候却说，东西是真好，就是没有人跟她聊天。",
+          "en": "That day Grandma wandered round for an hour to the soft music from the speakers, but on the way out she said: the stuff really is good, it's just that there's nobody to chat to."
+        },
+        {
+          "zh": "她的小店从来算不上生意兴隆，可是谁家的孩子感冒了，谁的衣服掉了纽扣儿，她都记在心里。",
+          "en": "Her little shop was never what you'd call a roaring trade, but whose child had a cold and who'd lost a button off their coat, she kept it all in her head."
+        },
+        {
+          "zh": "很多老顾客不认商标，只认她这个人。",
+          "en": "Plenty of her regulars didn't go by brand names. They went by her."
+        },
+        {
+          "zh": "那种无微不至的关怀，再好的仪器也学不会。",
+          "en": "That kind of care, attentive down to the last detail, is something no instrument can learn, however good."
+        },
+        {
+          "zh": "如今老街上又开了几家小店，卖花的、修鞋的、做早点的，一片欣欣向荣。",
+          "en": "These days a few small shops have opened on the old street again, a florist, a cobbler, a breakfast stall, and the place is thriving."
+        },
+        {
+          "zh": "我想，未来的商店不一定都没有人，它也许只是把奶奶记在心里的那些事，交给机器去记。",
+          "en": "I don't think the shops of the future all have to be empty of people. Maybe they'll just hand the things Grandma kept in her head over to machines to remember."
+        },
+        {
+          "zh": "奶奶每次路过那几家小店，还是要进去站一会儿，跟老板聊上几句。",
+          "en": "Every time Grandma walks past those little shops, she still has to step inside for a moment and have a few words with the owner."
+        }
+      ]
+    }
+  ]
+}

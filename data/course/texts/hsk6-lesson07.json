@@ -1,0 +1,135 @@
+{
+  "level": 6,
+  "lesson": 7,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "passage",
+      "title": "从金融公司到面馆",
+      "titleEn": "From a finance firm to a noodle shop",
+      "names": [],
+      "lines": [
+        {
+          "zh": "我生于南方的一个小城，父亲是中学数学老师，家里的大事小事从来都由他做主。",
+          "en": "I was born in a small city in the south. My father taught maths at a secondary school, and at home he had always made every decision, big or small."
+        },
+        {
+          "zh": "考大学那年，金融是最热门的专业，同学们争先恐后地报名，父亲没跟我商量就替我填了表。",
+          "en": "The year I applied to university, finance was the hottest major and my classmates were falling over each other to sign up. My father filled in the form for me without asking."
+        },
+        {
+          "zh": "其实我从小擅长的是做菜，对味道天生敏锐，可是在父亲看来，那并非一条正路。",
+          "en": "What I'd actually been good at since childhood was cooking. I was born with a sharp sense of taste, but to my father that was no proper path."
+        },
+        {
+          "zh": "我有过顾虑，却不敢开口，只好听他的。",
+          "en": "I had my doubts, but I didn't dare speak up, so I did as he said."
+        },
+        {
+          "zh": "四年后，我毕业于一所不错的大学，进了一家金融公司，成天对着数字，每一个都要精确到小数点后四位。",
+          "en": "Four years later I graduated from a decent university and joined a finance firm, where I stared at figures all day, every one of them accurate to four decimal places."
+        },
+        {
+          "zh": "工作枯燥，薪水却不低，过年回家，亲戚们都夸父亲当年的决定英明。",
+          "en": "The work was dull but the pay wasn't bad, and when I went home for New Year the relatives all praised my father for his wise decision."
+        },
+        {
+          "zh": "那几年，我常去参加昔日同学的婚礼，请帖一张比一张漂亮，人人看上去都很风光，只有我笑得勉强。",
+          "en": "In those years I went to a lot of weddings of former classmates. Each invitation was fancier than the last and everyone seemed to be doing splendidly. Only my smile was forced."
+        },
+        {
+          "zh": "后来，金融危机来了。",
+          "en": "Then the financial crisis came."
+        },
+        {
+          "zh": "学金融的人日益增多，以致市场早已饱和，就业本来就越来越难，危机一到，最先遭殃的就是我们这些年轻人。",
+          "en": "More and more people had been studying finance, so the market was long since saturated and jobs were already getting harder to find. When the crisis hit, we young ones were the first to suffer."
+        },
+        {
+          "zh": "公司接连亏损，上面的几次决策又都错了，致使资金无法正常运行，只好裁员，半年后干脆倒闭了。",
+          "en": "The firm made loss after loss, and several decisions from the top went wrong, so that the money stopped flowing as it should. They laid people off, and half a year later simply went under."
+        },
+        {
+          "zh": "离开那天，我抱着纸箱走出大楼，半路上才发现工作证遗失了，心里居然没有一点儿惋惜。",
+          "en": "The day I left, I walked out of the building with a cardboard box in my arms. Only halfway home did I notice I'd lost my staff pass, and to my surprise I felt not the slightest regret."
+        },
+        {
+          "zh": "失业意味着什么，我很清楚。",
+          "en": "I knew perfectly well what being out of work meant."
+        },
+        {
+          "zh": "可是我也明白，如果不及早换一条路，我将终身悔恨。",
+          "en": "But I also knew that if I didn't change course soon, I'd regret it for the rest of my life."
+        },
+        {
+          "zh": "我跟朋友借了钱，在一条老街上租了一间小屋，开了一家面馆。",
+          "en": "I borrowed money from friends, rented a small place on an old street and opened a noodle shop."
+        },
+        {
+          "zh": "父亲知道以后急躁得差点儿揍我，说读了四年大学却去宰鱼切肉，是全家的羞耻。",
+          "en": "When my father found out he flew into such a temper he nearly hit me. Four years of university to end up gutting fish and chopping meat, he said, was a disgrace to the whole family."
+        },
+        {
+          "zh": "亲戚们也逐渐疏远了我。",
+          "en": "The relatives gradually drew away from me too."
+        },
+        {
+          "zh": "开店比我想的伤脑筋得多。",
+          "en": "Running a shop was a far bigger headache than I'd imagined."
+        },
+        {
+          "zh": "多年不进厨房，我做菜的功夫已经生疏，房租和材料的成本又高，头一年一直亏损。",
+          "en": "After years out of the kitchen my cooking had gone rusty, rent and ingredients cost a lot, and all through the first year I lost money."
+        },
+        {
+          "zh": "更糟的是，生意刚好一点儿，就有人向卫生部门诬陷我用不新鲜的肉，要求取缔我的店。",
+          "en": "Worse, just as business was picking up, someone falsely reported me to the health authorities for using meat that wasn't fresh and asked for my shop to be shut down."
+        },
+        {
+          "zh": "检查的人来了三次，我镇定地打开厨房里的每一个柜子让他们看，最后的结论很公正，面馆没有任何问题。",
+          "en": "The inspectors came three times. I calmly opened every cupboard in the kitchen for them, and their final verdict was fair: there was nothing wrong with the shop."
+        },
+        {
+          "zh": "我大概猜得到是谁想陷害我，但是没有去追问。",
+          "en": "I could more or less guess who was trying to set me up, but I didn't pursue it."
+        },
+        {
+          "zh": "类似的挫折一次又一次，并没有削弱我的意志。",
+          "en": "Setbacks like that came one after another, and they didn't weaken my resolve."
+        },
+        {
+          "zh": "伴随着这些麻烦，我的心灵好像有了免疫力，对失败不再畏惧。",
+          "en": "Along with all that trouble, something in me seemed to develop an immunity. I was no longer afraid of failing."
+        },
+        {
+          "zh": "第三年，面馆开始盈利，除星期一休息外，天天坐满了人。",
+          "en": "In the third year the shop began to turn a profit. Except for Mondays, when we're closed, it was full every day."
+        },
+        {
+          "zh": "有人劝我抓住机遇多开几家，我不敢自满，也不想因为过度追求速度而坏了味道，还是先把这一碗面做好。",
+          "en": "People urged me to seize the moment and open more branches. I didn't dare get complacent, and I didn't want to ruin the flavour by chasing speed too hard. Better to get this one bowl of noodles right first."
+        },
+        {
+          "zh": "去年面馆开了整整五年，我给父亲送去一张请柬。",
+          "en": "Last year, when the shop had been open exactly five years, I sent my father an invitation."
+        },
+        {
+          "zh": "他来了，一个人坐在角落里，把一大碗面吃得干干净净。",
+          "en": "He came, sat alone in the corner and finished a big bowl of noodles down to the last drop."
+        },
+        {
+          "zh": "临走时他说，这辈子他替我做了太多主，往后的日子，让我自己做主。",
+          "en": "As he was leaving he said he'd made too many decisions for me in this life, and from now on I should make my own."
+        },
+        {
+          "zh": "人生不可能事事称心如意。",
+          "en": "Life can't go your way in everything."
+        },
+        {
+          "zh": "可是只要勇于为自己选一次，哪怕选错了，碗里的味道也是自己的。",
+          "en": "But if you have the courage to choose for yourself just once, then even if you choose wrong, what's in the bowl tastes like your own."
+        }
+      ]
+    }
+  ]
+}

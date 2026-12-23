@@ -1,0 +1,127 @@
+{
+  "level": 6,
+  "lesson": 10,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "passage",
+      "title": "舅舅的中餐厅",
+      "titleEn": "My uncle's Chinese restaurant",
+      "names": ["四川", "成都"],
+      "lines": [
+        {
+          "zh": "舅舅在国外一座海滨小城开中餐厅，已经开了二十年。",
+          "en": "My uncle has run a Chinese restaurant in a small seaside town abroad for twenty years."
+        },
+        {
+          "zh": "去年我去看他，头一天晚上就在店里吃到一盘又酸又甜的鸡块，就餐的客人几乎每桌都点，我在国内却从来没见过。",
+          "en": "I went to see him last year, and on my very first evening in the restaurant I ate a plate of sweet-and-sour chicken pieces. Nearly every table of diners ordered it, yet I had never once seen it back home."
+        },
+        {
+          "zh": "我笑他做的菜不正宗。",
+          "en": "I teased him that his cooking wasn't authentic."
+        },
+        {
+          "zh": "舅舅一点儿也不生气，只说我视野太窄，让我先想想中国饮食到底是什么。",
+          "en": "He wasn't the least bit offended. He just said I had a narrow view of things, and told me to think first about what Chinese food actually is."
+        },
+        {
+          "zh": "他十六岁那年跪着给师傅送上一杯茶，才算进了这一行，后来又以优异的成绩从烹饪学校毕业，这个问题，他比我有资格回答。",
+          "en": "At sixteen he knelt and offered his master a cup of tea, which is how he entered the trade, and later he graduated from cookery school with top marks. He is better qualified to answer that question than I am."
+        },
+        {
+          "zh": "中国土地辽阔，从北方的边疆到南方的海滨，地势西高东低，有高原，有盆地，有丘陵，还有数不清的湖泊和小溪。",
+          "en": "China is a vast country. From the northern frontier to the southern coast the land runs high in the west and low in the east, with plateaus, basins, hills and more lakes and streams than anyone could count."
+        },
+        {
+          "zh": "大部分地区处在温带，一条大河带着几十条支流，就能养活一大片区域的人。",
+          "en": "Most of it lies in the temperate zone, and one great river with its dozens of tributaries can feed the people of a whole region."
+        },
+        {
+          "zh": "各地的地质、气候不同，种植的东西也就不同：山坡上栽培茶叶，平地上培育出了上百个大米的品种。",
+          "en": "The geology and climate differ from place to place, and so does what is grown: tea is cultivated on the hillsides, and on the plains hundreds of varieties of rice have been bred."
+        },
+        {
+          "zh": "至于山里的飞禽走兽、河里的鱼，凡是能吃的，古人差不多都试过，所有试出来的经验又一代一代传了下来。",
+          "en": "As for the birds and beasts of the mountains and the fish of the rivers, whatever could be eaten, the ancients tried nearly all of it, and everything they learned was handed down from one generation to the next."
+        },
+        {
+          "zh": "所以每个区域的菜都有鲜明的个性，吃得多的人，一口就能清晰地分辨出这是哪儿的味道。",
+          "en": "That is why each region's cooking has such a distinct character. Someone who has eaten widely can tell clearly, from one mouthful, where a flavour comes from."
+        },
+        {
+          "zh": "舅舅的老家在四川的省会成都，那里的人用辣椒的频率高得吓人。",
+          "en": "My uncle comes from Chengdu, the provincial capital of Sichuan, where people reach for the chillies with alarming frequency."
+        },
+        {
+          "zh": "即便是一盘最普通的素食，比如豆腐，经过他精心烹饪，也能让人觉得这是人间最好的东西。",
+          "en": "Even the plainest vegetarian dish, tofu for instance, cooked with his kind of care, can make you feel it is the best thing on earth."
+        },
+        {
+          "zh": "可是舅舅说，中国饮食的奥秘并不在某一种调料上。",
+          "en": "But my uncle says the secret of Chinese food doesn't lie in any one seasoning."
+        },
+        {
+          "zh": "酸、甜、苦、辣、咸要互相调和，人和自然要和谐，一盘菜里蕴藏的、想传达的就是这个道理，这才是它内在的活力所在。",
+          "en": "Sour, sweet, bitter, hot and salty have to be blended with one another, and people have to live in harmony with nature. That is the idea a dish holds and is trying to pass on, and that is where its inner vitality lies."
+        },
+        {
+          "zh": "也正因为这样，中国饮食从来不排斥外来的东西。",
+          "en": "And for that very reason, Chinese food has never shut out things from elsewhere."
+        },
+        {
+          "zh": "辣椒、土豆、西红柿，都是几百年前才从海外传到中国的。",
+          "en": "Chillies, potatoes and tomatoes all reached China from overseas only a few hundred years ago."
+        },
+        {
+          "zh": "它们被接受得那么自然，以至今天很多人以为，这些东西本来就是这片土地上长出来的。",
+          "en": "They were taken in so naturally that many people today assume these things have always grown in this soil."
+        },
+        {
+          "zh": "一个能把外来的元素都变成自己一部分的体系，才会有那么辉煌的历史。",
+          "en": "Only a system able to make foreign elements part of itself could have such a glorious history."
+        },
+        {
+          "zh": "舅舅的那盘鸡块就是这样诞生的。",
+          "en": "That is exactly how my uncle's chicken dish was born."
+        },
+        {
+          "zh": "刚到这里的时候，他坚持只做家乡菜，辣得客人直流眼泪，餐厅差点儿关门。",
+          "en": "When he first arrived, he insisted on cooking only the food of his home town. It was so hot that the customers' eyes streamed, and the restaurant very nearly closed."
+        },
+        {
+          "zh": "后来，他最得力的助手，一个本地的小伙子，给了他灵感：这里的人爱吃甜的，为什么不试一试。",
+          "en": "Then his most capable assistant, a local lad, gave him the inspiration: people here like sweet things, so why not give it a try?"
+        },
+        {
+          "zh": "舅舅重新构思，用本地的水果加工出一种酸甜的汁，炒鸡块的方法却照样是师傅教的那一套。",
+          "en": "My uncle thought the dish through again. He made a sweet-and-sour sauce out of local fruit, but fried the chicken exactly the way his master had taught him."
+        },
+        {
+          "zh": "他把旧菜单对折了一下，在背面写下了这道新菜的名字。",
+          "en": "He folded the old menu in half and wrote the new dish's name on the back."
+        },
+        {
+          "zh": "菜的形态变了，他从师傅那儿继承下来的东西没变。",
+          "en": "The dish had changed its form. What he had inherited from his master had not."
+        },
+        {
+          "zh": "这道菜很快得到了客人的认可，后来连在这里住了多年的中国人也常常来点。",
+          "en": "It quickly won the customers' approval, and in time even Chinese people who had lived there for years kept coming in to order it."
+        },
+        {
+          "zh": "在舅舅看来，创新不等于忘了根本，把自己局限在“正宗”两个字里，才是真的对不起师傅。",
+          "en": "As my uncle sees it, innovating doesn't mean forgetting your roots. Boxing yourself in with the word \"authentic\" is what would really let his master down."
+        },
+        {
+          "zh": "味道是没有边界的，不管在地球的哪个经纬度上，只要还有人用心为别人做一顿饭，中国饮食就还活着。",
+          "en": "Flavour has no borders. At whatever latitude and longitude on earth, as long as someone is still putting their heart into cooking a meal for somebody else, Chinese food is alive."
+        },
+        {
+          "zh": "回国的前一天，我又点了一盘那个又酸又甜的鸡块，吃得干干净净。",
+          "en": "The day before I flew home, I ordered that sweet-and-sour chicken again and cleaned the plate."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "level": 6,
+  "lesson": 8,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "passage",
+      "title": "照片里的那个孩子",
+      "titleEn": "The child in the photograph",
+      "names": [],
+      "extraWords": [
+        {
+          "hanzi": "细胞",
+          "pinyin": "xìbāo",
+          "en": "cell"
+        }
+      ],
+      "lines": [
+        {
+          "zh": "上个周末整理旧东西，我翻出了一张自己婴儿时期的照片。",
+          "en": "Sorting through old things last weekend, I turned up a photograph of myself as a baby."
+        },
+        {
+          "zh": "照片上的孩子胖胖的，左脸有一个酒窝，正无忧无虑地笑着。",
+          "en": "The child in it is chubby, with a dimple in his left cheek, laughing without a care in the world."
+        },
+        {
+          "zh": "我对着镜子看了半天，酒窝还在，只是眉毛上面多了一块疤，那是七岁时在院子里蹦来蹦去，跌倒以后留下的，如今用头发勉强能掩盖住。",
+          "en": "I studied myself in the mirror for a long time. The dimple is still there, but above my eyebrow there's now a scar, left from a fall when I was seven and bouncing around the yard. These days my hair just about covers it."
+        },
+        {
+          "zh": "三十多年过去，我的面貌发生了翻天覆地的变化。",
+          "en": "More than thirty years on, my face has changed beyond recognition."
+        },
+        {
+          "zh": "不瞒你说，照片里那个遥远的下午，我一点儿也想不起来了。",
+          "en": "To be honest with you, I can't remember a thing about that distant afternoon in the photo."
+        },
+        {
+          "zh": "那么，我凭什么确信那个孩子就是我呢？",
+          "en": "So what makes me so sure that child is me?"
+        },
+        {
+          "zh": "这个问题让我想起大学时的一节哲学讨论课。",
+          "en": "The question took me back to a philosophy seminar at university."
+        },
+        {
+          "zh": "老师先陈述了一个事实，人身上的细胞一直在更新，几年以后，从皮肤到肺，大部分器官的材料都换成了崭新的。",
+          "en": "The teacher began by stating a fact: the cells in the human body are constantly being renewed, so that within a few years the material of most organs, from the skin to the lungs, has been replaced with brand-new stuff."
+        },
+        {
+          "zh": "接着他打了个比喻，一条木船每坏一块木板就换一块新的，等所有的木板都换过了，它还算不算原来那条船。",
+          "en": "Then he offered an analogy. A wooden ship has each plank replaced as it rots; once every plank has been changed, does it still count as the same ship?"
+        },
+        {
+          "zh": "同学们各抒己见，讨论很快进入了高潮。",
+          "en": "Everyone had their own opinion, and the discussion soon reached its peak."
+        },
+        {
+          "zh": "有人阐述了一种古老的学说，认为每个人都有一颗固有的、永远不变的心灵。",
+          "en": "Someone expounded an ancient doctrine which holds that each of us has an inherent, never-changing soul."
+        },
+        {
+          "zh": "马上有人批判这种言论太极端，说它根本无法证明。",
+          "en": "Someone else immediately attacked that as far too extreme a claim, and impossible to prove."
+        },
+        {
+          "zh": "另一位同学的见解是，对一个人而言，最重要的是大脑里的记忆。",
+          "en": "Another classmate's view was that, for a person, what matters most is the memories in the brain."
+        },
+        {
+          "zh": "他设想了一种情况，一个人接受了器官移植，换上别人的肺，他当然还是他，可如果换的是大脑，事情就难说了。",
+          "en": "He imagined a scenario. A person has an organ transplant and gets someone else's lungs: he is obviously still himself. But if it's the brain that is replaced, things get harder to say."
+        },
+        {
+          "zh": "反对的人举了一个有关昏迷病人的例子，譬如一个人昏迷多年后清醒过来，什么都不记得了，难道他的性命就属于另一个人了吗？",
+          "en": "Those who disagreed raised a case about coma patients. Suppose someone wakes after years in a coma remembering nothing at all. Does his life now belong to somebody else?"
+        },
+        {
+          "zh": "还有人把问题引到了法律上。",
+          "en": "Someone else took the question into the law."
+        },
+        {
+          "zh": "一个年轻人触犯了法律，被通缉了三十年才抓到，这时他已经是个头发全白、目光混浊的老人，说不定还成了一个高尚的人，惩罚他，是不是在惩罚另一个人。",
+          "en": "A young man breaks the law and is wanted for thirty years before he's caught. By then he is a white-haired old man with cloudy eyes, and perhaps even a good and decent one. In punishing him, are we punishing a different person?"
+        },
+        {
+          "zh": "争论到极度激烈的时候，几乎成了吵架，老师却没有制止。",
+          "en": "At its most heated the debate was close to a quarrel, yet the teacher made no move to stop it."
+        },
+        {
+          "zh": "他只是说，这种问题不能靠少数服从多数来解决，也没有哪一种见解能彻底推翻别的见解。",
+          "en": "He only said that questions like this can't be settled by the minority giving way to the majority, and that no one view can completely overturn the others."
+        },
+        {
+          "zh": "下课前，他又让我们把眼光放远一点儿。",
+          "en": "Before the class ended he asked us to take a longer view."
+        },
+        {
+          "zh": "一个国家经历了动荡，旧的政府灭亡了，新的建立起来，有时还跟旁边的国家合并，连名字都改了，人们却仍然说那是同一个国家。",
+          "en": "A country goes through upheaval. The old government falls and a new one is set up; sometimes it even merges with a neighbour and changes its name. Yet people still call it the same country."
+        },
+        {
+          "zh": "我自己的小学也是这样，当年那排简陋的教室早就拆了，学校后来跟另一所小学合并，可我还是把它当作自己的学校。",
+          "en": "My own primary school is like that. The shabby row of classrooms I knew was pulled down long ago, and the school later merged with another, but I still think of it as my school."
+        },
+        {
+          "zh": "我中学时迷过的一支乐队，解散十年后又复活了，人换了一半，演出还延期了两次，台下的人还是跟着那些歌颂青春的老歌流泪。",
+          "en": "A band I was mad about in secondary school broke up and came back to life ten years later with half its members changed. The concert was postponed twice, and still the crowd wept along to the old songs in praise of youth."
+        },
+        {
+          "zh": "老师推测，“同一个”这种说法也是慢慢演变来的，它呈现的不是材料，而是一段没有断过的历史。",
+          "en": "The teacher's guess was that the very idea of \"the same\" evolved gradually, and that what it shows is not the material but a history that has never been broken."
+        },
+        {
+          "zh": "那节课的热闹，在我的大学四年里是空前绝后的。",
+          "en": "In my four years at university there was never a class as lively as that one, before or after."
+        },
+        {
+          "zh": "它没有结论，我却陷入了很长时间的思索。",
+          "en": "It reached no conclusion, but it left me deep in thought for a long time."
+        },
+        {
+          "zh": "有一阵子我甚至有些忧郁，觉得过去的自己一个接一个地消失了。",
+          "en": "For a while I was even rather melancholy, feeling that my past selves had vanished one after another."
+        },
+        {
+          "zh": "现在我不这么想了。",
+          "en": "I don't see it that way now."
+        },
+        {
+          "zh": "人不是一张停滞在某一刻的照片，而更像一条河，水一直在换，河还在流。",
+          "en": "A person is not a photograph frozen at a single moment. He's more like a river: the water keeps changing, and the river keeps flowing."
+        },
+        {
+          "zh": "那个有酒窝的婴儿并没有消失，他学会了走路，跌倒过，留了疤，读了书，一步一步走成了今天的我。",
+          "en": "The baby with the dimple hasn't vanished. He learned to walk, fell over, got a scar, went to school, and step by step walked his way into being me."
+        },
+        {
+          "zh": "我把照片放回盒子里，对他笑了笑。",
+          "en": "I put the photograph back in its box and smiled at him."
+        },
+        {
+          "zh": "酒窝大概还是同一个。",
+          "en": "The dimple, I suppose, is still the same one."
+        }
+      ]
+    }
+  ]
+}

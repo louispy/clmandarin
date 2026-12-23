@@ -1,0 +1,151 @@
+{
+  "level": 6,
+  "lesson": 11,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "passage",
+      "title": "馒头的一天",
+      "titleEn": "A day in the life of Mantou",
+      "names": ["馒头"],
+      "lines": [
+        {
+          "zh": "馒头是我三年前在楼下捡到的一只流浪猫。",
+          "en": "Mantou is a stray cat I picked up outside my building three years ago."
+        },
+        {
+          "zh": "那天下着大雨，它全身都被淋湿了，趴在一辆汽车的轮胎后面，一动也不动。",
+          "en": "It was pouring that day. He was soaked through, lying flat behind the tyre of a car, not moving a muscle."
+        },
+        {
+          "zh": "我本来只想喂它一点儿吃的，结果它一路跟着我上了楼，从此再也没走。",
+          "en": "I only meant to feed him a little something, but he followed me all the way upstairs and never left."
+        },
+        {
+          "zh": "人们说，流浪过的猫见多识广，脾气也大，馒头却很有教养。",
+          "en": "People say a cat that has lived on the streets has seen it all and has a temper to match, but Mantou has beautiful manners."
+        },
+        {
+          "zh": "它从来不上桌子，我吃饭的时候，它就恭敬地坐在一边等着，像个君子。",
+          "en": "He never gets on the table. While I eat, he sits respectfully to one side and waits, like a gentleman."
+        },
+        {
+          "zh": "当然，它也有缺陷：一是懒惰，一天能睡十六个小时；二是馋，嗅觉又特别灵敏，我在厨房刚打开一包鱼，它已经敏捷地从卧室赶到了。",
+          "en": "He has his flaws, of course. One is laziness: he can sleep sixteen hours a day. The other is greed, with a remarkably keen sense of smell to go with it. I only have to open a packet of fish in the kitchen and he has already made it there, nimbly, from the bedroom."
+        },
+        {
+          "zh": "每天晚上我一进门，它就快活地扑过来，绕着我的腿转，亲热得不得了。",
+          "en": "Every evening, the moment I walk in, he throws himself at me joyfully and winds round and round my legs, as affectionate as can be."
+        },
+        {
+          "zh": "来拜访的朋友统统被它那双迷人的大眼睛吸引住了，都说它是一只模范猫。",
+          "en": "Every friend who visits falls for those enchanting big eyes, and they all call him a model cat."
+        },
+        {
+          "zh": "我也努力做一个模范主人，照着书上的方法饲养它，每天给它清洁饭碗和厕所。",
+          "en": "I try to be a model owner too. I look after him by the book, and clean his bowl and his litter tray every day."
+        },
+        {
+          "zh": "可是我工作繁忙，早上八点出门，晚上八点才能回来。",
+          "en": "But my job keeps me busy. I'm out of the door at eight in the morning and not back until eight at night."
+        },
+        {
+          "zh": "这十二个小时里，馒头在干什么呢？",
+          "en": "What does Mantou do for those twelve hours?"
+        },
+        {
+          "zh": "在我的想象中，它一定是以窗台为家，凝视着楼下的那条路，表情深沉，急切地盼着我出现。",
+          "en": "In my imagination, he made the windowsill his home, gazing down at the road below with a soulful look, longing for me to appear."
+        },
+        {
+          "zh": "一想到这儿，我就坐不住了，决定买一台带镜头的小机器，看看它在家的每一个举动。",
+          "en": "The thought was more than I could bear, so I decided to buy a little device with a camera lens and watch his every move at home."
+        },
+        {
+          "zh": "朋友笑我，说这不叫关心，叫监视。",
+          "en": "A friend laughed at me and said that's not called caring, that's called surveillance."
+        },
+        {
+          "zh": "我不懂什么尖端技术，可是把说明书钻研了两个晚上，居然自力更生，把它装好了。",
+          "en": "I know nothing about cutting-edge technology, but I pored over the manual for two evenings and, to my own surprise, got it installed all by myself."
+        },
+        {
+          "zh": "我用锤子在客厅角落的墙上敲进去一个钩子，把机器挂上去，撕掉镜头上的那层保护膜，又对着话筒试了试声音。",
+          "en": "I hammered a hook into the wall in a corner of the living room, hung the device on it, peeled the protective film off the lens and tested the microphone."
+        },
+        {
+          "zh": "这台机器能自动跟踪动态的东西，还能把画面储存起来。",
+          "en": "The thing can automatically track whatever is moving, and it stores the footage too."
+        },
+        {
+          "zh": "我在办公室用手机就可以遥控操作，操纵镜头上下左右地转，即时看到家里的动静，画面和实际时间的误差不到一秒。",
+          "en": "From the office I can run it remotely on my phone, steer the lens up, down, left and right, and see what's going on at home in real time, with the picture less than a second behind."
+        },
+        {
+          "zh": "第一天上午，会一开完，我就急忙打开了手机。",
+          "en": "On the first morning, the moment my meeting ended, I hurried to open my phone."
+        },
+        {
+          "zh": "窗台上没有馒头的踪迹。",
+          "en": "There was no trace of Mantou on the windowsill."
+        },
+        {
+          "zh": "我把镜头转了半圈，才从卧室开着的门里看见它：它躺在我早上刚换的床单上，四脚朝天，睡得正香。",
+          "en": "I swung the lens half a turn before I spotted him through the open bedroom door: flat on his back on the sheet I had changed that very morning, paws in the air, fast asleep."
+        },
+        {
+          "zh": "我对着手机叫了一声它的名字。",
+          "en": "I called his name into the phone."
+        },
+        {
+          "zh": "它抬起头，朝声音传来的方向看了一眼，然后该干吗干吗，翻了个身，接着睡。",
+          "en": "He lifted his head, glanced in the direction of the voice, and then carried right on with what he was doing: he rolled over and went back to sleep."
+        },
+        {
+          "zh": "整整一个星期，天天如此，没有一次例外。",
+          "en": "A whole week went by like that, every day the same, without a single exception."
+        },
+        {
+          "zh": "睡觉，吃饭，晒太阳，追自己的尾巴，然后再睡觉。",
+          "en": "Sleep, eat, lie in the sun, chase his own tail, then sleep again."
+        },
+        {
+          "zh": "原来没有我，它照样过得很好，真是知足常乐。",
+          "en": "So without me he was getting along just fine, the very picture of contentment."
+        },
+        {
+          "zh": "说实话，我有点儿失望。",
+          "en": "To be honest, I was a little disappointed."
+        },
+        {
+          "zh": "星期五那天，我加班到很晚，快八点的时候，又忍不住看了一眼手机。",
+          "en": "That Friday I worked very late, and just before eight I couldn't help taking another look at my phone."
+        },
+        {
+          "zh": "七点五十分，馒头从床上跳下来，走到门口坐好，凝视着那扇门。",
+          "en": "At ten to eight Mantou jumped down from the bed, walked to the front door, sat himself down and fixed his gaze on it."
+        },
+        {
+          "zh": "八点过了，九点也过了，它一直坐在那儿，没有动过。",
+          "en": "Eight o'clock came and went, then nine. He sat there the whole time and never moved."
+        },
+        {
+          "zh": "那天我是跑着回家的。",
+          "en": "I ran all the way home that night."
+        },
+        {
+          "zh": "第二天，我把那台机器从钩子上取了下来。",
+          "en": "The next day I took the device down off its hook."
+        },
+        {
+          "zh": "白天它在家干什么，是它自己的事。",
+          "en": "What he does at home during the day is his own business."
+        },
+        {
+          "zh": "我只要知道，每天晚上那扇门后面有谁在等我，就够了。",
+          "en": "All I need to know is who is waiting for me behind that door every evening."
+        }
+      ]
+    }
+  ]
+}

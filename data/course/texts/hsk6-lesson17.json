@@ -1,0 +1,190 @@
+{
+  "level": 6,
+  "lesson": 17,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "passage",
+      "title": "打不中的苍蝇",
+      "titleEn": "The fly I couldn't hit",
+      "names": [],
+      "extraWords": [
+        {
+          "hanzi": "苍蝇",
+          "pinyin": "cāngying",
+          "en": "fly, housefly"
+        }
+      ],
+      "lines": [
+        {
+          "zh": "夏天的傍晚，奶奶端来一大盘西瓜，盛得满满的，放在阳台的小桌上。",
+          "en": "One summer evening, Grandma carried out a big plate of watermelon, piled high, and set it on the little table on the balcony."
+        },
+        {
+          "zh": "我还没动手，一只苍蝇先到了。",
+          "en": "Before I could reach for a piece, a fly got there first."
+        },
+        {
+          "zh": "它停在最红的那块上东张西望，翅膀轻轻颤抖了两下，好像在挑哪一口才是精华。",
+          "en": "It settled on the reddest slice and looked this way and that, wings quivering once or twice, as if choosing which bite was the very best."
+        },
+        {
+          "zh": "我举起报纸，瞄准，拍了下去。",
+          "en": "I raised a newspaper, took aim and brought it down."
+        },
+        {
+          "zh": "没打中。",
+          "en": "Missed."
+        },
+        {
+          "zh": "它绕了一圈，又落回原来的地方，连位置都懒得换。",
+          "en": "It did one lap and landed right back where it had been. It couldn't even be bothered to pick a new spot."
+        },
+        {
+          "zh": "我跟它搏斗了十分钟，一次也没打中，胳膊都快罢工了。",
+          "en": "I fought it for ten minutes without landing a single hit, and my arm was about ready to go on strike."
+        },
+        {
+          "zh": "奶奶看着这个场面，笑着说，别急，它比你快，你再焦急也无能为力。",
+          "en": "Grandma watched the whole scene and laughed. \"Calm down. It's faster than you. Fret all you like, there's nothing you can do.\""
+        },
+        {
+          "zh": "我说干脆用药，奶奶不同意，她说那种药水有腐蚀性，她保养了二十年的木桌子可受不了。",
+          "en": "I said let's just use spray. Grandma said no: that stuff is corrosive, and the wooden table she had looked after for twenty years wouldn't survive it."
+        },
+        {
+          "zh": "我要求全家表决，结果三比一，我输了。",
+          "en": "I demanded a family vote. Three to one. I lost."
+        },
+        {
+          "zh": "奶奶说，想赢它，最实惠的办法是拿个碗把西瓜盖上。",
+          "en": "Grandma said that if I wanted to win, the cheapest and most practical way was to put a bowl over the watermelon."
+        },
+        {
+          "zh": "我一直纳闷儿：我的视力不差，反应也不算迟钝，那只苍蝇的头还没有一颗米大，它凭什么每次都比我快？",
+          "en": "I couldn't work it out. My eyesight isn't bad and my reflexes aren't especially dull, and that fly's head is smaller than a grain of rice. So how did it beat me every single time?"
+        },
+        {
+          "zh": "后来我读到一系列研究，才发现问题不在速度，而在时间。",
+          "en": "Later I read a series of studies and found that the issue isn't speed. It's time."
+        },
+        {
+          "zh": "确切地说，在于不同的动物“看”时间的方式不一样。",
+          "en": "More precisely, it's that different animals \"see\" time differently."
+        },
+        {
+          "zh": "科学家用的办法并不深奥。",
+          "en": "The method the scientists used is nothing profound."
+        },
+        {
+          "zh": "他们让一个小灯不停地闪烁，然后把两次闪光之间的间隔一点儿一点儿缩短。",
+          "en": "They make a lamp flicker on and off, then shorten the interval between flashes little by little."
+        },
+        {
+          "zh": "间隔短到某个程度，眼睛就分不出来了，看到的就是一个一直亮着的灯。",
+          "en": "Once the interval gets short enough, the eye can no longer tell the flashes apart and just sees a lamp that stays on."
+        },
+        {
+          "zh": "人在每秒六十次左右就分不出来了，犬能分到七八十次，而苍蝇可以超过两百次。",
+          "en": "People stop telling them apart at about sixty flashes a second. Dogs manage seventy or eighty. Flies can go past two hundred."
+        },
+        {
+          "zh": "打个比方，如果把一秒钟看成一段电影，我们看到的是六十张画面，苍蝇看到的却是两百多张。",
+          "en": "To put it another way: if one second were a strip of film, we would see sixty frames of it and a fly would see more than two hundred."
+        },
+        {
+          "zh": "同样的一秒，在它眼中长了好几倍。",
+          "en": "The same second is several times longer in its eyes."
+        },
+        {
+          "zh": "于是，我那自以为很快的一拍，在它的视线里只是一个庞大的影子，动作迟缓，样子笨拙，慢慢地压下来。",
+          "en": "So that swat I thought was so quick is, from where the fly sits, just a huge shadow, slow and clumsy, drifting down towards it."
+        },
+        {
+          "zh": "它有足够的时间看清方向，再不慌不忙地飞走。",
+          "en": "It has plenty of time to work out which way to go and fly off without any hurry."
+        },
+        {
+          "zh": "研究人员比较了三十多种动物，从中筛选出可靠的数据，得出一个推论：个体越小，新陈代谢越快，看到的世界就越“慢”。",
+          "en": "The researchers compared more than thirty species, sifted out the reliable data and drew an inference: the smaller the individual and the faster its metabolism, the \"slower\" the world it sees."
+        },
+        {
+          "zh": "这个推论后来又得到了更多实验的论证。",
+          "en": "That inference has since been backed up by more experiments."
+        },
+        {
+          "zh": "要是按“看得快”给动物排名次，苍蝇和鸽子都排在前面，人只能排在中间。",
+          "en": "If you ranked animals by how fast they see, flies and pigeons would both be near the top, and people would only make the middle of the table."
+        },
+        {
+          "zh": "难怪广场上的孩子企图抓鸽子的时候，总是刚跑到跟前，周边的鸽子就轻轻跳跃几下，散开了。",
+          "en": "No wonder that when children in the square try to catch a pigeon, they always get right up close and then the pigeons all around just give a few light hops and scatter."
+        },
+        {
+          "zh": "当然，想看得这么快，势必要付出更多：眼睛和大脑处理这么多画面，需要大量的能量。",
+          "en": "Of course, seeing fast is bound to come at a price: for eyes and a brain to handle that many frames takes a great deal of energy."
+        },
+        {
+          "zh": "所以苍蝇得不停地找吃的，连一块快要腐烂的西瓜皮也不放过。",
+          "en": "That's why a fly has to look for food all the time, and won't pass up even a bit of watermelon rind that's about to rot."
+        },
+        {
+          "zh": "自然本身没有什么文雅的目标，它只以“活下去”为导向。",
+          "en": "Nature itself has no refined goals. Staying alive is the only thing it steers by."
+        },
+        {
+          "zh": "小动物随时可能受到攻击，看得快一点儿，就能多活一会儿。",
+          "en": "A small animal can come under attack at any moment, and seeing a little faster means living a little longer."
+        },
+        {
+          "zh": "姑且把它们眼中的世界叫作“慢世界”吧。",
+          "en": "Let's call the world they see, for want of a better name, the \"slow world\"."
+        },
+        {
+          "zh": "读到这里，我开始反思。",
+          "en": "Reading this made me stop and think again."
+        },
+        {
+          "zh": "我一直以为时间对谁都一样，一秒就是一秒，谁也不会多，谁也不会少。",
+          "en": "I had always assumed time was the same for everyone: a second is a second, no more and no less for anybody."
+        },
+        {
+          "zh": "原来这只是人的看法，放在自然面前，显得多么苍白。",
+          "en": "It turns out that's only how people see it, and set beside nature it looks awfully thin."
+        },
+        {
+          "zh": "上个月我去了一次自然博物馆，玻璃柜里陈列着几百种小虫子，每一只下面都用小字做了标记。",
+          "en": "Last month I went to the natural history museum, where a glass case displayed several hundred kinds of small insects, each one labelled underneath in tiny writing."
+        },
+        {
+          "zh": "站在柜子前，我很感慨：它们那么渺小，却各有各的时间。",
+          "en": "Standing in front of it, I felt a pang of wonder: they are so tiny, and yet each has a time of its own."
+        },
+        {
+          "zh": "自然这本书博大精深，我能读懂的，不过是其中的一页。",
+          "en": "Nature is a vast and deep book, and one page of it is about all I can follow."
+        },
+        {
+          "zh": "那天晚上，那只苍蝇又来了。",
+          "en": "That evening the fly came back."
+        },
+        {
+          "zh": "我想，下一次我一定要打中它。",
+          "en": "Next time, I thought, I'm definitely going to get it."
+        },
+        {
+          "zh": "可是手举到一半，我又放下了报纸，算是跟它和解了。",
+          "en": "But with my hand halfway up I put the newspaper down again, and called it a truce."
+        },
+        {
+          "zh": "我把一小块西瓜皮留在了盘子外面。",
+          "en": "I left a small piece of rind outside the plate."
+        },
+        {
+          "zh": "它在它的慢世界里慢慢地吃，我在我的快世界里，一口就把最后一块西瓜吃完了。",
+          "en": "It ate slowly in its slow world, and in my fast one I finished the last slice of watermelon in a single bite."
+        }
+      ]
+    }
+  ]
+}

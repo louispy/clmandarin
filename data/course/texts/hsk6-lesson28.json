@@ -1,0 +1,158 @@
+{
+  "level": 6,
+  "lesson": 28,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "passage",
+      "title": "港湾边的听琴人",
+      "titleEn": "The listener by the harbour",
+      "names": [
+        "老周",
+        "伯牙",
+        "钟子期",
+        "子期",
+        "泰山",
+        "高山流水"
+      ],
+      "lines": [
+        {
+          "zh": "我是师范学校音乐专业毕业的，在一个靠海的小城教中学。",
+          "en": "I trained in music at a teachers' college, and I teach at a secondary school in a small town by the sea."
+        },
+        {
+          "zh": "学生们正在发育，手还小，够不着几根弦，我教的古琴课向来没几个人选。",
+          "en": "My pupils are still growing and their hands are too small to reach across the strings, so my guqin class has never had many takers."
+        },
+        {
+          "zh": "去年，学校干脆把这门课撤销了。",
+          "en": "Last year the school simply scrapped it."
+        },
+        {
+          "zh": "我很沮丧，每天黄昏降临以后，就一个人到港湾边的石头上弹个痛快，没有人监督，也没有人听。",
+          "en": "I was crushed. Every day, once dusk had fallen, I'd go alone to the rocks by the harbour and play to my heart's content, with nobody to keep an eye on me and nobody to listen."
+        },
+        {
+          "zh": "弹得最多的是我自己创作的一段曲子，乐谱改了不止十遍，旋律还是让我不满意。",
+          "en": "What I played most was a piece of my own. I'd rewritten the score more than ten times and still wasn't happy with the melody."
+        },
+        {
+          "zh": "那段时间，我也应邀去过一次有钱人的别墅，为一个商业联盟的晚会演奏。",
+          "en": "Around then I was also invited, once, to play at a rich man's villa, at a party for some business alliance."
+        },
+        {
+          "zh": "客人们举着酒杯侃侃而谈，赞叹的话倒是不少，可我知道没有一个人在听。",
+          "en": "The guests held forth over their wine glasses and there were plenty of admiring remarks, but I knew not one of them was listening."
+        },
+        {
+          "zh": "有一天傍晚，天气晴朗，海水清澈，我弹到一半，发现身后站着一个人，听得出神。",
+          "en": "One clear evening, with the sea like glass, I was halfway through a piece when I noticed a man standing behind me, lost in the music."
+        },
+        {
+          "zh": "他是在市场上做鱼类批发的老周，一双手被绳子摩擦得又厚又硬。",
+          "en": "It was Old Zhou, who sells fish wholesale at the market. Years of rope had rubbed his hands thick and hard."
+        },
+        {
+          "zh": "我弹了一段节奏短促的，他说，这是浪打在石头上，水溅起来了。",
+          "en": "I played a passage with a short, quick rhythm. That's waves hitting the rocks, he said, and the spray flying up."
+        },
+        {
+          "zh": "我又弹了一段慢的，他想了想说，这是船都回来了，心里的事像盐溶解在水里一样，没了。",
+          "en": "I played a slow one. He thought about it and said: that's the boats all back in, and whatever was on your mind is gone, like salt dissolving in water."
+        },
+        {
+          "zh": "我愣住了，这正是我写它时的含义，可乐谱上一个字也没写过。",
+          "en": "I was stunned. That was exactly what I'd meant when I wrote it, and not a word of it was on the score."
+        },
+        {
+          "zh": "我问他是不是学过音乐，他笑着说自己只是个平凡的卖鱼人，民间的小调会唱几句，乐谱一页也看不懂。",
+          "en": "I asked whether he'd studied music. He laughed and said he was just an ordinary fishmonger. He could sing a few folk tunes, but he couldn't read a page of music."
+        },
+        {
+          "zh": "那天我们谈得很投机，一直聊到半夜，他说黎明还要去接船，才告辞。",
+          "en": "We hit it off that evening and talked until midnight, when he said he had boats to meet at dawn and took his leave."
+        },
+        {
+          "zh": "回家的路上，我想起了两千多年前的那个故事。",
+          "en": "On the way home I thought of that story from more than two thousand years ago."
+        },
+        {
+          "zh": "伯牙精通音乐，是当时最有名的琴师，可是真正能领会他琴声内涵的人，一个也没有。",
+          "en": "Bo Ya was a master of music, the most famous qin player of his day, yet there was not one person who truly grasped what lay inside his playing."
+        },
+        {
+          "zh": "有一年，他坐船经过一处荒凉的山脚，雨后月亮出来了，他便取出琴来演奏。",
+          "en": "One year his boat passed the foot of a desolate mountain. The rain stopped, the moon came out, and he took out his qin and played."
+        },
+        {
+          "zh": "岸上有个靠砍伐树木生活的人，名叫钟子期，站在那里听了很久。",
+          "en": "On the bank stood a man who made his living cutting wood, Zhong Ziqi by name. He stood there listening for a long time."
+        },
+        {
+          "zh": "伯牙心里想着高山，子期就说，真雄伟啊，这气势像泰山一样！",
+          "en": "Bo Ya played with high mountains in his mind, and Ziqi said: how majestic, with all the grandeur of Mount Tai!"
+        },
+        {
+          "zh": "伯牙心里想着流水，子期又说，真壮观啊，曲折的江河，波涛滚滚！",
+          "en": "Bo Ya played with flowing water in his mind, and Ziqi said: what a sight, great winding rivers and rolling waves!"
+        },
+        {
+          "zh": "一个砍树的人竟有这样的领悟，实在难能可贵，伯牙又惊讶又钦佩，和他成了最好的朋友，约好第二年再见。",
+          "en": "That a woodcutter should understand so much was rare indeed. Astonished and full of admiration, Bo Ya became his closest friend, and they agreed to meet again the following year."
+        },
+        {
+          "zh": "第二年伯牙来到这里，等到的却是一个变故：子期已经逝世了。",
+          "en": "The next year Bo Ya came back, and what met him was a blow: Ziqi had passed away."
+        },
+        {
+          "zh": "伯牙在子期的坟墓前弹了最后一遍《高山流水》，琴声凄凉，然后把琴举起来摔得粉碎，从此不再弹琴。",
+          "en": "Before Ziqi's grave Bo Ya played \"High Mountains, Flowing Water\" one last time, and it was a desolate sound. Then he lifted the qin, smashed it to pieces, and never played again."
+        },
+        {
+          "zh": "小时候读到这里，我总觉得琴是无辜的，不明白他为什么要摔。",
+          "en": "When I read that as a child I always felt the qin had done nothing wrong, and couldn't see why he had to smash it."
+        },
+        {
+          "zh": "认识老周以后我才懂，那不是什么气魄，也不是豪迈的气概，只是一个人明白了：再美妙的声音，没有人听懂，就和没有声音一样。",
+          "en": "Only after meeting Old Zhou did I understand. It wasn't a grand gesture, and it wasn't heroic spirit. It was just a man realising that the loveliest sound, if nobody understands it, might as well be no sound at all."
+        },
+        {
+          "zh": "后来，老周几乎天天来。",
+          "en": "After that, Old Zhou came almost every day."
+        },
+        {
+          "zh": "他不懂丝做的弦和人造纤维做的弦有什么不同，也不关心我的音高差了正负多少，他只管听个够。",
+          "en": "He couldn't tell a silk string from a synthetic-fibre one, and he didn't care whether my pitch was a shade sharp or flat. He just listened his fill."
+        },
+        {
+          "zh": "有时候，他把手机里录下的海浪声用邮件发给我，附件的名字只有两个字：你听。",
+          "en": "Sometimes he would email me the sound of the waves, recorded on his phone. The attachment's name was just two words: you listen."
+        },
+        {
+          "zh": "我把那些声音都写进了曲子里。",
+          "en": "I've written all those sounds into my music."
+        },
+        {
+          "zh": "今年春天，老周的女儿生育，他要搬去外地帮着带孩子，走之前送了我一箱鱼，说别的他也不会。",
+          "en": "This spring Old Zhou's daughter had a baby, and he was moving away to help look after the child. Before he left he gave me a crate of fish and said it was all he knew how to give."
+        },
+        {
+          "zh": "我们之间说不上什么深情厚谊，只有一种真挚、纯洁的东西：我弹，他听。",
+          "en": "I wouldn't call what we have a deep and lasting friendship. It's something sincere and simple: I play, and he listens."
+        },
+        {
+          "zh": "现在，港湾边又只剩我一个人了。",
+          "en": "Now it's just me by the harbour again."
+        },
+        {
+          "zh": "不过我不摔琴，老周说了，等外孙会走路了，他就回来。",
+          "en": "But I'm not smashing my qin. Old Zhou says he'll be back once his grandson can walk."
+        },
+        {
+          "zh": "我照旧每天去弹，弹完把录音发过去，他总是回同样的两个字：听了。",
+          "en": "I still go and play every day, and afterwards I send him the recording. He always replies with the same two words: heard it."
+        }
+      ]
+    }
+  ]
+}

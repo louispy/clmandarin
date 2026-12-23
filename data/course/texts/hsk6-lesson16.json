@@ -1,0 +1,146 @@
+{
+  "level": 6,
+  "lesson": 16,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "passage",
+      "title": "林远和他的队伍",
+      "titleEn": "Lin Yuan and his team",
+      "names": [
+        "林远",
+        "小叶"
+      ],
+      "lines": [
+        {
+          "zh": "林远的办公室门上贴着一张布告，要求大家出发前检查电池，检查完毕再签字。",
+          "en": "A notice is stuck on Lin Yuan's office door, telling everyone to check their batteries before setting out and to sign only once the check is done."
+        },
+        {
+          "zh": "这支拍野生动物的队伍只有十二个人，林远是名副其实的领袖，却是一个很谦逊的人，说话声音不大。",
+          "en": "This team of wildlife photographers has only twelve people. Lin Yuan is their leader in every sense, yet he's a modest man who doesn't raise his voice."
+        },
+        {
+          "zh": "十五年前，他在一家杂志社拍风景，照片畅销，报酬也高。",
+          "en": "Fifteen years ago he shot landscapes for a magazine. The pictures sold well and the pay was good."
+        },
+        {
+          "zh": "可是有一次进山，他拍到一只身上有黑斑的大猫，回来以后没有一个人能辨认出它是什么。",
+          "en": "But on one trip into the mountains he photographed a big cat with dark spots, and back home not one person could work out what it was."
+        },
+        {
+          "zh": "他拿着照片去问一位权威的动物学家，对方瞪大了眼睛，说这种动物濒临消失，国内关于它的照片几乎是空白。",
+          "en": "He took the photo to a leading zoologist, whose eyes went wide. The animal was on the brink of disappearing, he said, and there were almost no photographs of it in the country."
+        },
+        {
+          "zh": "那天林远琢磨了一夜：我们连自己家里有什么都不清楚，还谈什么保护？",
+          "en": "Lin Yuan turned it over in his mind all night: if we don't even know what we have in our own home, how can we talk about protecting it?"
+        },
+        {
+          "zh": "换句话说，不了解现状，保护就只是一句空话。",
+          "en": "In other words, without knowing how things stand, conservation is just empty words."
+        },
+        {
+          "zh": "于是他辞去工作，致力于一件事：用照片为野生动物做记录。",
+          "en": "So he gave up his job and devoted himself to one thing: making a record of wild animals in photographs."
+        },
+        {
+          "zh": "开始的时候没有人看好他。",
+          "en": "At the start, nobody thought he'd get anywhere."
+        },
+        {
+          "zh": "有人说他在挥霍自己的前途，也有人藐视这种工作，认为拍照片不属于科学的范畴。",
+          "en": "Some said he was throwing away his future. Others looked down on the work, saying that taking pictures didn't count as science."
+        },
+        {
+          "zh": "林远心里苦涩，但没有争论。",
+          "en": "Lin Yuan felt the bitterness of it, but he didn't argue."
+        },
+        {
+          "zh": "他号召了几个同样渴望走进山里的年轻人，又和几个保护区协商，洽谈了第一个课题。",
+          "en": "He rallied a few young people who longed to get into the mountains as much as he did, talked things through with several nature reserves, and negotiated a first research project."
+        },
+        {
+          "zh": "野外工作的严峻，不是童话里写的那样。",
+          "en": "The harshness of work in the wild is nothing like the fairy tales."
+        },
+        {
+          "zh": "他们昼夜奔波，帐篷必须坚固，相机要在树上绑得十分牢固，以便动物夜里经过时自动拍下来。",
+          "en": "They're on the move day and night. The tents have to be sturdy, and the cameras must be tied very firmly to the trees so that they shoot automatically when an animal passes in the night."
+        },
+        {
+          "zh": "有时候等一个星期，只等来一张模糊的照片；有时候熊半夜来翻东西，他们只能敲着锅恐吓它。",
+          "en": "Sometimes a week of waiting brings one blurry picture. Sometimes a bear comes rummaging at midnight, and all they can do is bang on a pot to scare it off."
+        },
+        {
+          "zh": "我跟着队伍住了一个星期，亲眼看见队员小叶躲在草里，注视一只鸟整整四个小时，一动不动。",
+          "en": "I lived with the team for a week, and with my own eyes I saw Xiao Ye, one of its members, hide in the grass and watch a single bird for a full four hours without moving."
+        },
+        {
+          "zh": "没有浓厚的兴趣，这样的日子一天也支撑不下去。",
+          "en": "Without a deep love of it, you couldn't keep up a life like that for a day."
+        },
+        {
+          "zh": "林远对队员的素质要求很高：技术高超是不够的，还要能识别上千种动植物，能区分长得几乎一样的两种蝴蝶。",
+          "en": "Lin Yuan asks a great deal of his people. Superb technique isn't enough. They must be able to identify over a thousand kinds of animals and plants, and tell apart two butterflies that look almost exactly alike."
+        },
+        {
+          "zh": "每张照片都要写明来历：什么时间，什么地点，海拔多少。",
+          "en": "Every photo must state where it came from: what time, what place, what altitude."
+        },
+        {
+          "zh": "这样做便于科学家鉴别和统计，也便于以后评估一个地方的生态。",
+          "en": "That makes it easy for scientists to verify and count things, and easy to assess a place's ecology later on."
+        },
+        {
+          "zh": "十五年下来，成效是显著的。",
+          "en": "Fifteen years on, the results are striking."
+        },
+        {
+          "zh": "他们的照片证实了好几种动物还活着，其中三种是第一次被拍到。",
+          "en": "Their photographs have confirmed that several species are still alive, three of them photographed for the first time."
+        },
+        {
+          "zh": "他们发布照片的网站有了几十万用户，许多学校用它上课。",
+          "en": "The website where they publish their pictures has several hundred thousand users, and many schools teach with it."
+        },
+        {
+          "zh": "去年是一位著名动物学家诞辰一百年，纪念活动的公告上用的就是他们的照片。",
+          "en": "Last year was the hundredth anniversary of a famous zoologist's birth, and the announcement for the commemoration used their pictures."
+        },
+        {
+          "zh": "现在他们正在拍立体照片，想还原一座森林从早到晚的样子。",
+          "en": "Now they're shooting in 3D, hoping to recreate a forest as it is from dawn to dusk."
+        },
+        {
+          "zh": "林远常常勉励新人，别指望靠这个赚大钱，也别指望得到什么奖赏。",
+          "en": "Lin Yuan often tells newcomers, by way of encouragement, not to count on getting rich from this, or on any reward either."
+        },
+        {
+          "zh": "队员们长年不在家，他总是说，最要感谢的是家人的谅解。",
+          "en": "The team are away from home for most of the year, and he always says that the people to thank most are their families, for understanding."
+        },
+        {
+          "zh": "压抑的时候当然也有。",
+          "en": "Of course there are times when it gets them down."
+        },
+        {
+          "zh": "可是他说，一个人一旦为大自然所吸引，再苦也是心甘情愿的。",
+          "en": "But he says that once a person has been drawn in by nature, they'll put up with any hardship gladly."
+        },
+        {
+          "zh": "我问他，一张照片能改变什么。",
+          "en": "I asked him what one photograph can change."
+        },
+        {
+          "zh": "他想了想说，一张也许不能，但是足以让一个孩子记住照片里的那双眼睛。",
+          "en": "He thought for a moment. One perhaps can't, he said, but it's enough to make a child remember the pair of eyes in the picture."
+        },
+        {
+          "zh": "说完，他又低头去擦镜头了。",
+          "en": "Then he bent his head and went back to wiping his lens."
+        }
+      ]
+    }
+  ]
+}

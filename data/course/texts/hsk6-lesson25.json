@@ -1,0 +1,155 @@
+{
+  "level": 6,
+  "lesson": 25,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "passage",
+      "title": "外公讲的草船借箭",
+      "titleEn": "Grandpa's story of the straw boats",
+      "names": [
+        "诸葛亮",
+        "周瑜",
+        "鲁肃",
+        "曹操",
+        "孙权",
+        "刘备",
+        "长江"
+      ],
+      "lines": [
+        {
+          "zh": "我外公是在国外长大的老华侨，中文书读得不多，却能把“草船借箭”从头讲到尾。",
+          "en": "My grandfather on my mother's side grew up overseas and never read many Chinese books, yet he could tell \"Borrowing Arrows with Straw Boats\" from start to finish."
+        },
+        {
+          "zh": "每次讲，他都从同一句话开始：周瑜这个人什么都好，就是对诸葛亮不服气。",
+          "en": "He always opened with the same line: Zhou Yu had everything going for him, except that he couldn't stand being outdone by Zhuge Liang."
+        },
+        {
+          "zh": "那一年，曹操占领了北方，带着几十万军队南下，驻扎在长江北岸，封锁了江面，即将向南方进攻，想一口气攻克江南。",
+          "en": "That year Cao Cao, having taken the north, marched south with several hundred thousand troops, camped on the north bank of the Yangtze and sealed off the river. He was about to strike, meaning to take the lands south of it in one go."
+        },
+        {
+          "zh": "势力较弱的刘备和孙权只好达成协议，一起对抗曹操，诸葛亮就是刘备派去交涉这件事的人。",
+          "en": "Liu Bei and Sun Quan, the weaker powers, had little choice but to strike a deal and face Cao Cao together. Zhuge Liang was the man Liu Bei sent to negotiate it."
+        },
+        {
+          "zh": "孙权那边并不是人人都欢迎他，有人一直抵制这个协议，两家的合作好几次差点儿解体。",
+          "en": "Not everyone on Sun Quan's side welcomed him. Some fought the agreement all along, and more than once the partnership nearly fell apart."
+        },
+        {
+          "zh": "孙权授予周瑜调动全部军队的权力，可周瑜见诸葛亮处处比自己高明，心里很不舒服。",
+          "en": "Sun Quan had given Zhou Yu command of the entire army, but seeing Zhuge Liang outthink him at every turn ate away at him."
+        },
+        {
+          "zh": "一天，周瑜备了酒菜款待诸葛亮，寒暄了几句以后，忽然提出一个尖锐的问题：在水上打仗，什么武器最重要？",
+          "en": "One day Zhou Yu laid on food and wine for Zhuge Liang, and after a few pleasantries he came out with a pointed question: in a battle on the water, which weapon matters most?"
+        },
+        {
+          "zh": "诸葛亮回答说，当然是箭。",
+          "en": "Arrows, of course, said Zhuge Liang."
+        },
+        {
+          "zh": "周瑜马上说，眼下的当务之急正是造箭：军中的箭并不充足，时间又紧迫，这是公务，想委托先生承办，十天之内造出十万支。",
+          "en": "Exactly, said Zhou Yu at once, and making arrows was the most urgent job they had. The army was short of them and time was pressing. This was official business, and he wished to entrust it to Zhuge Liang: a hundred thousand arrows in ten days."
+        },
+        {
+          "zh": "诸葛亮说，曹操的军队随时会打过来，这种事能快就快，三天就够了。",
+          "en": "Cao Cao's army could attack at any moment, said Zhuge Liang, so the faster the better. Three days would do."
+        },
+        {
+          "zh": "周瑜叮嘱他，军中说话可要算数，诸葛亮便当场写下保证：过了期限交不出箭，愿意受罚。",
+          "en": "Zhou Yu reminded him that in the army a man's word had to count. So Zhuge Liang put it in writing on the spot: if he missed the deadline, he would accept the punishment."
+        },
+        {
+          "zh": "诸葛亮走后，周瑜对下属说，没有人逼迫他，三天是他自己定的，到时候交不出来，那是他活该。",
+          "en": "Once he had gone, Zhou Yu told his men that nobody had forced him. He'd set the three days himself, and if he failed to deliver, it served him right."
+        },
+        {
+          "zh": "他又吩咐下属，造箭用的材料能拖就拖，尽量拖延，不要给足。",
+          "en": "He also ordered them to hold back the materials for the arrows as long as they could, and never to hand over enough."
+        },
+        {
+          "zh": "然后，周瑜让鲁肃以探望的名义去一趟，从侧面探听诸葛亮的意图，回来向他汇报。",
+          "en": "Then he sent Lu Su over on the pretext of a friendly visit, to sound out what Zhuge Liang was up to and report back."
+        },
+        {
+          "zh": "鲁肃为人老实，一见诸葛亮就叹气，说三天的期限实在让人为难。",
+          "en": "Lu Su was an honest soul. The moment he saw Zhuge Liang he sighed and said three days was a truly impossible deadline."
+        },
+        {
+          "zh": "诸葛亮沉思了一会儿，请鲁肃私自借给他二十条船，每条船上三十个士兵，船舱两边摆满草人。",
+          "en": "Zhuge Liang thought for a while, then asked Lu Su to lend him, privately, twenty boats, each with thirty soldiers and with straw figures lined up along both sides of the cabin."
+        },
+        {
+          "zh": "他还再三嘱咐鲁肃：这是机密，一定要保密，千万不能向周瑜走漏消息。",
+          "en": "And he told him again and again: this was secret, it had to stay secret, and not a word of it must get out to Zhou Yu."
+        },
+        {
+          "zh": "鲁肃觉得这样做不太妥当，可还是答应了，回去汇报时只大致说了说情况，没提借船的事。",
+          "en": "Lu Su didn't think it quite proper, but he agreed anyway. When he reported back he gave only a rough account and left out the boats."
+        },
+        {
+          "zh": "头两天，诸葛亮什么也没做。",
+          "en": "For the first two days, Zhuge Liang did nothing at all."
+        },
+        {
+          "zh": "第三天凌晨，大雾笼罩了江面，四周白茫茫的一片，连方位都分不清。",
+          "en": "Before dawn on the third day, thick fog settled over the river. Everything was a blank white, and you couldn't even tell which way you were facing."
+        },
+        {
+          "zh": "诸葛亮这才请鲁肃上船，把二十条船用绳子连在一起，向北岸启程。",
+          "en": "Only then did Zhuge Liang invite Lu Su aboard. He had the twenty boats roped together and set off for the north bank."
+        },
+        {
+          "zh": "到了他事先指定的位置，船一字排开，士兵们一齐打鼓、大喊，声音十分响亮，好像有大批军队趁着大雾打过来了。",
+          "en": "At the spot he had picked beforehand the boats spread out in a line, and the soldiers all beat their drums and shouted together. The noise was tremendous, as if a great army were attacking under cover of the fog."
+        },
+        {
+          "zh": "曹操的防守一向严密，可是雾太大，他不敢派船出去，只调动了一万多人向江中放箭。",
+          "en": "Cao Cao's defences were always tight, but in fog that thick he didn't dare send out his boats. He just moved up ten thousand-odd men to shoot into the river."
+        },
+        {
+          "zh": "箭像雨点一样落在草人身上，船的一边插满了，诸葛亮就让船调过头来，用另一个侧面接着受箭。",
+          "en": "Arrows rained down on the straw figures. When one side of the boats was bristling with them, Zhuge Liang had the boats turned round to catch more on the other."
+        },
+        {
+          "zh": "鲁肃吓得坐都坐不稳，诸葛亮却在船舱里喝着酒，说雾散以前就回去。",
+          "en": "Lu Su was too frightened to sit still. Zhuge Liang sat in the cabin drinking wine and said they'd head back before the fog lifted."
+        },
+        {
+          "zh": "太阳出来的时候，每条船上都有五六千支箭，诸葛亮吩咐士兵们一齐高喊“谢谢曹操送箭”，然后顺水回去了。",
+          "en": "By the time the sun came out, each boat carried five or six thousand arrows. Zhuge Liang had the soldiers shout in chorus, \"Thank you for the arrows, Cao Cao!\" and then they rode the current home."
+        },
+        {
+          "zh": "曹操知道上了当，可船已经走远，想补救也来不及了。",
+          "en": "Cao Cao knew he'd been had, but the boats were long gone and it was too late to do anything about it."
+        },
+        {
+          "zh": "这边的士兵见一下子多了十万支箭，情绪高涨。",
+          "en": "Back on their own side, the soldiers saw a hundred thousand arrows appear out of nowhere, and spirits soared."
+        },
+        {
+          "zh": "任务圆满完成，周瑜听完鲁肃的汇报，长长地叹了一口气，说诸葛亮真是天才，自己不如他。",
+          "en": "The job was done, and done perfectly. When Zhou Yu had heard Lu Su's report he let out a long sigh and said Zhuge Liang really was a genius, and he himself was no match for him."
+        },
+        {
+          "zh": "外公说，这十万支箭为后来打败曹操打下了坚实的基础。",
+          "en": "Those hundred thousand arrows, Grandpa said, laid a solid foundation for defeating Cao Cao later on."
+        },
+        {
+          "zh": "我上学以后才知道，外公讲的和书上写的大体一致，只是书里的人说话没有他那么有意思。",
+          "en": "It wasn't until I started school that I learned his version was broadly the same as the book's, only the people in the book weren't half as much fun to listen to."
+        },
+        {
+          "zh": "我还知道了那场雾并不是运气：诸葛亮懂天气，早就算准了第三天有雾。",
+          "en": "I also learned that the fog wasn't luck. Zhuge Liang knew his weather and had worked out long before that the third day would bring fog."
+        },
+        {
+          "zh": "外公去世那年，我在他那本旧书里发现了一张便条，上面是他自己的字：高明的人不跟别人争，他只等雾来。",
+          "en": "The year Grandpa died, I found a note tucked in that old book of his, in his own handwriting: a clever man doesn't fight with others. He just waits for the fog."
+        }
+      ]
+    }
+  ]
+}

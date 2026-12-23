@@ -1,0 +1,363 @@
+{
+  "level": 6,
+  "lesson": 31,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "运动不是越多越好",
+      "titleEn": "More exercise isn't always better",
+      "names": [
+        "秦教授",
+        "秦远山"
+      ],
+      "lines": [
+        {
+          "speaker": "记者",
+          "zh": "秦教授，您好！",
+          "en": "Hello, Professor Qin!"
+        },
+        {
+          "speaker": "记者",
+          "zh": "我是您的忠实读者，您那本谈运动的著作，我读了三遍。",
+          "en": "I'm a loyal reader of yours. I've read your book on exercise three times."
+        },
+        {
+          "speaker": "秦远山",
+          "zh": "不敢当，不敢当。",
+          "en": "Oh, you flatter me."
+        },
+        {
+          "speaker": "秦远山",
+          "zh": "刚才让你在走廊里等了半天，真对不起，我在教徒弟练剑。",
+          "en": "I'm so sorry to have kept you waiting out in the corridor all that time. I was teaching my student the sword."
+        },
+        {
+          "speaker": "记者",
+          "zh": "我都看见了，您一句话不说，只用手势就把徒弟的动作纠正过来了。",
+          "en": "I saw it all. You didn't say a word, and you corrected his movements with nothing but hand signals."
+        },
+        {
+          "speaker": "记者",
+          "zh": "您那一剑劈下去，真有威力，哪儿像七十岁的人啊！",
+          "en": "And when you brought that sword chopping down, there was real power in it. You don't look anything like seventy!"
+        },
+        {
+          "speaker": "秦远山",
+          "zh": "哈哈，那是做样子给徒弟看的。",
+          "en": "Ha, that was just for show, for my student's benefit."
+        },
+        {
+          "speaker": "秦远山",
+          "zh": "我年轻时练短跑，靠的是爆发力，现在只能练练剑和气功了。",
+          "en": "When I was young I was a sprinter and relied on explosive power. These days swordplay and qigong are all I'm good for."
+        },
+        {
+          "speaker": "记者",
+          "zh": "您在市体育协会做了很多年群众体育的工作。",
+          "en": "You've spent many years working on community sport with the city's sports association."
+        },
+        {
+          "speaker": "记者",
+          "zh": "听说全市参加运动的人逐年增加，这是好事吧？",
+          "en": "I hear the number of people in the city who exercise goes up year after year. That's good news, isn't it?"
+        },
+        {
+          "speaker": "秦远山",
+          "zh": "人数是逐年增加，可是受伤的人也在增加。",
+          "en": "The numbers do go up every year. But so does the number of injuries."
+        },
+        {
+          "speaker": "秦远山",
+          "zh": "归根到底，是很多人对运动有误解。",
+          "en": "When you get right down to it, a lot of people misunderstand exercise."
+        },
+        {
+          "speaker": "记者",
+          "zh": "哦？",
+          "en": "Oh?"
+        },
+        {
+          "speaker": "记者",
+          "zh": "都有哪些误解呢？",
+          "en": "What sort of misunderstandings?"
+        },
+        {
+          "speaker": "秦远山",
+          "zh": "第一个，认为运动越剧烈越好，汗出得越多越好。",
+          "en": "The first is thinking that the more violent the exercise the better, and the more you sweat the better."
+        },
+        {
+          "speaker": "秦远山",
+          "zh": "有人平时坐在办公室里一动不动，周末突然去跑二十公里，这不是锻炼，是虐待自己。",
+          "en": "Some people sit motionless in an office all week and then suddenly go and run twenty kilometres at the weekend. That isn't training. That's abusing yourself."
+        },
+        {
+          "speaker": "秦远山",
+          "zh": "机器放久了还会生锈呢，一上来就开到最快，能不出事吗？",
+          "en": "Even a machine rusts when it's been standing idle. Start it up and push it straight to top speed, and how could something not go wrong?"
+        },
+        {
+          "speaker": "记者",
+          "zh": "那应该怎么开始呢？",
+          "en": "So how should people start?"
+        },
+        {
+          "speaker": "秦远山",
+          "zh": "四个字：循序渐进。",
+          "en": "Four words: one step at a time."
+        },
+        {
+          "speaker": "秦远山",
+          "zh": "运动的时间和动作的幅度都要逐步加大，急于求成是首要的敌人。",
+          "en": "How long you exercise and how far you stretch each movement should both increase gradually. Impatience for results is enemy number one."
+        },
+        {
+          "speaker": "记者",
+          "zh": "第二个误解呢？",
+          "en": "And the second misunderstanding?"
+        },
+        {
+          "speaker": "秦远山",
+          "zh": "正相反，认为随便动一动就算运动了。",
+          "en": "The exact opposite: thinking that moving about a bit any old how counts as exercise."
+        },
+        {
+          "speaker": "秦远山",
+          "zh": "饭后胡乱挥挥胳膊，转转腰，心跳一点没变，是达不到预期效果的。",
+          "en": "Flapping your arms about and twisting your waist at random after dinner, with your heart rate not changing at all, won't give you the results you expect."
+        },
+        {
+          "speaker": "秦远山",
+          "zh": "时间、强度、次数，这三个要素一个都不能少。",
+          "en": "Duration, intensity, frequency: you can't do without any one of those three elements."
+        },
+        {
+          "speaker": "秦远山",
+          "zh": "动作还要端正，身体老向一边倾斜，姿势有了偏差，练得越多，伤得越重。",
+          "en": "The movements have to be correct as well. If your body keeps leaning to one side and your form is off, the more you practise the worse you hurt yourself."
+        },
+        {
+          "speaker": "秦远山",
+          "zh": "要是腰疼得厉害，还向腿上放射，就得马上去医院，千万别硬撑。",
+          "en": "If your back hurts badly and the pain shoots down into your leg, get to a hospital at once. Whatever you do, don't tough it out."
+        },
+        {
+          "speaker": "记者",
+          "zh": "说到这儿我有点儿不好意思。",
+          "en": "I'm a little embarrassed at this point."
+        },
+        {
+          "speaker": "记者",
+          "zh": "我去年办了健身卡，去了三次就半途而废了。",
+          "en": "I got a gym card last year, went three times and gave up."
+        },
+        {
+          "speaker": "秦远山",
+          "zh": "哈哈，这是人的弱点，谁都有。",
+          "en": "Ha! That's human weakness. We all have it."
+        },
+        {
+          "speaker": "秦远山",
+          "zh": "你越迁就自己，偷懒的想法就越多，得把它压制下去。",
+          "en": "The more you indulge yourself, the more excuses to be lazy you'll find. You have to hold them down."
+        },
+        {
+          "speaker": "秦远山",
+          "zh": "所以对自己要狠心一点，定好的计划必须落实，下雨也不能改。",
+          "en": "So be a bit ruthless with yourself. Once a plan is made it has to be carried out, rain or no rain."
+        },
+        {
+          "speaker": "秦远山",
+          "zh": "坚定的决心，坚韧的性格，比什么天分都重要。",
+          "en": "Firm resolve and a tough character matter more than any natural gift."
+        },
+        {
+          "speaker": "记者",
+          "zh": "有人说，运动练的只是身体，跟脑子没什么关系。",
+          "en": "Some people say exercise only trains the body and has nothing much to do with the brain."
+        },
+        {
+          "speaker": "秦远山",
+          "zh": "这也是误解。",
+          "en": "That's another misunderstanding."
+        },
+        {
+          "speaker": "秦远山",
+          "zh": "运动直接增强的是体力，间接影响的是智力。",
+          "en": "What exercise builds directly is physical strength. What it affects indirectly is intelligence."
+        },
+        {
+          "speaker": "秦远山",
+          "zh": "血液给大脑送去更多的氧气，带走二氧化碳，人的各种反射就更快。",
+          "en": "The blood carries more oxygen to the brain and takes carbon dioxide away, so all our reflexes get quicker."
+        },
+        {
+          "speaker": "秦远山",
+          "zh": "人到中年，记忆力开始衰退，坚持运动能让它退得慢一些。",
+          "en": "In middle age our memory starts to decline, and regular exercise can slow that decline down."
+        },
+        {
+          "speaker": "秦远山",
+          "zh": "运动完了心情特别舒畅，这你一定有体会。",
+          "en": "And the wonderful lightness of mood after exercise is something I'm sure you've felt yourself."
+        },
+        {
+          "speaker": "记者",
+          "zh": "有，虽然只有三次。",
+          "en": "I have. Even if only three times."
+        },
+        {
+          "speaker": "秦远山",
+          "zh": "对孩子来说，运动还能培养品行。",
+          "en": "For children, sport builds character too."
+        },
+        {
+          "speaker": "秦远山",
+          "zh": "在球场上，他要学会守规则，尊重对手，遇到挑衅也不动手。",
+          "en": "On the pitch a child has to learn to keep the rules, respect the opponent, and not lash out even when provoked."
+        },
+        {
+          "speaker": "记者",
+          "zh": "在外面运动好，还是在屋里运动好？",
+          "en": "Is it better to exercise outdoors or indoors?"
+        },
+        {
+          "speaker": "秦远山",
+          "zh": "我的意见是多到外面去。",
+          "en": "My advice is to get outside more."
+        },
+        {
+          "speaker": "秦远山",
+          "zh": "阳光里的紫外线能消毒，还能帮助身体吸收钙，对老人和孩子特别重要。",
+          "en": "The ultraviolet in sunlight disinfects, and it also helps the body absorb calcium, which matters especially for the old and the young."
+        },
+        {
+          "speaker": "秦远山",
+          "zh": "不过夏天中午的紫外线太强，皮肤这道屏障也挡不住，最好躲开。",
+          "en": "But at midday in summer the ultraviolet is too strong for even the barrier of your skin to keep out, so that's best avoided."
+        },
+        {
+          "speaker": "秦远山",
+          "zh": "还有，出了汗，全身的毛孔都张开了，别马上去吹冷风。",
+          "en": "Also, once you've been sweating, every pore on your body is open. Don't go and stand in a cold draught straight away."
+        },
+        {
+          "speaker": "记者",
+          "zh": "吃的方面呢？",
+          "en": "What about diet?"
+        },
+        {
+          "speaker": "记者",
+          "zh": "现在到处都在宣扬各种运动营养品，价钱可不便宜。",
+          "en": "These days every kind of sports supplement is being promoted everywhere, and they don't come cheap."
+        },
+        {
+          "speaker": "秦远山",
+          "zh": "普通人用不着花那个钱。",
+          "en": "Ordinary people have no need to spend that money."
+        },
+        {
+          "speaker": "秦远山",
+          "zh": "蛋白质和维生素，鸡蛋、牛奶、蔬菜、水果里都有。",
+          "en": "Protein and vitamins are all there in eggs, milk, vegetables and fruit."
+        },
+        {
+          "speaker": "秦远山",
+          "zh": "比吃什么更重要的是睡觉，千万别压榨睡眠的时间去锻炼。",
+          "en": "What matters more than what you eat is sleep. Never squeeze your sleeping hours to make time for training."
+        },
+        {
+          "speaker": "秦远山",
+          "zh": "身体里一天积下来的垃圾，要靠睡觉来清除。",
+          "en": "The waste that builds up in the body over a day is cleared out by sleeping."
+        },
+        {
+          "speaker": "记者",
+          "zh": "不愧是专家，句句都说到了要紧的地方。",
+          "en": "Spoken like a true expert. Every sentence goes straight to the point."
+        },
+        {
+          "speaker": "记者",
+          "zh": "可是，要是年轻的时候没运动，现在才开始，还来得及吗？",
+          "en": "But if someone never exercised when they were young, is it too late to start now?"
+        },
+        {
+          "speaker": "秦远山",
+          "zh": "过去的时间挽回不了，可是人的潜力比自己想象的大得多。",
+          "en": "The time that's gone can't be won back, but people have far more potential than they imagine."
+        },
+        {
+          "speaker": "秦远山",
+          "zh": "我夫人六十岁才开始打太极拳，现在在小区里教课，每个班的名额一公布就被抢光了。",
+          "en": "My wife only took up tai chi at sixty. Now she teaches it in our compound, and the places in every class are snapped up the moment they're announced."
+        },
+        {
+          "speaker": "秦远山",
+          "zh": "上个月协会开大会，还请她上台致辞，她高兴了好几天。",
+          "en": "Last month the association even invited her up on stage to give an address at its general meeting. She was happy for days."
+        },
+        {
+          "speaker": "记者",
+          "zh": "真了不起！",
+          "en": "That's wonderful!"
+        },
+        {
+          "speaker": "记者",
+          "zh": "您自己是怎么坚持下来的呢？",
+          "en": "And how have you kept it up yourself?"
+        },
+        {
+          "speaker": "秦远山",
+          "zh": "找几个伙伴，定期联络，互相看着。",
+          "en": "Find a few partners, stay in regular touch, and keep an eye on each other."
+        },
+        {
+          "speaker": "秦远山",
+          "zh": "我和几个老朋友每天早上六点在公园见面，谁不来，谁就请大家吃早饭。",
+          "en": "A few old friends and I meet in the park at six every morning. Whoever doesn't turn up buys everyone breakfast."
+        },
+        {
+          "speaker": "记者",
+          "zh": "这个办法好，我回去就找人。",
+          "en": "That's a good method. I'll go and find people as soon as I get back."
+        },
+        {
+          "speaker": "记者",
+          "zh": "最后，请您给读者提一个建议吧。",
+          "en": "To finish, could you give our readers one piece of advice?"
+        },
+        {
+          "speaker": "秦远山",
+          "zh": "定期检查身体，根据自己的情况选择运动。",
+          "en": "Have regular check-ups, and choose your exercise according to your own condition."
+        },
+        {
+          "speaker": "秦远山",
+          "zh": "别人的计划再好，也不能照着抄。",
+          "en": "However good someone else's plan is, you can't just copy it."
+        },
+        {
+          "speaker": "记者",
+          "zh": "谢谢秦教授，您多保重！",
+          "en": "Thank you, Professor Qin. Do take care of yourself!"
+        },
+        {
+          "speaker": "秦远山",
+          "zh": "你也是。",
+          "en": "You too."
+        },
+        {
+          "speaker": "秦远山",
+          "zh": "对了，那张健身卡可别浪费了，明天就去。",
+          "en": "Oh, and don't let that gym card go to waste. Go tomorrow."
+        },
+        {
+          "speaker": "记者",
+          "zh": "哈哈，一定落实！",
+          "en": "Ha! Consider it done!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "level": 6,
+  "lesson": 40,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "passage",
+      "title": "人到底能跑多快",
+      "titleEn": "How fast can a human really run?",
+      "names": [],
+      "lines": [
+        {
+          "zh": "男子一百米决赛那天晚上，我和爷爷坐在电视机前看直播。",
+          "en": "On the night of the men's 100-metre final, Grandpa and I sat in front of the television watching it live."
+        },
+        {
+          "zh": "一百米是田径竞赛里最短的项目，八名选手站在起跑线上，镜头从他们脸上一个一个地扫过去。",
+          "en": "The hundred metres is the shortest event in track and field. Eight athletes stood on the start line as the camera swept across their faces one by one."
+        },
+        {
+          "zh": "枪一响，不到十秒钟，冠军、亚军、季军就都有了，第一名只领先第二名零点零二秒。",
+          "en": "The gun went off, and in under ten seconds there was a champion, a runner-up and a bronze medallist. First place led second by just two hundredths of a second."
+        },
+        {
+          "zh": "看台上，冠军的同胞们挥着旗帜，自发地唱起了歌。",
+          "en": "In the stands, the champion's compatriots waved their flags and broke into song of their own accord."
+        },
+        {
+          "zh": "爷爷忽然问我，你是学这个的，你说人到底能跑多快，有没有个尽头。",
+          "en": "Out of nowhere Grandpa asked me: this is what you study, so tell me, how fast can a person actually run? Is there an end to it?"
+        },
+        {
+          "zh": "我在体育大学读运动科学，这个问题正好是我们课上吵得最厉害的。",
+          "en": "I'm doing sports science at a sports university, and this happens to be the question we argue about most fiercely in class."
+        },
+        {
+          "zh": "我们平时的工作，是把一次起跑分解成上百个动作，用精密的仪器测量每一块肌肉用了多大的力。",
+          "en": "Our everyday work is to break a single start down into a hundred-odd movements and use precision instruments to measure how much force each muscle puts out."
+        },
+        {
+          "zh": "有学者依据这样的数据列出公式，算出人类一百米的极限在九秒五左右，这个数字被引用了无数次。",
+          "en": "Using data like this, some scholars have drawn up formulas and calculated that the human limit for the hundred metres is around 9.5 seconds, a figure that has been quoted countless times."
+        },
+        {
+          "zh": "原理并不复杂，肌肉和骨头的弹性是有限的，力量再大，身体也要受到自身材料的制约。",
+          "en": "The principle isn't complicated. Muscle and bone are only so elastic, and however great the power, the body is constrained by what it is made of."
+        },
+        {
+          "zh": "截至今天，男子一百米的世界纪录是九秒五八，已经十几年没有人打破了。",
+          "en": "As of today, the men's world record stands at 9.58 seconds, and nobody has broken it in well over a decade."
+        },
+        {
+          "zh": "所以不少人认为，剩下的空间已经十分狭窄，想再快零点零一秒都难。",
+          "en": "So plenty of people think the room left is very narrow indeed, and that shaving off even another hundredth will be hard."
+        },
+        {
+          "zh": "可是，说人类已经到头了的人，过去也说错过很多次。",
+          "en": "But the people who say humans have hit the ceiling have been wrong many times before."
+        },
+        {
+          "zh": "舆论曾经迷信一种说法，认为亚洲人天生跑不进十秒，和世界最高水平的差距太悬殊。",
+          "en": "Public opinion once put blind faith in the claim that Asians were born unable to break ten seconds, that the gap to the world's best was just too wide."
+        },
+        {
+          "zh": "后来亚洲选手不但跑进了十秒，还站到了世界大赛的决赛跑道上，在国内掀起了一阵短跑热。",
+          "en": "Then Asian sprinters not only broke ten seconds but lined up in the finals of world championships, setting off a sprinting craze at home."
+        },
+        {
+          "zh": "这些年，新的装备、新的训练方法不断涌现，成绩和科技从来都是相辅相成的。",
+          "en": "In recent years new equipment and new training methods have kept on appearing. Results and technology have always gone hand in hand."
+        },
+        {
+          "zh": "当然，一个选手能走多远，牵扯到的东西很多。",
+          "en": "Of course, how far an athlete can go involves a great many things."
+        },
+        {
+          "zh": "有的人身体条件得天独厚，可是太任性，不把教练的话放在眼里，没几年就不见了。",
+          "en": "Some are blessed with exceptional physical gifts but are too headstrong and think nothing of what their coach says, and within a few years they've vanished."
+        },
+        {
+          "zh": "有的人为了成绩去碰国际上严禁使用的药物，结果有的被终身禁赛，有的甚至在训练场上猝死。",
+          "en": "Some, for the sake of results, turn to drugs that are strictly banned internationally. Some of them end up banned for life, and some have even dropped dead on the training ground."
+        },
+        {
+          "zh": "身体是运动员最重要的资产，正规的选拔和训练，优先考虑的从来都是健康。",
+          "en": "An athlete's body is their most important asset. In any proper system of selection and training, health has always come first."
+        },
+        {
+          "zh": "我把这些讲给爷爷听，他笑了笑，说我讲的不无道理，可是公式里少了一样东西。",
+          "en": "I explained all this to Grandpa. He smiled and said I wasn't without a point, but the formula was missing one thing."
+        },
+        {
+          "zh": "爷爷和共和国同岁，十八岁参军，在西南边境守了十二年。",
+          "en": "Grandpa is the same age as the People's Republic. He joined the army at eighteen and spent twelve years guarding the south-western border."
+        },
+        {
+          "zh": "他所在的连队管辖的那一段边境全是悬崖峭壁，战士们每天要沿着狭窄的山路巡逻，日夜戒备。",
+          "en": "The stretch of border under his company's charge was all sheer cliffs. Every day the soldiers patrolled along narrow mountain paths, on guard day and night."
+        },
+        {
+          "zh": "有一年部队举行演习，爷爷的班负责掩护大部队，守一块小小的阵地。",
+          "en": "One year the army held an exercise. Grandpa's squad was to cover the main force and hold one small position."
+        },
+        {
+          "zh": "双方力量悬殊，后勤又跟不上，两天里他们只吃了一顿热饭，按照原来的战术，撑到天黑就算完成任务。",
+          "en": "The two sides were badly mismatched and supplies couldn't keep up. In two days they had one hot meal. Under the original tactical plan, holding out till dark would count as mission accomplished."
+        },
+        {
+          "zh": "偏偏这时候通讯设备出了故障，一个战士又摔伤了腿，必须马上送下山。",
+          "en": "And just then the radio broke down, and one soldier fell and injured his leg and had to be got down the mountain at once."
+        },
+        {
+          "zh": "班长把大家动员起来，说演习里可以投降，真打起来可没有人给你这个机会，然后让跑得最快的爷爷下山去找人。",
+          "en": "The squad leader rallied everyone. In an exercise you can surrender, he said, but in a real fight nobody will give you that option. Then he sent Grandpa, the fastest runner, down the mountain for help."
+        },
+        {
+          "zh": "平时那段山路要走四个半小时，那天爷爷只用了两个小时多一点儿。",
+          "en": "That path normally took four and a half hours on foot. That day Grandpa did it in a little over two."
+        },
+        {
+          "zh": "后来再也没有人跑出过这个成绩，他自己也不能。",
+          "en": "Nobody ever matched that time afterwards, not even him."
+        },
+        {
+          "zh": "他说，那天胸膛里像着了火，腿早就不听脑子的了，只听心里的那口气。",
+          "en": "He says his chest felt as if it was on fire that day. His legs had long since stopped obeying his head. They obeyed only the fight left in his heart."
+        },
+        {
+          "zh": "他的班长，后来在一次边境冲突中牺牲了。",
+          "en": "His squad leader was later killed in a border clash."
+        },
+        {
+          "zh": "爷爷说，班长常讲，口号喊得再响也是空洞的，部队的作风是练出来的，再苦也不屈服，再难也不后退。",
+          "en": "The squad leader often said, Grandpa told me, that slogans are hollow however loudly you shout them. An army's character is forged in training: never give in however hard it gets, never fall back however tough."
+        },
+        {
+          "zh": "祖国这两个字，他们平时很少挂在嘴上，都在那条山路上了。",
+          "en": "\"Motherland\" was a word they rarely had on their lips. It was all out there on that mountain path."
+        },
+        {
+          "zh": "在人类有没有极限的争论里，我本来想保持中立。",
+          "en": "In the argument over whether humans have a limit, I had meant to stay neutral."
+        },
+        {
+          "zh": "可是听完爷爷的故事，我的立场有点儿变了。",
+          "en": "But after hearing Grandpa's story, my position shifted a little."
+        },
+        {
+          "zh": "秒表是冷酷的，它只承认数字，可是数字后面的那个人是不是顽强，有没有志气，仪器量不出来。",
+          "en": "A stopwatch is merciless. It recognises nothing but numbers. Yet whether the person behind the numbers is tenacious, whether they have the drive, no instrument can measure."
+        },
+        {
+          "zh": "坚强的意志代替不了科学的训练，但是对那些依托科学、力争把每个细节都做到最好的人来说，最后那零点零一秒，靠的多半还是它。",
+          "en": "A strong will is no substitute for scientific training. But for those who build on science and strive to get every detail right, that last hundredth of a second mostly comes down to will all the same."
+        },
+        {
+          "zh": "我想，极限大概是有的，只是没有人知道它在哪儿。",
+          "en": "There probably is a limit, I think. It's just that nobody knows where it is."
+        },
+        {
+          "zh": "电视里，新的冠军正披着国旗绕着跑道慢慢地跑。",
+          "en": "On the television, the new champion was jogging slowly round the track with his national flag draped over his shoulders."
+        },
+        {
+          "zh": "爷爷指着屏幕说，你看，他跑完了还在跑。",
+          "en": "Grandpa pointed at the screen. Look, he said, he's finished running and he's still running."
+        }
+      ]
+    }
+  ]
+}

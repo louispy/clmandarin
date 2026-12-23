@@ -37,6 +37,7 @@ Goal: the HSK Standard Course (标准教程) as an app module. It covers lesson 
 ## Phase 1: HSK 4 texts (first deliverable)
 
 5. **Content (done 2026-12-22, branch `course/hsk4-texts`).** HSK 4 lessons 1–20 are written in `data/course/texts/hsk4-lesson{NN}.json`. Each has 5 texts (3 dialogues, then 2 passages), with every new word and all 5 grammar points used. They run 729–1,219 hanzi per lesson, and all pass `course:check` with 0 issues. Tone, cast and the story thread are in `docs/course-writing-guide.md`. No native-speaker review has been done yet.
+6. **All other levels (done 2026-12-23, branch `course/hsk-all-levels`).** HSK 1, 2, 3, 5 and 6 are written to the book's own layout; see `docs/plans/all-levels.md`.
 6. **Data model (done, simpler than planned).** No Dexie migration. A course text copied into Texts is a normal `MandarinText`: one line per sentence, with the speaker written in as "周明：…", the English as its translations, and `sourceId = course:hsk{L}:{lesson}:{slot}` so the Lessons tab knows it was added. Course types now live in `src/types/index.ts`.
 7. **Lessons tab (done 2026-12-22).** `src/components/lessons/`. This was a change from the plan: there's no separate level → lesson → text navigation. Each level is **one continuous scroll**, like a dictionary:
    - HSK 1–6 picker, with levels that have no texts yet marked "soon"

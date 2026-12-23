@@ -1,0 +1,195 @@
+{
+  "level": 6,
+  "lesson": 39,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "passage",
+      "title": "网上的日子",
+      "titleEn": "Days online",
+      "names": [],
+      "lines": [
+        {
+          "zh": "互联网技术日新月异，我们的日子也跟着变了样。",
+          "en": "Internet technology changes by the day, and our lives have changed along with it."
+        },
+        {
+          "zh": "我母亲今年六十五岁，出门早就不带钞票了，买菜、坐车、缴纳水电费，所有的交易都在手机上完成。",
+          "en": "My mother is sixty-five this year and stopped carrying banknotes long ago. Buying vegetables, taking the bus, paying the water and electricity bills: every transaction happens on her phone."
+        },
+        {
+          "zh": "她说在网上买东西比去商店合算，而且可以任意挑选，半夜十二点也没人催她。",
+          "en": "She says shopping online works out cheaper than going to the shops, and she can pick and choose as she likes, with nobody hurrying her even at midnight."
+        },
+        {
+          "zh": "退休以后原本有些沉闷的生活，因为几个聊天群变得充实起来，她还在网上学会了画画儿。",
+          "en": "Retirement had been a little dull at first, but a few chat groups have filled her days, and she has even learned to paint online."
+        },
+        {
+          "zh": "父亲对画画儿没有兴趣，他的乐趣是看短视频，一看就是三个小时，母亲说他上瘾了。",
+          "en": "My father has no interest in painting. His pleasure is short videos, three hours at a stretch. Mum says he's hooked."
+        },
+        {
+          "zh": "坦白地说，我自己也好不到哪儿去。",
+          "en": "To be honest, I'm not much better myself."
+        },
+        {
+          "zh": "有时候发一张旅行的照片，隔几分钟就去数有多少人点赞，这种虚荣想起来真让人尴尬。",
+          "en": "Sometimes I post a holiday photo and then check every few minutes to count the likes. It's embarrassing to think how vain that is."
+        },
+        {
+          "zh": "最珍贵的时间，就这样一点儿一点儿地交给了屏幕。",
+          "en": "And so our most precious time is handed over to the screen, bit by bit."
+        },
+        {
+          "zh": "不过，互联网也给了普通人以前不敢想的机会。",
+          "en": "Still, the internet has also given ordinary people chances they would never have dared imagine."
+        },
+        {
+          "zh": "三年前，我表弟和两个大学同学合伙，筹备在网上卖家乡的茶叶。",
+          "en": "Three years ago, my cousin went into partnership with two university classmates and began preparing to sell tea from our home county online."
+        },
+        {
+          "zh": "三个成员各出五万块钱，各占三分之一的股份，表弟常开玩笑说，自己也算是个股东了。",
+          "en": "Each of the three put in fifty thousand yuan for a one-third stake. My cousin likes to joke that this makes him a shareholder."
+        },
+        {
+          "zh": "他们初步的打算很简单，不经过中间商，通过网络这个渠道，把茶直接卖到喝茶的人手里。",
+          "en": "Their initial plan was simple: no middlemen. Use the internet as the channel and sell the tea straight to the people who drink it."
+        },
+        {
+          "zh": "真做起来，才知道有多吃力。",
+          "en": "Only once they got going did they find out how hard it was."
+        },
+        {
+          "zh": "平台要审查各种证明，还要先缴纳一笔保证金，光这些手续就办了两个月。",
+          "en": "The platform had to vet all sorts of certificates and wanted a deposit paid up front. The paperwork alone took two months."
+        },
+        {
+          "zh": "头一年几乎没有什么进展，茶叶卖不出去，三个人只好一边摸索一边改。",
+          "en": "In the first year they made almost no headway. The tea wouldn't sell, and all the three of them could do was feel their way and adjust as they went."
+        },
+        {
+          "zh": "表弟在电话里发过不少牢骚，说早知道这样，还不如老老实实去上班。",
+          "en": "My cousin grumbled plenty over the phone: if he'd known, he would have just gone and got a regular job."
+        },
+        {
+          "zh": "可是他们没有急功近利，从来没有为了多卖几单就拿便宜茶冒充好茶。",
+          "en": "But they didn't chase a quick profit. Not once did they pass off cheap tea as good tea just to get a few more orders."
+        },
+        {
+          "zh": "迄今为止，他们的小店已经有了两万多个老客人，各个年龄、各个阶层的人都有，总算是苦尽甘来了。",
+          "en": "To date their little shop has more than twenty thousand regular customers, of every age and from every walk of life. After all the bitterness, the sweet has finally come."
+        },
+        {
+          "zh": "去年，他们还拿出一部分收入，设立了一个慈善项目，专门给村里的小学买电脑。",
+          "en": "Last year they even set aside part of their income to set up a charity project that buys computers for the village primary school."
+        },
+        {
+          "zh": "表弟说，要不是国家有支持农村网上销售的政策，他们走不到今天。",
+          "en": "If it weren't for the government's policies supporting online sales from the countryside, my cousin says, they would never have got this far."
+        },
+        {
+          "zh": "当然，网络带来的不都是欢乐。",
+          "en": "Of course, not everything the internet brings is joy."
+        },
+        {
+          "zh": "罪犯也在跟着技术一起进步。",
+          "en": "Criminals are keeping up with the technology too."
+        },
+        {
+          "zh": "有人盗窃别人的个人信息，有人公然冒充警察或者银行的工作人员，大肆进行诈骗。",
+          "en": "Some steal other people's personal information. Some brazenly pose as police officers or bank staff and run scams on a grand scale."
+        },
+        {
+          "zh": "去年我姑姑接到一个电话，对方说她的银行卡跟一起走私案有关，要她马上把钱转到一个“安全账户”里去。",
+          "en": "Last year my aunt got a phone call. The caller said her bank card was linked to a smuggling case and told her to transfer her money to a \"safe account\" at once."
+        },
+        {
+          "zh": "幸亏银行的工作人员拦住了她，那几个骗子不久也被拘留了。",
+          "en": "Fortunately a bank clerk stopped her, and before long those swindlers were in custody."
+        },
+        {
+          "zh": "更让人头疼的是谣言。",
+          "en": "Rumours are an even bigger headache."
+        },
+        {
+          "zh": "我的一位中学老师曾经被人在网上诽谤，说他收家长的钱，那篇文章一夜之间传得家喻户晓，他的名誉差一点儿就被败坏了。",
+          "en": "One of my old secondary school teachers was once libelled online: the post said he took money from parents. Overnight it seemed every household had heard of it, and his good name was very nearly ruined."
+        },
+        {
+          "zh": "他没有在网上跟人吵，而是先请公证处把那些网页保存下来，然后请了律师。",
+          "en": "He didn't get into a shouting match online. First he had a notary's office preserve the web pages as evidence, and then he hired a lawyer."
+        },
+        {
+          "zh": "在法院，对方的律师辩护说那不过是开玩笑，而作为当事人，老师只拿出了证据，没有多说一句话。",
+          "en": "In court, the other side's lawyer argued in their defence that it had only been a joke. My teacher, as the injured party, simply produced his evidence and said not a word more."
+        },
+        {
+          "zh": "法院最后的判决是，写文章的人必须公开道歉，并且赔偿损失。",
+          "en": "The court's final ruling was that the author must apologise publicly and pay damages."
+        },
+        {
+          "zh": "事情被媒体曝光以后，人们才发现，在网上败坏一个人的名誉是多么容易。",
+          "en": "Only when the media brought the story to light did people realise how easy it is to wreck someone's reputation online."
+        },
+        {
+          "zh": "网络不是法律管不到的地方，那里的治安同样需要有人维护，可是有些法律尚未完善。",
+          "en": "The internet is not beyond the reach of the law. Order has to be kept there just as anywhere else, yet some of the laws are not yet fully worked out."
+        },
+        {
+          "zh": "网络还改变了我们参与公共事务的方式。",
+          "en": "The internet has also changed the way we take part in public affairs."
+        },
+        {
+          "zh": "办一个证件，以前要跑好几个行政部门，现在在手机上点几下就行了。",
+          "en": "Getting a permit used to mean trekking round several government offices. Now a few taps on the phone will do it."
+        },
+        {
+          "zh": "我老家的村子选主任，每位候选人的情况都在网上公开，谁当选了，得了多少票，大家当天就能查到。",
+          "en": "When my home village elects its head, every candidate's details are posted online, and who won, and with how many votes, can be looked up the same day."
+        },
+        {
+          "zh": "干部的任命和晋升，也要先在网上公布，听听大家的意见。",
+          "en": "Officials' appointments and promotions also have to be announced online first, so the public can have its say."
+        },
+        {
+          "zh": "每年的宪法日，我女儿的学校都组织孩子们在网上参加宪法知识比赛。",
+          "en": "Every year on Constitution Day, my daughter's school has the children take part in an online quiz about the constitution."
+        },
+        {
+          "zh": "我爷爷是有五十多年党龄的老党员，如今也戴着眼镜，在手机上一个字一个字地读党的文件。",
+          "en": "My grandfather has been a Party member for over fifty years. These days he too puts on his glasses and reads Party documents on his phone, one character at a time."
+        },
+        {
+          "zh": "他说字是小了点儿，可是再也不用等报纸了。",
+          "en": "The print is a bit small, he says, but he never has to wait for the newspaper again."
+        },
+        {
+          "zh": "有人说，不同层次的人在网上看到的是不同的世界，这话不假。",
+          "en": "Some say that people at different levels see different worlds online, and it's true."
+        },
+        {
+          "zh": "网上的信息无穷无尽，可是一个人的一天只有二十四个小时。",
+          "en": "The information online is endless, but a person's day has only twenty-four hours."
+        },
+        {
+          "zh": "我并不打算抛弃手机，那既不现实，也没有必要。",
+          "en": "I have no intention of giving up my phone. That would be neither realistic nor necessary."
+        },
+        {
+          "zh": "我只是给家里定了一条规矩，吃晚饭的时候，全家人的手机都放在门口的盒子里。",
+          "en": "I've just made one house rule: at dinner, everyone's phone goes in the box by the door."
+        },
+        {
+          "zh": "头几天父亲很不习惯，筷子拿在手里，眼睛老往门口看。",
+          "en": "For the first few days Dad couldn't get used to it. Chopsticks in hand, his eyes kept drifting to the door."
+        },
+        {
+          "zh": "现在，他已经能把一个笑话从头讲到尾了。",
+          "en": "Now he can tell a joke all the way from beginning to end."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "level": 6,
+  "lesson": 23,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "passage",
+      "title": "爷爷的手环",
+      "titleEn": "Grandpa's wristband",
+      "names": [],
+      "extraWords": [
+        {
+          "hanzi": "中风",
+          "pinyin": "zhòngfēng",
+          "en": "stroke"
+        }
+      ],
+      "lines": [
+        {
+          "zh": "什么是大数据？",
+          "en": "What is big data?"
+        },
+        {
+          "zh": "通俗地说，就是把无数零星的记录堆积在一起，再从中找出规律。",
+          "en": "Put simply, it means piling up countless scattered records and then finding the patterns in them."
+        },
+        {
+          "zh": "一个人哪天量过血压、买过什么药，本来没有多大意义，可是几千万人的记录放在一起，就能说出许多先前没人知道的事。",
+          "en": "When one person took their blood pressure or what medicine they bought doesn't mean much by itself, but put tens of millions of people's records together and they can tell you a great deal that nobody knew before."
+        },
+        {
+          "zh": "我第一次相信这一点，是因为我爷爷。",
+          "en": "What first made me believe that was my grandfather."
+        },
+        {
+          "zh": "爷爷今年八十一岁，性格倔强，一辈子没巴结过谁，也不肯麻烦谁，连不去医院都被他当作一种光荣。",
+          "en": "Grandpa is eighty-one and stubborn by nature. He has never sucked up to anyone in his life or been willing to trouble anyone, and he even treats not going to hospital as a point of honour."
+        },
+        {
+          "zh": "他总说自己的好身体是遗传的，基因好，用不着检查。",
+          "en": "He always says his good health is inherited: good genes, no need for check-ups."
+        },
+        {
+          "zh": "去年我给他买了一个手环，能记录血压、心跳等生理数据，他嫌麻烦，只是被动地戴着。",
+          "en": "Last year I bought him a wristband that records blood pressure, heart rate and other physiological data. He thought it a nuisance and wore it only because he was made to."
+        },
+        {
+          "zh": "三个月后的一天早上，手环发出了提醒。",
+          "en": "One morning three months later, the wristband sent out an alert."
+        },
+        {
+          "zh": "它背后的模型是用共计两百多万个案例建立起来的，根据这个模型，爷爷最近几天发生中风的可能性大大增加了。",
+          "en": "The model behind it was built from a total of over two million cases, and according to that model, Grandpa's chance of having a stroke in the next few days had gone up sharply."
+        },
+        {
+          "zh": "爷爷说这太荒谬了，他不过是早上拿筷子的时候手哆嗦了几下。",
+          "en": "Grandpa said that was absurd. All that had happened was his hand trembled a few times when he picked up his chopsticks that morning."
+        },
+        {
+          "zh": "可那正是预兆。",
+          "en": "But that was exactly the warning sign."
+        },
+        {
+          "zh": "我们硬把他送到医院，临床检查验证了机器的预测，医生马上给他注射了药物。",
+          "en": "We dragged him to the hospital, the clinical tests confirmed the machine's prediction, and the doctor gave him an injection at once."
+        },
+        {
+          "zh": "医生说，再晚半天，后果谁也无法预料。",
+          "en": "Half a day later, the doctor said, and nobody could have said how it would end."
+        },
+        {
+          "zh": "挽救爷爷的，有医生细致的工作，有先进的器材，也有那个小手环的功劳。",
+          "en": "What saved Grandpa was the doctors' careful work and the advanced equipment, and that little wristband deserves some of the credit too."
+        },
+        {
+          "zh": "全家人万分感激，爷爷本人却十分不好意思，说回去要向大家做检讨。",
+          "en": "The whole family was grateful beyond words. Grandpa himself was very sheepish and said that when he got home he would make a full self-criticism to us all."
+        },
+        {
+          "zh": "这件事让我开始关心大数据的前景。",
+          "en": "That episode got me interested in where big data is heading."
+        },
+        {
+          "zh": "在传染病的防治方面，它卓越的预测能力已经是公认的。",
+          "en": "In preventing and treating infectious disease, its outstanding ability to predict is already widely recognised."
+        },
+        {
+          "zh": "先前的办法比较陈旧，病人多了，医院才知道，然后被动地应付。",
+          "en": "The earlier approach was rather outdated: hospitals only found out once there were lots of patients, and then coped as best they could after the fact."
+        },
+        {
+          "zh": "现在，分析人们在网上查什么病、药店卖出什么药，就能在一种流行病刚刚萌芽的时候发现它。",
+          "en": "Now, by analysing which illnesses people look up online and which medicines pharmacies are selling, an epidemic can be spotted just as it begins to sprout."
+        },
+        {
+          "zh": "卫生部门可以提前派遣机动的医疗队，把它消灭在最初的阶段。",
+          "en": "The health authorities can send out mobile medical teams ahead of time and stamp it out in its earliest stage."
+        },
+        {
+          "zh": "许多国家已经把大数据当作一项战略，这个消息令人振奋。",
+          "en": "Many countries already treat big data as a matter of strategy, which is heartening news."
+        },
+        {
+          "zh": "有人甚至展望，数据将扭转偏远地区缺少医生的状况，让那里的乡村医院得到复兴。",
+          "en": "Some even look ahead to a day when data turns around the shortage of doctors in remote areas and brings the village hospitals there back to life."
+        },
+        {
+          "zh": "它能做的事，远远超过了我们当初的想象。",
+          "en": "What it can do goes far beyond anything we imagined at the start."
+        },
+        {
+          "zh": "不过，实事求是地说，问题也不少。",
+          "en": "To be honest about the facts, though, there are plenty of problems."
+        },
+        {
+          "zh": "数据的优越性有一个前提，就是它本身可靠，而记录是人做的，免不了有人为的错误。",
+          "en": "The advantages of data rest on one condition, that the data itself is reliable. But records are made by people, and human error is unavoidable."
+        },
+        {
+          "zh": "更大的隐患在于怎么使用。",
+          "en": "The bigger hidden danger lies in how it is used."
+        },
+        {
+          "zh": "有人说数据是新的货币，我们每个人都在不知不觉中攒下了一大笔，却交给别人保管。",
+          "en": "Some say data is the new currency. Each of us has saved up a great pile of it without noticing, and handed it to someone else to look after."
+        },
+        {
+          "zh": "如果公司不向我们交代这些数据的去向，手机里的软件就跟间谍没有什么两样。",
+          "en": "If companies don't account to us for where that data goes, the apps on our phones are no different from spies."
+        },
+        {
+          "zh": "要是保险公司因为你的基因而拒绝你，一件好事就变质了。",
+          "en": "And if an insurer turns you down because of your genes, a good thing has gone bad."
+        },
+        {
+          "zh": "还有人设想用数据预测谁将来会殴打家人、谁会偷东西，提前加以处理。",
+          "en": "Some people even imagine using data to predict who will one day beat their family or who will steal, and dealing with them in advance."
+        },
+        {
+          "zh": "可是一个人什么都还没做，凭什么追究他？",
+          "en": "But on what grounds do you hold a man to account when he hasn't done anything yet?"
+        },
+        {
+          "zh": "数据本身谈不上仁慈，也没有恶意，它只是一面镜子。",
+          "en": "Data in itself is neither merciful nor malicious. It's only a mirror."
+        },
+        {
+          "zh": "把它看成什么都能解决的东西，其实是一种新的愚昧。",
+          "en": "To see it as the answer to everything is really a new kind of ignorance."
+        },
+        {
+          "zh": "数据只能协助医生和法官，不能代替他们，这个道理不言而喻。",
+          "en": "Data can only assist doctors and judges, not replace them. That goes without saying."
+        },
+        {
+          "zh": "所以，切实可行的做法是制定法律，维护每个人对自己数据的权利：谁用了，要告诉本人，用错了，要补偿损失，出了事，要追究责任。",
+          "en": "So the practical, workable thing to do is to make laws that protect everyone's rights over their own data: whoever uses it must tell the person concerned, whoever misuses it must compensate for the loss, and when something goes wrong, someone must be held responsible."
+        },
+        {
+          "zh": "只有消除了这些隐患，人们才不会一边依赖数据，一边害怕它。",
+          "en": "Only when those dangers are removed will people stop depending on data and fearing it at the same time."
+        },
+        {
+          "zh": "爷爷现在每天早上自己戴好手环，还教邻居的老人怎么用。",
+          "en": "These days Grandpa puts the wristband on himself every morning, and teaches the old folk next door how to use theirs."
+        },
+        {
+          "zh": "他还是那么倔强，只是倔强的方向变了：谁不肯量血压，他就跟谁生气。",
+          "en": "He's as stubborn as ever. It's just that the stubbornness has changed direction: anyone who won't take their blood pressure gets the sharp end of his temper."
+        }
+      ]
+    }
+  ]
+}

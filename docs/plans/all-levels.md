@@ -1,6 +1,6 @@
 # Plan: lessons for HSK 1, 2, 3, 5 and 6, text notes, and quiz/word sharing
 
-Written 2026-12-23 on branch `course/hsk-all-levels`. Status: **approved 2026-12-23 with changes (see section 6); in progress.** It extends `textbook-module.md` (Phase 4) and follows `docs/course-writing-guide.md`.
+Written 2026-12-23 on branch `course/hsk-all-levels`. Status: **done 2026-12-23** (approved with changes, see section 6). All 146 lessons are written and pass `course:check` with 0 issues; notes and link sharing are built. Nothing has had a native-speaker review. It extends `textbook-module.md` (Phase 4) and follows `docs/course-writing-guide.md`.
 
 ## 1. Scope
 

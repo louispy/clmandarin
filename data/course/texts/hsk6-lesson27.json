@@ -1,0 +1,169 @@
+{
+  "level": 6,
+  "lesson": 27,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "passage",
+      "title": "十五座城",
+      "titleEn": "Fifteen cities",
+      "names": [
+        "赵国",
+        "秦国",
+        "赵王",
+        "秦王",
+        "蔺相如"
+      ],
+      "lines": [
+        {
+          "zh": "说实话，我大学的头三年旷课旷得不少，考试虽然从不作弊，可也只求及格，拿到一张文凭就行。",
+          "en": "To be honest, I skipped a lot of classes in my first three years at university. I never cheated in an exam, but a pass was all I aimed for. I just wanted the diploma."
+        },
+        {
+          "zh": "直到四年级，我选了一门叫“古代外交”的科目。",
+          "en": "Then, in my fourth year, I signed up for a course called \"Diplomacy in Ancient China\"."
+        },
+        {
+          "zh": "第一节课，老师没有讲什么要点，而是把全班分成两组：一组是原告赵国，一组是被告秦国，要我们为一块玉辩论一场。",
+          "en": "In the first class the teacher didn't go through any key points. He split us into two teams, the state of Zhao as plaintiff and the state of Qin as defendant, and had us argue it out over a piece of jade."
+        },
+        {
+          "zh": "这块玉的故事，我们这一辈人从小就听过。",
+          "en": "Everyone of my generation grew up hearing the story of that jade."
+        },
+        {
+          "zh": "两千多年前，赵王得到一块少见的宝玉，秦王听说了，写信提议用十五座城来交换。",
+          "en": "More than two thousand years ago, the King of Zhao came into possession of a rare and precious jade. The King of Qin heard of it and wrote proposing to exchange fifteen cities for it."
+        },
+        {
+          "zh": "赵王和大臣们磋商了好几天，左想右想，也拿不出对策。",
+          "en": "The King of Zhao conferred with his ministers for days. They turned it over every which way and still had no answer."
+        },
+        {
+          "zh": "秦国实力雄厚，一贯霸道：不答应，就得罪了它，等于给了它侵略的借口；答应了，又怕是个圈套。",
+          "en": "Qin was immensely powerful and had always thrown its weight around. Refuse, and they would offend it and hand it an excuse to invade. Agree, and it might well be a trap."
+        },
+        {
+          "zh": "难道就这样把玉白白送给秦国不成？",
+          "en": "Were they simply supposed to hand the jade over for nothing?"
+        },
+        {
+          "zh": "秦国还在等答复，这时有人推荐了蔺相如。",
+          "en": "Qin was still waiting for a reply when someone put forward the name of Lin Xiangru."
+        },
+        {
+          "zh": "赵王向他请教，他说，秦国用城换玉，赵国不答应，错在赵国；赵国给了玉，秦国不给城，错就在秦国了。",
+          "en": "The king asked his advice. If Qin offers cities for the jade and Zhao refuses, he said, Zhao is in the wrong. If Zhao hands over the jade and Qin withholds the cities, then the wrong is Qin's."
+        },
+        {
+          "zh": "他还发誓：城到了赵国手里，玉就留在秦国；城要是到不了手，他一定把玉完整地归还赵国。",
+          "en": "And he swore an oath: if the cities came to Zhao, the jade would stay in Qin. If they didn't, he would bring the jade back to Zhao in one piece."
+        },
+        {
+          "zh": "蔺相如动身到了秦国，先转达了赵王的问候，说能办这件事是自己的荣幸，然后把玉交了上去。",
+          "en": "Lin Xiangru set off for Qin. He first conveyed the King of Zhao's greetings and said it was an honour to be entrusted with the matter, and then he presented the jade."
+        },
+        {
+          "zh": "秦王捧着玉左看右看，爱不释手，又传给大臣们看，嘴里慷慨地说绝不会亏待赵国，却一个字也不提那十五座城。",
+          "en": "The King of Qin held the jade in both hands, looked at it this way and that, and couldn't put it down. He passed it round his ministers and declared grandly that Zhao would not lose by it, but he said not one word about the fifteen cities."
+        },
+        {
+          "zh": "蔺相如看出秦王只是妄想白得一块玉，便从容地说，玉上有一点小毛病，请让我指给大王看。",
+          "en": "Lin Xiangru could see the king was simply dreaming of getting a jade for free. So he said, quite calmly: there is a tiny flaw in the jade. Allow me to point it out to Your Majesty."
+        },
+        {
+          "zh": "玉一回到手里，他就退到大厅中央，靠着柱子站住，理直气壮地说了一番话。",
+          "en": "The moment the jade was back in his hands he stepped away to the middle of the hall, planted himself against a pillar and spoke his mind, with right squarely on his side."
+        },
+        {
+          "zh": "他说，赵王送玉之前沐浴了五天，举行了隆重的仪式，大王却摆出这样一副随便的姿态，可见并不打算兑现。",
+          "en": "The King of Zhao, he said, bathed and purified himself for five days and held a solemn ceremony before sending this jade. Your Majesty receives it in this offhand manner, which shows you have no intention of keeping your side of the bargain."
+        },
+        {
+          "zh": "他又说，如果大王要用暴力压迫他，他的头就和这块玉一起撞碎在柱子上，大王得到的只有一具尸体。",
+          "en": "And if Your Majesty means to use force against me, he went on, my head and this jade will be smashed together against this pillar, and all you will get is a corpse."
+        },
+        {
+          "zh": "秦王怕玉真的碎了，连忙口头答应，还叫人拿来地图，把十五座城一一列举出来。",
+          "en": "Afraid the jade really would be smashed, the king hastily gave his word, and even called for a map and named the fifteen cities one by one."
+        },
+        {
+          "zh": "蔺相如知道他在撒谎，就说，请大王也沐浴五天，举行一个庄严的典礼，到时候他才敢把玉交出来。",
+          "en": "Lin Xiangru knew he was lying. So he asked that the king, too, bathe for five days and hold a solemn ceremony, and only then would he dare hand over the jade."
+        },
+        {
+          "zh": "秦王只好同意。",
+          "en": "The king had no choice but to agree."
+        },
+        {
+          "zh": "当天夜里，蔺相如让下属换上旧衣服，带着玉走小路越过边境，消息一点儿也没有泄露。",
+          "en": "That same night Lin Xiangru had one of his men change into old clothes and carry the jade over the border by back roads. Not a word leaked out."
+        },
+        {
+          "zh": "五天后的典礼上，他镇静地告诉秦王，玉已经回赵国了。",
+          "en": "At the ceremony five days later, he coolly told the King of Qin that the jade was already back in Zhao."
+        },
+        {
+          "zh": "他说，秦国一直是强国，只要先把城交出来，赵国不敢不给玉；他冒犯了大王，大王该怎么罚就怎么罚。",
+          "en": "Qin has always been the stronger state, he said. Hand over the cities first, and Zhao would not dare withhold the jade. I have offended Your Majesty, and you may punish me as you see fit."
+        },
+        {
+          "zh": "秦国的大臣骂他无理取闹，要杀他。",
+          "en": "The ministers of Qin shouted that this was an outrage and called for his head."
+        },
+        {
+          "zh": "秦王却明白，杀了他也得不到玉，只会坏了秦国的声誉，加深两国的隔阂，于是照样款待了他，放他回去了。",
+          "en": "But the king understood that killing him would not bring the jade back. It would only damage Qin's name and deepen the rift between the two states. So he entertained him as planned and let him go home."
+        },
+        {
+          "zh": "当时，秦王并没有为这件事率领军队打过去。",
+          "en": "Nor, at the time, did the king lead his army against Zhao over it."
+        },
+        {
+          "zh": "后来秦国没有给城，赵国亦没有给玉。",
+          "en": "In the end Qin gave no cities, and Zhao gave no jade."
+        },
+        {
+          "zh": "我被分在被告那一组，任务是替秦王说话。",
+          "en": "I was put on the defendant's team, and our job was to speak for the King of Qin."
+        },
+        {
+          "zh": "我们说原告歪曲事实：秦王明明把十五座城都列举出来了，是赵国的人先带着玉跑了，没有履行约定。",
+          "en": "We said the plaintiff was twisting the facts. The king had plainly named all fifteen cities, and it was Zhao's man who ran off with the jade first and failed to honour the agreement."
+        },
+        {
+          "zh": "原告只问了一句：城在地图上，协议在哪里？",
+          "en": "The plaintiff asked just one question: the cities are on the map, but where is the agreement?"
+        },
+        {
+          "zh": "我们拿不出任何书面的东西，只好一步步撤退。",
+          "en": "We couldn't produce a thing in writing, and had to give ground step by step."
+        },
+        {
+          "zh": "老师最后说，这场争端的关键不在玉，而在于一个独裁的国王说的话没有人管得了，所以蔺相如只能用自己的命去保卫一个小国的利益。",
+          "en": "The teacher wrapped up by saying the heart of the dispute wasn't the jade. It was that nobody could hold an absolute ruler to his word, so Lin Xiangru had only his own life with which to defend a small state's interests."
+        },
+        {
+          "zh": "他让全班民主投票，结果连我们被告组也有一半人投给了赵国。",
+          "en": "Then he put it to a democratic vote of the whole class, and even half of our own team voted for Zhao."
+        },
+        {
+          "zh": "那是我第一次觉得上课有意思，以后再也没旷过他的课。",
+          "en": "It was the first time I'd ever found a class interesting, and I never skipped one of his again."
+        },
+        {
+          "zh": "我把那场辩论写成了论文，按照要求的格式，标题、摘要、注释一样不少，后来刊登在学校的刊物上，毕业答辩时老师们问的也是它。",
+          "en": "I wrote the debate up as a paper in the required format, title, abstract, footnotes and all. It was later published in the university journal, and it was what the examiners asked me about when I defended my thesis."
+        },
+        {
+          "zh": "如今我在一家公司负责招标，每天和合同打交道。",
+          "en": "These days I handle tenders for a company and deal with contracts all day long."
+        },
+        {
+          "zh": "每当有人口头上答应给我什么好处，我都会想起那十五座城，然后客气地请他写下来。",
+          "en": "Whenever someone promises me something by word of mouth, I think of those fifteen cities, and politely ask them to put it in writing."
+        }
+      ]
+    }
+  ]
+}

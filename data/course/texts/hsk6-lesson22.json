@@ -1,0 +1,159 @@
+{
+  "level": 6,
+  "lesson": 22,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "passage",
+      "title": "父亲和2050年的汽车",
+      "titleEn": "My father and the car of 2050",
+      "names": [],
+      "lines": [
+        {
+          "zh": "我父亲开了三十年出租车，人长得枯瘦，握着方向盘的一双手却很有力。",
+          "en": "My father drove a taxi for thirty years. He's a thin, wiry man, but the hands on the steering wheel are strong."
+        },
+        {
+          "zh": "他对乘客一向随和，对路上的事却很固执，而且啰唆。",
+          "en": "With passengers he has always been easy-going. About anything to do with the road he is stubborn, and long-winded with it."
+        },
+        {
+          "zh": "每次遇上道路堵塞，他都要把这座城市从头到尾指责一遍。",
+          "en": "Every time he hits a traffic jam, he tells the whole city off from one end to the other."
+        },
+        {
+          "zh": "我在一家汽车公司工作，去年从设计助理被提拔为工程师，任务就是勾画2050年的汽车。",
+          "en": "I work at a car company. Last year I was promoted from design assistant to engineer, and my job is to sketch out the car of 2050."
+        },
+        {
+          "zh": "父亲听了直摇头，说三十年后的事，谁敢担保？",
+          "en": "Father just shook his head when he heard. Thirty years from now, he said, who'd dare vouch for anything?"
+        },
+        {
+          "zh": "我当然不能保证每一个细节，但是大体的轮廓已经看得见了。",
+          "en": "Of course I can't guarantee every detail, but the broad outline is already visible."
+        },
+        {
+          "zh": "先说能源。",
+          "en": "Take energy first."
+        },
+        {
+          "zh": "一百多年来，汽车靠的是石油，人类为此付出了昂贵的代价。",
+          "en": "For over a hundred years cars have run on oil, and humanity has paid dearly for it."
+        },
+        {
+          "zh": "为了石油，有的国家野蛮地掠夺别人的资源，而汽油和柴油排放的气体让气候变暖，高山上的冰雪正在融化。",
+          "en": "For the sake of oil, some countries have brutally plundered other people's resources, while the fumes from petrol and diesel are warming the climate, and the ice and snow in the high mountains are melting."
+        },
+        {
+          "zh": "要遏制这种趋势，出路只有一条，就是让不烧油的车在路上占的比重越来越大。",
+          "en": "There is only one way out if we want to curb that trend: cars that burn no fuel have to make up a bigger and bigger share of what's on the road."
+        },
+        {
+          "zh": "各国政府已经开始干预，对排放多的车征收更高的费用，同时规范充电设备的建设。",
+          "en": "Governments everywhere have started to step in, charging higher fees on cars that emit more and setting standards for building chargers."
+        },
+        {
+          "zh": "汽车工业是许多国家的经济支柱，可是这个行业同样优胜劣汰，试图阻碍这股潮流的公司是不明智的。",
+          "en": "The car industry is a pillar of many countries' economies, but it too is survival of the fittest, and a company that tries to stand in the way of this tide is being unwise."
+        },
+        {
+          "zh": "到了2050年，引擎的声音大概只能在博物馆里听到了。",
+          "en": "By 2050 the sound of an engine will probably be something you only hear in a museum."
+        },
+        {
+          "zh": "再说驾驶。",
+          "en": "Then there's driving."
+        },
+        {
+          "zh": "现在的城市动不动就堵车，上下班的人天天滞留在路上，受尽了折磨。",
+          "en": "Cities now jam up at the slightest thing, and commuters are stranded on the road day after day. It's torture."
+        },
+        {
+          "zh": "更糟糕的是人的脾气：有人开车粗鲁，有人歧视新手，为了一点儿小事就互相侮辱，最后还得请警察来调解。",
+          "en": "People's tempers are worse still: some drive rudely, some look down on beginners, they hurl insults at each other over nothing, and in the end the police have to be called to sort it out."
+        },
+        {
+          "zh": "2050年的汽车自己会开。",
+          "en": "The car of 2050 drives itself."
+        },
+        {
+          "zh": "车与车、车与路的信息融合在一起，甲车要拐弯，乙、丙、丁三辆车同时知道，谁也不用抢。",
+          "en": "Information from car to car and from car to road is merged into one. When car A wants to turn, cars B, C and D all know at the same moment, and nobody needs to fight for the gap."
+        },
+        {
+          "zh": "系统会引导每辆车选择最合理的路线，力求把人的错误排除在外，确保乘客平安抵达终点。",
+          "en": "The system guides each car onto the most sensible route, doing its best to take human error out of the picture and make sure passengers reach their destination safely."
+        },
+        {
+          "zh": "夜里从高处看，一辆辆车加入整齐的行列，在平坦的公路上奔驰，像一串流动的珍珠。",
+          "en": "Seen from high up at night, car after car joins the neat procession and speeds along the level road like a string of pearls in motion."
+        },
+        {
+          "zh": "事故少了，路上省下的时间多了，整个社会得到的效益是很难计算的。",
+          "en": "With fewer accidents and more time saved on the road, the benefit to society as a whole is hard to put a number on."
+        },
+        {
+          "zh": "最后说车本身。",
+          "en": "Lastly, the car itself."
+        },
+        {
+          "zh": "它的外形会更简洁，车门像翼一样向上打开。",
+          "en": "Its shape will be cleaner and simpler, with doors that open upwards like wings."
+        },
+        {
+          "zh": "早晨你走近它，它就苏醒过来，问你今天去哪儿，到了地方，它自己去找位置停泊。",
+          "en": "In the morning you walk up and it wakes, asks where you're going today, and when you get there it goes off and finds itself somewhere to berth."
+        },
+        {
+          "zh": "车上配备的各种设备能把它变成办公室或者卧室，它不再只是工具，而是机智的助手、路上的伴侣。",
+          "en": "The equipment on board can turn it into an office or a bedroom. It's no longer just a tool but a quick-witted helper, a companion on the road."
+        },
+        {
+          "zh": "跟它一比，今天最聪明的汽车也显得相当愚笨。",
+          "en": "Next to it, the cleverest car of today looks pretty dim."
+        },
+        {
+          "zh": "城市的格局也会跟着变，不再需要那么多停车场，被宽马路割开的街道可以重新连起来。",
+          "en": "The layout of cities will change with it. We won't need so many car parks, and streets cut apart by wide roads can be joined up again."
+        },
+        {
+          "zh": "父亲听完，沉默了一会儿，问了一个我没想到的问题：车自己会开了，我们这些司机怎么办？",
+          "en": "When I'd finished, Father was silent for a while. Then he asked something I hadn't expected: once cars drive themselves, what happens to us drivers?"
+        },
+        {
+          "zh": "他听过一个谣言，说将来司机皆要失业，剩下的人只会被剥削得更厉害。",
+          "en": "He'd heard a rumour that in future every driver would be out of work, and the ones left would only be squeezed harder."
+        },
+        {
+          "zh": "我说那是谣言，技术是为人谋求幸福的，新的工作会出现，社会也会给大家保障。",
+          "en": "I told him that was only a rumour. Technology is there to make people's lives better, new jobs will appear, and society will give everyone a safety net."
+        },
+        {
+          "zh": "话一出口，我自己也觉得太轻松了。",
+          "en": "The moment I'd said it, even I thought it sounded too easy."
+        },
+        {
+          "zh": "对坐车的人来说，新技术是锦上添花，对开车的人来说，却是吃饭的问题。",
+          "en": "For people who ride in cars, new technology is the icing on the cake. For people who drive them, it's a question of putting food on the table."
+        },
+        {
+          "zh": "理想总是丰满的，路却要一公里一公里地走。",
+          "en": "Ideals are always nice and plump. The road still has to be covered a kilometre at a time."
+        },
+        {
+          "zh": "我尊敬父亲这样的司机，三十年，一百多万公里，没出过一次事故。",
+          "en": "I respect drivers like my father: thirty years, more than a million kilometres, and not a single accident."
+        },
+        {
+          "zh": "那天晚上他又啰唆了半天，最后说，等那种车造出来，他要第一个坐。",
+          "en": "That night he rambled on for ages again, and finally said that when that car gets built, he wants to be the first to ride in it."
+        },
+        {
+          "zh": "不过他有一个条件：得让他坐在前面。",
+          "en": "He has one condition, though: he gets to sit in the front."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "level": 6,
+  "lesson": 24,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "passage",
+      "title": "队医的笔记本",
+      "titleEn": "The team doctor's notebook",
+      "names": [],
+      "lines": [
+        {
+          "zh": "我在一家足球俱乐部当了二十年队医，有一个笔记本，专门记那些离奇的伤。",
+          "en": "I've been a football club's team doctor for twenty years, and I keep a notebook just for the bizarre injuries."
+        },
+        {
+          "zh": "球迷崇拜球星，总以为他们受伤一定是在场上拼搏的结果。",
+          "en": "Fans worship the stars and assume that when they get hurt, it must be from giving their all on the pitch."
+        },
+        {
+          "zh": "不看我的笔记本不知道，球星最危险的地方往往是自己家里。",
+          "en": "You'd never know it without reading my notebook, but the most dangerous place for a star is usually his own home."
+        },
+        {
+          "zh": "先说我们队里进球最多的人，他外号叫“火箭”，因为他射门快得像导弹发射。",
+          "en": "Start with our top scorer. His nickname is \"Rocket\", because his shots go off like a missile launch."
+        },
+        {
+          "zh": "有一年决赛前，他特意自己熨球衣，说这样能带来好运。",
+          "en": "One year, before the final, he made a point of ironing his own shirt, saying it would bring good luck."
+        },
+        {
+          "zh": "熨到一半电话响了，他一大意，把熨斗碰到了地上，正好磕在脚上。",
+          "en": "Halfway through, the phone rang. In a careless moment he knocked the iron off the board, and it landed right on his foot."
+        },
+        {
+          "zh": "消息传出去，球迷不相信，说这一定是对手的阴谋，还有人要找出“凶手”。",
+          "en": "When word got out, the fans wouldn't believe it. It had to be a plot by the opposition, they said, and some wanted the \"culprit\" found."
+        },
+        {
+          "zh": "其实凶手就是那个熨斗。",
+          "en": "The culprit, in fact, was the iron."
+        },
+        {
+          "zh": "第二个是守门员。",
+          "en": "The second is our goalkeeper."
+        },
+        {
+          "zh": "他在场上守护球门就像守护领土，防守的时候聚精会神，谁来进攻都别想占便宜。",
+          "en": "On the pitch he guards his goal like home territory. When he's defending he is all concentration, and nobody who attacks gets anything cheap."
+        },
+        {
+          "zh": "可是他在家给儿子的房间装书架，电钻一滑，手指甲掉了半个，一个月不能上场。",
+          "en": "But at home, putting up a bookshelf in his son's room, the electric drill slipped and took off half a fingernail. He was out for a month."
+        },
+        {
+          "zh": "第三个更荒唐。",
+          "en": "The third is more ridiculous still."
+        },
+        {
+          "zh": "一位年轻队员进了球，高兴得横着身子在草地上滑出去，队友一个个压上来。",
+          "en": "A young player scored and was so happy he slid across the grass sideways, and his teammates piled on one after another."
+        },
+        {
+          "zh": "有人拽他的胳膊，他重心一歪，嘴唇磕在别人的鞋上，当场流了很多血。",
+          "en": "Somebody yanked his arm, he lost his balance, and his lip smacked into someone's boot. There was blood everywhere on the spot."
+        },
+        {
+          "zh": "这就叫乐极生悲。",
+          "en": "That's what they mean by joy turning to sorrow."
+        },
+        {
+          "zh": "还有一位老队员骑车去训练，为了躲一只猫急刹车，摔出去三米远。",
+          "en": "Then there was the veteran cycling to training who slammed on the brakes to dodge a cat and flew three metres."
+        },
+        {
+          "zh": "当然，离奇的伤并不是我们一家俱乐部的专利。",
+          "en": "Of course, our club doesn't hold the patent on bizarre injuries."
+        },
+        {
+          "zh": "我认识的一位队医说过，航空公司有一次把他们全队的球鞋送到了另一个国家，队员们穿着借来的鞋上场，脚上全是泡。",
+          "en": "A team doctor I know told me an airline once sent his whole squad's boots to another country. The players went out in borrowed ones and came back with feet covered in blisters."
+        },
+        {
+          "zh": "按照规定，队员受伤要向比赛的主办方申报。",
+          "en": "Under the rules, players' injuries have to be declared to the competition's organisers."
+        },
+        {
+          "zh": "这些事件报上去，对方常常怀疑我伪造伤情，问我哪有这么巧的事。",
+          "en": "When I report incidents like these, they often suspect me of faking the injuries. How could anything be that much of a coincidence, they ask."
+        },
+        {
+          "zh": "我只能辩解说，我没有成心骗谁，更没有人故意受伤，这些事实在出乎意料。",
+          "en": "All I can say in my defence is that I haven't set out to fool anyone, still less has anybody got hurt on purpose. These things really do come out of nowhere."
+        },
+        {
+          "zh": "真是冤枉。",
+          "en": "It's so unfair."
+        },
+        {
+          "zh": "最恼火的是教练。",
+          "en": "The one it infuriates most is the coach."
+        },
+        {
+          "zh": "那年球队本来就连输了两场，“火箭”一受伤，更是雪上加霜。",
+          "en": "That year the team had already lost two in a row, and Rocket's injury piled one disaster on another."
+        },
+        {
+          "zh": "他警告全队，比赛前一个星期，谁也不许碰熨斗、电钻和自行车。",
+          "en": "He warned the whole squad: for a week before a match, nobody touches an iron, a drill or a bicycle."
+        },
+        {
+          "zh": "我的处置办法倒是不变，伤再离奇也得认真治。",
+          "en": "My way of handling them doesn't change, though. However bizarre the injury, it gets treated properly."
+        },
+        {
+          "zh": "为什么会这样？",
+          "en": "Why does it happen?"
+        },
+        {
+          "zh": "足球像打仗，有防御，有冲击，胜负十分残酷，队员一上场就高度紧张。",
+          "en": "Football is like going to war: there's defence, there's the charge, winning and losing are brutal, and a player is wound tight the moment he steps on the pitch."
+        },
+        {
+          "zh": "一回到家，心态完全放松，人就容易疏忽。",
+          "en": "The moment he gets home his mind relaxes completely, and that's when people get careless."
+        },
+        {
+          "zh": "在场上他们注重每一个细节，回了家却觉得那些危险微不足道。",
+          "en": "On the pitch they pay attention to every detail. Back home, the dangers seem too trivial to bother about."
+        },
+        {
+          "zh": "结果跟我们的愿望南辕北辙，俱乐部越想保护他们，他们越在想不到的地方出事。",
+          "en": "The result is the exact opposite of what we want: the harder the club tries to protect them, the more they come to grief in places nobody thought of."
+        },
+        {
+          "zh": "不过，比起这些小伤，俱乐部遭受过的最大损失是在场外。",
+          "en": "Still, next to these little injuries, the worst damage the club ever suffered came off the pitch."
+        },
+        {
+          "zh": "有几年俱乐部财政出现赤字，资金周转不过来，只好把“火箭”转让给别的球队。",
+          "en": "For a few years the club's finances were in the red and the cash wouldn't stretch, so we had to transfer Rocket to another team."
+        },
+        {
+          "zh": "没想到合同里的一项条款引起了纠纷，两家俱乐部只好打官司。",
+          "en": "Then, out of the blue, one clause in the contract set off a dispute, and the two clubs ended up in court."
+        },
+        {
+          "zh": "司法部门冻结了我们的资金，诉讼进行了整整两年。",
+          "en": "The judicial authorities froze our funds, and the lawsuit went on for two full years."
+        },
+        {
+          "zh": "那时候市场上还流通着伪造的球票，球迷频繁地来找俱乐部要说法。",
+          "en": "Around then there were forged match tickets in circulation too, and fans kept turning up at the club demanding answers."
+        },
+        {
+          "zh": "说起来有些悲哀，那两年我的笔记本上几乎是空白的，因为好队员都走了。",
+          "en": "It's a little sad to say, but my notebook is almost blank for those two years, because the good players had all left."
+        },
+        {
+          "zh": "笔记本里也有让我骄傲的一页。",
+          "en": "There's one page in the notebook that makes me proud."
+        },
+        {
+          "zh": "每年第一场比赛前，队员们都要宣誓尊重对手、尊重裁判。",
+          "en": "Before the first match of every year the players take an oath to respect their opponents and the referee."
+        },
+        {
+          "zh": "有一场比赛，对方一名队员倒在地上，裁判的视线被遮挡了，没有看见。",
+          "en": "In one match a player on the other side went down, and the referee, whose view was blocked, didn't see it."
+        },
+        {
+          "zh": "我们的队长马上把球踢出场外，让比赛中断，叫我进去看看。",
+          "en": "Our captain kicked the ball straight out of play to stop the game and called me on to take a look."
+        },
+        {
+          "zh": "那天看台上还有几个人拿那名队员的种族开玩笑，俱乐部第二天就公开谴责了他们。",
+          "en": "That day a few people in the stands were also making jokes about that player's race. The club publicly condemned them the very next day."
+        },
+        {
+          "zh": "比赛重新开始以后，对方很快进了一个球，这个球该不该算，引起了不少争议，我们也因此输了比赛。",
+          "en": "Soon after play restarted the other side scored. Whether that goal should have stood caused a good deal of controversy, and it cost us the match."
+        },
+        {
+          "zh": "但是队长说，这是足球场上的人道主义，输了也值得。",
+          "en": "But the captain said this was humanitarianism on a football pitch, and worth losing for."
+        },
+        {
+          "zh": "现在每个新队员来的第一天，我不讲别的，先把笔记本给他看。",
+          "en": "Now, on every new player's first day, I don't give a speech. I show him the notebook first."
+        },
+        {
+          "zh": "他总是笑得直不起腰。",
+          "en": "He always laughs till he can't stand up straight."
+        },
+        {
+          "zh": "我等他笑完了才说，别笑，下一页可能就是你。",
+          "en": "I wait until he's finished, and then I say: don't laugh. The next page could be you."
+        }
+      ]
+    }
+  ]
+}
