@@ -101,12 +101,13 @@ interface MandarinText {        // user-authored reading texts ("Texts" tab)
 - Plan: `docs/plans/textbook-module.md`. Lesson texts, grammar and exercises are **our own writing**; only the lesson structure (words, grammar points, text layout) follows the HSK Standard Course. Never copy or closely paraphrase the book.
 - Texts must only use taught vocab (earlier levels + lessons ≤ N of the current level, plus names). `npm run course:check` enforces it.
 - **Before writing or editing any lesson text, read `docs/course-writing-guide.md`.** It covers tone (natural, characterful dialogues; concrete passages; idiomatic English), the recurring cast, format and the checker's exceptions. `data/course/texts/hsk4-lesson01.json` is the tone reference.
-- **Lessons tab** (`components/lessons/`): one continuous scroll per level with a sticky lesson strip, toggles, tap-to-look-up, a copy-link button per text and per-lesson "My notes" (IndexedDB `notes` table, Dexie v3). Course data is bundled from `data/course/` with `import.meta.glob` (`utils/course.ts`); a new `data/course/texts/hsk{L}-lesson{NN}.json` shows up automatically.
+- **Lessons tab** (`components/lessons/`): one continuous scroll per level with a sticky lesson strip, toggles, tap-to-look-up, a note button (`components/notes/`, `useNote`) and a copy-link button per text, and per-lesson "My notes" (IndexedDB `notes` table, Dexie v3; ids `hsk4:3`, `hsk4:3:2`, `text:<uuid>`). Course data is bundled from `data/course/` with `import.meta.glob` (`utils/course.ts`); a new `data/course/texts/hsk{L}-lesson{NN}.json` shows up automatically.
 - For any course work (new level, new lessons, fixes), use the local `hsk-course` skill (`.claude/skills/hsk-course/`). It has the end-to-end pipeline.
 
 ## Deep links
 
-- `?go=<path>` opens the app at a place: `lessons/hsk4[/lesson[/text]]`, `quiz/hsk4[,hsk5]`, `cards/hsk4`, `home`, `texts`. Parsed in `utils/deeplink.ts`, turned into the initial `Route` in `App.tsx`, then stripped from the URL. A query param, not a path, because GitHub Pages 404s unknown paths. Unknown links fall back to Home.
+- `?go=<path>` opens the app at a place: `lessons/hsk4[/lesson[/text]]`, `quiz/hsk4[,hsk5][/en-hanzi.hard.20]`, `quiz/w:<word ids>[/settings]`, `words/<word ids>` (shared word set: `SharedWordsScreen`), `cards/hsk4`, `home`, `texts`.
+- Word links carry built-in ids only (`hsk4-012`, `hsk4-c01`), at most 100, so they need no server and never expire. Custom words can't be linked; those go through list sharing (`?share=`). Quiz settings from a link apply to that visit and are never saved. Parsed in `utils/deeplink.ts`, turned into the initial `Route` in `App.tsx`, then stripped from the URL. A query param, not a path, because GitHub Pages 404s unknown paths. Unknown links fall back to Home.
 
 ## Scraper Notes
 

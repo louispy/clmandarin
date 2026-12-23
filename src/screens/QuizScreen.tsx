@@ -1,4 +1,4 @@
-import { useState, useMemo, useCallback, useRef } from 'react';
+import { useState, useMemo, useCallback, useRef, useEffect } from 'react';
 import type { useDecks } from '../hooks/useDecks';
 import type { useLists } from '../hooks/useLists';
 import type { Script } from '../hooks/useScript';
@@ -9,6 +9,11 @@ import { QuizResults } from '../components/QuizResults';
 import { getWordsByIds } from '../utils/vocab-loader';
 import { quizzableWords, describeSelection, MIN_QUIZ_WORDS, type QuizSource } from '../utils/quiz';
 import { recordRun, type QuizRecord } from '../utils/quiz-record';
+import { isDeckId, MY_WORDS_DECK_ID } from '../utils/decks';
+import { quizLinkPath, wordsLinkPath, type QuizLinkConfig } from '../utils/deeplink';
+
+// The pseudo-deck holding the words a ?go=quiz/w:… link carried.
+const SHARED_ID = '__shared__';
 
 const SOURCE_KEY = 'clm-quiz-source';
 
@@ -29,12 +34,18 @@ export function QuizScreen({
   lists,
   script,
   presetDeckIds,
+  presetWordIds,
+  presetConfig,
 }: {
   decks: ReturnType<typeof useDecks>;
   lists: ReturnType<typeof useLists>;
   script: Script;
   /** From a ?go=quiz/… link: start with these decks chosen. */
   presetDeckIds?: string[];
+  /** From a ?go=quiz/w:… link or a shared word set: quiz exactly these words. */
+  presetWordIds?: string[];
+  /** Settings a link carried. Used for this visit only. */
+  presetConfig?: QuizLinkConfig;
 }) {
   const [outcome, setOutcome] = useState<{ previous: QuizRecord | null; isBest: boolean; isFirst: boolean } | null>(null);
   // Set from useQuiz's finish callback rather than an effect watching the
@@ -44,8 +55,21 @@ export function QuizScreen({
     onFinish: useCallback((summary: QuizSummary) => {
       setOutcome(recordRun(sourceIdRef.current, summary));
     }, []),
+    presetConfig,
   });
-  const [sourceIds, setSourceIds] = useState<string[]>(() => presetDeckIds ?? loadSourceIds());
+  const [sourceIds, setSourceIds] = useState<string[]>(() =>
+    presetWordIds?.length ? [SHARED_ID] : presetDeckIds?.length ? presetDeckIds : loadSourceIds()
+  );
+  // Shared ids this device actually has; unknown ones are dropped.
+  const [sharedIds, setSharedIds] = useState<string[]>([]);
+  useEffect(() => {
+    if (!presetWordIds?.length) return;
+    let cancelled = false;
+    getWordsByIds(presetWordIds).then((ws) => !cancelled && setSharedIds(ws.map((w) => w.id)));
+    return () => {
+      cancelled = true;
+    };
+  }, [presetWordIds]);
   // Set when a deck turns out to have too few words that work as questions.
   const [tooFew, setTooFew] = useState(false);
 
@@ -56,8 +80,11 @@ export function QuizScreen({
     const fromLists = lists.lists
       .filter((l) => l.wordIds.length > 0)
       .map((l) => ({ id: l.id, name: l.name, sublabel: 'Your list', count: l.wordIds.length, level: 0 }));
-    return [...fromDecks, ...fromLists];
-  }, [decks.decks, lists.lists]);
+    const shared = sharedIds.length
+      ? [{ id: SHARED_ID, name: 'Shared words', sublabel: 'Shared', count: sharedIds.length, level: 0 }]
+      : [];
+    return [...shared, ...fromDecks, ...fromLists];
+  }, [decks.decks, lists.lists, sharedIds]);
 
   // Remembered decks may since have been deleted, so drop anything that no
   // longer exists and fall back to the first available rather than an empty
@@ -82,6 +109,7 @@ export function QuizScreen({
       const out = new Set<string>();
       for (const id of ids) {
         const from =
+          (id === SHARED_ID ? sharedIds : undefined) ??
           decks.decks.find((d) => d.id === id)?.wordIds ??
           lists.lists.find((l) => l.id === id)?.wordIds ??
           [];
@@ -89,8 +117,24 @@ export function QuizScreen({
       }
       return [...out];
     },
-    [decks.decks, lists.lists]
+    [decks.decks, lists.lists, sharedIds]
   );
+
+  // A link to this quiz. Built-in HSK decks go by name; anything else (your
+  // lists, shared words) goes word by word, which custom words and big sets
+  // can't do.
+  const linkConfig = {
+    direction: quiz.config.direction,
+    difficulty: quiz.config.difficulty,
+    count: quiz.config.count,
+  };
+  const allHskDecks = activeIds.every((id) => isDeckId(id) && id !== MY_WORDS_DECK_ID);
+  const sharePath =
+    activeIds.length === 0
+      ? null
+      : allHskDecks
+        ? quizLinkPath({ deckIds: activeIds }, linkConfig)
+        : quizLinkPath({ wordIds: wordIdsFor(activeIds) }, linkConfig);
 
   const handleStart = useCallback(async () => {
     if (selected.length === 0) return;
@@ -181,6 +225,7 @@ export function QuizScreen({
         lists={lists.lists}
         onAddMissedToList={handleAddMissedToList}
         onCreateListWithMissed={handleCreateListWithMissed}
+        missedLinkPath={wordsLinkPath(missedIds)}
         onPlayAgain={handleStart}
         onBackToSetup={quiz.quit}
       />
@@ -202,6 +247,7 @@ export function QuizScreen({
         config={quiz.config}
         onConfigChange={quiz.setConfig}
         onStart={handleStart}
+        sharePath={sharePath}
       />
     </>
   );

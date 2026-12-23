@@ -14,7 +14,7 @@ const TABS: { tab: Tab; label: string }[] = [
  * Home lit instead of lighting nothing.
  */
 function isActive(route: Route, tab: Tab): boolean {
-  if (tab === 'home') return route.tab === 'home' || route.tab === 'browse' || route.tab === 'texts';
+  if (tab === 'home') return route.tab === 'home' || route.tab === 'browse' || route.tab === 'texts' || route.tab === 'words';
   return route.tab === tab;
 }
 

@@ -1,5 +1,17 @@
 import type { CourseWord } from '../../types';
 import type { LookupTarget } from '../../hooks/useWordLookup';
+import { CopyLinkButton } from '../CopyLinkButton';
+import { wordsLinkPath } from '../../utils/deeplink';
+import { getBuiltInWordIdsByHanzi } from '../../utils/vocab-loader';
+
+// Course-only words carry no vocab id in the lesson data, so those are found
+// by their hanzi ("勺（子）" → 勺子).
+async function linkPathFor(words: CourseWord[]): Promise<string | null> {
+  const extra = await getBuiltInWordIdsByHanzi(
+    words.filter((w) => !w.vocabId).map((w) => w.hanzi.replace(/[（）()]/g, ''))
+  );
+  return wordsLinkPath([...words.flatMap((w) => (w.vocabId ? [w.vocabId] : [])), ...extra]);
+}
 
 // A fold-out list of new words, open by default; tap one to look it up.
 export function NewWords({
@@ -31,6 +43,7 @@ export function NewWords({
             <span className="ml-1 font-pinyin text-xs text-cn-muted dark:text-cn-muted-dark">{w.pinyin}</span>
           </button>
         ))}
+        <CopyLinkButton path={() => linkPathFor(words)} label="Copy a link to these words" text="Share" />
       </div>
     </details>
   );

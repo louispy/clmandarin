@@ -57,21 +57,30 @@ export interface QuizSummary {
 }
 
 /** `onFinish` fires once when the last question is done, with the final tally. */
-export function useQuiz(opts: { onFinish?: (summary: QuizSummary) => void } = {}) {
+export function useQuiz(
+  opts: {
+    onFinish?: (summary: QuizSummary) => void;
+    /** Settings from a shared link. They apply to this visit and are never saved. */
+    presetConfig?: Partial<QuizConfig>;
+  } = {}
+) {
   const [phase, setPhase] = useState<QuizPhase>('setup');
   const onFinishRef = useRef(opts.onFinish);
   useEffect(() => {
     onFinishRef.current = opts.onFinish;
   }, [opts.onFinish]);
-  const [config, setConfig] = useState<QuizConfig>(loadConfig);
+  const [preset] = useState(opts.presetConfig);
+  const [config, setConfig] = useState<QuizConfig>(() => ({ ...loadConfig(), ...preset }));
 
   useEffect(() => {
+    // A shared quiz must not overwrite the recipient's own saved settings.
+    if (preset) return;
     try {
       localStorage.setItem(CONFIG_KEY, JSON.stringify(config));
     } catch {
       // Private browsing and full quotas both throw here; the quiz still runs.
     }
-  }, [config]);
+  }, [config, preset]);
   const [sourceName, setSourceName] = useState('');
   const [questions, setQuestions] = useState<QuizQuestion[]>([]);
   const [index, setIndex] = useState(0);

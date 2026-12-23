@@ -7,6 +7,7 @@ import {
   describeSelection,
   type QuizSource,
 } from '../utils/quiz';
+import { CopyLinkButton } from './CopyLinkButton';
 export type { QuizSource };
 
 function Segmented<T extends string | number>({
@@ -55,6 +56,7 @@ export function QuizSetup({
   config,
   onConfigChange,
   onStart,
+  sharePath,
 }: {
   sources: QuizSource[];
   selectedIds: string[];
@@ -62,6 +64,8 @@ export function QuizSetup({
   config: QuizConfig;
   onConfigChange: (c: QuizConfig) => void;
   onStart: () => void;
+  /** A ?go= path to this quiz, or null when its words can't go in a link. */
+  sharePath: string | null;
 }) {
   // Collapsed by default. Picking a deck and pressing start is the whole job;
   // four rows of toggles on arrival makes it look like a configuration screen.
@@ -132,14 +136,14 @@ export function QuizSetup({
 
           {pickerOpen && (
             <div className="absolute left-0 right-0 top-full z-30 mt-1 max-h-[55vh] overflow-y-auto rounded-xl border border-cn-border bg-cn-surface p-1 shadow-xl dark:border-cn-border-dark dark:bg-cn-surface-dark">
-              {['Built in', 'Your list'].map((group) => {
+              {['Shared', 'Built in', 'Your list'].map((group) => {
                 const inGroup = sources.filter((s) => s.sublabel === group);
                 if (inGroup.length === 0) return null;
                 return (
                   <div key={group}>
                     <div className="flex items-center gap-2 px-3 py-1.5">
                       <p className="text-xs font-semibold uppercase tracking-wider text-cn-muted dark:text-cn-muted-dark">
-                        {group === 'Built in' ? 'Built-in decks' : 'Your lists'}
+                        {group === 'Built in' ? 'Built-in decks' : group === 'Shared' ? 'Shared with you' : 'Your lists'}
                       </p>
                       {group === 'Built in' && (
                         <button
@@ -201,6 +205,19 @@ export function QuizSetup({
       >
         Start · {effectiveCount} questions
       </button>
+
+      {selected.length > 0 && !tooSmall && (
+        <div className="-mt-2 flex justify-center">
+          {sharePath ? (
+            <CopyLinkButton path={sharePath} label="Copy a link to this quiz" text="Share this quiz" />
+          ) : (
+            <p className="px-2 text-center text-xs text-cn-muted dark:text-cn-muted-dark">
+              This quiz has your own words, or more than 100 words, so it can&rsquo;t be a link. Share the list from
+              Cards instead.
+            </p>
+          )}
+        </div>
+      )}
 
       <div className="flex flex-col gap-3">
         <button

@@ -2,6 +2,8 @@ import type { VocabWord } from '../../types';
 import { customWordFor, type LookupResult } from '../../utils/dictionary';
 import { SaveWordMenu } from './SaveWordMenu';
 import { useLookupActions } from './lookupContext';
+import { CopyLinkButton } from '../CopyLinkButton';
+import { isLinkableWordId } from '../../utils/deeplink';
 
 function levelLabel(w: VocabWord) {
   if (w.source === 'custom') return 'My word';
@@ -30,7 +32,8 @@ export function LookupEntries({ result, onDrill }: { result: LookupResult; onDri
             <span className="rounded-md bg-cn-red/10 px-1.5 py-0.5 text-[10px] font-black uppercase tracking-wide text-cn-red dark:bg-cn-red/20 dark:text-cn-red-light">
               {levelLabel(w)}
             </span>
-            <span className="font-pinyin text-sm text-cn-muted dark:text-cn-muted-dark">{w.pinyin}</span>
+            <span className="min-w-0 flex-1 font-pinyin text-sm text-cn-muted dark:text-cn-muted-dark">{w.pinyin}</span>
+            {isLinkableWordId(w.id) && <CopyLinkButton path={`words/${w.id}`} label="Copy a link to this word" />}
           </div>
           {w.english.trim() && <p className="mt-1 text-sm text-cn-ink dark:text-cn-cream">{w.english}</p>}
           {w.userNote && <p className="mt-0.5 text-xs italic text-cn-muted dark:text-cn-muted-dark">{w.userNote}</p>}

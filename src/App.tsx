@@ -18,6 +18,7 @@ import { BrowseScreen } from './screens/BrowseScreen';
 import { CardsScreen } from './screens/CardsScreen';
 import { TextsScreen } from './screens/TextsScreen';
 import { QuizScreen } from './screens/QuizScreen';
+import { SharedWordsScreen } from './screens/SharedWordsScreen';
 import { LessonsView } from './components/lessons/LessonsView';
 import { LookupActionsContext, type LookupActions } from './components/reader/lookupContext';
 import { DEEP_LINK_PARAM, parseDeepLink } from './utils/deeplink';
@@ -39,7 +40,7 @@ function initialRoute(): Route {
   if (!link) return { tab: 'home' };
   switch (link.tab) {
     case 'quiz':
-      return { tab: 'quiz', deckIds: link.deckIds };
+      return { tab: 'quiz', deckIds: link.deckIds, wordIds: link.wordIds, config: link.config };
     case 'cards':
       return { tab: 'cards', deckId: link.deckId };
     case 'lessons':
@@ -283,7 +284,29 @@ export function App() {
           )}
 
           {route.tab === 'quiz' && (
-            <QuizScreen decks={decks} lists={lists} script={script} presetDeckIds={route.deckIds} />
+            <QuizScreen
+              decks={decks}
+              lists={lists}
+              script={script}
+              presetDeckIds={route.deckIds}
+              presetWordIds={route.wordIds}
+              presetConfig={route.config}
+            />
+          )}
+
+          {route.tab === 'words' && (
+            <SharedWordsScreen
+              wordIds={route.wordIds}
+              script={script}
+              onQuiz={(wordIds) => navigate({ tab: 'quiz', wordIds })}
+              onSaveAsList={async (name, wordIds) => {
+                const list = await lists.createList(name);
+                await lists.addWordsToList(list.id, wordIds);
+                lists.setActiveListId(list.id);
+                navigate({ tab: 'cards' });
+              }}
+              onHome={() => navigate({ tab: 'home' })}
+            />
           )}
 
           {route.tab === 'texts' && (

@@ -6,6 +6,7 @@ import { verdictFor, type QuizRecord } from '../utils/quiz-record';
 import type { QuizAnswer } from '../hooks/useQuiz';
 import { ShareStoryButton } from './ShareStoryButton';
 import { renderQuizStory } from '../utils/share-image';
+import { CopyLinkButton } from './CopyLinkButton';
 
 function Stat({ label, value }: { label: string; value: string }) {
   return (
@@ -152,6 +153,7 @@ export function QuizResults({
   lists,
   onAddMissedToList,
   onCreateListWithMissed,
+  missedLinkPath,
   onPlayAgain,
   onBackToSetup,
 }: {
@@ -166,6 +168,8 @@ export function QuizResults({
   lists: FlashcardList[];
   onAddMissedToList: (listId: string) => Promise<void>;
   onCreateListWithMissed: (name: string) => Promise<void>;
+  /** A ?go=words/… path for the missed words; null if none can be linked. */
+  missedLinkPath: string | null;
   onPlayAgain: () => void;
   onBackToSetup: () => void;
 }) {
@@ -270,6 +274,11 @@ export function QuizResults({
           <p className="rounded-2xl border-2 border-dashed border-cn-border px-4 py-3 text-center text-sm font-bold text-cn-ink dark:border-cn-border-dark dark:text-cn-cream">
             Every one correct. Nothing to review.
           </p>
+        )}
+        {missed.length > 0 && missedLinkPath && (
+          <div className="flex justify-center">
+            <CopyLinkButton path={missedLinkPath} label="Copy a link to the missed words" text="Share the missed words" />
+          </div>
         )}
       </div>
 

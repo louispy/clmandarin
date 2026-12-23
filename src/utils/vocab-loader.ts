@@ -200,3 +200,10 @@ export async function getCustomWordIds(): Promise<string[]> {
     .sort((a, b) => (a.createdAt ?? 0) - (b.createdAt ?? 0))
     .map((w) => w.id);
 }
+
+/** Ids of built-in (not custom) words written exactly as given. */
+export async function getBuiltInWordIdsByHanzi(hanzi: string[]): Promise<string[]> {
+  if (hanzi.length === 0) return [];
+  const words = await db.vocab.where('hanzi').anyOf(hanzi).toArray();
+  return words.filter((w) => w.source !== 'custom').map((w) => w.id);
+}
