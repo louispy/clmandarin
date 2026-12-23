@@ -1,0 +1,144 @@
+{
+  "level": 2,
+  "lesson": 12,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "再穿一件",
+      "titleEn": "Put another layer on",
+      "names": [
+        "杜海",
+        "唐芳"
+      ],
+      "lines": [
+        {
+          "speaker": "杜海",
+          "zh": "外面下雪了，零下五度。",
+          "en": "It's snowing out. Minus five."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "你就穿这一件？",
+          "en": "And that's all you're wearing?"
+        },
+        {
+          "speaker": "杜海",
+          "zh": "不冷，我走得快。",
+          "en": "I'm not cold. I walk fast."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "走得快也冷，再穿一件！",
+          "en": "It's cold however fast you walk. Put another layer on!"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "请进",
+      "titleEn": "Come in",
+      "names": [
+        "张先生",
+        "杜海"
+      ],
+      "lines": [
+        {
+          "speaker": "张先生",
+          "zh": "请进，请进！",
+          "en": "Come in, come in!"
+        },
+        {
+          "speaker": "张先生",
+          "zh": "外面冷吧？",
+          "en": "Cold out there, isn't it?"
+        },
+        {
+          "speaker": "杜海",
+          "zh": "冷，雪下得很大。",
+          "en": "Freezing. It's snowing hard."
+        },
+        {
+          "speaker": "张先生",
+          "zh": "快坐，我妻子正在做饭。",
+          "en": "Sit down. My wife's just cooking."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "她做的菜比饭店的还好吃！",
+          "en": "Her cooking beats any restaurant!"
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "许文的弟弟",
+      "titleEn": "Xu Wen's little brother",
+      "names": [
+        "宋佳",
+        "许文"
+      ],
+      "lines": [
+        {
+          "speaker": "宋佳",
+          "zh": "你弟弟多高？",
+          "en": "How tall is your brother?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "一米八，比我高多了，他篮球也打得很好。",
+          "en": "One metre eighty, way taller than me. He's good at basketball too."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "他比你小吧？",
+          "en": "He's younger than you, isn't he?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "小两岁，他觉得他是哥哥！",
+          "en": "Two years younger. He thinks he's the big brother!"
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "dialogue",
+      "title": "离学校很近",
+      "titleEn": "Very close to school",
+      "names": [
+        "杰克",
+        "宋佳"
+      ],
+      "lines": [
+        {
+          "speaker": "杰克",
+          "zh": "今天多少度？",
+          "en": "What's the temperature today?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "零度，比昨天冷。",
+          "en": "Zero. Colder than yesterday."
+        },
+        {
+          "speaker": "杰克",
+          "zh": "没关系，我家离学校很近。",
+          "en": "That's fine. I live really close to school."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "多近？",
+          "en": "How close?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "走路一分钟，我住在学校里！",
+          "en": "A minute's walk. I live on campus!"
+        }
+      ]
+    }
+  ]
+}

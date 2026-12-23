@@ -1,0 +1,174 @@
+{
+  "level": 2,
+  "lesson": 9,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "第一个做完的",
+      "titleEn": "First to finish",
+      "names": [
+        "陈老师",
+        "杰克"
+      ],
+      "lines": [
+        {
+          "speaker": "陈老师",
+          "zh": "杰克，考试的题你都做完了吗？",
+          "en": "Jack, did you finish all the exam questions?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "做完了，我是第一个做完的！",
+          "en": "I did. I was the first one done!"
+        },
+        {
+          "speaker": "陈老师",
+          "zh": "是，你也是做错最多的。",
+          "en": "Yes. And the one with the most wrong."
+        },
+        {
+          "speaker": "杰克",
+          "zh": "啊？",
+          "en": "What?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "哪个题错了？",
+          "en": "Which ones did I get wrong?"
+        },
+        {
+          "speaker": "陈老师",
+          "zh": "从第三个题开始，都错了。",
+          "en": "Everything from question three onwards."
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "你是新来的吧",
+      "titleEn": "You must be new",
+      "names": [
+        "唐芳",
+        "周明"
+      ],
+      "lines": [
+        {
+          "speaker": "唐芳",
+          "zh": "你是新来的吧？",
+          "en": "You must be new."
+        },
+        {
+          "speaker": "周明",
+          "zh": "是，我叫周明，上班两个月了。",
+          "en": "Yes, I'm Zhou Ming. I've been here two months."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "两个月了？",
+          "en": "Two months?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "欢迎欢迎！",
+          "en": "Well, welcome!"
+        },
+        {
+          "speaker": "周明",
+          "zh": "谢谢，有问题我能问您吗？",
+          "en": "Thank you. May I ask you if I have questions?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "能，我希望你天天来问！",
+          "en": "Of course. Ask me every day, I hope!"
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "一起去跳舞",
+      "titleEn": "Come dancing",
+      "names": [
+        "许文",
+        "宋佳"
+      ],
+      "lines": [
+        {
+          "speaker": "许文",
+          "zh": "晚上一起去跳舞吧！",
+          "en": "Come dancing tonight!"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "我不会跳。",
+          "en": "I can't dance."
+        },
+        {
+          "speaker": "许文",
+          "zh": "没关系，我是上个月开始学的。",
+          "en": "Doesn't matter. I only started last month."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "老师说的我能听懂吗？",
+          "en": "Will I be able to follow the teacher?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "能，她从“一二三”开始。",
+          "en": "You will. She starts from \"one, two, three\"."
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "dialogue",
+      "title": "今天谁做饭",
+      "titleEn": "Who's cooking tonight?",
+      "names": [
+        "郑伟",
+        "周明"
+      ],
+      "lines": [
+        {
+          "speaker": "郑伟",
+          "zh": "我问你一个问题。",
+          "en": "Question for you."
+        },
+        {
+          "speaker": "周明",
+          "zh": "说吧。",
+          "en": "Go on."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "你希望今天谁做饭？",
+          "en": "Who would you like to cook tonight?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "你。",
+          "en": "You."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "错！",
+          "en": "Wrong!"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "是你，我已经做了一个星期了。",
+          "en": "It's you. I've cooked all week."
+        },
+        {
+          "speaker": "周明",
+          "zh": "你做的都是面条！",
+          "en": "All you made was noodles!"
+        }
+      ]
+    }
+  ]
+}

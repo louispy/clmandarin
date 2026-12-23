@@ -1,0 +1,175 @@
+{
+  "level": 2,
+  "lesson": 8,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "我再想想",
+      "titleEn": "Let me think again",
+      "names": [
+        "服务员",
+        "宋佳"
+      ],
+      "lines": [
+        {
+          "speaker": "宋佳",
+          "zh": "服务员！",
+          "en": "Excuse me!"
+        },
+        {
+          "speaker": "服务员",
+          "zh": "来了，您想吃点儿什么？",
+          "en": "Coming! What would you like?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "让我看看，这个鱼贵吗？",
+          "en": "Let me see. Is this fish expensive?"
+        },
+        {
+          "speaker": "服务员",
+          "zh": "不贵，八十块。",
+          "en": "Not at all. Eighty kuai."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "八十还不贵？",
+          "en": "Eighty isn't expensive?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "我再想想。",
+          "en": "Let me think about it."
+        },
+        {
+          "speaker": "服务员",
+          "zh": "好，您想好了再告诉我。",
+          "en": "Of course. Let me know when you've decided."
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "你在找什么",
+      "titleEn": "What are you looking for?",
+      "names": [
+        "郑伟",
+        "周明"
+      ],
+      "lines": [
+        {
+          "speaker": "郑伟",
+          "zh": "你在找什么？",
+          "en": "What are you looking for?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "我的手表，黑色的，你看见了吗？",
+          "en": "My watch. It's black. Have you seen it?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "没有，等一下，白色的那个是不是？",
+          "en": "No. Hang on, is it that white one?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "不是，那是你的！",
+          "en": "No, that's yours!"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "我的？",
+          "en": "Mine?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "我怎么不知道我有手表？",
+          "en": "Since when do I own a watch?"
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "一件事情",
+      "titleEn": "Something to tell you",
+      "names": [
+        "唐芳",
+        "杜海",
+        "上海"
+      ],
+      "lines": [
+        {
+          "speaker": "唐芳",
+          "zh": "我想告诉你一件事情。",
+          "en": "There's something I want to tell you."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "什么事？",
+          "en": "What is it?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "公司想让我去上海工作一年。",
+          "en": "The company wants to send me to Shanghai for a year."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "一年？",
+          "en": "A year?"
+        },
+        {
+          "speaker": "杜海",
+          "zh": "让我想想。",
+          "en": "Let me think."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "你再想想，我们明天再说，好吗？",
+          "en": "Think it over, and we'll talk again tomorrow, OK?"
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "dialogue",
+      "title": "白色的小狗",
+      "titleEn": "The white puppy",
+      "names": [
+        "豆豆",
+        "唐芳"
+      ],
+      "lines": [
+        {
+          "speaker": "豆豆",
+          "zh": "妈妈，我要那个白色的小狗。",
+          "en": "Mummy, I want that white puppy."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "我们家已经有一个黑的了。",
+          "en": "We've already got a black one at home."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "黑的是爸爸的，我要我的。",
+          "en": "The black one's Daddy's. I want my own."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "等你大一点儿再说，好吗？",
+          "en": "We'll see when you're a bit bigger, OK?"
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "我已经四岁了！",
+          "en": "I'm already four!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "level": 2,
+  "lesson": 15,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "回家的火车票",
+      "titleEn": "A train ticket home",
+      "names": [
+        "许文",
+        "宋佳"
+      ],
+      "lines": [
+        {
+          "speaker": "许文",
+          "zh": "要新年了，你回家吗？",
+          "en": "It's nearly New Year. Are you going home?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "回，我已经买了一月一日的火车票。",
+          "en": "Yes. I've already got a train ticket for the first of January."
+        },
+        {
+          "speaker": "许文",
+          "zh": "我还没买呢，票好买吗？",
+          "en": "I haven't got mine yet. Are tickets easy to get?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "不好买，你快去火车站看看吧！",
+          "en": "No. You'd better get down to the station!"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "都十二点了",
+      "titleEn": "It's already midnight",
+      "names": [
+        "郑伟",
+        "周明"
+      ],
+      "lines": [
+        {
+          "speaker": "郑伟",
+          "zh": "都十二点了，你怎么还不睡？",
+          "en": "It's midnight. Why are you still up?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "明天我要在大家前面唱歌，我在准备。",
+          "en": "I have to sing in front of everyone tomorrow. I'm practising."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "你？",
+          "en": "You?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "唱歌？",
+          "en": "Singing?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "是啊，我现在更不想睡了。",
+          "en": "Yes. And now I feel even less like sleeping."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "我更不想听！",
+          "en": "And I feel even less like listening!"
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "妹妹要来了",
+      "titleEn": "My sister's coming",
+      "names": [
+        "杰克",
+        "宋佳",
+        "北京"
+      ],
+      "lines": [
+        {
+          "speaker": "杰克",
+          "zh": "今天是阴天，要下雪了吧？",
+          "en": "It's so grey today. It's going to snow, isn't it?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "可能，你新年做什么？",
+          "en": "Maybe. What are you doing for New Year?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "我妹妹要来北京看我了。",
+          "en": "My little sister's coming to Beijing to see me."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "太好了，她会说汉语吗？",
+          "en": "That's great. Does she speak Chinese?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "不会，但是我会啊，我是她的老师！",
+          "en": "No, but I do. I'll be her teacher!"
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "dialogue",
+      "title": "新年快乐",
+      "titleEn": "Happy New Year",
+      "names": [
+        "唐芳",
+        "豆豆"
+      ],
+      "lines": [
+        {
+          "speaker": "唐芳",
+          "zh": "豆豆，新年快乐！",
+          "en": "Happy New Year, Doudou!"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "你都五岁了。",
+          "en": "You're five already."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "妈妈，我比去年更高了吗？",
+          "en": "Mummy, am I taller than last year?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "高多了，也更爱说话了。",
+          "en": "Much taller. And even chattier."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "那我能要那个白色的小狗了吗？",
+          "en": "So can I have that white puppy now?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "你怎么还想着它呢？",
+          "en": "You're still thinking about that?"
+        }
+      ]
+    }
+  ]
+}

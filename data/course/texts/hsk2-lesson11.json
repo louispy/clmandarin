@@ -1,0 +1,151 @@
+{
+  "level": 2,
+  "lesson": 11,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "唱歌的男孩子",
+      "titleEn": "The boy who's singing",
+      "names": [
+        "许文",
+        "宋佳"
+      ],
+      "lines": [
+        {
+          "speaker": "许文",
+          "zh": "右边这个唱歌的男孩子是谁？",
+          "en": "Who's the boy singing on the right?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "是我哥哥，这是去年他生日的时候。",
+          "en": "My brother. That was his birthday last year."
+        },
+        {
+          "speaker": "许文",
+          "zh": "他比你大几岁？",
+          "en": "How much older is he?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "大两岁。",
+          "en": "Two years."
+        },
+        {
+          "speaker": "许文",
+          "zh": "他有女朋友吗？",
+          "en": "Has he got a girlfriend?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "你问这个做什么？",
+          "en": "And why do you want to know?"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "便宜的手机",
+      "titleEn": "The cheap phone",
+      "names": [
+        "郑伟",
+        "周明"
+      ],
+      "lines": [
+        {
+          "speaker": "郑伟",
+          "zh": "这个手机比那个便宜五百块。",
+          "en": "This phone's five hundred cheaper than that one."
+        },
+        {
+          "speaker": "周明",
+          "zh": "便宜的可能不好。",
+          "en": "The cheap one might be no good."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "贵的我没钱买！",
+          "en": "I can't afford the expensive one!"
+        },
+        {
+          "speaker": "周明",
+          "zh": "那你买便宜的，有问题别找我。",
+          "en": "Then buy the cheap one. Just don't come to me when it breaks."
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "她姓什么",
+      "titleEn": "What's her surname?",
+      "names": [
+        "杰克",
+        "许文",
+        "陈老师",
+        "陈"
+      ],
+      "lines": [
+        {
+          "speaker": "杰克",
+          "zh": "那个正在说话的女老师姓什么？",
+          "en": "What's the name of that teacher who's talking?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "姓陈，你不认识她？",
+          "en": "Chen. Don't you know her?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "她不是陈老师，陈老师比她高。",
+          "en": "That's not Ms Chen. Ms Chen's taller."
+        },
+        {
+          "speaker": "许文",
+          "zh": "可能是新来的，中国姓陈的人很多！",
+          "en": "She's probably new. There are a lot of Chens in China!"
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "dialogue",
+      "title": "男孩子和女孩子",
+      "titleEn": "A boy and a girl",
+      "names": [
+        "王小姐",
+        "唐芳"
+      ],
+      "lines": [
+        {
+          "speaker": "王小姐",
+          "zh": "你家是男孩子吧？",
+          "en": "Yours is a boy, isn't he?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "是，四岁了，天天说话，一分钟也不休息。",
+          "en": "Yes, four years old. He talks all day and never stops for a minute."
+        },
+        {
+          "speaker": "王小姐",
+          "zh": "我家是女孩子，不爱说话。",
+          "en": "Mine's a girl. She hardly says a word."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "让他们认识一下吧，可能你女儿也会爱说话。",
+          "en": "We should introduce them. Maybe yours will start talking too."
+        },
+        {
+          "speaker": "王小姐",
+          "zh": "我希望不要！",
+          "en": "I hope not!"
+        }
+      ]
+    }
+  ]
+}

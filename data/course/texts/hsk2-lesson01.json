@@ -1,0 +1,155 @@
+{
+  "level": 2,
+  "lesson": 1,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "去哪儿旅游最好",
+      "titleEn": "The best place to travel",
+      "names": [
+        "许文",
+        "宋佳",
+        "北京"
+      ],
+      "lines": [
+        {
+          "speaker": "许文",
+          "zh": "我想去旅游，你觉得去哪儿最好？",
+          "en": "I want to go travelling. Where do you think is best?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "我觉得北京最好。",
+          "en": "Beijing, I'd say."
+        },
+        {
+          "speaker": "许文",
+          "zh": "我们现在住在北京！",
+          "en": "We live in Beijing!"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "是啊，在北京旅游最好，不要坐飞机！",
+          "en": "Exactly. Best place to travel: no flights needed!"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "一起去踢足球吧",
+      "titleEn": "Come and play football",
+      "names": [
+        "郑伟",
+        "周明"
+      ],
+      "lines": [
+        {
+          "speaker": "郑伟",
+          "zh": "周明，一起去踢足球吧！",
+          "en": "Zhou Ming, come and play football!"
+        },
+        {
+          "speaker": "周明",
+          "zh": "我不喜欢运动。",
+          "en": "I don't like sport."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "为什么？",
+          "en": "Why not?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "太热了，我要在家看书。",
+          "en": "It's too hot. I'm staying in to read."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "你不去，我也不去了，我们看电视吧！",
+          "en": "If you're not going, I'm not either. Let's watch TV!"
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "豆豆的新朋友",
+      "titleEn": "Doudou's new friend",
+      "names": [
+        "豆豆",
+        "唐芳"
+      ],
+      "lines": [
+        {
+          "speaker": "豆豆",
+          "zh": "妈妈，你看，我有一个新朋友！",
+          "en": "Mummy, look, I've got a new friend!"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "是小猫啊，它的眼睛很漂亮。",
+          "en": "Oh, a kitten. What pretty eyes it has."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "它几岁了？",
+          "en": "How old is it?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "我觉得它一岁多。",
+          "en": "A bit over a year, I think."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "它能住在我们家吗？",
+          "en": "Can it live with us?"
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "dialogue",
+      "title": "杰克要去旅游",
+      "titleEn": "Jack is off on a trip",
+      "names": [
+        "陈老师",
+        "杰克"
+      ],
+      "lines": [
+        {
+          "speaker": "陈老师",
+          "zh": "杰克，你要去哪儿？",
+          "en": "Jack, where are you off to?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "我要去旅游，十几个同学一起去。",
+          "en": "Travelling. A dozen or so of us are going together."
+        },
+        {
+          "speaker": "陈老师",
+          "zh": "什么时候回来？",
+          "en": "When are you back?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "九月回来。",
+          "en": "September."
+        },
+        {
+          "speaker": "陈老师",
+          "zh": "九月？",
+          "en": "September?"
+        },
+        {
+          "speaker": "陈老师",
+          "zh": "现在是六月！",
+          "en": "It's June!"
+        }
+      ]
+    }
+  ]
+}

@@ -77,6 +77,9 @@ function grammarForms(label: string): string[] {
 //   is the adverb "only then"
 function isSegmentArtifact(tokens: (string | null)[], i: number): boolean {
   const token = tokens[i]!;
+  // 最好 as plain "best" (最 + 好), which the book itself uses from HSK 2. The
+  // HSK 4 word is the adverb "had better"; keep that sense out by hand.
+  if (token === '最好') return true;
   const prev = tokens[i - 1] ?? '';
   if (token === '个人' && /[零〇一二三四五六七八九十百千万两几每这那哪多]$/u.test(prev)) return true;
   if ((token === '人才' || token === '天才') && tokens[i + 1]) return true;
@@ -233,7 +236,7 @@ function checkLesson(path: string): number {
         const next = tokens[i + 1];
         if (!token || !next) return;
         const pair = token + next;
-        const later = allowed.has(pair) ? undefined : firstTaught.get(pair);
+        const later = allowed.has(pair) || pair === '最好' ? undefined : firstTaught.get(pair);
         if (later && !allowed.has(token) && !allowed.has(next)) return; // both unknown: reported below
         if (later) issues.push(`${where}: "${pair}" is taught later (${later.label})`);
       });

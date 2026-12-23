@@ -1,0 +1,164 @@
+{
+  "level": 2,
+  "lesson": 3,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "三千块的手表",
+      "titleEn": "A three-thousand-kuai watch",
+      "names": [
+        "宋佳",
+        "店员"
+      ],
+      "lines": [
+        {
+          "speaker": "宋佳",
+          "zh": "请问，这个手表多少钱？",
+          "en": "Excuse me, how much is this watch?"
+        },
+        {
+          "speaker": "店员",
+          "zh": "三千块。",
+          "en": "Three thousand kuai."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "三千？",
+          "en": "Three thousand?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "有没有一千块的？",
+          "en": "Do you have one for a thousand?"
+        },
+        {
+          "speaker": "店员",
+          "zh": "有，您看一下，旁边这个一千二。",
+          "en": "We do. Have a look: the one next to it is twelve hundred."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "真漂亮，我要这个！",
+          "en": "It's lovely. I'll take it!"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "谁送的牛奶",
+      "titleEn": "Who brought the milk?",
+      "names": [
+        "郑伟",
+        "周明"
+      ],
+      "lines": [
+        {
+          "speaker": "郑伟",
+          "zh": "桌子上的牛奶是谁送的？",
+          "en": "Who brought the milk on the table?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "我妈妈送的，她觉得我不会买东西。",
+          "en": "My mum. She thinks I can't shop for myself."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "报纸也是她送的？",
+          "en": "Did she bring the newspaper too?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "不是，报纸是我买的。",
+          "en": "No, I bought that."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "现在谁看报纸啊？",
+          "en": "Who reads newspapers these days?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "我！",
+          "en": "Me!"
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "哪个是你丈夫",
+      "titleEn": "Which one is your husband?",
+      "names": [
+        "王小姐",
+        "唐芳"
+      ],
+      "lines": [
+        {
+          "speaker": "王小姐",
+          "zh": "哪个是你丈夫？",
+          "en": "Which one's your husband?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "左边那个，在看报纸的。",
+          "en": "The one on the left, reading the paper."
+        },
+        {
+          "speaker": "王小姐",
+          "zh": "真高！",
+          "en": "He's tall!"
+        },
+        {
+          "speaker": "王小姐",
+          "zh": "旁边的房间里是谁？",
+          "en": "And who's in the next room?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "是我儿子，他在睡觉。",
+          "en": "My son. He's asleep."
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "dialogue",
+      "title": "红色的没有了",
+      "titleEn": "No red ones left",
+      "names": [
+        "唐芳",
+        "豆豆"
+      ],
+      "lines": [
+        {
+          "speaker": "唐芳",
+          "zh": "豆豆，你喜欢什么颜色的杯子？",
+          "en": "Doudou, what colour cup would you like?"
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "我喜欢红色的。",
+          "en": "Red."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "没有红的了，粉色的怎么样？",
+          "en": "There are no red ones left. How about pink?"
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "粉的不好看，我要爸爸那个！",
+          "en": "Pink's ugly. I want Daddy's one!"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "那是爸爸的茶杯！",
+          "en": "That's Daddy's teacup!"
+        }
+      ]
+    }
+  ]
+}

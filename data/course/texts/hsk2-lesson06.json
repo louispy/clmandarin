@@ -1,0 +1,154 @@
+{
+  "level": 2,
+  "lesson": 6,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "你怎么不吃",
+      "titleEn": "Why aren't you eating?",
+      "names": [
+        "郑伟",
+        "周明"
+      ],
+      "lines": [
+        {
+          "speaker": "郑伟",
+          "zh": "这羊肉面条不好吃吗？",
+          "en": "Is there something wrong with the lamb noodles?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "好吃啊。",
+          "en": "No, they're good."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "那你怎么不吃？",
+          "en": "Then why aren't you eating?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "因为我中午吃了很多，所以现在不想吃。",
+          "en": "I had a huge lunch, so I'm not hungry."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "我帮你吃！",
+          "en": "I'll help you out!"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "门外的自行车",
+      "titleEn": "The bike outside the door",
+      "names": [
+        "许文",
+        "宋佳"
+      ],
+      "lines": [
+        {
+          "speaker": "许文",
+          "zh": "门外的自行车是谁的？",
+          "en": "Whose bike is that outside?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "是我姐姐的，她来看我了。",
+          "en": "My sister's. She's come to see me."
+        },
+        {
+          "speaker": "许文",
+          "zh": "她怎么不开车？",
+          "en": "Why didn't she drive?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "因为她喜欢运动，天天都要运动。",
+          "en": "Because she loves exercise. She has to do some every single day."
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "你经常运动吗",
+      "titleEn": "Do you exercise much?",
+      "names": [
+        "宋佳",
+        "杰克"
+      ],
+      "lines": [
+        {
+          "speaker": "宋佳",
+          "zh": "你经常运动吗？",
+          "en": "Do you exercise much?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "经常，我喜欢打篮球，也喜欢游泳。",
+          "en": "All the time. I like basketball, and swimming too."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "昨天我怎么没看见你去？",
+          "en": "So why didn't I see you go yesterday?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "因为昨天下雨，所以我在电视上看篮球。",
+          "en": "It was raining, so I watched basketball on TV."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "那是运动吗？",
+          "en": "Does that count as exercise?"
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "dialogue",
+      "title": "两公斤羊肉",
+      "titleEn": "Two kilos of lamb",
+      "names": [
+        "店员",
+        "唐芳"
+      ],
+      "lines": [
+        {
+          "speaker": "店员",
+          "zh": "您要什么？",
+          "en": "What can I get you?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "羊肉多少钱一公斤？",
+          "en": "How much is lamb a kilo?"
+        },
+        {
+          "speaker": "店员",
+          "zh": "六十块，今天的羊肉非常好。",
+          "en": "Sixty kuai. It's very good today."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "我要两公斤。",
+          "en": "Two kilos, please."
+        },
+        {
+          "speaker": "店员",
+          "zh": "家里人多吧？",
+          "en": "Big family?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "不多，我丈夫一个人能吃一公斤！",
+          "en": "No. My husband can eat a kilo on his own!"
+        }
+      ]
+    }
+  ]
+}

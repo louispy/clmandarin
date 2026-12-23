@@ -1,0 +1,176 @@
+{
+  "level": 2,
+  "lesson": 4,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "生日快乐",
+      "titleEn": "Happy birthday",
+      "names": [
+        "许文",
+        "宋佳",
+        "杰克"
+      ],
+      "lines": [
+        {
+          "speaker": "许文",
+          "zh": "生日快乐！",
+          "en": "Happy birthday!"
+        },
+        {
+          "speaker": "许文",
+          "zh": "这是给你的。",
+          "en": "This is for you."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "谢谢，是什么？",
+          "en": "Thank you! What is it?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "你看一下。",
+          "en": "Have a look."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "手表！",
+          "en": "A watch!"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "非常漂亮，是你买的吗？",
+          "en": "It's gorgeous. Did you buy it?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "是我和杰克一起买的。",
+          "en": "Jack and I got it together."
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "周明的新工作",
+      "titleEn": "Zhou Ming's new job",
+      "names": [
+        "郑伟",
+        "周明"
+      ],
+      "lines": [
+        {
+          "speaker": "郑伟",
+          "zh": "你的新工作怎么样？",
+          "en": "How's the new job?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "非常好，是我大学老师帮我介绍的。",
+          "en": "Really good. My university teacher put me in touch."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "什么时候开始？",
+          "en": "When do you start?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "已经开始两个星期了。",
+          "en": "I started two weeks ago."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "两个星期了？",
+          "en": "Two weeks ago?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "我怎么不知道！",
+          "en": "How did I not know that!"
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "晚上去接豆豆",
+      "titleEn": "Picking Doudou up this evening",
+      "names": [
+        "唐芳",
+        "杜海",
+        "豆豆"
+      ],
+      "lines": [
+        {
+          "speaker": "唐芳",
+          "zh": "晚上你能去接豆豆吗？",
+          "en": "Can you pick Doudou up this evening?"
+        },
+        {
+          "speaker": "杜海",
+          "zh": "能，几点？",
+          "en": "Sure. What time?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "五点，接他的时候，问一下老师他今天吃了什么。",
+          "en": "Five. When you get him, ask the teacher what he ate today."
+        },
+        {
+          "speaker": "杜海",
+          "zh": "好，我已经在车里了。",
+          "en": "OK. I'm already in the car."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "现在是中午！",
+          "en": "It's midday!"
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "dialogue",
+      "title": "为什么说得不好",
+      "titleEn": "Why isn't my Chinese better?",
+      "names": [
+        "杰克",
+        "陈老师"
+      ],
+      "lines": [
+        {
+          "speaker": "杰克",
+          "zh": "陈老师，我学汉语的时间很长了，为什么说不好？",
+          "en": "Ms Chen, I've been learning Chinese for ages. Why can't I speak it properly?"
+        },
+        {
+          "speaker": "陈老师",
+          "zh": "你每天说汉语吗？",
+          "en": "Do you speak Chinese every day?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "在学校的时候说。",
+          "en": "When I'm at school."
+        },
+        {
+          "speaker": "陈老师",
+          "zh": "回家呢？",
+          "en": "And at home?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "回家看美国电影。",
+          "en": "At home I watch American films."
+        },
+        {
+          "speaker": "陈老师",
+          "zh": "我知道为什么了。",
+          "en": "Now I know why."
+        }
+      ]
+    }
+  ]
+}

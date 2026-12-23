@@ -1,0 +1,154 @@
+{
+  "level": 2,
+  "lesson": 10,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "别看手机了",
+      "titleEn": "Put the phone down",
+      "names": [
+        "郑伟",
+        "周明"
+      ],
+      "lines": [
+        {
+          "speaker": "郑伟",
+          "zh": "别看手机了，吃饭了！",
+          "en": "Put the phone down. Dinner's ready!"
+        },
+        {
+          "speaker": "周明",
+          "zh": "等一下，我正在看公司的东西。",
+          "en": "One second, I'm looking at something for work."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "吃饭的时候不要工作。",
+          "en": "No working at the table."
+        },
+        {
+          "speaker": "周明",
+          "zh": "好吧，我不是在工作，我在看足球。",
+          "en": "Fine. I'm not working, I'm watching the football."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "是吗？",
+          "en": "Oh?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "让我也看看！",
+          "en": "Let me see too!"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "哥哥的帮助",
+      "titleEn": "My brother's help",
+      "names": [
+        "许文",
+        "宋佳"
+      ],
+      "lines": [
+        {
+          "speaker": "许文",
+          "zh": "明天的课你准备了吗？",
+          "en": "Are you ready for tomorrow's class?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "准备了，我哥哥帮助了我很多。",
+          "en": "I am. My brother helped me a lot."
+        },
+        {
+          "speaker": "许文",
+          "zh": "你哥哥对你真好。",
+          "en": "Your brother's so good to you."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "好什么！",
+          "en": "Good, my foot!"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "他让我给他洗一个月的衣服！",
+          "en": "I have to do his laundry for a month!"
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "鸡蛋和西瓜",
+      "titleEn": "Egg and watermelon",
+      "names": [
+        "唐芳",
+        "豆豆"
+      ],
+      "lines": [
+        {
+          "speaker": "唐芳",
+          "zh": "豆豆，吃一个鸡蛋吧。",
+          "en": "Doudou, have an egg."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "我不想吃鸡蛋，我要吃西瓜。",
+          "en": "I don't want an egg. I want watermelon."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "吃了鸡蛋再吃西瓜。",
+          "en": "Egg first, then watermelon."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "吃了西瓜再吃鸡蛋，好吗？",
+          "en": "Watermelon first, then egg, OK?"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "别说了，快吃！",
+          "en": "That's enough. Eat up!"
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "dialogue",
+      "title": "正在路上",
+      "titleEn": "On my way",
+      "names": [
+        "陈老师",
+        "杰克"
+      ],
+      "lines": [
+        {
+          "speaker": "陈老师",
+          "zh": "喂，杰克，你怎么没来上课？",
+          "en": "Hello, Jack? Why aren't you in class?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "老师，我正在路上呢，公共汽车太慢了。",
+          "en": "I'm on my way, Ms Chen. The bus is so slow."
+        },
+        {
+          "speaker": "陈老师",
+          "zh": "公共汽车上有电视吗？",
+          "en": "Is there a TV on the bus?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "对不起，老师，我现在就去！",
+          "en": "Sorry, Ms Chen. I'm leaving right now!"
+        }
+      ]
+    }
+  ]
+}

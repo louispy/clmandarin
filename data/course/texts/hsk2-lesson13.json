@@ -1,0 +1,150 @@
+{
+  "level": 2,
+  "lesson": 13,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "手里拿着什么",
+      "titleEn": "What's that in your hand?",
+      "names": [
+        "唐芳",
+        "豆豆"
+      ],
+      "lines": [
+        {
+          "speaker": "唐芳",
+          "zh": "你手里拿着什么？",
+          "en": "What's that in your hand?"
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "铅笔，我在写字。",
+          "en": "A pencil. I'm writing."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "你不是不会写字吗？",
+          "en": "I thought you couldn't write."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "我会写“一”！",
+          "en": "I can write \"one\"!"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "你在哪儿写的？",
+          "en": "And where did you write it?"
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "在爸爸的报纸上。",
+          "en": "On Daddy's newspaper."
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "北京宾馆怎么走",
+      "titleEn": "How do I get to the Beijing Hotel?",
+      "names": [
+        "杰克",
+        "路人",
+        "北京宾馆"
+      ],
+      "lines": [
+        {
+          "speaker": "杰克",
+          "zh": "请问，北京宾馆怎么走？",
+          "en": "Excuse me, how do I get to the Beijing Hotel?"
+        },
+        {
+          "speaker": "路人",
+          "zh": "一直往前走，到第二个路口往左走。",
+          "en": "Straight on, then left at the second junction."
+        },
+        {
+          "speaker": "杰克",
+          "zh": "远吗？",
+          "en": "Is it far?"
+        },
+        {
+          "speaker": "路人",
+          "zh": "不远，前面那个红色的就是。",
+          "en": "No. It's that red one up ahead."
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "班长今天一直笑",
+      "titleEn": "The class monitor can't stop smiling",
+      "names": [
+        "宋佳",
+        "许文"
+      ],
+      "lines": [
+        {
+          "speaker": "宋佳",
+          "zh": "你看，班长今天一直笑着。",
+          "en": "Look, the class monitor's been smiling all day."
+        },
+        {
+          "speaker": "许文",
+          "zh": "他不是不爱笑吗？",
+          "en": "I thought he never smiled."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "可能是因为考试考得好。",
+          "en": "Maybe he did well in the exam."
+        },
+        {
+          "speaker": "许文",
+          "zh": "不，我知道，他有女朋友了！",
+          "en": "No, I know why. He's got a girlfriend!"
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "dialogue",
+      "title": "门怎么开着",
+      "titleEn": "Why's the door open?",
+      "names": [
+        "郑伟",
+        "周明"
+      ],
+      "lines": [
+        {
+          "speaker": "郑伟",
+          "zh": "门怎么开着？",
+          "en": "Why's the door open?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "我开的，房间里太热了。",
+          "en": "I opened it. It's too hot in here."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "电视也开着，你不是在工作吗？",
+          "en": "And the TV's on. Aren't you meant to be working?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "我听着电视工作。",
+          "en": "I work with the TV on."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "手里还拿着西瓜！",
+          "en": "With a slice of watermelon in your hand!"
+        }
+      ]
+    }
+  ]
+}

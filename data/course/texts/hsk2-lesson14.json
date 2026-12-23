@@ -1,0 +1,165 @@
+{
+  "level": 2,
+  "lesson": 14,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "去上海玩儿",
+      "titleEn": "A trip to Shanghai",
+      "names": [
+        "许文",
+        "宋佳",
+        "上海"
+      ],
+      "lines": [
+        {
+          "speaker": "许文",
+          "zh": "你去过上海吗？",
+          "en": "Have you ever been to Shanghai?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "去过两次，上海很有意思。",
+          "en": "Twice. It's a fun place."
+        },
+        {
+          "speaker": "许文",
+          "zh": "我一次也没去过。",
+          "en": "I've never been, not once."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "下个月我们一起去玩儿吧！",
+          "en": "Let's go together next month!"
+        },
+        {
+          "speaker": "许文",
+          "zh": "好啊，虽然我没钱，但是我有时间！",
+          "en": "Sure. I've got no money, but I've got time!"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "看过三次的电影",
+      "titleEn": "A film I've seen three times",
+      "names": [
+        "郑伟",
+        "周明"
+      ],
+      "lines": [
+        {
+          "speaker": "郑伟",
+          "zh": "这个电影我看过三次了。",
+          "en": "I've seen this film three times."
+        },
+        {
+          "speaker": "周明",
+          "zh": "三次？",
+          "en": "Three times?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "有意思吗？",
+          "en": "Is it any good?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "虽然很长，但是非常有意思。",
+          "en": "It's long, but it's great."
+        },
+        {
+          "speaker": "周明",
+          "zh": "那我们再看一次？",
+          "en": "So shall we watch it again?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "不，我想看新的！",
+          "en": "No, I want something new!"
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "明天是晴天吗",
+      "titleEn": "Will it be sunny tomorrow?",
+      "names": [
+        "豆豆",
+        "杜海"
+      ],
+      "lines": [
+        {
+          "speaker": "豆豆",
+          "zh": "爸爸，明天是晴天吗？",
+          "en": "Daddy, will it be sunny tomorrow?"
+        },
+        {
+          "speaker": "杜海",
+          "zh": "是，明天天气很好。",
+          "en": "Yes, it'll be a lovely day."
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "那我们去哪儿玩儿？",
+          "en": "So where are we going?"
+        },
+        {
+          "speaker": "杜海",
+          "zh": "你想去哪儿？",
+          "en": "Where do you want to go?"
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "我想去看小狗，一百个小狗！",
+          "en": "To see puppies. A hundred puppies!"
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "dialogue",
+      "title": "一百分",
+      "titleEn": "Full marks",
+      "names": [
+        "陈老师",
+        "杰克"
+      ],
+      "lines": [
+        {
+          "speaker": "陈老师",
+          "zh": "杰克，这次考试你考了一百分！",
+          "en": "Jack, you got a hundred in this exam!"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "真的吗？",
+          "en": "Really?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "我没考过一百分！",
+          "en": "I've never got a hundred before!"
+        },
+        {
+          "speaker": "陈老师",
+          "zh": "虽然题不多，但是你都做对了。",
+          "en": "There weren't many questions, but you got them all right."
+        },
+        {
+          "speaker": "杰克",
+          "zh": "老师，这是我的第一次！",
+          "en": "Ms Chen, this is my first time!"
+        },
+        {
+          "speaker": "陈老师",
+          "zh": "我希望有第二次！",
+          "en": "I hope there's a second!"
+        }
+      ]
+    }
+  ]
+}

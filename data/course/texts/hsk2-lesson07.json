@@ -1,0 +1,160 @@
+{
+  "level": 2,
+  "lesson": 7,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "走路去公司",
+      "titleEn": "Walking to work",
+      "names": [
+        "郑伟",
+        "周明"
+      ],
+      "lines": [
+        {
+          "speaker": "郑伟",
+          "zh": "你公司离家远吗？",
+          "en": "Is your office far from here?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "不远，坐公共汽车二十分钟就到了。",
+          "en": "No. It's only twenty minutes by bus."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "那你怎么每天七点就走？",
+          "en": "Then why do you leave at seven every day?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "因为我走路去，要一个小时。",
+          "en": "Because I walk. It takes an hour."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "一个小时！",
+          "en": "An hour!"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "你真爱运动。",
+          "en": "You really do love your exercise."
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "去机场",
+      "titleEn": "To the airport",
+      "names": [
+        "宋佳",
+        "司机"
+      ],
+      "lines": [
+        {
+          "speaker": "宋佳",
+          "zh": "你好，去机场要多长时间？",
+          "en": "Hi, how long does it take to get to the airport?"
+        },
+        {
+          "speaker": "司机",
+          "zh": "现在路上车多，要一个多小时。",
+          "en": "The roads are busy right now. Over an hour."
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "能快一点儿吗？",
+          "en": "Can you go any faster?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "我两点要到。",
+          "en": "I need to be there by two."
+        },
+        {
+          "speaker": "司机",
+          "zh": "我想快，路上的车太慢了！",
+          "en": "I'd love to. It's everyone else who's slow!"
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "教室的门还没开",
+      "titleEn": "The classroom's still locked",
+      "names": [
+        "许文",
+        "杰克"
+      ],
+      "lines": [
+        {
+          "speaker": "许文",
+          "zh": "八点了，你怎么还在这儿？",
+          "en": "It's eight. What are you still doing out here?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "教室的门还没开呢。",
+          "en": "The classroom's still locked."
+        },
+        {
+          "speaker": "许文",
+          "zh": "今天是星期六！",
+          "en": "It's Saturday!"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "是吗？",
+          "en": "It is?"
+        },
+        {
+          "speaker": "杰克",
+          "zh": "我六点就起床了！",
+          "en": "I got up at six!"
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "dialogue",
+      "title": "北京大学怎么走",
+      "titleEn": "How do I get to Peking University?",
+      "names": [
+        "杰克",
+        "路人",
+        "北京大学"
+      ],
+      "lines": [
+        {
+          "speaker": "杰克",
+          "zh": "请问，去北京大学怎么走？",
+          "en": "Excuse me, how do I get to Peking University?"
+        },
+        {
+          "speaker": "路人",
+          "zh": "过了前面那个商店就到了。",
+          "en": "It's just past that shop up ahead."
+        },
+        {
+          "speaker": "杰克",
+          "zh": "离这儿远吗？",
+          "en": "Is it far from here?"
+        },
+        {
+          "speaker": "路人",
+          "zh": "不远，走五分钟。",
+          "en": "No, five minutes' walk."
+        },
+        {
+          "speaker": "杰克",
+          "zh": "谢谢，我已经走了一个小时了！",
+          "en": "Thank you. I've been walking for an hour!"
+        }
+      ]
+    }
+  ]
+}

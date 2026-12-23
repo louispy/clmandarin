@@ -1,0 +1,174 @@
+{
+  "level": 2,
+  "lesson": 2,
+  "texts": [
+    {
+      "slot": 1,
+      "kind": "dialogue",
+      "title": "每天早上六点",
+      "titleEn": "Six o'clock every morning",
+      "names": [
+        "郑伟",
+        "周明"
+      ],
+      "lines": [
+        {
+          "speaker": "郑伟",
+          "zh": "你每天早上几点起床？",
+          "en": "What time do you get up in the morning?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "六点，我每天早上去跑步。",
+          "en": "Six. I go running every morning."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "六点？",
+          "en": "Six?"
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "你是不是生病了？",
+          "en": "Are you ill or something?"
+        },
+        {
+          "speaker": "周明",
+          "zh": "没有啊，跑步身体好。",
+          "en": "No. Running's good for you."
+        },
+        {
+          "speaker": "郑伟",
+          "zh": "我也想跑，我没有时间。",
+          "en": "I'd run too, but I don't have the time."
+        },
+        {
+          "speaker": "周明",
+          "zh": "你有时间睡觉！",
+          "en": "You have time to sleep!"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "dialogue",
+      "title": "你是不是生病了",
+      "titleEn": "Are you ill?",
+      "names": [
+        "许文",
+        "宋佳"
+      ],
+      "lines": [
+        {
+          "speaker": "许文",
+          "zh": "你怎么了？",
+          "en": "What's wrong?"
+        },
+        {
+          "speaker": "许文",
+          "zh": "是不是生病了？",
+          "en": "Are you ill?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "是，昨天太忙了，没有休息。",
+          "en": "Yes. I was too busy yesterday and never stopped."
+        },
+        {
+          "speaker": "许文",
+          "zh": "吃药了吗？",
+          "en": "Have you taken anything?"
+        },
+        {
+          "speaker": "宋佳",
+          "zh": "吃了，现在我想睡觉。",
+          "en": "Yes. Now I just want to sleep."
+        },
+        {
+          "speaker": "许文",
+          "zh": "好，你多休息，我去给你买水果。",
+          "en": "OK, you rest. I'll go and get you some fruit."
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "dialogue",
+      "title": "豆豆多高",
+      "titleEn": "How tall is Doudou?",
+      "names": [
+        "医生",
+        "豆豆"
+      ],
+      "lines": [
+        {
+          "speaker": "医生",
+          "zh": "豆豆，你今年几岁？",
+          "en": "Doudou, how old are you?"
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "四岁。",
+          "en": "Four."
+        },
+        {
+          "speaker": "医生",
+          "zh": "你知道你多高吗？",
+          "en": "Do you know how tall you are?"
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "不知道。",
+          "en": "No."
+        },
+        {
+          "speaker": "医生",
+          "zh": "你一米多了，很高！",
+          "en": "Over a metre. That's tall!"
+        },
+        {
+          "speaker": "豆豆",
+          "zh": "我爸爸一米八，我也要一米八！",
+          "en": "My daddy's one metre eighty. I'm going to be one metre eighty too!"
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "dialogue",
+      "title": "明天出院",
+      "titleEn": "Out of hospital tomorrow",
+      "names": [
+        "唐芳",
+        "杜海"
+      ],
+      "lines": [
+        {
+          "speaker": "唐芳",
+          "zh": "你爸爸什么时候出院？",
+          "en": "When does your dad get out of hospital?"
+        },
+        {
+          "speaker": "杜海",
+          "zh": "医生说，明天能出院。",
+          "en": "The doctor says tomorrow."
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "太好了，他知道吗？",
+          "en": "That's great. Does he know?"
+        },
+        {
+          "speaker": "杜海",
+          "zh": "知道，他说，明天要出去跑步！",
+          "en": "He does. He says he's going out for a run tomorrow!"
+        },
+        {
+          "speaker": "唐芳",
+          "zh": "不能，出院后要多休息！",
+          "en": "No way. He needs to rest when he gets out!"
+        }
+      ]
+    }
+  ]
+}
