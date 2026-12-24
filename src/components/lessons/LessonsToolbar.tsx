@@ -4,8 +4,7 @@ import { useDisplayText } from '../../hooks/useHanziConverter';
 import { ReaderToggles } from '../reader/ReaderToggles';
 
 // Sticky bar under the app header: reader toggles, plus a strip of lesson
-// numbers that jumps to a lesson and follows the scroll (like a dictionary's
-// thumb index).
+// numbers for switching lesson.
 export function LessonsToolbar({
   top,
   level,
@@ -13,17 +12,17 @@ export function LessonsToolbar({
   current,
   toggles,
   onToggle,
-  onJump,
+  onPick,
   onContents,
   barRef,
 }: {
   top: number;
   level: number;
   lessons: { lesson: number; title?: string }[];
-  current: number | null;
+  current: number;
   toggles: ReaderToggleState;
   onToggle: (which: ReaderToggleKey) => void;
-  onJump: (lesson: number) => void;
+  onPick: (lesson: number) => void;
   onContents: () => void;
   barRef: (el: HTMLDivElement | null) => void;
 }) {
@@ -64,7 +63,7 @@ export function LessonsToolbar({
             <button
               key={l.lesson}
               data-chip={l.lesson}
-              onClick={() => onJump(l.lesson)}
+              onClick={() => onPick(l.lesson)}
               title={l.title ? `Lesson ${l.lesson}: ${show(l.title)}` : `Lesson ${l.lesson}`}
               aria-label={`Lesson ${l.lesson}`}
               className={`h-7 min-w-7 shrink-0 rounded-full px-1.5 text-xs font-bold transition-colors ${

@@ -14,7 +14,7 @@ export interface LessonHighlight {
   range: [number, number];
 }
 
-// One lesson in the continuous Lessons scroll: its heading, the new words and
+// One lesson: its heading, the new words and
 // grammar points at a glance, then its texts.
 export const LessonSection = memo(function LessonSection({
   level,
@@ -32,18 +32,9 @@ export const LessonSection = memo(function LessonSection({
   const show = useDisplayText();
   const prefix = `${level}:${lesson.lesson}`;
   const words = useMemo(() => wordsByText(lesson), [lesson]);
-  const lineCount = lesson.texts.reduce((n, t) => n + t.lines.length, 0);
-  // Rough rendered height, so skipped (off-screen) lessons hold their place.
-  const perLine = (toggles.hanzi ? 44 : 0) + (toggles.pinyin ? 22 : 0) + (toggles.translation ? 22 : 0);
-  const estimate = 260 + lesson.texts.length * 90 + lineCount * Math.max(perLine, 28);
 
   return (
-    <article
-      id={`lesson-${lesson.lesson}`}
-      data-lesson={lesson.lesson}
-      style={{ containIntrinsicSize: `auto ${estimate}px` }}
-      className="flex flex-col gap-3 pt-6 [content-visibility:auto]"
-    >
+    <article data-lesson={lesson.lesson} className="flex flex-col gap-3 pt-6">
       <header data-anchor className="flex items-baseline gap-3 border-b-2 border-cn-red/30 pb-2 dark:border-cn-red-light/30">
         <span className="shrink-0 text-sm font-black text-cn-red dark:text-cn-red-light">{show(`第${lesson.lesson}课`)}</span>
         <div className="min-w-0">

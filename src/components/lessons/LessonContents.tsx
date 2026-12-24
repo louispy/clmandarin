@@ -3,30 +3,28 @@ import type { CourseLessonFull } from '../../utils/course';
 import { useDisplayText } from '../../hooks/useHanziConverter';
 import { InfoModal } from '../InfoModal';
 
-const OPEN_KEY = 'clm-lessons-contents-open';
-
 // Top of the Lessons tab: the HSK level picker and the level's table of contents.
 export function LessonContents({
   levels,
   level,
   onLevel,
   lessons,
-  onJump,
+  current,
+  open,
+  onOpenChange,
+  onPick,
 }: {
   levels: number[];
   level: number;
   onLevel: (level: number) => void;
   lessons: CourseLessonFull[] | null;
-  onJump: (lesson: number) => void;
+  current?: number;
+  open: boolean;
+  onOpenChange: (open: boolean) => void;
+  onPick: (lesson: number) => void;
 }) {
   const show = useDisplayText();
-  // The lesson list folds away; the choice is remembered. Collapsed by default.
-  const [open, setOpen] = useState(() => localStorage.getItem(OPEN_KEY) === '1');
   const [infoOpen, setInfoOpen] = useState(false);
-  const toggleOpen = () => {
-    setOpen(!open);
-    localStorage.setItem(OPEN_KEY, open ? '0' : '1');
-  };
 
   return (
     <div className="flex flex-col gap-3 pt-2">
@@ -56,7 +54,7 @@ export function LessonContents({
         {lessons && (
           <div className="flex items-center gap-2">
             <button
-              onClick={toggleOpen}
+              onClick={() => onOpenChange(!open)}
               aria-expanded={open}
               className="flex flex-1 items-center gap-1.5 rounded-lg px-2 py-1.5 text-left text-xs font-black uppercase tracking-wider text-cn-gold-dark transition-colors hover:bg-cn-gold/10 dark:text-cn-gold-light"
             >
@@ -87,8 +85,11 @@ export function LessonContents({
               {lessons.map((l) => (
                 <li key={l.lesson}>
                   <button
-                    onClick={() => onJump(l.lesson)}
-                    className="flex w-full items-baseline gap-2 rounded-lg px-2 py-1.5 text-left transition-colors hover:bg-cn-gold/10"
+                    onClick={() => onPick(l.lesson)}
+                    aria-current={l.lesson === current || undefined}
+                    className={`flex w-full items-baseline gap-2 rounded-lg px-2 py-1.5 text-left transition-colors hover:bg-cn-gold/10 ${
+                      l.lesson === current ? 'bg-cn-gold/10' : ''
+                    }`}
                   >
                     <span className="w-6 shrink-0 text-right text-sm font-black text-cn-red dark:text-cn-red-light">{l.lesson}</span>
                     <span className="min-w-0">
