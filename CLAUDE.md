@@ -93,6 +93,7 @@ interface MandarinText {        // user-authored reading texts ("Texts" tab)
 - Translations are manual only (no machine translation) — kept by sentence index in `translations`. Editing the body can shift those indices.
 - Reader toggles (Hanzi / Pinyin / Translation, shared `ReaderToggles`): Hanzi on, Pinyin and Translation **off** by default. At least one stays on.
 - Tapping a character opens the word look-up sheet (`components/reader/WordLookup`): app vocab first, then CC-CEDICT (`utils/dictionary.ts`, fetched on first use).
+- The header's 简/繁 toggle also converts running text (own texts and lessons), at display time only: `useDisplayText()` (`hooks/useHanziConverter.ts`) over `opencc-js` (`utils/traditional.ts`, loaded on first use, `tw` = characters only). Convert whole sentences, never single characters; look-ups, pinyin and storage keep the original text.
 - Stored in IndexedDB `texts` table (Dexie v2); CRUD via `useTexts()`.
 - **Sharing** reuses the same Cloudflare Worker KV as lists (`utils/text-share.ts`), but with a `?text=CODE` URL param and a `{ kind: 'text' }` payload so it never collides with list shares (`?share=`). Codes are derived from `sha256("t:" + id + token)`. Clash handling mirrors lists: same-source re-imports are recognized via `MandarinText.sourceId` (Replace / Add-as-copy), ids are always fresh on import, and `getAvailableTitle` auto-suffixes "(copy)" so unrelated same-title imports don't collide. Pinyin is never shared (regenerated locally); translations are.
 

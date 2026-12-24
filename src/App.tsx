@@ -6,6 +6,7 @@ import { useReaderToggles } from './hooks/useReaderToggles';
 import { useDarkMode } from './hooks/useDarkMode';
 import { useVisibility } from './hooks/useVisibility';
 import { useScript } from './hooks/useScript';
+import { HanziConverterContext, useHanziConverter } from './hooks/useHanziConverter';
 import { useReverse } from './hooks/useReverse';
 import { useRoute } from './hooks/useRoute';
 import { useDecks } from './hooks/useDecks';
@@ -57,6 +58,7 @@ export function App() {
   const { dark, toggle: toggleDark } = useDarkMode();
   const { visibility, toggle: toggleVisibility } = useVisibility();
   const { script, toggle: toggleScript } = useScript();
+  const showHanzi = useHanziConverter(script);
   const { reverse, toggle: toggleReverse } = useReverse();
   const { route, navigate } = useRoute(initialRoute);
   const decks = useDecks({ dbReady: vocab.dbReady });
@@ -212,6 +214,7 @@ export function App() {
 
   return (
     <LookupActionsContext.Provider value={lookupActions}>
+    <HanziConverterContext.Provider value={showHanzi}>
     <div className={dark ? 'dark' : ''}>
       <div className="min-h-screen bg-cn-paper dark:bg-cn-paper-dark">
         <AppHeader
@@ -353,6 +356,7 @@ export function App() {
         />
       )}
     </div>
+    </HanziConverterContext.Provider>
     </LookupActionsContext.Provider>
   );
 }

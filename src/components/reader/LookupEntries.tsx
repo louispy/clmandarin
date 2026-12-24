@@ -1,5 +1,6 @@
 import type { VocabWord } from '../../types';
 import { customWordFor, type LookupResult } from '../../utils/dictionary';
+import { useDisplayText } from '../../hooks/useHanziConverter';
 import { SaveWordMenu } from './SaveWordMenu';
 import { useLookupActions } from './lookupContext';
 import { CopyLinkButton } from '../CopyLinkButton';
@@ -15,9 +16,11 @@ function levelLabel(w: VocabWord) {
 // the word's single characters for drilling in.
 export function LookupEntries({ result, onDrill }: { result: LookupResult; onDrill: (offset: number) => void }) {
   const actions = useLookupActions();
+  const show = useDisplayText();
+  const shown = show(result.text).slice(result.start, result.end);
   // Han characters of the word with their offsets, for drilling in.
   const chars: [string, number][] = [];
-  for (let i = 0; i < result.hanzi.length; i++) if (/\p{Script=Han}/u.test(result.hanzi[i])) chars.push([result.hanzi[i], i]);
+  for (let i = 0; i < result.hanzi.length; i++) if (/\p{Script=Han}/u.test(result.hanzi[i])) chars.push([shown[i], i]);
   const empty = result.vocab.length === 0 && result.cedict.length === 0;
 
   return (

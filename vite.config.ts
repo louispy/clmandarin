@@ -44,9 +44,17 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,json,svg,png}'],
+        // The traditional converter (~1 MB) is only for people who switch to 繁:
+        // cached on first use instead of precached.
+        globIgnores: ['**/node_modules/**/*', '**/cn2t-*.js'],
         // CC-CEDICT (~9 MB) is fetched on the first word look-up, not precached,
         // then served from this cache so look-ups keep working offline.
         runtimeCaching: [
+          {
+            urlPattern: ({ url }) => /\/assets\/cn2t-[^/]+\.js$/.test(url.pathname),
+            handler: 'CacheFirst',
+            options: { cacheName: 'traditional-converter', expiration: { maxEntries: 1 } },
+          },
           {
             urlPattern: ({ url }) => url.pathname.endsWith('/data/cedict.txt'),
             handler: 'CacheFirst',

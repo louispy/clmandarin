@@ -1,4 +1,5 @@
 import type { PinyinToken } from '../../utils/text';
+import { useDisplayText } from '../../hooks/useHanziConverter';
 
 // One sentence of hanzi with optional pinyin above it. With hanzi hidden the
 // pinyin stands on its own. Every Chinese character is tappable: `onTap` gets
@@ -22,6 +23,7 @@ export function RubyLine({
   className?: string;
   'data-anchor'?: boolean;
 }) {
+  const show = useDisplayText();
   if (!showHanzi && !showPinyin) return null;
 
   // Until pinyin is ready, render the plain characters.
@@ -29,6 +31,8 @@ export function RubyLine({
   const offsets: number[] = [];
   items.reduce((at, tok) => (offsets.push(at), at + tok.char.length), 0);
   const pinyinOnly = !showHanzi;
+  // Convert the whole sentence, not each character: 发 is 髮 in 头发 but 發 in 发现.
+  const shown = show(text);
 
   return (
     <p
@@ -47,27 +51,28 @@ export function RubyLine({
     >
       {items.map((tok, j) => {
         const i = offsets[j];
-        if (!tok.isHanzi) return <span key={j}>{tok.char}</span>;
+        const char = shown.slice(i, i + tok.char.length);
+        if (!tok.isHanzi) return <span key={j}>{char}</span>;
         const lit = highlight && i >= highlight[0] && i < highlight[1];
         const tap = `${onTap ? 'cursor-pointer' : ''} rounded-sm ${lit ? 'bg-cn-gold/30 dark:bg-cn-gold/25' : ''}`;
         if (pinyinOnly) {
           return (
             <span key={j} data-i={i} className={`${tap} mr-1 inline-block text-cn-red dark:text-cn-red-light`}>
-              {tok.pinyin || tok.char}
+              {tok.pinyin || char}
             </span>
           );
         }
         if (showPinyin) {
           return (
             <ruby key={j} data-i={i} className={`${tap} mx-px`}>
-              {tok.char}
+              {char}
               <rt className="font-pinyin text-[0.6em] text-cn-red dark:text-cn-red-light">{tok.pinyin}</rt>
             </ruby>
           );
         }
         return (
           <span key={j} data-i={i} className={tap}>
-            {tok.char}
+            {char}
           </span>
         );
       })}

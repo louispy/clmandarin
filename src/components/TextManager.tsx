@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import type { MandarinText } from '../types';
+import { useDisplayText } from '../hooks/useHanziConverter';
 import { TextEditorModal } from './TextEditorModal';
 import { ShareLinkModal } from './ShareLinkModal';
 import { buildTextShareUrl, createTextShare } from '../utils/text-share';
@@ -25,6 +26,7 @@ export function TextManager({
   onDelete: (id: string) => void;
   onImportFromCode?: (code: string) => void;
 }) {
+  const show = useDisplayText();
   const [createOpen, setCreateOpen] = useState(false);
   const [editing, setEditing] = useState<MandarinText | null>(null);
   const [dropdownOpen, setDropdownOpen] = useState(false);
@@ -130,7 +132,7 @@ export function TextManager({
                 {textIcon}
                 <div className="flex min-w-0 flex-col">
                   <span className="truncate font-bold text-cn-ink dark:text-cn-cream">
-                    {activeText.title}
+                    {show(activeText.title)}
                   </span>
                   <span className="text-xs text-cn-muted dark:text-cn-muted-dark">
                     {activeText.body.length} character{activeText.body.length !== 1 ? 's' : ''}
@@ -178,7 +180,7 @@ export function TextManager({
                     {textIcon}
                     <div className="flex min-w-0 flex-col">
                       <span className="truncate text-sm font-medium text-cn-ink dark:text-cn-cream">
-                        {text.title}
+                        {show(text.title)}
                       </span>
                       <span className="text-xs text-cn-muted dark:text-cn-muted-dark">
                         {text.body.length} char{text.body.length !== 1 ? 's' : ''}

@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import type { MandarinText } from '../types';
 import { splitSentences, type PinyinToken } from '../utils/text';
 import { usePinyinTokens } from '../hooks/usePinyinTokens';
+import { useDisplayText } from '../hooks/useHanziConverter';
 import { useWordLookup } from '../hooks/useWordLookup';
 import { RubyLine } from './reader/RubyLine';
 import { WordLookup } from './reader/WordLookup';
@@ -80,6 +81,7 @@ function SentenceBlock({
   highlight: [number, number] | null;
   onTap: (index: number) => void;
 }) {
+  const show = useDisplayText();
   // Local draft so typing stays smooth; persist on blur.
   const [draft, setDraft] = useState(translation);
   const [editing, setEditing] = useState(false);
@@ -122,7 +124,7 @@ function SentenceBlock({
 
   const handleCopy = async () => {
     try {
-      await navigator.clipboard.writeText(fallback);
+      await navigator.clipboard.writeText(show(fallback));
       setCopied(true);
       setTimeout(() => setCopied(false), 1500);
     } catch {

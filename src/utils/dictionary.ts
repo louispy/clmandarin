@@ -14,6 +14,7 @@ export interface CedictEntry {
 }
 
 export interface LookupResult {
+  text: string; // the tapped string, for converting the word in context
   start: number; // range of the word within the tapped string
   end: number;
   hanzi: string;
@@ -103,7 +104,7 @@ export async function lookupAt(
   const known = (w: string) => vocab.has(w) || cedict.has(w);
   const result = (start: number, end: number, isName = false): LookupResult => {
     const hanzi = text.slice(start, end);
-    return { start, end, hanzi, vocab: vocab.get(hanzi) ?? [], cedict: cedict.get(hanzi) ?? [], isName, cedictMissing: !loaded };
+    return { text, start, end, hanzi, vocab: vocab.get(hanzi) ?? [], cedict: cedict.get(hanzi) ?? [], isName, cedictMissing: !loaded };
   };
 
   if (span) return result(index, Math.min(text.length, index + span));
@@ -125,6 +126,16 @@ export async function lookupAt(
     if (known(text.slice(index, index + len))) return result(index, index + len);
   }
   return result(index, index + 1);
+}
+
+// One simplified form can stand for several traditional words (发 is 發 or 髮).
+// When the word is shown in traditional, keep only the entries for that form;
+// if none match (a variant the dictionary writes differently), keep them all.
+export function entriesForShown(result: LookupResult, shown: string): LookupResult {
+  if (shown === result.hanzi) return result;
+  const cedict = result.cedict.filter((e) => e.traditional === shown);
+  if (cedict.length === 0) return result;
+  return { ...result, cedict, vocab: result.vocab.filter((w) => !w.traditional || w.traditional === shown) };
 }
 
 // Warm the dictionaries (e.g. when a reader opens) without blocking anything.

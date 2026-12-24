@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react';
 import type { ReaderToggleKey, ReaderToggleState } from '../../hooks/useReaderToggles';
+import { useDisplayText } from '../../hooks/useHanziConverter';
 import { ReaderToggles } from '../reader/ReaderToggles';
 
 // Sticky bar under the app header: reader toggles, plus a strip of lesson
@@ -26,6 +27,7 @@ export function LessonsToolbar({
   onContents: () => void;
   barRef: (el: HTMLDivElement | null) => void;
 }) {
+  const show = useDisplayText();
   const stripRef = useRef<HTMLDivElement>(null);
 
   // Keep the current lesson's number in view inside the strip.
@@ -63,7 +65,7 @@ export function LessonsToolbar({
               key={l.lesson}
               data-chip={l.lesson}
               onClick={() => onJump(l.lesson)}
-              title={l.title ? `Lesson ${l.lesson}: ${l.title}` : `Lesson ${l.lesson}`}
+              title={l.title ? `Lesson ${l.lesson}: ${show(l.title)}` : `Lesson ${l.lesson}`}
               aria-label={`Lesson ${l.lesson}`}
               className={`h-7 min-w-7 shrink-0 rounded-full px-1.5 text-xs font-bold transition-colors ${
                 current === l.lesson

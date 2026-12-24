@@ -1,5 +1,6 @@
 import type { CourseExtraWord, CourseWord } from '../../types';
 import type { LookupTarget } from '../../hooks/useWordLookup';
+import { useDisplayText } from '../../hooks/useHanziConverter';
 import { CopyLinkButton } from '../CopyLinkButton';
 import { wordsLinkPath } from '../../utils/deeplink';
 import { getBuiltInWordIdsByHanzi } from '../../utils/vocab-loader';
@@ -28,11 +29,12 @@ export function NewWords({
   onLookup: (target: LookupTarget) => void;
   label?: string;
 }) {
+  const show = useDisplayText();
   if (!words.length && !extra.length) return null;
   return (
     <details open className="group rounded-xl bg-cn-gold/5 px-3 py-2 dark:bg-cn-gold/10">
       <summary className="cursor-pointer select-none text-xs font-bold text-cn-gold-dark dark:text-cn-gold-light">
-        {label} · {words.length} new word{words.length === 1 ? '' : 's'}
+        {show(label)} · {words.length} new word{words.length === 1 ? '' : 's'}
         {extra.length > 0 && ` · ${extra.length} extra`}
       </summary>
       <div className="mt-2 flex flex-wrap gap-1.5">
@@ -43,7 +45,7 @@ export function NewWords({
             onClick={() => onLookup({ key: lookupKey, text: w.hanzi, index: 0, span: w.hanzi.length })}
             className="rounded-lg border border-cn-border bg-cn-surface px-2 py-0.5 text-left dark:border-cn-border-dark dark:bg-cn-surface-dark"
           >
-            <span className="text-base text-cn-ink dark:text-cn-cream">{w.hanzi}</span>
+            <span className="text-base text-cn-ink dark:text-cn-cream">{show(w.hanzi)}</span>
             <span className="ml-1 font-pinyin text-xs text-cn-muted dark:text-cn-muted-dark">{w.pinyin}</span>
           </button>
         ))}
@@ -55,7 +57,7 @@ export function NewWords({
             onClick={() => onLookup({ key: lookupKey, text: w.hanzi, index: 0, span: w.hanzi.length })}
             className="rounded-lg border border-dashed border-cn-gold/60 bg-cn-surface px-2 py-0.5 text-left dark:bg-cn-surface-dark"
           >
-            <span className="text-base text-cn-ink dark:text-cn-cream">{w.hanzi}</span>
+            <span className="text-base text-cn-ink dark:text-cn-cream">{show(w.hanzi)}</span>
             <span className="ml-1 font-pinyin text-xs text-cn-muted dark:text-cn-muted-dark">{w.pinyin}</span>
             <span className="ml-1 text-xs text-cn-muted dark:text-cn-muted-dark">{w.en}</span>
             <span className="ml-1.5 text-[10px] font-black uppercase tracking-wide text-cn-gold-dark dark:text-cn-gold-light">Extra</span>

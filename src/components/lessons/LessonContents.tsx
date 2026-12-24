@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import type { CourseLessonFull } from '../../utils/course';
+import { useDisplayText } from '../../hooks/useHanziConverter';
 import { InfoModal } from '../InfoModal';
 
 const OPEN_KEY = 'clm-lessons-contents-open';
@@ -18,6 +19,7 @@ export function LessonContents({
   lessons: CourseLessonFull[] | null;
   onJump: (lesson: number) => void;
 }) {
+  const show = useDisplayText();
   // The lesson list folds away; the choice is remembered. Collapsed by default.
   const [open, setOpen] = useState(() => localStorage.getItem(OPEN_KEY) === '1');
   const [infoOpen, setInfoOpen] = useState(false);
@@ -90,7 +92,7 @@ export function LessonContents({
                   >
                     <span className="w-6 shrink-0 text-right text-sm font-black text-cn-red dark:text-cn-red-light">{l.lesson}</span>
                     <span className="min-w-0">
-                      <span className="text-base text-cn-ink dark:text-cn-cream">{l.title}</span>
+                      <span className="text-base text-cn-ink dark:text-cn-cream">{l.title && show(l.title)}</span>
                       {l.titleEn && <span className="ml-2 text-xs text-cn-muted dark:text-cn-muted-dark">{l.titleEn}</span>}
                     </span>
                   </button>

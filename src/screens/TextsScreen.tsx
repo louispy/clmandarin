@@ -1,4 +1,5 @@
 import type { useTexts } from '../hooks/useTexts';
+import { useDisplayText } from '../hooks/useHanziConverter';
 import { TextManager } from '../components/TextManager';
 import { TextReader } from '../components/TextReader';
 import { ReaderToggles } from '../components/reader/ReaderToggles';
@@ -24,6 +25,7 @@ export function TextsScreen({
   onHome: () => void;
 }) {
   const { activeText } = texts;
+  const show = useDisplayText();
 
   return (
     <div className="flex flex-col gap-3">
@@ -58,7 +60,7 @@ export function TextsScreen({
         <>
           <div className="flex items-center justify-between gap-2 px-0.5">
             <ReaderToggles toggles={toggles} onToggle={onToggle} />
-            <NoteButton key={activeText.id} noteId={textNoteId(activeText.id)} title={activeText.title} />
+            <NoteButton key={activeText.id} noteId={textNoteId(activeText.id)} title={show(activeText.title)} />
           </div>
 
           <TextReader

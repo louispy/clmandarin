@@ -1,7 +1,8 @@
-import { useEffect, useRef, useState } from 'react';
-import type { LookupResult } from '../../utils/dictionary';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { entriesForShown, type LookupResult } from '../../utils/dictionary';
 import { speak } from '../../utils/speech';
 import { hanziToPinyin } from '../../utils/pinyin';
+import { useDisplayText } from '../../hooks/useHanziConverter';
 import { useBackButton } from '../../hooks/useBackButton';
 import { NoAudioModal } from '../NoAudioModal';
 import { LookupEntries } from './LookupEntries';
@@ -9,7 +10,7 @@ import { LookupEntries } from './LookupEntries';
 // Bottom sheet for a tapped word. Tapping another character swaps its content;
 // tapping anywhere else, Escape or Back closes it.
 export function WordLookup({
-  result,
+  result: found,
   loading,
   error,
   onClose,
@@ -21,6 +22,9 @@ export function WordLookup({
   onClose: () => void;
   onDrill: (offset: number) => void;
 }) {
+  const show = useDisplayText();
+  const shown = found ? show(found.text).slice(found.start, found.end) : '';
+  const result = useMemo(() => found && entriesForShown(found, shown), [found, shown]);
   useBackButton(onClose);
   const sheetRef = useRef<HTMLDivElement>(null);
   const [noAudio, setNoAudio] = useState(false);
@@ -61,7 +65,7 @@ export function WordLookup({
     >
       <div className="flex items-start gap-3">
         <div className="min-w-0 flex-1">
-          <p className="text-3xl font-bold text-cn-ink dark:text-cn-cream">{hanzi || '…'}</p>
+          <p className="text-3xl font-bold text-cn-ink dark:text-cn-cream">{shown || '…'}</p>
           {pinyin && <p className="font-pinyin text-base text-cn-red dark:text-cn-red-light">{pinyin}</p>}
         </div>
         {hanzi && (

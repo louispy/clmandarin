@@ -1,6 +1,7 @@
 import { memo, useMemo } from 'react';
 import type { CourseText, CourseWord } from '../../types';
 import type { ReaderToggleState } from '../../hooks/useReaderToggles';
+import { useDisplayText } from '../../hooks/useHanziConverter';
 import { usePinyinTokens } from '../../hooks/usePinyinTokens';
 import { slotLabel } from '../../utils/course';
 import { RubyLine } from '../reader/RubyLine';
@@ -32,6 +33,7 @@ export const CourseTextBlock = memo(function CourseTextBlock({
   noteId: string;
   words: CourseWord[];
 }) {
+  const show = useDisplayText();
   const lines = useMemo(() => text.lines.map((l) => l.zh), [text.lines]);
   const paragraph = useMemo(() => (text.kind === 'passage' ? [lines.join('')] : []), [lines, text.kind]);
   const tokens = usePinyinTokens(lines);
@@ -51,12 +53,12 @@ export const CourseTextBlock = memo(function CourseTextBlock({
       <div className="mb-2 flex items-start gap-2">
         <div className="min-w-0 flex-1">
           <p className="text-[11px] font-black uppercase tracking-wider text-cn-gold-dark dark:text-cn-gold-light">
-            {slotLabel(text.slot)} · {text.kind === 'dialogue' ? 'Dialogue' : 'Passage'}
+            {show(slotLabel(text.slot))} · {text.kind === 'dialogue' ? 'Dialogue' : 'Passage'}
           </p>
-          {text.title && <h3 className="text-lg font-bold text-cn-ink dark:text-cn-cream">{text.title}</h3>}
+          {text.title && <h3 className="text-lg font-bold text-cn-ink dark:text-cn-cream">{show(text.title)}</h3>}
           {text.titleEn && <p className="text-xs text-cn-muted dark:text-cn-muted-dark">{text.titleEn}</p>}
         </div>
-        <NoteButton noteId={noteId} title={text.title ?? slotLabel(text.slot)} />
+        <NoteButton noteId={noteId} title={show(text.title ?? slotLabel(text.slot))} />
         <CopyLinkButton path={linkPath} label="Copy a link to this text" />
       </div>
 
@@ -91,7 +93,7 @@ export const CourseTextBlock = memo(function CourseTextBlock({
                       side === 0 ? 'text-cn-red dark:text-cn-red-light' : 'text-cn-gold-dark dark:text-cn-gold-light'
                     }`}
                   >
-                    {sameTurn ? '' : line.speaker}
+                    {sameTurn ? '' : show(line.speaker)}
                   </span>
                 )}
                 <div className="min-w-0 flex-1">
